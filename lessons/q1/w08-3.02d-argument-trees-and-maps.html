@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.02d Argument Trees and Maps</title>
+<style>
+  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
+  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
+  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
+  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
+  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
+  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
+  .lesson-body img { max-width:100%; }
+  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
+  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
+</style>
+</head>
+<body>
+<div class="canvas-frame">
+
+<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
+  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
+    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
+      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+    </div>
+    <div>
+      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
+      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    </div>
+  </div>
+  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
+</div>
+
+<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
+  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
+    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
+    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
+    <div style="font-size:12px; color:#666;">More on Arguments</div>
+  </div>
+  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
+    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
+    <div style="font-size:17px; color:#0e1c42;">Week 8</div>
+  </div>
+  <div style="flex:2; min-width:200px; padding:12px 16px;">
+    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
+    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.02d Argument Trees and Maps</div>
+  </div>
+</div>
+
+<div class="lesson-body">
+
+<h3>Seeing an Argument's Structure</h3>
+<p>When arguments become complex, it can be difficult to keep track of how all the pieces fit together. A long paragraph may contain:</p>
+<ul>
+<li>Several premises</li>
+<li>Multiple conclusions</li>
+<li>Intermediate conclusions</li>
+<li>Several famous forms of reasoning</li>
+</ul>
+<p>One way to make sense of such arguments is to draw an <strong>argument map</strong>. An argument map is a visual representation of an argument's structure. It shows which statements support which conclusions.</p>
+<hr>
+<h3>Why Use Argument Maps?</h3>
+<p>Consider this argument:</p>
+<p style="padding-left: 40px;">If the roads are icy, schools will close.<br>The roads are icy.<br>Therefore, schools will close.<br>If schools close, many students will stay home.<br>Therefore, many students will stay home.</p>
+<p>The reasoning is valid, but the structure may not be immediately obvious. An argument map helps us see the chain.</p>
+<hr>
+<h3>A Simple Argument Tree</h3>
+<p>We might represent the argument like this:</p>
+<pre style="background:#0E1C42; color:#ffffff; padding:16px 20px; border-radius:8px; overflow-x:auto; font-family:Consolas,Menlo,monospace; font-size:14px; line-height:1.7;">If roads are icy → schools close<br>Roads are icy<br>          ↓<br>    Schools close<br>          ↓<br>Many students stay home</pre>
+<p>Notice that "Schools close" functions as an intermediate conclusion. The map makes this visible immediately.</p>
+<hr>
+<h3>Branching Arguments</h3>
+<p>Not all arguments proceed in a single straight line. Sometimes multiple premises independently support the same conclusion.</p>
+<p>Consider:</p>
+<p style="padding-left: 40px;">The witness was present at the scene.<br>The witness had a clear view of the event.<br>Therefore, the witness is likely reliable.</p>
+<p>We can draw:</p>
+<pre style="background:#0E1C42; color:#ffffff; padding:16px 20px; border-radius:8px; overflow-x:auto; font-family:Consolas,Menlo,monospace; font-size:14px; line-height:1.7;">Witness was present<br>          \<br>           \<br>             → Witness is reliable<br>           /<br>Witness had a clear view</pre>
+<p>Both premises support the same conclusion. Notice, however, that the argument here is&nbsp;<em>inductive</em>. The premises do not guarantee the conclusion, but only make it&nbsp;<em>likely</em>. Branching argument like this, in which two premises independently support a conclusion, will never be deductive. Deductive arguments can independently support a conclusion, but in that case there must be separate arguments, not just distinct premises.</p>
+<hr>
+<h3>Multiple Layers of Support</h3>
+<p>Now consider a more complicated argument:</p>
+<p style="padding-left: 40px;">Security cameras recorded the witness arriving.<br>Therefore, the witness was present at the scene.The witness was present at the scene.<br>The witness had a clear view of the event.<br>Therefore, the witness is likely reliable.The witness is likely reliable.<br>Therefore, we should trust her testimony.</p>
+<p>This can be mapped like this:</p>
+<pre style="background:#0E1C42; color:#ffffff; padding:16px 20px; border-radius:8px; overflow-x:auto; font-family:Consolas,Menlo,monospace; font-size:14px; line-height:1.7;">Security cameras recorded arrival<br>               ↓<br>Witness was present<br>               ↓<br>        Witness reliable<br>               ↓<br>   Trust the testimony<br><br>Witness had clear view<br>               ↓<br>        Witness reliable</pre>
+<p>The structure is much easier to understand when we can see it.</p>
+<hr>
+<h3>Finding the Final Conclusion</h3>
+<p>One of the most useful things an argument map does is identify the <strong>final conclusion</strong>. A good question to ask is, "<span style="font-family: inherit; font-size: 1rem;">Which statement is everything else trying to establish?" </span>In the example above, "<span style="font-family: inherit; font-size: 1rem;">We should trust her testimony," e</span>very other statement exists to support that conclusion. Everything points upward toward it.</p>
+<p>When analyzing a complicated argument, it is often helpful to start at the end.</p>
+<p>Ask:</p>
+<ol>
+<li>What is the final conclusion?</li>
+<li>What supports that conclusion?</li>
+<li>What supports those supporting claims?</li>
+</ol>
+<p>By repeatedly asking these questions, you can uncover the entire structure of the argument.</p>
+<hr>
+<h3>Why Argument Mapping Matters</h3>
+<p>Argument maps help us:</p>
+<ul>
+<li>Identify premises</li>
+<li>Identify intermediate conclusions</li>
+<li>Identify the final conclusion</li>
+<li>Detect missing support</li>
+<li>Spot weak links in reasoning</li>
+</ul>
+<p>Most importantly, they help us evaluate arguments step by step rather than being overwhelmed by a large block of text.</p>
+<hr>
+<h3>Summary</h3>
+<p>An <strong>argument map</strong> is a visual representation of an argument's structure.</p>
+<p>It shows:</p>
+<ul>
+<li>How premises support conclusions</li>
+<li>How intermediate conclusions connect arguments</li>
+<li>How multiple arguments combine into a larger chain of reasoning</li>
+</ul>
+<p>Learning to map arguments makes complex reasoning easier to understand and evaluate.</p>
+
+</div>
+
+<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
+  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
+  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
+</div>
+
+</div>
+</body>
+</html>
