@@ -14,6 +14,30 @@
   .lesson-body img { max-width:100%; }
   .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
   .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
+  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+  .widget-feedback.show { display: block; }
+  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+  .widget-reset:hover { background: #FDF3E3; }
+  .ow-scale .widget-options { justify-content: space-between; }
+  .ow-scale .widget-options button { flex: 1; text-align: center; }
+  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
+  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
+  .ow-flip.flipped .ow-flip-front { display: none; }
+  .ow-flip.flipped .ow-flip-back { display: block; }
 </style>
 </head>
 <body>
@@ -111,6 +135,54 @@
 <h4>Argument:</h4>
 <p style="padding-left: 40px;">“You should vote for him because he has a strong record of improving schools and lowering crime in his district.”</p>
 <p>This gives you evidence. It’s meant to justify the belief that he's the best candidate. That makes it a logical argument.</p>
+
+<div class="optima-widget ow-select">
+  <div class="widget-kicker">&#9889; TRY IT &middot; RATIONAL PERSUASION OR MERE PERSUASION?</div>
+  <div class="widget-question">Each line below is trying to change someone's mind. Decide whether it does that by giving a reason, or by something else.</div>
+
+  <div class="widget-row" data-correct="1" data-fb="Right. This appeals to a title, not to evidence &mdash; you're not told why the claim is true, only who said it." data-hint="Ask: does this tell you why the claim is true, or just who said it?">
+    <div class="widget-row-prompt">1. &ldquo;A famous doctor said so, so it must be true.&rdquo;</div>
+    <div class="widget-options">
+      <button data-choice="0">Rational Persuasion</button>
+      <button data-choice="1">Mere Persuasion</button>
+    </div>
+  </div>
+
+  <div class="widget-row" data-correct="0" data-fb="Right. Wet sidewalks and fresh puddles are evidence offered in support of a conclusion &mdash; that's an argument." data-hint="Look for evidence being offered as a reason to believe the conclusion.">
+    <div class="widget-row-prompt">2. &ldquo;The sidewalks are wet, and there are fresh puddles everywhere. So it probably rained last night.&rdquo;</div>
+    <div class="widget-options">
+      <button data-choice="0">Rational Persuasion</button>
+      <button data-choice="1">Mere Persuasion</button>
+    </div>
+  </div>
+
+  <div class="widget-row" data-correct="1" data-fb="Right. This leans entirely on popularity &mdash; it never says why the thing itself is worth doing." data-hint="Is this about whether the claim is true, or about how many people already believe it?">
+    <div class="widget-row-prompt">3. &ldquo;Everyone's doing it &mdash; don't be left out.&rdquo;</div>
+    <div class="widget-options">
+      <button data-choice="0">Rational Persuasion</button>
+      <button data-choice="1">Mere Persuasion</button>
+    </div>
+  </div>
+
+  <div class="widget-row" data-correct="0" data-fb="Right. A record of results is evidence you could go check &mdash; a reason that could be examined and tested." data-hint="Could this reason be checked or tested, or does it only appeal to feeling?">
+    <div class="widget-row-prompt">4. &ldquo;You should vote for him because he has a strong record of improving schools and lowering crime in his district.&rdquo;</div>
+    <div class="widget-options">
+      <button data-choice="0">Rational Persuasion</button>
+      <button data-choice="1">Mere Persuasion</button>
+    </div>
+  </div>
+
+  <div class="widget-row" data-correct="1" data-fb="Right. This is a guilt appeal aimed at your feelings about your kids, not a reason to think the policy itself is good." data-hint="Is your <em>concern for your kids</em> being used as a reason, or as pressure?">
+    <div class="widget-row-prompt">5. &ldquo;Don't you care about your children's future?&rdquo;</div>
+    <div class="widget-options">
+      <button data-choice="0">Rational Persuasion</button>
+      <button data-choice="1">Mere Persuasion</button>
+    </div>
+  </div>
+
+  <button class="widget-reset">Reset</button>
+</div>
+
 <hr>
 <h3>Final Thought</h3>
 <p>Not all persuasion is bad—but logic is concerned with a very specific kind: p<span style="font-family: inherit; font-size: 1rem;">ersuasion by reason.</span></p>
@@ -133,5 +205,49 @@
 </div>
 
 </div>
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) {
+        b.classList.remove('selected', 'correct', 'incorrect');
+      });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right
+        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
+        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+})();
+</script>
 </body>
 </html>
