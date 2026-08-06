@@ -14,6 +14,30 @@
   .lesson-body img { max-width:100%; }
   .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
   .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
+  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
+  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
+  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
+  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
+  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
+  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
+  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
+  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
+  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
+  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
+  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
+  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
+  .widget-feedback.show { display: block; }
+  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
+  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
+  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
+  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
+  .widget-reset:hover { background: #FDF3E3; }
+  .ow-scale .widget-options { justify-content: space-between; }
+  .ow-scale .widget-options button { flex: 1; text-align: center; }
+  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
+  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
+  .ow-flip.flipped .ow-flip-front { display: none; }
+  .ow-flip.flipped .ow-flip-back { display: block; }
 </style>
 </head>
 <body>
@@ -51,6 +75,19 @@
 <div class="lesson-body">
 
 <p><span>Today, dramatic performances, whether in the form of television episodes or feature length movies, are everywhere. You can watch movies at theaters, at home on DVD or through a cable or satellite subscription–you can even stream them to your tablet or phone. If you had to guess, how many movies would you say you have watched over your entire life? How many hours in a week do you spend watching television series or movies?&nbsp;</span></p>
+
+<div class="optima-widget ow-reflect">
+  <div class="widget-kicker">&#9889; QUICK CHECK-IN</div>
+  <div class="widget-question">The lesson opens by asking how much television and film you watch. Which best describes your own relationship to that kind of drama? (No wrong answer &mdash; just check in with yourself.)</div>
+  <div class="widget-options">
+    <button data-response="That's basically the modern default the lesson describes &mdash; entertainment as its own separate category, detached from religious or civic life. Keep that contrast in mind as you read how differently the Greeks experienced it.">&#127909; Mostly background noise or downtime</button>
+    <button data-response="Even at its most immersive, modern drama rarely asks anything of you as a community member the way a City Dionysia performance did &mdash; it was a religious rite you were a participant in, not just an audience for.">&#127916; An immersive escape from everyday life</button>
+    <button data-response="Good instinct to bring into this lesson &mdash; the Greeks would recognize that impulse, since their drama was never just entertainment either. It carried real moral and religious weight for its audience.">&#128172; Something I actively discuss and think about</button>
+  </div>
+  <div class="widget-feedback"></div>
+  <button class="widget-reset">Reset</button>
+</div>
+
 <p><span>It turns out the average American spends between 20-35 hours a week watching television shows and movies and ends up watching dozens of movies per year. Since the first films were released in the late 1800s, over 500,000 movies have been made. By the 2020s, the film industry was putting out 9,000 films a year and there are roughly 2,000 active television programs filmed a year in 2025. Show business is a huge industry with the film industry bringing in almost 10 billion dollars a year and television bringing in over 100 billion.&nbsp;</span></p>
 <p><span>Movies and television are the primary modes by which we view </span><i><span>dramatic performances</span></i><span> today. </span><i><span>Drama </span></i><span>is the narrative form of art where the story is </span><i><span>performed </span></i><span>as opposed to being read or recited by a narrator or reading it for oneself in a work of literature. Actors take on roles and pretend to be characters and they enact the story through dialogue and action. Movies and television may be the primary form that drama takes today, but they have only been around since the late 1800s.&nbsp;</span></p>
 <p><span>Movies and television are direct descendants of theater: plays enacted on a stage in front of a live audience. In the English speaking world, Shakespeare largely defined the art form in the late 1500s, and the tradition of putting on tragic and comic plays has continued from Shakespeare right unto the present day. But Shakespeare did not invent drama itself nor its genres of comedy and tragedy. He didn’t invent the stage, masks, props, or a scenic backdrop. Shakespeare himself learned from the ancient Roman comedies and tragedies written more than a thousand years earlier. The ancient Romans themselves learned from the Greeks who invented drama.&nbsp;</span></p>
@@ -91,5 +128,49 @@
 </div>
 
 </div>
+<script>
+(function () {
+  document.addEventListener('click', function (e) {
+    var reset = e.target.closest('.widget-reset');
+    if (reset) {
+      var w = reset.closest('.optima-widget');
+      w.querySelectorAll('.widget-options button').forEach(function (b) {
+        b.classList.remove('selected', 'correct', 'incorrect');
+      });
+      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
+      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
+      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
+      return;
+    }
+    var rBtn = e.target.closest('.ow-reflect .widget-options button');
+    if (rBtn) {
+      var rw = rBtn.closest('.optima-widget');
+      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
+      rBtn.classList.add('selected');
+      var fb = rw.querySelector('.widget-feedback');
+      fb.textContent = rBtn.dataset.response || '';
+      fb.classList.add('show');
+      return;
+    }
+    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
+    if (sBtn) {
+      var row = sBtn.closest('.widget-row');
+      var correct = row.dataset.correct;
+      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
+      var right = sBtn.dataset.choice === correct;
+      sBtn.classList.add(right ? 'correct' : 'incorrect');
+      var text = right
+        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
+        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
+      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
+      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
+      rf.textContent = text;
+      return;
+    }
+    var flip = e.target.closest('.ow-flip');
+    if (flip) { flip.classList.toggle('flipped'); return; }
+  });
+})();
+</script>
 </body>
 </html>
