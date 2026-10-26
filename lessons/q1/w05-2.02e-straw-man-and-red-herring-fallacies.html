@@ -1,209 +1,675 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.02e The Straw Man and Red Herring Fallacies</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Straw Man and Red Herring Fallacies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
-    </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
-    </div>
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 5</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.02e</b> · Informal Fallacies</div>
+    <h1>The Straw Man and Red Herring Fallacies</h1>
+    <p class="focus">Two ways of answering something other than the argument that was actually made.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">7 sheets</span></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+  <figure class="hero-fig" aria-label="Diagram: a straw man twists the claim, a red herring drops it, and neither answers what was said">
+    <svg viewBox="0 0 360 210"><rect x="8" y="10" width="150" height="58" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/><text x="83.0" y="30" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">WHAT WAS SAID</text><text x="83.0" y="52" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Cut sugar in lunches.</text><rect x="202" y="10" width="150" height="58" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2"/><text x="277.0" y="30" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A" letter-spacing="1.5">STRAW MAN</text><text x="277.0" y="52" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Ban all tasty food!</text><path d="M158 40 L200 40" stroke="#B5620A" stroke-width="2" fill="none"/><path d="M191.2 44.8 L200 40 L191.2 35.2" stroke="#B5620A" stroke-width="2" fill="none"/><text x="180" y="32" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="13" fill="#B5620A">twisted</text><rect x="8" y="128" width="150" height="58" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/><text x="83.0" y="148" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">WHAT WAS SAID</text><text x="83.0" y="170" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Poor battery life.</text><rect x="202" y="128" width="150" height="58" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2"/><text x="277.0" y="148" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A" letter-spacing="1.5">RED HERRING</text><text x="277.0" y="170" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">A rival had layoffs.</text><path d="M158 158 L200 158" stroke="#B5620A" stroke-width="2" fill="none"/><path d="M191.2 162.8 L200 158 L191.2 153.2" stroke="#B5620A" stroke-width="2" fill="none"/><text x="180" y="150" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="13" fill="#B5620A">dropped</text><text x="180" y="106" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Neither answers the claim that was made.</text></svg>
+  </figure>
+</header>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 5</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.02e The Straw Man and Red Herring Fallacies</div>
-  </div>
-</div>
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
 
-<div class="lesson-body">
+<main>
 
-<p>In this lesson, we will deal with two fallacies: the straw man and the red herring. We will start with the former.</p>
-<h3>🪵 The Straw Man Fallacy</h3>
-<p>Imagine you’re in a debate, and instead of answering what the other person <em>actually said</em>, you change their words—making them sound more extreme, unreasonable, or ridiculous—and then argue against <em>that</em> version instead.</p>
-<p>That’s the <strong>straw man fallacy</strong>. <span>It’s called a </span><em>straw man</em><span> because it’s like building a fake version of your opponent’s argument, knocking it down, and then pretending you’ve won.</span></p>
-<hr>
-<h3><span>🔄 </span>Examples of the Straw Man Fallacy</h3>
-<p>In each case of his fallacy, there are really <em>two</em> arguments: the argument that is being attacked, and the argument that was actually made. What makes a Straw Man a&nbsp;<em>fallacy</em> is that these two arguments&nbsp;<em>are not the same</em>, and that the one being attacked is&nbsp;<em>easier</em> to prove false than the argument that is actually made.</p>
-<p>Original argument:</p>
-<p style="padding-left: 40px;">“We should try to reduce how much sugar kids eat in school lunches.”</p>
-<p>Straw man version:</p>
-<p style="padding-left: 40px;">“You want to ban anything that tastes good and ruin lunch for everyone!”</p>
-<p>The original argument is about reducing sugar—not banning flavor or making lunch miserable. The response twists a reasonable health suggestion into an extreme and emotional claim.</p>
-<p>Original argument:</p>
-<p style="padding-left: 40px;">“Maybe we should give students less homework so they have more time for sleep and family.”</p>
-<p>Straw man version:</p>
-<p style="padding-left: 40px;">“So you think kids shouldn’t have to work hard or be challenged at all?”</p>
-<p>The speaker didn’t say students shouldn’t work hard—only that balance matters. This response pretends the argument is about avoiding effort, not time management or well-being.</p>
-<p>Original argument:</p>
-<p style="padding-left: 40px;">“We should not remove statues of controversial figures from our history.”</p>
-<p>Straw man version:</p>
-<p style="padding-left: 40px;">“Oh, so you want to celebrate evil and injustice at the hands of oppressors?”</p>
-<p><span>The original claim is about </span>preserving historical artifacts, not about celebrating oppression<span>. The response distorts the position by suggesting that keeping a statue automatically means approving of everything that person did.</span></p>
-<h3>🧠 The Red Herring Fallacy</h3>
-<p>A <strong>red herring</strong> is a fallacy in which someone introduces an issue or idea that <strong>distracts from the actual argument</strong>. Instead of answering the question or responding to the claim, the speaker <strong>shifts the topic</strong>, often to something emotional or loosely related.</p>
-<p>The goal—whether intentional or not—is to<strong> </strong>pull attention away from the point being discussed.</p>
-<blockquote>
-<p>The name comes from a trick used in hunting: dragging a smelly fish (a red herring) across the trail to distract dogs from the real scent.</p>
-</blockquote>
-<p>In short, a red herring fallacy is an argument with premises logically unrelated to the conclusion. It is for that reason the most general kind of fallacy of irrelevance, but that doesn't make it any less slippery.</p>
-<hr>
-<h3><span>🔄 </span>Examples of the Red Herring Fallacy</h3>
-<p style="padding-left: 40px;">“You say that this juice recipe boosts your energy. However, was created by the same chef who used to microwave fish in the office kitchen. So clearly, you are mistaken.”</p>
-<p>Can you spot the fallacy? Microwaving fish may be a cardinal sin among chefs. However, it has nothing to do with the original claim, which is that the recipe "boosts energy." It is besides the point. Here's another example.</p>
-<p style="padding-left: 40px;">“You say that Buster’s Bakery makes the best donuts in town at the best price, but you’re forgetting that Buster’s was once owned by a family that burned down their bagel shop back in the 1980s. So no, Buster’s doesn’t make good donuts.”</p>
-<p>This version keeps the distraction structure: instead of evaluating the quality or price of donuts, it shifts to an unrelated scandal from decades ago.</p>
-<hr>
-<h3>🗝️ Key Takeaway</h3>
-<p>The straw man and red herring fallacies make the same basic mistake. They don't<strong> directly attack the relevant argument. </strong>Rather, they lead you away from them.</p>
-<p>When people don’t want to answer a hard question or defend a weak position, they may change the subject—sometimes subtly, sometimes dramatically. It’s your job as a thinker to recognize when the conversation has been <strong>pulled off course</strong>.</p>
-<blockquote>
-<p>Ask yourself: “Does this really respond to the issue, or is it just changing the subject?”</p>
-
-<div style="margin: 18px 0;">
-  <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#9889; TRY IT &middot; STRAW MAN OR RED HERRING?</div>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; &ldquo;I think we should add a bike lane on Main Street.&rdquo; &mdash; &ldquo;So you want to make it impossible for anyone to drive downtown ever again?&rdquo; Which fallacy, and why?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Decide before you check.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;"><strong>Straw man.</strong> The original claim was about one bike lane on one street. The response rebuilds it as banning all driving downtown forever &mdash; an extreme, easier-to-attack version of the actual proposal.</div>
-      </details>
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define the straw man and explain why the attacked argument is easier to refute.</li>
+      <li>Define the red herring as a premise logically unrelated to the conclusion.</li>
+      <li>Tell the two apart: one distorts the claim, the other changes the subject.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Items with feedback on every answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-  </details>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; &ldquo;This laptop has terrible battery life.&rdquo; &mdash; &ldquo;Well, at least this company didn't lay off half its staff last year like its competitor did.&rdquo; Which fallacy, and why?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Decide before you check.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;"><strong>Red herring.</strong> The claim was about battery life. The response doesn't distort that claim into something else &mdash; it just abandons it and drags in an unrelated topic (layoffs at a different company) to distract from it.</div>
-      </details>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · The Straw Man →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="The Straw Man" data-short="Straw man" data-kind="Learn" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>In this lesson, we will deal with two fallacies: the straw man and the red herring. We will start with the former.</p>
+    <h3>The Straw Man Fallacy</h3>
+    <p>Imagine you’re in a debate, and instead of answering what the other person <em>actually said</em>, you change their words, making them sound more extreme, unreasonable, or ridiculous, and then argue against <em>that</em> version instead.</p>
+    <div class="def"><div class="def-h">Definition · Straw man</div><div class="def-b"><p>That’s the <strong>straw man fallacy</strong>. It’s called a <em>straw man</em> because it’s like building a fake version of your opponent’s argument, knocking it down, and then pretending you’ve won.</p></div></div>
+    <h4>Examples of the Straw Man Fallacy</h4>
+    <p>In each case of this fallacy, there are really <em>two</em> arguments: the argument that is being attacked, and the argument that was actually made. What makes a straw man a <em>fallacy</em> is that these two arguments <em>are not the same</em>, and that the one being attacked is <em>easier</em> to prove false than the argument that is actually made.</p>
+    <p>Original argument:</p>
+    <span class="ex">“We should try to reduce how much sugar kids eat in school lunches.”</span>
+    <p>Straw man version:</p>
+    <span class="ex">“You want to ban anything that tastes good and ruin lunch for everyone!”</span>
+    <p>The original argument is about reducing sugar, not banning flavor or making lunch miserable. The response twists a reasonable health suggestion into an extreme and emotional claim.</p>
+    <p>Original argument:</p>
+    <span class="ex">“Maybe we should give students less homework so they have more time for sleep and family.”</span>
+    <p>Straw man version:</p>
+    <span class="ex">“So you think kids shouldn’t have to work hard or be challenged at all?”</span>
+    <p>The speaker didn’t say students shouldn’t work hard, only that balance matters. This response pretends the argument is about avoiding effort, not time management or well-being.</p>
+    <p>Original argument:</p>
+    <span class="ex">“We should not remove statues of controversial figures from our history.”</span>
+    <p>Straw man version:</p>
+    <span class="ex">“Oh, so you want to celebrate evil and injustice at the hands of oppressors?”</span>
+    <p>The original claim is about preserving historical artifacts, not about celebrating oppression. The response distorts the position by suggesting that keeping a statue automatically means approving of everything that person did.
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Spot the distortion</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
     </div>
-  </details>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · The Red Herring →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="The Red Herring" data-short="Red herring" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>The Red Herring Fallacy</h3>
+    <p>A <strong>red herring</strong> is a fallacy in which someone introduces an issue or idea that <strong>distracts from the actual argument</strong>. Instead of answering the question or responding to the claim, the speaker <strong>shifts the topic</strong>, often to something emotional or loosely related.</p>
+    <p>The goal, whether intentional or not, is to pull attention away from the point being discussed.</p>
+    <blockquote><p>The name comes from a trick used in hunting: dragging a smelly fish (a red herring) across the trail to distract dogs from the real scent.</p></blockquote>
+    <p>In short, a red herring fallacy is an argument with premises logically unrelated to the conclusion. It is for that reason the most general kind of fallacy of irrelevance, but that doesn’t make it any less slippery.</p>
+    <h4>Examples of the Red Herring Fallacy</h4>
+    <span class="ex">“You say that this juice recipe boosts your energy. However, it was created by the same chef who used to microwave fish in the office kitchen. So clearly, you are mistaken.”</span>
+    <p>Can you spot the fallacy? Microwaving fish may be a cardinal sin among chefs. However, it has nothing to do with the original claim, which is that the recipe “boosts energy.” It is beside the point. Here’s another example.</p>
+    <span class="ex">“You say that Buster’s Bakery makes the best donuts in town at the best price, but you’re forgetting that Buster’s was once owned by a family that burned down their bagel shop back in the 1980s. So no, Buster’s doesn’t make good donuts.”</span>
+    <p>This version keeps the distraction structure: instead of evaluating the quality or price of donuts, it shifts to an unrelated scandal from decades ago.
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Spot the change of subject</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Key Takeaway →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Key Takeaway" data-short="Takeaway" data-kind="Learn" data-time="6">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The straw man and red herring fallacies make the same basic mistake. They don’t <strong>directly attack the relevant argument</strong>. Rather, they lead you away from it.</p>
+    <p>When people don’t want to answer a hard question or defend a weak position, they may change the subject, sometimes subtly, sometimes dramatically. It’s your job as a thinker to recognize when the conversation has been <strong>pulled off course</strong>.</p>
+    <blockquote><p>Ask yourself: “Does this really respond to the issue, or is it just changing the subject?”</p></blockquote>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>What they share</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Straw man or red herring?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>A fair reply</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Find the straw man</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The school buses</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The library hours</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The retake policy</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The <strong>straw man</strong> fallacy replaces someone’s actual argument with a distorted, more extreme version and attacks that instead. There are two arguments, the one made and the one attacked, and the attacked one is easier to prove false.</p>
+    <p>The <strong>red herring</strong> introduces an issue that distracts from the actual argument. Its premises are logically unrelated to its conclusion, which makes it the most general fallacy of irrelevance.</p>
+    <p>Both lead you away from the argument that was actually made. Ask: “Does this really respond to the issue, or is it just changing the subject?”
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w05-2.03a-univocity.html"><b>Lesson 2.03a · Univocity →</b><span>Why the words in an argument must keep one stable meaning.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.02e<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-</blockquote>
-<p>&nbsp;</p>
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16338" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.02d-e &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w05-2.02e', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.02e · The Straw Man and Red Herring Fallacies',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "prompt": "Someone says, “We should require helmets for children who ride bikes.” A reply: “So you want the government to control every decision parents make?” What makes this a straw man?",
+  "opts": [
+   [
+    "It swaps a narrow claim about helmets for an extreme claim that is easier to attack.",
+    1,
+    "Yes. The original is about helmets. The reply attacks a much larger position that no one stated."
+   ],
+   [
+    "It brings in an unrelated topic to change the subject.",
+    0,
+    "The reply stays on the same issue and stretches it. Changing the subject is the red herring."
+   ],
+   [
+    "It attacks the speaker’s character instead of the claim.",
+    0,
+    "The reply is about a position, not about the speaker as a person."
+   ],
+   [
+    "It concludes the claim is false because it has not been proven true.",
+    0,
+    "No lack of proof is mentioned. The reply replaces the claim with a different one."
+   ]
+  ],
+  "n": "1"
+ },
+ "a2": {
+  "type": "mc",
+  "prompt": "What must be true of the two arguments in a straw man?",
+  "opts": [
+   [
+    "They are the same, but the attacker words the claim more bluntly.",
+    0,
+    "If they say the same thing, there is no distortion and no fallacy."
+   ],
+   [
+    "They differ, and the one attacked is easier to prove false.",
+    1,
+    "Right. The attacked version is not the one actually made, and it is the weaker target."
+   ],
+   [
+    "They differ, and the one attacked is harder to prove false.",
+    0,
+    "A harder target would not help the attacker. A straw man is chosen because it is easy to knock down."
+   ],
+   [
+    "They are about two entirely unrelated subjects.",
+    0,
+    "Unrelated subjects describe a change of topic. A straw man twists the same subject."
+   ]
+  ],
+  "n": "2"
+ },
+ "b1": {
+  "type": "mc",
+  "prompt": "“The city should repair the potholes on Elm Road.” A reply: “The city has a beautiful new library, which shows it spends money well.” What is the reply doing?",
+  "opts": [
+   [
+    "Twisting the claim into an extreme version of itself",
+    0,
+    "The claim about the potholes is not restated at all. It is simply left behind."
+   ],
+   [
+    "Treating a lack of proof as evidence of the opposite",
+    0,
+    "No one says anything about proof. The reply changes the subject."
+   ],
+   [
+    "Bringing in a loosely related topic that draws attention away from the potholes",
+    1,
+    "Yes. The library has no bearing on whether Elm Road should be repaired."
+   ],
+   [
+    "Attacking the person who raised the potholes",
+    0,
+    "The speaker is not criticized. The reply is about something else."
+   ]
+  ],
+  "n": "1"
+ },
+ "b2": {
+  "type": "mc",
+  "prompt": "The lesson calls the red herring “the most general kind of fallacy of irrelevance.” What does that mean?",
+  "opts": [
+   [
+    "Its premises are logically unrelated to its conclusion.",
+    1,
+    "Right. Irrelevance means the supporting material has no bearing on the claim."
+   ],
+   [
+    "Its premises contradict its conclusion.",
+    0,
+    "Contradiction is a different problem. Here the premises simply do not bear on the conclusion."
+   ],
+   [
+    "It always involves a personal attack.",
+    0,
+    "A personal attack is one specific kind of irrelevance. A red herring can be about anything."
+   ],
+   [
+    "It misstates the opponent’s view on purpose.",
+    0,
+    "Misstating a view is the straw man. A red herring leaves the view alone and shifts the topic."
+   ]
+  ],
+  "n": "2"
+ },
+ "c1": {
+  "type": "mc",
+  "prompt": "What mistake do the straw man and the red herring share?",
+  "opts": [
+   [
+    "Both attack the speaker instead of the argument.",
+    0,
+    "Neither one needs to mention the speaker at all."
+   ],
+   [
+    "Neither directly answers the argument that was actually made.",
+    1,
+    "Yes. One answers a distorted version, the other answers a different topic."
+   ],
+   [
+    "Both rely on a word that changes meaning.",
+    0,
+    "That describes equivocation, which comes later this week."
+   ],
+   [
+    "Both conclude that something is false because it is unproven.",
+    0,
+    "That is the argument from ignorance, the previous lesson’s fallacy."
+   ]
+  ],
+  "n": "1"
+ },
+ "c2": {
+  "type": "mc",
+  "prompt": "Which question best tests for either fallacy?",
+  "opts": [
+   [
+    "“Is the person speaking an expert?”",
+    0,
+    "Expertise concerns the source. It does not show whether the reply addresses the issue."
+   ],
+   [
+    "“Is the conclusion true?”",
+    0,
+    "A reply can be a fallacy even when its conclusion happens to be true."
+   ],
+   [
+    "“How many people agree with the reply?”",
+    0,
+    "Agreement counts heads. It does not show relevance."
+   ],
+   [
+    "“Does this really respond to the issue, or is it just changing the subject?”",
+    1,
+    "Right. It checks whether the reply meets the claim that was actually made."
+   ]
+  ],
+  "n": "2"
+ },
+ "g1": {
+  "type": "sort",
+  "prompt": "Is each reply a straw man or a red herring?",
+  "cats": [
+   "Straw man",
+   "Red herring"
+  ],
+  "items": [
+   [
+    "“I think we should add a bike lane on Main Street.” Reply: “So you want to make it impossible for anyone to drive downtown ever again?”",
+    0,
+    "Right. The claim was about one bike lane on one street. The reply rebuilds it as banning all driving downtown, which is easier to attack.",
+    "Does the reply restate the original claim in a more extreme form, or does it leave it behind?"
+   ],
+   [
+    "“This laptop has terrible battery life.” Reply: “Well, at least this company didn’t lay off half its staff last year like its competitor did.”",
+    1,
+    "Right. The reply doesn’t distort the claim about battery life. It abandons it for an unrelated topic.",
+    "Does the reply twist the claim, or does it bring in something else entirely?"
+   ],
+   [
+    "“Seniors should be allowed to leave campus for lunch.” Reply: “So you think school rules mean nothing and everyone should do whatever they want?”",
+    0,
+    "Right. One small rule change is stretched into the end of all rules.",
+    "Is the claim being exaggerated into something it did not say?"
+   ],
+   [
+    "“The cafeteria should label allergens.” Reply: “Speaking of food, did you see how long the pizza line was today?”",
+    1,
+    "Right. The pizza line has nothing to do with labeling. The subject has been changed.",
+    "Does the reply respond to the labeling claim in any form?"
+   ],
+   [
+    "“Let’s shorten the school day by fifteen minutes.” Reply: “Oh, so you want students to learn nothing at all?”",
+    0,
+    "Right. Fifteen minutes becomes “nothing at all,” a version that is far easier to reject.",
+    "Compare what was proposed with what the reply says was proposed."
+   ],
+   [
+    "“Our team’s defense needs work.” Reply: “Our rivals’ coach was fined for yelling at referees last season.”",
+    1,
+    "Right. The rival coach’s fine has no bearing on whether the defense needs work.",
+    "Does the reply say anything about the team’s defense?"
+   ]
+  ]
+ },
+ "g2": {
+  "type": "mc",
+  "prompt": "What would a fair response to “We should add a bike lane on Main Street” look like?",
+  "opts": [
+   [
+    "Address the proposal itself, such as its cost or its effect on traffic.",
+    1,
+    "Right. A fair response meets the claim that was actually made."
+   ],
+   [
+    "Say that the speaker wants to ban all cars downtown.",
+    0,
+    "This is the straw man: it replaces the proposal with an extreme one."
+   ],
+   [
+    "Point out that the town’s parking garage is ugly.",
+    0,
+    "This is a red herring. The garage has nothing to do with the bike lane."
+   ],
+   [
+    "Wait to see who made the proposal before answering.",
+    0,
+    "Who made it does not bear on whether the proposal is a good one."
+   ]
+  ]
+ },
+ "g3": {
+  "type": "mc",
+  "prompt": "“Homework should include more reading.” Which reply is a straw man?",
+  "opts": [
+   [
+    "“Last night’s football game went to overtime.”",
+    0,
+    "This is a red herring. It changes the subject and does not distort the claim."
+   ],
+   [
+    "“Reading assignments take about as long as math problems, so the extra time may not be worth it.”",
+    0,
+    "This answers the claim directly with a reason. It is a fair reply."
+   ],
+   [
+    "“So you want students to read all night and never have a life?”",
+    1,
+    "Yes. A request for more reading is stretched into reading all night with no life outside it."
+   ],
+   [
+    "“Can you show that students read less than they used to?”",
+    0,
+    "This asks for evidence for the claim. It is a fair question."
+   ]
+  ]
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "Original claim: “We should replace some school buses with electric ones as the old ones wear out.” Reply: “So you’d scrap the whole bus fleet overnight and leave kids walking to school.”",
+  "steps": [
+   {
+    "prompt": "What did the original claim propose?",
+    "opts": [
+     [
+      "Replacing some buses, gradually, as old ones wear out",
+      1,
+      "Right. It is partial and gradual."
+     ],
+     [
+      "Replacing every bus right away",
+      0,
+      "That is the reply’s version, not the original’s."
+     ],
+     [
+      "Ending bus service altogether",
+      0,
+      "The claim is about which buses, not about whether to have buses."
+     ]
+    ]
+   },
+   {
+    "prompt": "What does the reply say the speaker proposed?",
+    "opts": [
+     [
+      "Replacing some buses over time",
+      0,
+      "That is the original claim. The reply says something different."
+     ],
+     [
+      "Scrapping the entire fleet overnight, with no buses left",
+      1,
+      "Yes. It is far larger and far more alarming than the original."
+     ],
+     [
+      "Keeping the current fleet as it is",
+      0,
+      "The reply never describes that."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which fallacy is this, and why?",
+    "opts": [
+     [
+      "Red herring: the reply changes the subject to walking",
+      0,
+      "The reply stays on the buses. It stretches the claim and does not leave it."
+     ],
+     [
+      "Argument from ignorance: the reply treats lack of proof as proof",
+      0,
+      "No proof or lack of proof is mentioned."
+     ],
+     [
+      "Straw man: the attacked claim is an extreme version that is easier to refute",
+      1,
+      "Right. The reply attacks a position the speaker did not take."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The original claim is <strong>partial and gradual<\/strong>: replace some buses as old ones wear out.<\/li><li>The reply says the speaker wants to <strong>scrap the whole fleet overnight<\/strong>.<\/li><li>This is a <strong>straw man<\/strong>. The reply attacks an extreme version that the speaker did not propose and that is easier to reject.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "Original claim: “The library should stay open later during exams.” Reply: “Our football team just won the regional title, which shows how well this school uses its resources.”",
+  "steps": [
+   {
+    "prompt": "What is the issue under discussion?",
+    "opts": [
+     [
+      "The library’s hours during exams",
+      1,
+      "Right. That is the claim the reply should answer."
+     ],
+     [
+      "How well the school uses its resources",
+      0,
+      "That is the reply’s topic. The claim was about library hours."
+     ],
+     [
+      "Whether the football team deserves its title",
+      0,
+      "No one raised this. The reply brings it up."
+     ]
+    ]
+   },
+   {
+    "prompt": "Does the reply respond to that issue?",
+    "opts": [
+     [
+      "Yes. It argues the school is well run, so the library is fine.",
+      0,
+      "The reply never connects football to the library. The link is only implied by the change of topic."
+     ],
+     [
+      "No. It moves to the football team and never mentions the library.",
+      1,
+      "Yes. Nothing in the reply bears on library hours."
+     ],
+     [
+      "Yes. It disagrees with the claim.",
+      0,
+      "The reply neither agrees nor disagrees. It does not mention the claim."
+     ]
+    ]
+   },
+   {
+    "prompt": "Why is this a red herring and not a straw man?",
+    "opts": [
+     [
+      "The claim is twisted into an extreme version of itself.",
+      0,
+      "Nothing in the reply restates the claim, extreme or otherwise."
+     ],
+     [
+      "The reply attacks the person who made the claim.",
+      0,
+      "The reply does not mention the speaker."
+     ],
+     [
+      "The claim is not distorted. It is left behind for a different topic.",
+      1,
+      "Right. A straw man rewrites the claim. A red herring walks away from it."
+     ]
+    ],
+    "row": 1
+   }
+  ],
+  "solution": "<ol><li>The issue is <strong>the library’s hours during exams<\/strong>.<\/li><li>The reply talks about <strong>football<\/strong> and never touches that issue.<\/li><li>It is a <strong>red herring<\/strong>: the claim is not distorted, only abandoned for an unrelated topic. A straw man would restate the claim in an easier-to-attack form.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "A student writes: “Mr. Okafor argued that students should get one retake per test. That’s ridiculous. He wants everyone to pass without studying.”",
+  "steps": [
+   {
+    "prompt": "Is Mr. Okafor’s claim fairly represented?",
+    "opts": [
+     [
+      "No. One retake is a limited policy and is not the same as passing without studying.",
+      1,
+      "Right. The student adds a motive and a result that the claim did not contain."
+     ],
+     [
+      "Yes. A retake means students do not have to study.",
+      0,
+      "A retake is a second attempt. It does not remove the need to study for it."
+     ],
+     [
+      "Yes. Anyone who proposes a retake wants easy grades.",
+      0,
+      "That is an assumption about motive. It is not part of the claim."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which fallacy is it?",
+    "opts": [
+     [
+      "Red herring",
+      0,
+      "The student stays on the subject of retakes. The claim is distorted, not abandoned."
+     ],
+     [
+      "Straw man",
+      1,
+      "Yes. The attacked claim, passing without studying, is not the one made."
+     ],
+     [
+      "Argument from ignorance",
+      0,
+      "No gap in the evidence is being used here."
+     ]
+    ],
+    "row": 1
+   },
+   {
+    "prompt": "Which reply answers Mr. Okafor’s actual claim?",
+    "opts": [
+     [
+      "“One retake could lower effort on the first try, so I’m not sure it helps.”",
+      1,
+      "Right. It names a concern about the policy he actually proposed."
+     ],
+     [
+      "“He wants everyone to pass without studying, so retakes are wrong.”",
+      0,
+      "This repeats the distortion."
+     ],
+     [
+      "“Mr. Okafor gave a hard test last term, so his policy is suspect.”",
+      0,
+      "This changes the subject to an earlier test."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The claim was <strong>one retake per test<\/strong>. The student adds a motive and a result, “pass without studying,” that were never part of it.<\/li><li>This is a <strong>straw man<\/strong>.<\/li><li>A fair reply takes up the proposal itself, for example: <strong>“One retake could lower effort on the first try, so I’m not sure it helps.”<\/strong><\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

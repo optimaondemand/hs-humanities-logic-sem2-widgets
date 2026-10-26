@@ -1,198 +1,286 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 1.03b Venn Diagrams</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Venn Diagrams</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 1 · Week 3</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 1.03b</b> · Argument Basics</div>
+    <h1>Venn Diagrams</h1>
+    <p class="focus">Circles for categories, shading for empty regions, and how to read an argument off the diagram.</p>
+    <div class="chips"><span class="chip">≈ 60 min</span><span class="chip">8 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Venn diagram: two overlapping circles, A and B, with the part of A outside B shaded"><svg viewBox="0 0 240 204" role="img"><defs><clipPath id="i1A"><path d="M35 85 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0Z"/></clipPath><clipPath id="o1A"><path clip-rule="evenodd" d="M0 0H240V204H0Z M35 85 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0Z"/></clipPath><clipPath id="i1B"><path d="M95 85 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0Z"/></clipPath><clipPath id="o1B"><path clip-rule="evenodd" d="M0 0H240V204H0Z M95 85 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0Z"/></clipPath></defs><g clip-path="url(#i1A)"><g clip-path="url(#o1B)"><rect x="0" y="0" width="240" height="204" fill="#67308F" fill-opacity="0.5"/></g></g><circle cx="90" cy="85" r="55" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="34" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A</text><circle cx="150" cy="85" r="55" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="34" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B</text><text x="120" y="170" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">All A’s are B’s</text><rect x="76" y="184" width="12" height="12" fill="#67308F" fill-opacity="0.5" stroke="#0E1C42" stroke-width="1.2"/><text x="94" y="194" font-family="Source Sans 3, sans-serif" font-size="12" fill="#36405A">shaded = empty</text></svg></figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Draw a circle for each category and show how two or three categories can overlap.</li>
+      <li>Show “All A’s are B’s” and “No B’s are C’s” by shading regions.</li>
+      <li>Read a finished diagram to test whether an argument is valid.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 05 · Guided practice</b><span>Shade and read diagrams, with feedback on each answer</span></div>
+      <div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Circles and Categories →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="Circles and Categories" data-short="Circles" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Venn diagrams are going to be useful in the course of representing the structure of arguments and assessing their validity. In fact, they are so useful, that you don't need anything else to identify an argument's validity than an accurate Venn diagram of the argument.</p>
+    <p>In future lessons, we will learn in more detail how to manipulate Venn diagrams for the purposes of logic. For now, however, it is important to understand the basics. So in this lesson, you will learn how to make a Venn diagram, and what it means.</p>
+    <p>Venn diagrams illustrate the relationship between categories. It doesn't matter what the categories are. Let's start with the category of A's. Again, it doesn't matter what A's are, so long as they are a real category. The variable "A's" can stand in for anything: horses, mammals, seasons of the year, or your favorite baseball team. It doesn't matter as long as the category is real.</p>
+    <p>We can represent the set of A's with a simple circle.</p>
+    <p style="text-align:center;"><img src="../../images/venn-1.png" alt="A single circle labeled A." style="max-width:320px; width:100%; height:auto;"></p>
+    <p>This diagram tells us that all A's are "inside" the circle labeled "A." There are no A's that are not included in the set of A's.</p>
+    <p>Now imagine another category of B's.</p>
+    <p style="text-align:center;"><img src="../../images/venn-2.png" alt="A single circle labeled B." style="max-width:320px; width:100%; height:auto;"></p>
+    <p>Now we have two categories, A and B. We might be interested in how A's and B's relate. We don't yet know if they overlap or not. So we represent their relationship like this.</p>
+    <p style="text-align:center;"><img src="../../images/venn-3.png" alt="Two overlapping circles labeled A and B, with nothing shaded." style="max-width:320px; width:100%; height:auto;"></p>
+    <div class="act"><div class="act-h"><span class="tag">Activity</span><h3>What the circles say</h3><span class="score"></span></div><div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div></div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Shading Means Empty →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="Shading Means Empty" data-short="Shading" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Let's say we discover that, in fact, every instance of A is an instance of B. In other words, <em>all A's are B's</em>. How do we illustrate this relationship? We do that by indicating that there are no A's "outside" of the realm of B. Let's illustrate this by shading in the part of A that does not overlap with B.</p>
+    <p style="text-align:center;"><img src="../../images/venn-4.png" alt="Two overlapping circles labeled A and B. The part of A that does not overlap B is shaded black." style="max-width:320px; width:100%; height:auto;"></p>
+    <p>This diagram tells us that there are A's, but all the A's are B's. When using Venn diagrams, a shaded region means that it is empty. There is nothing that exists in that realm.</p>
+    <div class="act"><div class="act-h"><span class="tag">Activity</span><h3>Read the shading</h3><span class="score"></span></div><div class="act-b"><figure class="fig" aria-label="Venn diagram: two overlapping circles with the part of B outside A shaded" style="margin-top:0"><svg viewBox="0 0 240 204" role="img" style="max-width:290px"><defs><clipPath id="i2A"><path d="M35 85 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0Z"/></clipPath><clipPath id="o2A"><path clip-rule="evenodd" d="M0 0H240V204H0Z M35 85 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0Z"/></clipPath><clipPath id="i2B"><path d="M95 85 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0Z"/></clipPath><clipPath id="o2B"><path clip-rule="evenodd" d="M0 0H240V204H0Z M95 85 a55 55 0 1 0 110 0 a55 55 0 1 0 -110 0Z"/></clipPath></defs><g clip-path="url(#o2A)"><g clip-path="url(#i2B)"><rect x="0" y="0" width="240" height="204" fill="#67308F" fill-opacity="0.5"/></g></g><circle cx="90" cy="85" r="55" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="34" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A</text><circle cx="150" cy="85" r="55" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="34" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B</text><text x="120" y="170" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">Diagram for item 2</text><rect x="76" y="184" width="12" height="12" fill="#67308F" fill-opacity="0.5" stroke="#0E1C42" stroke-width="1.2"/><text x="94" y="194" font-family="Source Sans 3, sans-serif" font-size="12" fill="#36405A">shaded = empty</text></svg></figure><div data-q="b1"></div><div data-q="b2"></div></div></div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Three Categories →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Three Categories" data-short="Three circles" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Now let's say there are C's, and that <em>no B's are C's</em>. In other words, <em>none</em> of the B's exist in the realm of C. How would we represent the relationship? This time, you perform the task. Re-create the following diagram on your own sheet of paper.</p>
+    <p style="text-align:center;"><img src="../../images/venn-5.png" alt="Three overlapping circles labeled A, B, and C, with nothing shaded." style="max-width:320px; width:100%; height:auto;"></p>
+    <p>Now represent the claim that <em>All A's are B's</em>. Which regions will be shaded? <em>Any part of A that does not overlap with B</em> even if it overlaps with C. Now represent the claim <em>No B's are C's</em>. What are you going to shade in? <em>Every region of overlap between B and C even if it overlaps with A</em>. Your diagram should now look mostly shaded in. The only regions <em>not</em> shaded in should be the B only and C only regions, and also the little space of overlap between A and B that does not include C.</p>
+    <p>Now, look carefully at your diagram. Try to answer this question, <em>are there any A's that are C's?</em> Pull out a pencil and a piece of paper. Write your answer down.</p>
+    <p>Remember, if a region is <em>black</em>, that means there is nothing in that realm. So, if any A's are C's, then there should be a region of A that overlaps with C that is <em>not</em> shaded black. Are there any such regions?</p>
+    <div class="act"><div class="act-h"><span class="tag">Activity</span><h3>Name the regions</h3><span class="score"></span></div><div class="act-b"><figure class="fig" aria-label="Three-circle Venn diagram with its seven regions numbered 1 to 7" style="margin-top:0"><svg viewBox="0 0 240 200" role="img" style="max-width:300px"><defs><clipPath id="i3A"><path d="M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="o3A"><path clip-rule="evenodd" d="M0 0H240V200H0Z M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="i3B"><path d="M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="o3B"><path clip-rule="evenodd" d="M0 0H240V200H0Z M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="i3C"><path d="M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="o3C"><path clip-rule="evenodd" d="M0 0H240V200H0Z M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath></defs><circle cx="90" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A</text><circle cx="150" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B</text><circle cx="120" cy="130" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="190" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">C</text><circle cx="65" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="65" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">1</text><circle cx="175" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="175" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">2</text><circle cx="120" cy="168" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="173" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">3</text><circle cx="120" cy="58" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">4</text><circle cx="92" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="92" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">5</text><circle cx="148" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="148" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">6</text><circle cx="120" cy="96" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="101" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">7</text></svg><figcaption>Region key: 1 A only · 2 B only · 3 C only · 4 A and B only · 5 A and C only · 6 B and C only · 7 all three.</figcaption></figure><div data-q="c1"></div><div data-q="c2"></div></div></div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · A Syllogism →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 · LEARN -->
+<section class="sheet" data-label="A Syllogism" data-short="Syllogism" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Believe it or not, we have given an argument in categorical logic. We can express this argument in a syllogism.</p>
+    <ol>
+      <li>All A's are B's.</li>
+      <li>No B's are C's.</li>
+      <li>Therefore, no A's are C's.</li>
+    </ol>
+    <p>Is this argument valid or invalid?</p>
+    <p>If you are having trouble understanding how this works, replace the variable categories A, B, and C with real categories. Let's replace "A's" with "horses," "B's" with "mammals," and "C's" with "cold-blooded." That gives us this.</p>
+    <ol>
+      <li>All horses are mammals.</li>
+      <li>No mammals are cold-blooded.</li>
+      <li>Therefore, no horses are cold-blooded.</li>
+    </ol>
+    <p>This argument is valid, but you can tell that from the Venn diagram above.</p>
+    <p>We will use Venn diagrams for the rest of the semester. It is important to understand how to make a Venn diagram from sentences expressing relationships between categories. Make sure to practice creating a diagram from arguments such as the one about horses above. Remember, each category is represented with a circle, and a region shaded black means that nothing exists in that realm.</p>
+    <div class="act"><div class="act-h"><span class="tag">Activity</span><h3>Letters and real categories</h3><span class="score"></span></div><div class="act-b"><div data-q="d1"></div><div data-q="d2"></div></div></div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp"><div class="act-h"><span class="tag">Guided practice</span><h3>Which region is shaded?</h3><span class="score"></span></div><div class="act-b"><div data-q="g1"></div></div></div><div class="act gp"><div class="act-h"><span class="tag">Guided practice</span><h3>Read your own diagram</h3><span class="score"></span></div><div class="act-b"><div data-q="g2"></div></div></div><div class="act gp"><div class="act-h"><span class="tag">Guided practice</span><h3>Valid or invalid?</h3><span class="score"></span></div><div class="act-b"><div data-q="g3"></div></div></div><div class="act gp"><div class="act-h"><span class="tag">Guided practice</span><h3>Does the diagram show the conclusion?</h3><span class="score"></span></div><div class="act-b"><figure class="fig" aria-label="Three-circle Venn diagram with regions 1, 2, 4, and 5 shaded" style="margin-top:0"><svg viewBox="0 0 240 244" role="img" style="max-width:300px"><defs><clipPath id="i4A"><path d="M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="o4A"><path clip-rule="evenodd" d="M0 0H240V244H0Z M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="i4B"><path d="M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="o4B"><path clip-rule="evenodd" d="M0 0H240V244H0Z M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="i4C"><path d="M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath><clipPath id="o4C"><path clip-rule="evenodd" d="M0 0H240V244H0Z M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/></clipPath></defs><g clip-path="url(#i4A)"><g clip-path="url(#o4B)"><g clip-path="url(#o4C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/></g></g></g><g clip-path="url(#o4A)"><g clip-path="url(#i4B)"><g clip-path="url(#o4C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/></g></g></g><g clip-path="url(#i4A)"><g clip-path="url(#i4B)"><g clip-path="url(#o4C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/></g></g></g><g clip-path="url(#i4A)"><g clip-path="url(#o4B)"><g clip-path="url(#i4C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/></g></g></g><circle cx="90" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A</text><circle cx="150" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B</text><circle cx="120" cy="130" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="190" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">C</text><circle cx="65" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="65" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">1</text><circle cx="175" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="175" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">2</text><circle cx="120" cy="168" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="173" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">3</text><circle cx="120" cy="58" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">4</text><circle cx="92" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="92" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">5</text><circle cx="148" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="148" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">6</text><circle cx="120" cy="96" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="101" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">7</text><text x="120" y="210" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">Shaded: 1, 2, 4, 5</text><rect x="76" y="224" width="12" height="12" fill="#67308F" fill-opacity="0.5" stroke="#0E1C42" stroke-width="1.2"/><text x="94" y="234" font-family="Source Sans 3, sans-serif" font-size="12" fill="#36405A">shaded = empty</text></svg></figure><div data-q="g4"></div></div></div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="15">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp"><div class="act-h"><span class="tag">Problem 1</span><h3>Fish, mammals, and dolphins</h3><span class="score"></span></div><div class="act-b"><div data-q="w1"></div></div></div><div class="act wp"><div class="act-h"><span class="tag">Problem 2</span><h3>Cats, dogs, and mammals</h3><span class="score"></span></div><div class="act-b"><div data-q="w2"></div></div></div><div class="act wp"><div class="act-h"><span class="tag">Problem 3</span><h3>Reading a diagram</h3><span class="score"></span></div><div class="act-b"><div data-q="w3"></div></div></div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 · WRAP-UP -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>A Venn diagram uses one circle for each category. When circles overlap and nothing is shaded, the diagram leaves the relationship open. A shaded region means that nothing exists in it. “All A's are B's” shades the part of A outside B, and “No A's are B's” shades the overlap of A and B.</p>
+    <p>To test an argument, shade only its premises. If the conclusion is then already shown by the shading, the argument is valid. If a region that would have to be empty is still open, the argument is invalid.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w03-1.03c-a-few-arguments-in-history.html"><b>Lesson 1.03c · A Few Arguments in History →</b><span>Three arguments, from Philoponus, Lincoln, and Galileo, that changed minds.</span></a>
     </div>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 1.03b<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 1</div>
-    <div style="font-size:12px; color:#666;">Argument Basics</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 3</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 1.03b Venn Diagrams</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<p>&nbsp;</p>
-<p>Venn diagrams are going to be useful in the course of representing the structure of arguments and assessing their validity. In fact, they are so useful, that you don't need anything else to identify an argument's validity than an accurate Venn diagram of the argument.&nbsp;</p>
-<p>In future lessons, we will learn in more detail how to manipulate Venn diagrams for the purposes of logic. For now, however, it is important to understand the basics. So in this lesson, you will learn how to make a Venn diagram, and what it means.</p>
-<p>Venn diagrams illustrate the relationship between categories. It doesn't matter what the categories are. Let's start with the category of A's. Again, it doesn't matter what A's are, so long as they are a real category. The variable "A's" can stand in for anything: horses, mammals, seasons of the year, or your favorite baseball team. It doesn't matter as long as the category is real.</p>
-<p>We can represent the set of A's with a simple circle.&nbsp;</p>
-<p style="text-align:center;"><img src="../../images/venn-1.png" alt="ChatGPT Image Jul 21, 2025 at 11_46_16 AM.png" style="max-width:320px; width:100%; height:auto;"></p>
-<p>This diagram tells us that all A's are "inside" the circled labeled "A." There are no A's that are not included in the set of A's.</p>
-<p>Now imagine another category of B's.</p>
-<p style="text-align:center;"><img src="../../images/venn-2.png" alt="ChatGPT Image Jul 21, 2025 at 11_52_44 AM.png" style="max-width:320px; width:100%; height:auto;"></p>
-<p>&nbsp;</p>
-<p>Now we have two categories, A and B. We might be interested in how A's and B's relate. We don't yet know if they overlap or not. So we represent their relationship like this.&nbsp;</p>
-<p style="text-align:center;"><img src="../../images/venn-3.png" alt="ChatGPT Image Jul 21, 2025 at 11_55_10 AM.png" style="max-width:320px; width:100%; height:auto;"></p>
-<p>Let's say we discover that, in fact, every instance of A is an instance of B. In other words, <em>all A's are B's</em>. How do we illustrate this relationship? We do that by indicating that there are no A's&nbsp;"outside" of the realm of B. Let's illustrate this by shading in the part of A that does not overlap with B.&nbsp;</p>
-<p>&nbsp;</p>
-<p style="text-align:center;"><img src="../../images/venn-4.png" alt="ChatGPT Image Jul 21, 2025 at 11_59_59 AM.png" style="max-width:320px; width:100%; height:auto;"></p>
-<p>This diagram tells us that that there are A's, but all the A's are B's. When using Venn diagrams, a shaded region means that it is empty. There is nothing that exists in that realm.&nbsp;</p>
-<p>Now let's say there are C's, and that&nbsp;<em>no B's are C's</em>. In other words,&nbsp;<em>none</em> of the B's exist in the realm of C. How would we represent the relationship? This time, you perform the task. Re-create the following diagram on your own sheet of paper.</p>
-<p style="text-align:center;"><img src="../../images/venn-5.png" alt="ChatGPT Image Jul 21, 2025 at 12_15_21 PM.png" style="max-width:320px; width:100%; height:auto;"></p>
-<p>Now represent the claim that&nbsp;<em>All A's are B's</em>. Which regions will be shaded?&nbsp;<em>Any part of A that does not overlap with B&nbsp;</em>even if it overlaps with C. Now represent The claim&nbsp;<em>No B's are C's</em>. What are you going to shade in?&nbsp;<em>Every region of overlap between B and C even if it overlaps with A</em>. Your diagram should now look mostly shaded in. The only regions&nbsp;<em>not&nbsp;</em>shaded in should be the B only and C only regions, and also the little space of overlap between A and B that does not include c.</p>
-<p>Now, look careful at your diagram. Try to answer this question, <em>are there any A's that are C's?</em> Pull out a pencil and a piece of paper. Write your answer down.</p>
-<p>Remember, if a region is&nbsp;<em>black</em>, that means there is nothing in that realm. So, if any A's are C's, then there should be a region of A that overlaps with C that is&nbsp;<em>not</em> shaded black. Are there any such regions?</p>
-
-<div style="margin: 18px 0;">
-  <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#9889; TRY IT &middot; READ YOUR OWN DIAGRAM</div>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; Look at the diagram you shaded for &ldquo;All A's are B's&rdquo; and &ldquo;No B's are C's.&rdquo; Are there any A's that are C's? Is this argument &mdash; all A's are B's, no B's are C's, therefore no A's are C's &mdash; valid or invalid?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Write your answer down before you check.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;">No &mdash; every region where A overlaps with C is inside the shaded (empty) region where B and C overlap. There is nowhere left for an A to also be a C. The argument is <strong>valid</strong>: if the premises are true, the conclusion has to be true. You can check this with real categories too &mdash; &ldquo;all horses are mammals; no mammals are cold-blooded; therefore no horses are cold-blooded&rdquo; holds up the same way.</div>
-      </details>
-    </div>
-  </details>
-</div>
-
-<p>Believe it or not, we have given an argument in categorical logic. We can express this argument in a syllogism.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All A's are B's.</li>
-<li>No B's are C's.</li>
-<li>Therefore, no A's are C's.</li>
-</ol>
-</li>
-</ol>
-<p>Is this argument valid or invalid?</p>
-<p>If you are having trouble understanding how this works, replace the variable categories A, B, and C with real categories. Let's replace "A's" with "horses," "B's" with "mammals," and "C's" with "cold-blooded." That gives us this.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All horses are mammals.</li>
-<li>No mammals are cold-blooded.</li>
-<li>Therefore, no horses are cold-blooded.</li>
-</ol>
-</li>
-</ol>
-<p>This argument is valid, but you can tell that from the Venn diagram above.</p>
-<p>We will use Venn diagrams for the rest of the semester. It is important to understand how to make a Venn diagram from sentences expressing relationships between categories. Make sure to practice creating a diagram from arguments such as the one about horses above. Remember, each category is represented with a circle, and a region shaded black means that nothing exists in that realm.</p>
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16325" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 1.03b-c &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w03-1.03b', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 1.03b · Venn Diagrams',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'A diagram shows one circle labeled A and nothing else. What does it tell us?', opts:[
+      ['Every A is inside the circle, and no A is outside it', 1, 'Yes. The circle stands for the whole category, so everything that is an A is inside it.'],
+      ['Every A is also a B', 0, 'No second category has been drawn yet. Nothing here relates A to anything else.'],
+      ['There are no A’s', 0, 'Nothing in the diagram says the category is empty. The circle only marks out the category.'],
+      ['Some A’s are missing from the diagram', 0, 'The circle is the category itself. No A is left outside it.'] ] },
+    a2: { type:'mc', n:'2', prompt:'Two circles, A and B, overlap and nothing is shaded. What does this diagram tell us about A’s and B’s?', opts:[
+      ['Some A’s are B’s', 0, 'Drawing the circles overlapping does not claim that anything is in the overlap. Nothing has been marked.'],
+      ['Nothing yet about how they relate. It leaves the question open', 1, 'Right. We do not yet know whether they overlap. The diagram makes room for any relationship without claiming one.'],
+      ['No A’s are B’s', 0, 'Nothing in the diagram says that. The overlap is simply drawn, not marked.'],
+      ['All A’s are B’s', 0, 'That would be a specific claim about A’s and B’s, and nothing in this diagram marks one.'] ] },
+    b1: { type:'mc', n:'1', prompt:'Which region is shaded to show “All A’s are B’s”?', opts:[
+      ['The part where A and B overlap', 0, 'That region holds the A’s that are B’s, exactly what the claim says exist. It stays unshaded.'],
+      ['The part of B that does not overlap with A', 0, 'That region holds B’s that are not A’s. The claim does not rule those out.'],
+      ['The part of A that does not overlap with B', 1, 'Yes. If every A is a B, there can be no A outside B, so that region is marked empty.'],
+      ['All of circle B', 0, 'Nothing about B as a whole is ruled out. The claim is about where the A’s can be.'] ] },
+    b2: { type:'mc', n:'2', prompt:'The diagram above shades the part of B that is outside A. Which sentence does it say?', opts:[
+      ['All A’s are B’s', 0, 'That claim shades the part of A outside B, the other crescent. Check which circle’s outside edge is shaded.'],
+      ['No A’s are B’s', 0, 'That claim would shade the overlap, not a crescent.'],
+      ['Some B’s are A’s', 0, 'Shading only says that a region is empty. It does not say the overlap holds anything.'],
+      ['All B’s are A’s', 1, 'Yes. The shaded region is empty, so no B lies outside A. Every B is an A.'] ] },
+    c1: { type:'mc', n:'1', prompt:'Which regions are shaded to show “No B’s are C’s”?', opts:[
+      ['Region 6 only, the overlap of B and C that is outside A', 0, 'Region 7 is also inside both B and C. If it stayed open, a B that is a C could still exist there.'],
+      ['Regions 2 and 3, all of B and all of C', 0, 'That would say there are no B’s and no C’s at all. The claim is only about the overlap.'],
+      ['Regions 6 and 7, every overlap of B and C, including the one inside A', 1, 'Yes. Region 7 is in B and in C, so it must be emptied along with region 6.'],
+      ['Regions 1 and 5, the parts of A outside B', 0, 'That is the other claim, “All A’s are B’s.” It involves A, not the overlap of B and C.'] ] },
+    c2: { type:'mc', n:'2', prompt:'Which claim empties region 7, the center where A, B, and C all overlap?', opts:[
+      ['“All A’s are B’s”', 0, 'The center is inside B, so this claim leaves it open. It only empties the parts of A that are outside B.'],
+      ['Both claims', 0, 'Only one of them reaches the center. Check which regions each claim shades.'],
+      ['Neither. The center stays open', 0, 'It would stay open under “All A’s are B’s” alone, but “No B’s are C’s” shades every region inside both B and C.'],
+      ['“No B’s are C’s”', 1, 'Yes. The center is inside both B and C, so this claim shades it.'] ] },
+    d1: { type:'mc', n:'1', prompt:'In the horse syllogism, which premise is shown by shading the overlap of B (mammals) and C (cold-blooded)?', opts:[
+      ['“All horses are mammals”', 0, 'That premise shades the part of A (horses) that is outside B (mammals).'],
+      ['“Therefore, no horses are cold-blooded”', 0, 'The conclusion is not drawn. It is read off the finished diagram.'],
+      ['“No mammals are cold-blooded”', 1, 'Yes. “No” empties the overlap of the two categories it names.'],
+      ['“All mammals are horses”', 0, 'That is not one of the premises. It also reverses the first premise.'] ] },
+    d2: { type:'mc', n:'2', prompt:'Replace A with beetles, B with insects, and C with mammals: “All beetles are insects. No insects are mammals. Therefore, no beetles are mammals.” Is this the same form as the horse argument?', opts:[
+      ['No. The form changes when the subject matter changes', 0, 'Form is what stays when the categories are swapped out. That is why letters can stand in for anything.'],
+      ['Yes, but only if all three statements are true', 0, 'The form is the same whether or not the statements are true. Truth is a separate question.'],
+      ['No. The conclusion would have to mention insects', 0, 'In both arguments the conclusion links the first and last categories, A and C.'],
+      ['Yes. It has the same form, so the same diagram applies', 1, 'Right. All A’s are B’s, no B’s are C’s, therefore no A’s are C’s. Only the categories have changed.'] ] },
+    g1: { type:'sort', prompt:'Each statement names circle A and circle B. Decide which region it shades.', cats:['The part of A outside B','The part of B outside A','The overlap of A and B'], items:[
+      ['A = squares, B = rectangles. “All squares are rectangles.”', 0, 'Right. Squares that are not rectangles cannot exist, so the part of A outside B is emptied.', 'Which circle is “all” being said about? The part of that circle outside the other is what must be empty.'],
+      ['A = rectangles, B = squares. “All squares are rectangles.”', 1, 'Right. The same sentence now has squares as circle B. No square can lie outside the rectangles, so the part of B outside A is emptied.', 'The sentence is about squares. Which circle are the squares in this time?'],
+      ['A = fish, B = mammals. “No fish are mammals.”', 2, 'Right. “No” empties the overlap, since nothing is both.', 'Does “no” rule out one circle’s outer part, or the region the two share?'],
+      ['A = plants, B = tulips. “All tulips are plants.”', 1, 'Right. Tulips are circle B, so the part of B outside A is emptied.', 'Which circle holds the tulips? The claim is about them.'],
+      ['A = odd numbers, B = even numbers. “No odd number is even.”', 2, 'Right. Nothing is in both, so the overlap is emptied.', 'The claim says nothing belongs to both circles. Which region is that?'],
+      ['A = tulips, B = plants. “All tulips are plants.”', 0, 'Right. Tulips are circle A, so the part of A outside B is emptied.', 'Which circle holds the tulips? The part of it outside the other circle is what is empty.'] ] },
+    g2: { type:'mc', n:'1', prompt:'Shade “All A’s are B’s” and “No B’s are C’s” on three circles. Are there any A’s that are C’s? Check the regions where A overlaps C.', opts:[
+      ['Yes. Region 5, where A and C overlap outside B, is still open', 0, 'Region 5 is part of A outside B, so “All A’s are B’s” shaded it.'],
+      ['No. Both regions where A overlaps C are shaded', 1, 'Right. Region 5 is shaded by “All A’s are B’s” and region 7 by “No B’s are C’s.” Nothing is left for an A to be a C in.<br><svg viewBox="0 0 240 244" role="img" style="max-width:300px"><defs><clipPath id="i5A"><path d="M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o5A"><path clip-rule="evenodd" d="M0 0H240V244H0Z M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i5B"><path d="M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o5B"><path clip-rule="evenodd" d="M0 0H240V244H0Z M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i5C"><path d="M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o5C"><path clip-rule="evenodd" d="M0 0H240V244H0Z M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><\/defs><g clip-path="url(#i5A)"><g clip-path="url(#o5B)"><g clip-path="url(#o5C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#i5A)"><g clip-path="url(#o5B)"><g clip-path="url(#i5C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#o5A)"><g clip-path="url(#i5B)"><g clip-path="url(#i5C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#i5A)"><g clip-path="url(#i5B)"><g clip-path="url(#i5C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><circle cx="90" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A<\/text><circle cx="150" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B<\/text><circle cx="120" cy="130" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="190" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">C<\/text><circle cx="65" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="65" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">1<\/text><circle cx="175" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="175" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">2<\/text><circle cx="120" cy="168" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="173" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">3<\/text><circle cx="120" cy="58" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">4<\/text><circle cx="92" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="92" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">5<\/text><circle cx="148" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="148" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">6<\/text><circle cx="120" cy="96" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="101" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">7<\/text><text x="120" y="210" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">Shaded: 1, 5, 6, 7<\/text><rect x="76" y="224" width="12" height="12" fill="#67308F" fill-opacity="0.5" stroke="#0E1C42" stroke-width="1.2"/><text x="94" y="234" font-family="Source Sans 3, sans-serif" font-size="12" fill="#36405A">shaded = empty<\/text><\/svg>'],
+      ['Yes. Region 7, the center, is still open', 0, 'Region 7 is inside both B and C, so “No B’s are C’s” shaded it.'],
+      ['The diagram cannot say, because A and C are never named together', 0, 'The diagram is built from both claims at once. A and C overlap in regions 5 and 7, and both are shaded.'] ] },
+    g3: { type:'mc', n:'1', prompt:'Is this argument valid or invalid? All A’s are B’s. No B’s are C’s. Therefore, no A’s are C’s.', opts:[
+      ['Invalid. The conclusion is not drawn on the diagram', 0, 'The conclusion is left off on purpose. We shade the premises, then see whether the conclusion is already there.'],
+      ['Invalid. A and C are never compared directly in the premises', 0, 'They are compared through B. Shading both premises empties the whole overlap of A and C.'],
+      ['It depends on what A, B, and C stand for', 0, 'Validity depends on the form. Any three categories in this form give a valid argument.'],
+      ['Valid. If both premises are true, there is no room for an A that is a C', 1, 'Yes. Shading the two premises empties every region where A and C overlap, so the conclusion is shown.'] ] },
+    g4: { type:'mc', n:'1', prompt:'The diagram above shows “All A’s are B’s” and “All B’s are C’s.” Does it also show “All A’s are C’s”?', opts:[
+      ['No. Region 3, the C-only region, is still open', 0, 'Region 3 holds C’s that are not A’s. That does not matter: the conclusion is only about where A’s can be.'],
+      ['Yes. The part of A outside C, regions 1 and 4, is already shaded', 1, 'Right. Regions 1 and 4 hold the A’s that are not C’s. Both are shaded, so none exist.'],
+      ['No. A and C never overlap in the diagram', 0, 'They overlap in regions 5 and 7. Region 5 is shaded and region 7 is open, but neither is a region of A outside C.'],
+      ['No. Region 7 is still open, which allows an A that is not a C', 0, 'An A in region 7 would also be in C. Look for the regions inside A but outside C.'] ] },
+    w1: { type:'worked', setup:'A = fish, B = mammals, C = dolphins.<br>Premises: “No fish are mammals.” “All dolphins are mammals.” Conclusion: “Therefore, no dolphins are fish.”<br><svg viewBox="0 0 240 200" role="img" style="max-width:300px"><defs><clipPath id="i6A"><path d="M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o6A"><path clip-rule="evenodd" d="M0 0H240V200H0Z M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i6B"><path d="M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o6B"><path clip-rule="evenodd" d="M0 0H240V200H0Z M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i6C"><path d="M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o6C"><path clip-rule="evenodd" d="M0 0H240V200H0Z M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><\/defs><circle cx="90" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A<\/text><circle cx="150" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B<\/text><circle cx="120" cy="130" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="190" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">C<\/text><circle cx="65" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="65" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">1<\/text><circle cx="175" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="175" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">2<\/text><circle cx="120" cy="168" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="173" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">3<\/text><circle cx="120" cy="58" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">4<\/text><circle cx="92" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="92" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">5<\/text><circle cx="148" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="148" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">6<\/text><circle cx="120" cy="96" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="101" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">7<\/text><\/svg>', steps:[
+      { prompt:'Which regions does “No fish are mammals” shade?', opts:[
+        ['Region 4 only', 0, 'Region 7 is also inside A and B. Leaving it open would allow a fish that is a mammal.'],
+        ['Regions 4 and 7', 1, 'Yes. Fish and mammals overlap in 4 (outside C) and in 7 (inside C). Both are emptied.'],
+        ['Regions 1 and 5', 0, 'Those are the parts of A outside B, which would say “All fish are mammals.” “No” empties the overlap.'],
+        ['Regions 2 and 4', 0, 'Region 2 is B only. “No fish are mammals” does not rule out mammals that are not fish.'] ] },
+      { prompt:'Which regions does “All dolphins are mammals” shade?', opts:[
+        ['Regions 6 and 7', 0, 'Those are where C overlaps B. The claim says dolphins belong there, so they stay open.'],
+        ['Regions 2 and 4', 0, 'Those are parts of B (mammals) outside C. The claim does not say all mammals are dolphins.'],
+        ['Regions 3 and 5', 1, 'Yes. These are the parts of C outside B. Any dolphin that is not a mammal is ruled out.'],
+        ['Regions 1 and 5', 0, 'Region 1 is A only. The claim is about C, so the shading comes from the part of C outside B.'] ] },
+      { prompt:'“No dolphins are fish” needs the overlap of A and C, regions 5 and 7, to be empty. Is it?', opts:[
+        ['No. Region 5 is open, so a dolphin could be a fish', 0, 'Region 5 is part of C outside B. “All dolphins are mammals” shaded it.'],
+        ['Yes. Regions 5 and 7 are both shaded, so the argument is valid', 1, 'Right. The first premise shaded region 7 and the second shaded region 5.'],
+        ['No. Region 7 is open, so a dolphin could be a fish', 0, 'Region 7 is inside A and B. “No fish are mammals” shaded it.'],
+        ['No. The diagram needs a mark showing that dolphins exist', 0, 'A conclusion of the form “no A’s are C’s” is read from empty regions only. Nothing has to be added.'] ] } ],
+      solution:'<ol><li>“No fish are mammals” shades the overlap of A and B: <strong>regions 4 and 7</strong>.</li><li>“All dolphins are mammals” shades the part of C outside B: <strong>regions 3 and 5</strong>.</li><li>The conclusion needs the overlap of A and C, <strong>regions 5 and 7</strong>, to be empty. Both are shaded, so the argument is <strong>valid</strong>.</li></ol><svg viewBox="0 0 240 244" role="img" style="max-width:300px"><defs><clipPath id="i7A"><path d="M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o7A"><path clip-rule="evenodd" d="M0 0H240V244H0Z M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i7B"><path d="M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o7B"><path clip-rule="evenodd" d="M0 0H240V244H0Z M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i7C"><path d="M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o7C"><path clip-rule="evenodd" d="M0 0H240V244H0Z M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><\/defs><g clip-path="url(#i7A)"><g clip-path="url(#i7B)"><g clip-path="url(#o7C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#i7A)"><g clip-path="url(#i7B)"><g clip-path="url(#i7C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#o7A)"><g clip-path="url(#o7B)"><g clip-path="url(#i7C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#i7A)"><g clip-path="url(#o7B)"><g clip-path="url(#i7C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><circle cx="90" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A<\/text><circle cx="150" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B<\/text><circle cx="120" cy="130" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="190" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">C<\/text><circle cx="65" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="65" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">1<\/text><circle cx="175" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="175" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">2<\/text><circle cx="120" cy="168" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="173" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">3<\/text><circle cx="120" cy="58" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">4<\/text><circle cx="92" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="92" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">5<\/text><circle cx="148" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="148" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">6<\/text><circle cx="120" cy="96" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="101" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">7<\/text><text x="120" y="210" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">Shaded: 3, 4, 5, 7<\/text><rect x="76" y="224" width="12" height="12" fill="#67308F" fill-opacity="0.5" stroke="#0E1C42" stroke-width="1.2"/><text x="94" y="234" font-family="Source Sans 3, sans-serif" font-size="12" fill="#36405A">shaded = empty<\/text><\/svg>' },
+    w2: { type:'worked', setup:'A = cats, B = mammals, C = dogs.<br>Premises: “All cats are mammals.” “All dogs are mammals.” Conclusion: “Therefore, all cats are dogs.”', steps:[
+      { prompt:'Which regions does “All cats are mammals” shade?', opts:[
+        ['Regions 2 and 6', 0, 'Those are the parts of B outside A. The claim does not say all mammals are cats.'],
+        ['Regions 4 and 7', 0, 'Those are where A and B overlap. The claim says cats belong there, so they stay open.'],
+        ['Regions 3 and 5', 0, 'Those are the parts of C outside B. That is what the second premise shades.'],
+        ['Regions 1 and 5', 1, 'Yes. These are the parts of A outside B. A cat that is not a mammal is ruled out.'] ] },
+      { prompt:'Which regions does “All dogs are mammals” shade?', opts:[
+        ['Regions 3 and 5', 1, 'Yes. These are the parts of C outside B. A dog that is not a mammal is ruled out.'],
+        ['Regions 1 and 5', 0, 'That is the first premise. This one is about dogs, which are circle C.'],
+        ['Regions 2 and 4', 0, 'Those are the parts of B outside C. The claim does not say all mammals are dogs.'],
+        ['Regions 6 and 7', 0, 'Those are where C overlaps B. Dogs belong there, so they stay open.'] ] },
+      { prompt:'“All cats are dogs” needs every part of A outside C, regions 1 and 4, to be empty. Are both shaded?', opts:[
+        ['Yes. Both are shaded, so the argument is valid', 0, 'Region 1 is shaded, but region 4 is not. Neither premise touches it.'],
+        ['No. Region 1 is open, so the argument is invalid', 0, 'The first premise shaded region 1. The open one is region 4.'],
+        ['Yes, because both premises mention mammals', 0, 'Sharing a category does not guarantee the conclusion. The diagram decides, and region 4 is open.'],
+        ['No. Region 4 is open, so the argument is invalid', 1, 'Right. Region 4 is inside A and B but outside C: a cat that is a mammal and not a dog. Nothing shaded rules it out.'] ] },
+      { prompt:'Both premises are true. What does the open region 4 show about the conclusion?', opts:[
+        ['The conclusion must be true anyway', 0, 'An open region means the premises allow something the conclusion forbids. Here, a cat that is not a dog.'],
+        ['True premises can still leave the conclusion false', 1, 'Yes. A cat is a mammal and is not a dog, so the premises can be true while the conclusion is false. That is what invalid means.'],
+        ['One of the premises must be false', 0, 'Both are true. That is the point: a valid argument never leads from true premises to a false conclusion, and this one does.'],
+        ['Open regions are irrelevant to validity', 0, 'They are the whole test. A region that must be empty for the conclusion, but is open, makes the argument invalid.'] ] } ],
+      solution:'<ol><li>“All cats are mammals” shades <strong>regions 1 and 5</strong> (A outside B).</li><li>“All dogs are mammals” shades <strong>regions 3 and 5</strong> (C outside B).</li><li>“All cats are dogs” would need regions 1 and 4 empty. Region 1 is shaded but <strong>region 4 is open</strong>, so the argument is <strong>invalid</strong>.</li><li>Both premises are true and the conclusion is false: a cat is a mammal that is not a dog.</li></ol><svg viewBox="0 0 240 244" role="img" style="max-width:300px"><defs><clipPath id="i8A"><path d="M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o8A"><path clip-rule="evenodd" d="M0 0H240V244H0Z M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i8B"><path d="M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o8B"><path clip-rule="evenodd" d="M0 0H240V244H0Z M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i8C"><path d="M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o8C"><path clip-rule="evenodd" d="M0 0H240V244H0Z M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><\/defs><g clip-path="url(#i8A)"><g clip-path="url(#o8B)"><g clip-path="url(#o8C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#o8A)"><g clip-path="url(#o8B)"><g clip-path="url(#i8C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#i8A)"><g clip-path="url(#o8B)"><g clip-path="url(#i8C)"><rect x="0" y="0" width="240" height="244" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><circle cx="90" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A<\/text><circle cx="150" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B<\/text><circle cx="120" cy="130" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="190" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">C<\/text><circle cx="65" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="65" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">1<\/text><circle cx="175" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="175" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">2<\/text><circle cx="120" cy="168" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="173" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">3<\/text><circle cx="120" cy="58" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">4<\/text><circle cx="92" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="92" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">5<\/text><circle cx="148" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="148" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">6<\/text><circle cx="120" cy="96" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="101" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">7<\/text><text x="120" y="210" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">Shaded: 1, 3, 5<\/text><rect x="76" y="224" width="12" height="12" fill="#67308F" fill-opacity="0.5" stroke="#0E1C42" stroke-width="1.2"/><text x="94" y="234" font-family="Source Sans 3, sans-serif" font-size="12" fill="#36405A">shaded = empty<\/text><\/svg>' },
+    w3: { type:'worked', setup:'A = poets, B = novelists, C = chemists. A diagram shows regions 5, 6, and 7 shaded.<br><svg viewBox="0 0 240 224" role="img" style="max-width:300px"><defs><clipPath id="i9A"><path d="M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o9A"><path clip-rule="evenodd" d="M0 0H240V224H0Z M40 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i9B"><path d="M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o9B"><path clip-rule="evenodd" d="M0 0H240V224H0Z M100 80 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="i9C"><path d="M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><clipPath id="o9C"><path clip-rule="evenodd" d="M0 0H240V224H0Z M70 130 a50 50 0 1 0 100 0 a50 50 0 1 0 -100 0Z"/><\/clipPath><\/defs><g clip-path="url(#i9A)"><g clip-path="url(#o9B)"><g clip-path="url(#i9C)"><rect x="0" y="0" width="240" height="224" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#o9A)"><g clip-path="url(#i9B)"><g clip-path="url(#i9C)"><rect x="0" y="0" width="240" height="224" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><g clip-path="url(#i9A)"><g clip-path="url(#i9B)"><g clip-path="url(#i9C)"><rect x="0" y="0" width="240" height="224" fill="#67308F" fill-opacity="0.5"/><\/g><\/g><\/g><circle cx="90" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="46" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">A<\/text><circle cx="150" cy="80" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="194" y="38" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">B<\/text><circle cx="120" cy="130" r="50" fill="none" stroke="#0E1C42" stroke-width="2.2"/><text x="190" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="24" fill="#0E1C42">C<\/text><circle cx="65" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="65" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">1<\/text><circle cx="175" cy="68" r="10" fill="#fff" fill-opacity="0.9"/><text x="175" y="73" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">2<\/text><circle cx="120" cy="168" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="173" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">3<\/text><circle cx="120" cy="58" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="63" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">4<\/text><circle cx="92" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="92" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">5<\/text><circle cx="148" cy="112" r="10" fill="#fff" fill-opacity="0.9"/><text x="148" y="117" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">6<\/text><circle cx="120" cy="96" r="10" fill="#fff" fill-opacity="0.9"/><text x="120" y="101" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="14" font-weight="700" fill="#0E1C42">7<\/text><rect x="76" y="204" width="12" height="12" fill="#67308F" fill-opacity="0.5" stroke="#0E1C42" stroke-width="1.2"/><text x="94" y="214" font-family="Source Sans 3, sans-serif" font-size="12" fill="#36405A">shaded = empty<\/text><\/svg>', steps:[
+      { prompt:'What does the shaded overlap of A and C (regions 5 and 7) say?', opts:[
+        ['All poets are chemists', 0, 'Shading empties regions. It does not fill them. An emptied overlap means no poet is a chemist.'],
+        ['All chemists are poets', 0, 'That would shade the part of C outside A, regions 3 and 6. Region 3 is open.'],
+        ['No poets are chemists', 1, 'Yes. Both regions where poets and chemists overlap are empty.'],
+        ['Some poets are chemists', 0, 'Shading can only say that a region is empty. The overlap is the empty part here.'] ] },
+      { prompt:'What does the shaded overlap of B and C (regions 6 and 7) say?', opts:[
+        ['Some novelists are chemists', 0, 'Shading can only say that a region is empty. These regions are the empty ones.'],
+        ['All chemists are novelists', 0, 'That would shade the part of C outside B, regions 3 and 5. Region 3 is open.'],
+        ['All novelists are chemists', 0, 'Shading empties regions. It does not fill them.'],
+        ['No novelists are chemists', 1, 'Yes. Both regions where novelists and chemists overlap are empty.'] ] },
+      { prompt:'Does the diagram show “No poets are novelists”? That needs the overlap of A and B, regions 4 and 7, to be empty.', opts:[
+        ['Yes. Region 7 is shaded, which is enough', 0, 'Both regions in the overlap must be empty. Region 4 is open.'],
+        ['No. Region 4 is open, so a poet could also be a novelist', 1, 'Right. Region 4 lies outside C, and nothing shades it.'],
+        ['Yes, because poets and novelists are each kept apart from chemists', 0, 'Each is kept apart from chemists, but that does not keep them apart from each other. Region 4 is outside C.'],
+        ['No. Region 7 is open', 0, 'Region 7 is shaded. It is inside both A and C. The open one is region 4.'] ] } ],
+      solution:'<ol><li>Regions 5 and 7 are the overlap of A and C, so the diagram says <strong>no poets are chemists</strong>.</li><li>Regions 6 and 7 are the overlap of B and C, so it says <strong>no novelists are chemists</strong>.</li><li>“No poets are novelists” needs regions 4 and 7 empty. <strong>Region 4 is open</strong>, so the diagram does not show it. A poet who is also a novelist is not ruled out.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

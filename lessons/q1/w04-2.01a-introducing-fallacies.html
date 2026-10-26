@@ -1,269 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.01a Introducing Fallacies</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Introducing Fallacies</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 4</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.01a</b> · Informal Fallacies</div>
+    <h1>Introducing Fallacies</h1>
+    <p class="focus">A fallacy is a mistaken pattern of reasoning common enough to have a name, and it can fail in its form or in its content.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">8 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: a formal fallacy fails in its form, an informal fallacy fails in its content">
+    <svg viewBox="0 0 360 210">
+      <rect x="12" y="14" width="156" height="150" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="90" y="36" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">FORMAL</text>
+      <text x="90" y="62" text-anchor="middle" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">If X, then Y.</text>
+      <text x="90" y="86" text-anchor="middle" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Y.</text>
+      <text x="90" y="110" text-anchor="middle" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Therefore, X.</text>
+      <text x="90" y="142" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="15" fill="#36405A">The form fails.</text>
+      <rect x="192" y="14" width="156" height="150" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+      <text x="270" y="36" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A" letter-spacing="1.5">INFORMAL</text>
+      <text x="270" y="62" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">“Don’t listen to him.</text>
+      <text x="270" y="82" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">He never finished</text>
+      <text x="270" y="102" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">college.”</text>
+      <text x="270" y="142" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="15" fill="#36405A">The content fails.</text>
+      <text x="180" y="196" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">Two ways an argument can go wrong.</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define a fallacy as a mistaken pattern of reasoning common enough to have a name.</li>
+      <li>Explain why fallacies are persuasive without giving real support.</li>
+      <li>Tell a formal fallacy from an informal one.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 05 · Guided practice</b><span>Sort arguments, with feedback on each answer</span></div>
+      <div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · What Is a Fallacy? →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="What Is a Fallacy?" data-short="Fallacy" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>What Is a Fallacy?</h3>
+    <p>A <strong>fallacy</strong> is a mistake in reasoning. It occurs when an argument fails to do what arguments are supposed to do: <strong>offer support for a conclusion</strong>. More than this, however, fallacies can be tricky. They are not just any mistake in reasoning. Some mistakes are so obvious, they don't get the title of “fallacy.”</p>
+    <ol>
+      <li>Roses are red.</li>
+      <li>Violets are blue.</li>
+      <li>Therefore, the Phillies will win the pennant.</li>
+    </ol>
+    <p>Obviously, statement 3 is not supported by statements 1 and 2. Anyone can understand that it would be a mistake to argue this way. <em>Fallacies</em>, by contrast, are tricky. And because they are tricky, they are also common.</p>
+    <blockquote><p>A <strong>fallacy</strong> is a <strong>mistaken pattern of reasoning common enough to have a name</strong>.</p></blockquote>
+    <p>In logic, we don’t just look at whether a conclusion is true. We ask whether the reasoning supports the conclusion. A fallacy is a kind of flawed argument that fails to do this, even if it sounds convincing. In fact, fallacies often do seem persuasive. That’s what makes them dangerous.</p>
+    <p>This is why it's important to remember what you learned earlier about the difference between argument and persuasion. It is quite possible to be <em>persuaded</em> to believe something <em>irrationally</em>.</p>
+    <p>Fallacies often succeed in persuading people without actually providing rational support.</p>
+    <p>In Module 2, we’ll learn to recognize these patterns, understand why they don’t work, and give them their proper names. Some fallacies are obvious once you see them. Others take careful attention to detect. But all fallacies share one thing in common: they pretend to be good reasoning when they’re not.</p>
+    <p>But first, let's make one further point about fallacies in general.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Is it a fallacy?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Formal Fallacies →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 4</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.01a Introducing Fallacies</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<h3>🧠 What Is a Fallacy?</h3>
-<p><span>A </span>fallacy<span> is a mistake in reasoning. It occurs when an argument fails to do what arguments are supposed to do: </span>offer support for a conclusion<span>. More than this, however, fallacies can be tricky. They are not just any mistake in reasoning. Some mistakes are so obvious, they don't get title of "fallacy."</span></p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li><span>Roses are red.</span></li>
-<li><span>Violets are blue.</span></li>
-<li><span>Therefore, the Phillies will win the pennant.&nbsp;</span></li>
-</ol>
-</li>
-</ol>
-<p><span>Obviously, statement 3 is not supported by statements 1 and 2. Anyone can. understand that it would be a mistake to argue this way.&nbsp;<em>Fallacies</em>, by contrast, are tricky. And because they are tricky, they are also common.</span></p>
-<blockquote>
-<p>A <strong>fallacy</strong> is a <strong>mistaken pattern of reasoning common enough to have a name</strong>.</p>
-</blockquote>
-<p>In logic, we don’t just look at whether a conclusion is true—we ask whether the reasoning supports the conclusion. A fallacy is a kind of flawed argument that fails to do this, even if it sounds convincing. In fact, fallacies often do seem persuasive—that’s what makes them dangerous.</p>
-<p>This is why it's important to remember what you learned earlier about the difference between argument and persuasion. It is quite possible to be <em>persuaded</em> to believe something <em>irrationally</em>.&nbsp;</p>
-<p>Fallacies often succeed in persuading people without actually providing rational support.</p>
-<p>In Module 2, we’ll learn to recognize these patterns, understand why they don’t work, and give them their proper names. Some fallacies are obvious once you see them. Others take careful attention to detect. But all fallacies share one thing in common: they pretend to be good reasoning when they’re not.</p>
-<p>But first, let's make one further point about fallacies in general.</p>
-<h3>📐 Formal vs. Informal Fallacies</h3>
-<p>Some fallacies involve invalid argument forms. Other fallacies, however, are fallacious by their content rather than their form.&nbsp;</p>
-<h4>🔷 Formal Fallacies</h4>
-<p>A formal fallacy is a mistake in the logical form or structure of a deductive argument. Even if the content sounds reasonable, the conclusion doesn't logically follow.</p>
-<p><strong>Example (invalid structure):</strong><br><em></em></p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>If it is raining, the ground is wet.</li>
-<li>The ground is wet.</li>
-<li>Therefore, it is raining.</li>
-</ol>
-</li>
-</ol>
-<p>This looks okay at first, but it’s a formal fallacy called <em>affirming the consequent</em>. The structure is invalid—there could be other reasons the ground is wet (like a sprinkler).</p>
-<p>In formal fallacies, the reasoning fails regardless of the content of the statements.</p>
-<hr>
-<h4>🟡 Informal Fallacies</h4>
-<p>An <strong>i</strong>nformal fallacy is a mistake in reasoning that has to do with the content, not the form. These usually occur in ordinary language—arguments that seem persuasive but break down under careful analysis.</p>
-<p><span>Here is an example of a fallacy that you might encounter in a conversation. The "argument" is expressed in ordinary English rather than the numbered system above</span><strong>:</strong><br><em></em></p>
-<p style="padding-left: 40px;">"You shouldn’t listen to his argument about immigration policy—he didn’t even finish college."</p>
-<p>This is an<strong> </strong>ad hominem fallacy. The person’s educational background may or may not be relevant, but it doesn’t address the argument itself. It attacks the person, not the reasoning.</p>
-<p>Informal fallacies are often persuasive because they play on emotion, bias, or distraction instead of logic.</p>
-<hr>
-<h3>🗝️ Summary</h3>
-<p>Can you see the difference between formal and informal fallacies? Here is one way to think about it. Let's take both arguments, and translate them into a "formal" structure, using capital letters. So,&nbsp;</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>If it is raining, the ground is wet.</li>
-<li>The ground is wet.</li>
-<li>Therefore, it is raining.</li>
-</ol>
-</li>
-</ol>
-<p>Turns into,&nbsp;</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>If X, then Y.</li>
-<li>Y.</li>
-<li>Therefore, X</li>
-</ol>
-</li>
-</ol>
-<p>Even in this version, the argument is&nbsp;<em>still</em> a fallacy. That's because the fallacy is present in the&nbsp;<em>form&nbsp;</em>of the argument, not the content. In other words, the fallacy has nothing to do with rain or the ground being wet.</p>
-<p>On the other hand, consider the other argument. We might put the bad argument like this.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>If he didn't finish college, then you shouldn't listen to his argument about immigration policy.</li>
-<li>He didn't finish college.</li>
-<li>Therefore, you shouldn't listen to his argument about immigration policy.</li>
-</ol>
-</li>
-</ol>
-<p>If we translate this into a formal structure, we get,</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>If X, then Y.</li>
-<li>X.</li>
-<li>Therefore Y.</li>
-</ol>
-</li>
-</ol>
-<p>Now, this&nbsp;<em>is</em> a valid form. So there is no "formal" fallacy in this argument! Nonetheless, there is a fallacy in the first premise. (We will talk about this in a future lesson). In other words, the fallacy involves for content of the statements.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; FORMAL FALLACY, INFORMAL FALLACY, OR NOT A FALLACY?</div>
-  <div class="widget-question">Sort each argument below. Watch out &mdash; one of these isn't a fallacy at all.</div>
-
-  <div class="widget-row" data-correct="0" data-fb="Right. Translate it: If X, then Y. Y. Therefore X. That's affirming the consequent &mdash; invalid no matter what X and Y stand for." data-hint="Try translating it into letters, like the lesson did. Does the structure itself go wrong?">
-    <div class="widget-row-prompt">1. &ldquo;If it's sunny, the park is crowded. The park is crowded. Therefore, it's sunny.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Formal Fallacy</button>
-      <button data-choice="1">Informal Fallacy</button>
-      <button data-choice="2">Not a Fallacy</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="Formal Fallacies" data-short="Formal" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Formal vs. Informal Fallacies</h3>
+    <p>Some fallacies involve invalid argument forms. Other fallacies, however, are fallacious by their content rather than their form.</p>
+    <h4>Formal Fallacies</h4>
+    <p>A <strong>formal fallacy</strong> is a mistake in the logical form or structure of a deductive argument. Even if the content sounds reasonable, the conclusion doesn't logically follow.</p>
+    <p><strong>Example (invalid structure):</strong></p>
+    <ol>
+      <li>If it is raining, the ground is wet.</li>
+      <li>The ground is wet.</li>
+      <li>Therefore, it is raining.</li>
+    </ol>
+    <p>This looks okay at first, but it’s a formal fallacy called <em>affirming the consequent</em>. The structure is invalid. There could be other reasons the ground is wet (like a sprinkler).</p>
+    <p>In formal fallacies, the reasoning fails regardless of the content of the statements.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Look at the form</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Informal Fallacies →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. This attacks her qualifications instead of engaging with anything she actually said about the food &mdash; an ad hominem, like the lesson's college-degree example." data-hint="Does this respond to the content of her review, or to something about her?">
-    <div class="widget-row-prompt">2. &ldquo;Don't trust her restaurant review &mdash; she's not even a professional chef.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Formal Fallacy</button>
-      <button data-choice="1">Informal Fallacy</button>
-      <button data-choice="2">Not a Fallacy</button>
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Informal Fallacies" data-short="Informal" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Informal Fallacies</h4>
+    <p>An <strong>informal fallacy</strong> is a mistake in reasoning that has to do with the content, not the form. These usually occur in ordinary language: arguments that seem persuasive but break down under careful analysis.</p>
+    <p>Here is an example of a fallacy that you might encounter in a conversation. The “argument” is expressed in ordinary English rather than the numbered system above:</p>
+    <span class="ex">“You shouldn’t listen to his argument about immigration policy. He didn’t even finish college.”</span>
+    <p>This is an <strong>ad hominem</strong> fallacy. The person’s educational background may or may not be relevant, but it doesn’t address the argument itself. It attacks the person, not the reasoning.</p>
+    <p>Informal fallacies are often persuasive because they play on emotion, bias, or distraction instead of logic.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Form or content?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Seeing the Difference →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="2" data-fb="Right. Translate it: If X, then Y. X. Therefore Y. That's modus ponens &mdash; a valid form, no fallacy here." data-hint="Translate it into letters like the lesson did with the rain example. Is this the same invalid pattern, or a different one?">
-    <div class="widget-row-prompt">3. &ldquo;If it rains, the ground gets wet. It rained. Therefore, the ground is wet.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Formal Fallacy</button>
-      <button data-choice="1">Informal Fallacy</button>
-      <button data-choice="2">Not a Fallacy</button>
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Seeing the Difference" data-short="Difference" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Seeing the Difference</h3>
+    <p>Can you see the difference between formal and informal fallacies? Here is one way to think about it. Let's take both arguments, and translate them into a “formal” structure, using capital letters. So,</p>
+    <ol>
+      <li>If it is raining, the ground is wet.</li>
+      <li>The ground is wet.</li>
+      <li>Therefore, it is raining.</li>
+    </ol>
+    <p>Turns into,</p>
+    <ol>
+      <li>If X, then Y.</li>
+      <li>Y.</li>
+      <li>Therefore, X.</li>
+    </ol>
+    <p>Even in this version, the argument is <em>still</em> a fallacy. That's because the fallacy is present in the <em>form</em> of the argument, not the content. In other words, the fallacy has nothing to do with rain or the ground being wet.</p>
+    <p>On the other hand, consider the other argument. We might put the bad argument like this.</p>
+    <ol>
+      <li>If he didn't finish college, then you shouldn't listen to his argument about immigration policy.</li>
+      <li>He didn't finish college.</li>
+      <li>Therefore, you shouldn't listen to his argument about immigration policy.</li>
+    </ol>
+    <p>If we translate this into a formal structure, we get,</p>
+    <ol>
+      <li>If X, then Y.</li>
+      <li>X.</li>
+      <li>Therefore, Y.</li>
+    </ol>
+    <p>Now, this <em>is</em> a valid form. So there is no “formal” fallacy in this argument! Nonetheless, there is a fallacy in the first premise. (We will talk about this in a future lesson.) In other words, the fallacy involves the content of the statements.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Same argument, two translations</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="d1"></div><div data-q="d2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. This leans on the fact that lots of people believe something instead of offering any evidence &mdash; the fallacy is in the content, not the structure." data-hint="Is the problem in how the sentence is structured, or in what it's actually offering as a reason?">
-    <div class="widget-row-prompt">4. &ldquo;Everyone knows vaccines are safe, so why are you even asking?&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Formal Fallacy</button>
-      <button data-choice="1">Informal Fallacy</button>
-      <button data-choice="2">Not a Fallacy</button>
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Formal fallacy, informal fallacy, or not a fallacy?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
     </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Name the problem</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Form without content</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The lifeguard</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The budget report</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The penguin</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>A <strong>fallacy</strong> is a mistaken pattern of reasoning common enough to have a name. Fallacies often seem persuasive, but they offer no real support for the conclusion.</p>
+    <p>A <strong>formal fallacy</strong> is an invalid structure, so it fails whatever the statements are about. An <strong>informal fallacy</strong> has a valid or ordinary-looking structure but fails in its content, as when a premise attacks the person instead of the argument.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w04-2.01b-formal-vs-informal-fallacies.html"><b>Lesson 2.01b · Formal vs. Informal Fallacies →</b><span>Why recognizing fallacies matters, in the news, in advertising, and in our own thinking.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.01a<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-<p>&nbsp;</p>
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16331" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.01a-b &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w04-2.01a', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.01a · Introducing Fallacies',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'Which of these is a fallacy in the lesson’s sense, rather than just an obvious mistake?', opts:[
+      ['“Roses are red, violets are blue, so the Phillies will win the pennant.”', 0, 'This is a mistake, but it is so obvious that nobody would be fooled. The lesson says such mistakes do not earn the title of fallacy.'],
+      ['“Everyone is buying it, so it must be the best.”', 1, 'Yes. A fallacy is a mistaken pattern of reasoning common enough to have a name, and it can sound convincing.'],
+      ['“I like pizza, so I will order pizza.”', 0, 'This gives a reason for a choice and does not make a mistake in reasoning.'],
+      ['“The ground is wet because it rained.”', 0, 'This is an explanation of an agreed fact. Nothing is wrong with its reasoning.'] ] },
+    a2: { type:'mc', n:'2', prompt:'Why does the lesson call fallacies dangerous?', opts:[
+      ['They are always about subjects that are controversial.', 0, 'Fallacies can show up in any subject. The danger the lesson names is about how they work on us.'],
+      ['They often seem persuasive even though they give no real support for the conclusion.', 1, 'Right. They pretend to be good reasoning, so we can be persuaded irrationally.'],
+      ['They always lead to false conclusions.', 0, 'A conclusion can be true even when the reasoning for it is a fallacy. The fault is in the support, not in the truth of the conclusion.'],
+      ['They are too complicated for most people to understand.', 0, 'The lesson says some are obvious once you see them. The problem is that they are common and tricky.'] ] },
+    b1: { type:'mc', n:'1', prompt:'Why is the rain argument (If raining, the ground is wet; the ground is wet; so it is raining) a formal fallacy?', opts:[
+      ['Because it is about the weather.', 0, 'The subject matter is not the problem. Swap in any other subject and the same pattern would fail.'],
+      ['Because its structure is invalid whatever the statements are about.', 1, 'Yes. “If X, then Y. Y. Therefore, X.” fails no matter what X and Y stand for.'],
+      ['Because its first premise is false.', 0, 'The first premise is perfectly true. The failure is in how the statements are put together.'],
+      ['Because it was written in ordinary English.', 0, 'Ordinary English points toward informal fallacies. A formal fallacy is identified by structure alone.'] ] },
+    b2: { type:'mc', n:'2', prompt:'Consider: “If the bell rings, class has started. Class has started. Therefore, the bell rang.” Does it share the rain argument’s fallacy?', opts:[
+      ['No. The rain argument is about weather, and this one is about school.', 0, 'The topic does not matter. Both arguments have the form “If X, then Y. Y. Therefore, X.”'],
+      ['No. Bells are more reliable evidence than wet ground.', 0, 'Reliability of the facts is a content question. The form itself is invalid either way.'],
+      ['Yes. Both have the form “If X, then Y. Y. Therefore, X.”', 1, 'Right. Class could have started without the bell, just as the ground could be wet without rain.'],
+      ['Yes. Both are about things that happened in the past.', 0, 'Time has nothing to do with it. The shared pattern is the structure.'] ] },
+    c1: { type:'mc', n:'1', prompt:'What makes the “didn’t finish college” remark an informal fallacy and not a formal one?', opts:[
+      ['It is too short to have a structure.', 0, 'It can be written out in form, and the lesson does exactly that.'],
+      ['Its form is valid, but its content attacks the person instead of the argument.', 1, 'Yes. “If X, then Y. X. Therefore, Y.” is a valid form. The trouble lies in the first premise.'],
+      ['Its form is invalid, because it uses the word “if.”', 0, 'Conditional statements are not invalid. This form is the valid “If X, then Y. X. Therefore, Y.”'],
+      ['It is a formal fallacy that has been disguised.', 0, 'The lesson states there is no formal fallacy here, since the form is valid.'] ] },
+    g1: { type:'sort', prompt:'Sort each argument. Watch out: one of these is not a fallacy at all.', cats:['Formal fallacy', 'Informal fallacy', 'Not a fallacy'], items:[
+      ['“If it’s sunny, the park is crowded. The park is crowded. Therefore, it’s sunny.”', 0, 'Right. Translate it: If X, then Y. Y. Therefore X. That is affirming the consequent, invalid no matter what X and Y stand for.', 'Try translating it into letters, like the lesson did. Does the structure itself go wrong?'],
+      ['“Don’t trust her restaurant review. She’s not even a professional chef.”', 1, 'Right. This attacks her qualifications instead of engaging with anything she said about the food. It is an ad hominem, like the lesson’s college-degree example.', 'Does this respond to the content of her review, or to something about her?'],
+      ['“If it rains, the ground gets wet. It rained. Therefore, the ground is wet.”', 2, 'Right. Translate it: If X, then Y. X. Therefore Y. That is a valid form (modus ponens), so there is no fallacy here.', 'Translate it into letters like the lesson did with the rain example. Is this the same invalid pattern, or a different one?'],
+      ['“Everyone knows vaccines are safe, so why are you even asking?”', 1, 'Right. This leans on what everyone supposedly believes instead of offering evidence. The fallacy is in the content, not the structure.', 'Is the problem in how the sentence is structured, or in what it is actually offering as a reason?'] ] },
+    g2: { type:'mc', n:'2', prompt:'“If the store is open, the lights are on. The lights are on. So the store is open.” What is the best diagnosis?', opts:[
+      ['A valid argument, since both premises are plausible.', 0, 'Plausible premises do not make a form valid. The lights could be on while the store is closed, for example during stocking.'],
+      ['A formal fallacy: it has the invalid form “If X, then Y. Y. Therefore, X.”', 1, 'Yes. It affirms the consequent. The conclusion does not follow, however sensible the premises sound.'],
+      ['An informal fallacy, because it is expressed in ordinary English.', 0, 'Being written in ordinary English does not make a fallacy informal. Check the form: it is the same invalid pattern as the rain argument.'],
+      ['A valid argument, because it has the form of modus ponens.', 0, 'Modus ponens is “If X, then Y. X. Therefore, Y.” This argument asserts Y and concludes X, which is a different pattern.'] ] },
+    g3: { type:'mc', n:'3', prompt:'Which situation would show an argument has a formal fallacy without knowing anything about its subject?', opts:[
+      ['The premises are about a topic you have never studied.', 0, 'Unfamiliar content does not reveal a formal fallacy. The form has to fail.'],
+      ['Translating it into letters gives the form “If X, then Y. Y. Therefore, X.”', 1, 'Right. Once the content is stripped away, the invalid structure shows, so nothing about the subject is needed.'],
+      ['The speaker sounds uncertain while giving it.', 0, 'How the speaker sounds is not a feature of the argument’s form.'],
+      ['The conclusion is a statement you disagree with.', 0, 'Disagreeing with a conclusion does not show the reasoning is invalid.'] ] },
+    w1: { type:'worked', setup:'“If the pool is open, a lifeguard is on duty. The pool is not open. So a lifeguard is not on duty.”', steps:[
+      { prompt:'Translate the argument into letters. Which form results?', row:1, opts:[
+        ['If X, then Y. Not X. Therefore, not Y.', 1, 'Right. X is “the pool is open” and Y is “a lifeguard is on duty.”'],
+        ['If X, then Y. Y. Therefore, X.', 0, 'That is the rain argument’s form. Here the second premise denies the “if” part, it does not assert the “then” part.'],
+        ['If X, then Y. X. Therefore, Y.', 0, 'That form asserts X. The second premise here says the pool is not open.'] ] },
+      { prompt:'Is that form valid?', row:1, opts:[
+        ['Valid', 0, 'Test it: could both premises be true and the conclusion false? Yes, if a guard is on duty for training while the pool is closed.'],
+        ['Invalid', 1, 'Right. The premises leave room for a lifeguard to be on duty for other reasons.'] ] },
+      { prompt:'So what kind of problem does the argument have?', opts:[
+        ['A formal fallacy', 1, 'Yes. The structure fails whatever X and Y stand for. This pattern is called denying the antecedent.'],
+        ['An informal fallacy', 0, 'The trouble is not in the content of a premise. Replace the topic with any other and the form still fails.'],
+        ['No problem, because both premises are true', 0, 'True premises cannot rescue an invalid form. A valid argument also needs a conclusion that must follow.'] ] } ],
+      solution:'<ol><li>Translation: <strong>If X, then Y. Not X. Therefore, not Y.<\/strong><\/li><li>This form is <strong>invalid<\/strong>. Both premises could be true while a lifeguard is on duty anyway, for training or to maintain equipment.<\/li><li>Because the failure is in the structure, it is a <strong>formal fallacy<\/strong>, called denying the antecedent.<\/li><\/ol>' },
+    w2: { type:'worked', setup:'Someone says: “You can’t trust the council’s budget report. Its author has never held a job in finance.”', steps:[
+      { prompt:'What does the objection respond to?', opts:[
+        ['The author of the report', 1, 'Right. The objection is about the person, not about anything the report says.'],
+        ['The figures in the report', 0, 'No figure or claim from the report is mentioned.'],
+        ['The structure of the report’s argument', 0, 'Nothing is said about how the report reasons.'] ] },
+      { prompt:'Where does the mistake lie?', row:1, opts:[
+        ['In the form', 0, 'Put it in the “If X, then Y. X. Therefore, Y.” pattern and the form is valid. The form is not what fails.'],
+        ['In the content', 1, 'Right. The premise “no finance job, so do not trust the report” is a poor reason.'] ] },
+      { prompt:'What kind of fallacy is it?', opts:[
+        ['Formal fallacy', 0, 'A formal fallacy fails in its structure. This one does not.'],
+        ['Informal fallacy: ad hominem', 1, 'Yes. It attacks the person instead of the argument.'],
+        ['Not a fallacy', 0, 'Whether the author has held a finance job does not tell us whether the figures are right, so the reasoning does fail.'] ] } ],
+      solution:'<ol><li>The objection is about <strong>the author<\/strong>, not the report’s contents.<\/li><li>Written out, “If he has never held a finance job, don’t trust the report. He has not. So don’t trust it” has the valid form <em>If X, then Y. X. Therefore, Y.<\/em> The failure is in the first premise, so it is a problem of <strong>content<\/strong>.<\/li><li>It is an <strong>informal fallacy<\/strong>, an ad hominem.<\/li><\/ol>' },
+    w3: { type:'worked', setup:'“If a bird is a penguin, it can fly. Pete is a penguin. Therefore, Pete can fly.”', steps:[
+      { prompt:'Translate it. What is its form?', row:1, opts:[
+        ['If X, then Y. X. Therefore, Y.', 1, 'Right. X is “a bird is a penguin” and Y is “it can fly.”'],
+        ['If X, then Y. Y. Therefore, X.', 0, 'The second premise asserts the “if” part (Pete is a penguin), not the “then” part.'] ] },
+      { prompt:'Is the form valid?', row:1, opts:[
+        ['Valid', 1, 'Yes. If both premises were true, the conclusion would have to be true.'],
+        ['Invalid', 0, 'Check it: the form is the valid pattern, modus ponens.'] ] },
+      { prompt:'So what is wrong with the argument?', opts:[
+        ['Its form is a formal fallacy.', 0, 'The form is valid. No structural error is present.'],
+        ['Its first premise is false, since penguins cannot fly.', 1, 'Right. The argument is valid but not sound, because a premise is false. This is a problem with content.'],
+        ['Nothing: if the form is valid, the conclusion must be true.', 0, 'A valid form guarantees the conclusion only when the premises are true. Here one is not.'] ] } ],
+      solution:'<ol><li>Form: <strong>If X, then Y. X. Therefore, Y.<\/strong><\/li><li>That form is <strong>valid<\/strong>.<\/li><li>The flaw is in <strong>content<\/strong>: the first premise is false, because penguins cannot fly. A valid argument with a false premise is valid but not sound, and the conclusion has not been supported.<\/li><\/ol>' },
+    d1: { type:'mc', n:'1', prompt:'After translating “If it is raining, the ground is wet. The ground is wet. Therefore, it is raining” into letters, what does the lesson say about the fallacy?', opts:[
+      ['It disappears, because letters have no meaning.', 0, 'Translating does not remove the problem. The invalid pattern is still there.'],
+      ['It remains, because it lives in the form, not in rain or wet ground.', 1, 'Right. The fallacy has nothing to do with rain or the ground being wet.'],
+      ['It remains, because the premises are false.', 0, 'The premises are true. The fallacy is in the structure.'],
+      ['It changes into an informal fallacy.', 0, 'Changing the notation does not change the kind of fallacy. The failure is still one of form.'] ] },
+    d2: { type:'mc', n:'2', prompt:'The college-degree argument translates to “If X, then Y. X. Therefore, Y.” Where does the lesson locate its fallacy?', opts:[
+      ['In the form, which is invalid.', 0, 'This form is valid. It is the pattern known as modus ponens.'],
+      ['In the conclusion, which cannot be stated in letters.', 0, 'The conclusion is Y, and it follows from the premises as a matter of form.'],
+      ['In the first premise, which concerns the content of the statements.', 1, 'Yes. The form is fine. The first premise, that missing a degree means you should not listen, is where it goes wrong.'],
+      ['Nowhere. The lesson says the argument is fine.', 0, 'The lesson says there is no formal fallacy, but there is a fallacy in the first premise.'] ] }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

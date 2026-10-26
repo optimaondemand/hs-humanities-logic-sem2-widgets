@@ -1,348 +1,332 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 1.02b Identifying Arguments</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Identifying Arguments</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 1 · Week 2</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 1.02b</b> · Argument Basics</div>
+    <h1>Identifying Arguments</h1>
+    <p class="focus">Two questions and a set of clue words help you spot an argument in everyday speech and writing.</p>
+    <div class="chips"><span class="chip">≈ 40 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: two yes answers to two questions identify an argument">
+    <svg viewBox="0 0 360 210">
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <rect x="12" y="20" width="190" height="64" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="107" y="42" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.5">QUESTION 1</text>
+        <text x="107" y="64" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Trying to convince me?</text>
+        <rect x="12" y="116" width="190" height="64" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="107" y="138" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.5">QUESTION 2</text>
+        <text x="107" y="160" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Offering reasons?</text>
+        <rect x="256" y="68" width="96" height="74" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+        <text x="304" y="100" font-size="10.5" font-weight="700" fill="#B5620A" letter-spacing="1.5">BOTH YES</text>
+        <text x="304" y="124" font-family="EB Garamond, serif" font-size="18" fill="#0E1C42">argument</text>
+      </g>
+      <path d="M204 52 C230 52, 232 94, 252 100 M204 148 C230 148, 232 114, 252 108" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M244 96 L254 104 L243 110" stroke="#0E1C42" stroke-width="2" fill="none"/>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Use two questions to decide whether a passage is an argument.</li>
+      <li>Use conclusion and premise indicators, and know their limits.</li>
+      <li>Tell arguments from explanations, assertions, and descriptions.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Sort clue words, mark parts, and spot arguments, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Recognizing Arguments in the Wild →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="Recognizing Arguments in the Wild" data-short="Recognizing" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Recognizing arguments in the wild</h3>
+    <p>Arguments don’t always come labeled, and they are rarely numbered like in the previous lesson. In everyday conversation, writing, or media, arguments may be mixed in with stories, opinions, or unrelated facts.</p>
+    <p>So how do you know when someone is making an argument?</p>
+    <p>Start by asking:</p>
+    <ol>
+      <li><strong>Is someone trying to convince me of something?</strong></li>
+      <li><strong>Are they offering reasons to support a claim?</strong></li>
+    </ol>
+    <p>If the answer to both is “yes,” you’re probably looking at an argument.</p>
+    <hr class="rule">
+    <h3>Example</h3>
+    <span class="ex">“We should cancel the game, because the weather forecast says it will storm.”</span>
+    <p>Ask yourself:</p>
+    <ul>
+      <li>What is the speaker trying to get you to believe? → <em>That we should cancel the game.</em></li>
+      <li>What reason are they giving? → <em>That the forecast predicts a storm.</em></li>
+    </ul>
+    <p><strong>Conclusion</strong>: We should cancel the game.<br><strong>Premise</strong>: The forecast says it will storm.</p>
+    <p>This is a basic argument.</p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Apply the two questions</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Clue Words →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 1</div>
-    <div style="font-size:12px; color:#666;">Argument Basics</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 2</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 1.02b Identifying Arguments</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<h3>Recognizing Arguments in the Wild</h3>
-<p>Arguments don't always come labeled, and they are rarely numbered like in the previous lesson. In everyday conversation, writing, or media, arguments may be mixed in with stories, opinions, or unrelated facts.</p>
-<p>So how do you know when someone is making an argument?</p>
-<p>Start by asking:</p>
-<ol>
-<li>
-<p><strong>Is someone trying to convince me of something?</strong></p>
-</li>
-<li>
-<p><strong>Are they offering reasons to support a claim?</strong></p>
-</li>
-</ol>
-<p>If the answer to both is “yes,” you’re probably looking at an argument.</p>
-<hr>
-<h3>Example</h3>
-<p style="padding-left: 40px;">“We should cancel the game, because the weather forecast says it will storm.”</p>
-<p>Ask yourself:</p>
-<ul>
-<li>
-<p>What is the speaker trying to get you to believe? → <em>That we should cancel the game.</em></p>
-</li>
-<li>
-<p>What reason are they giving? → <em>That the forecast predicts a storm.</em></p>
-</li>
-</ul>
-<p><strong>Conclusion</strong>: We should cancel the game.<br><strong>Premise</strong>: The forecast says it will storm.</p>
-<p>This is a basic argument.</p>
-<hr>
-<h3>Clue Words</h3>
-<p>Some words indicate that an argument is being made in ordinary English. While not all arguments use clue words, many do—and learning to recognize them can help you quickly identify premises and conclusions.</p>
-<hr>
-<h4><strong>Conclusion Indicators</strong></h4>
-<p>These words or phrases often signal that what follows is the <strong>conclusion</strong> of the argument:</p>
-<ul>
-<li>
-<p>therefore</p>
-</li>
-<li>
-<p>thus</p>
-</li>
-<li>
-<p>so</p>
-</li>
-<li>
-<p>hence</p>
-</li>
-<li>
-<p>it follows that</p>
-</li>
-<li>
-<p>consequently</p>
-</li>
-<li>
-<p>this shows that</p>
-</li>
-<li>
-<p>for this reason</p>
-</li>
-<li>
-<p>which proves that</p>
-</li>
-<li>
-<p>we may infer that</p>
-</li>
-<li>
-<p>accordingly</p>
-</li>
-<li>
-<p>that’s why</p>
-</li>
-<li>
-<p>which means that</p>
-</li>
-</ul>
-<p style="padding-left: 40px;"><strong>Example</strong>: “He broke the rule, <em>therefore</em> he should be punished.”</p>
-<hr>
-<h4><strong>Premise Indicators</strong></h4>
-<p>These words or phrases often signal that what follows is a <strong>premise</strong>—a reason given to support a conclusion:</p>
-<ul>
-<li>
-<p>because</p>
-</li>
-<li>
-<p>since</p>
-</li>
-<li>
-<p>for</p>
-</li>
-<li>
-<p>given that</p>
-</li>
-<li>
-<p>as</p>
-</li>
-<li>
-<p>seeing that</p>
-</li>
-<li>
-<p>inasmuch as</p>
-</li>
-<li>
-<p>in view of the fact that</p>
-</li>
-<li>
-<p>assuming that</p>
-</li>
-<li>
-<p>considering that</p>
-</li>
-<li>
-<p>due to the fact that</p>
-</li>
-<li>
-<p>on the grounds that</p>
-</li>
-</ul>
-<p style="padding-left: 40px;"><strong>Example</strong>: “<em>Since</em> it’s raining, we should reschedule the picnic.”</p>
-<hr>
-<h3>Tip: Context Matters</h3>
-<p>These words can be helpful, but don’t rely on them alone. Some are used in ordinary conversation in ways that don’t indicate reasoning. Always ask:</p>
-<ul>
-<li style="list-style-type: none;">
-<ul style="list-style-type: disc;">
-<li>“Is someone trying to prove something?</li>
-<li>What are they trying to show, and what are they using to support it?”</li>
-</ul>
-</li>
-</ul>
-<hr>
-<h3>Non-Arguments: Watch for These</h3>
-<p>Not every group of statements is an argument. Here are some common non-arguments, with examples to help you recognize them:</p>
-<h4><strong>Explanations</strong></h4>
-<p>These tell <em>why</em> something happened, assuming the listener already accepts the basic claim.</p>
-<ul>
-<li>
-<p><strong>Example</strong>: “The fire alarm went off <strong>because someone burned toast</strong>.”<br>This explains a known fact (the alarm going off); it doesn’t try to <strong>prove</strong> that the alarm went off.</p>
-</li>
-</ul>
-<h4><strong>Assertions</strong></h4>
-<p>These are unsupported claims—statements that express a belief but offer no reason to accept it.</p>
-<ul>
-<li>
-<p><strong>Example</strong>: “Ghosts are real.”<br>That might be someone’s belief, but unless they give a reason, it’s just an assertion—not an argument.</p>
-</li>
-</ul>
-<h4><strong>Descriptions</strong></h4>
-<p>These simply report or describe a scene, event, or situation, without trying to support any conclusion.</p>
-<ul>
-<li>
-<p><strong>Example</strong>: “The room was dark and quiet, with a single candle on the table.”<br>This is vivid, but it’s not trying to <strong>prove</strong> anything.</p>
-</li>
-</ul>
-<hr>
-<h3>Summary</h3>
-<p>To identify an argument:</p>
-<ul>
-<li>
-<p>Look for a <strong>claim</strong> being made (the conclusion).</p>
-</li>
-<li>
-<p>Look for <strong>reasons</strong> being offered to support it (the premises).</p>
-</li>
-<li>
-<p>Use clue words when they’re present—but don’t rely on them alone.</p>
-</li>
-</ul>
-<p>Being able to spot arguments in everyday speech and writing is the first step in learning how to analyze and evaluate them.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; CLUE WORD, OR NO ARGUMENT AT ALL?</div>
-  <div class="widget-question">Does each sentence below contain a conclusion indicator, a premise indicator, or no argument at all? Watch out &mdash; one of these is a trap.</div>
-
-  <div class="widget-row" data-correct="2" data-fb="Right. It's a bare, unsupported claim &mdash; no reason is given, so it's an assertion, not an argument." data-hint="Is any reason being offered here, or is this just a claim on its own?">
-    <div class="widget-row-prompt">1. &ldquo;Ghosts are real.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Conclusion Indicator</button>
-      <button data-choice="1">Premise Indicator</button>
-      <button data-choice="2">Not an Argument</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="Clue Words" data-short="Clue words" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Clue words</h3>
+    <p>Some words indicate that an argument is being made in ordinary English. While not all arguments use clue words, many do, and learning to recognize them can help you quickly identify premises and conclusions.</p>
+    <div class="vs">
+      <div>
+        <h5>Conclusion indicators</h5>
+        <p>These words or phrases often signal that what follows is the <strong>conclusion</strong> of the argument:</p>
+        <ul>
+          <li>therefore</li><li>thus</li><li>so</li><li>hence</li><li>it follows that</li><li>consequently</li><li>this shows that</li><li>for this reason</li><li>which proves that</li><li>we may infer that</li><li>accordingly</li><li>that’s why</li><li>which means that</li>
+        </ul>
+        <p><strong>Example</strong>: “He broke the rule, <em>therefore</em> he should be punished.”</p>
+      </div>
+      <div>
+        <h5>Premise indicators</h5>
+        <p>These words or phrases often signal that what follows is a <strong>premise</strong>, a reason given to support a conclusion:</p>
+        <ul>
+          <li>because</li><li>since</li><li>for</li><li>given that</li><li>as</li><li>seeing that</li><li>inasmuch as</li><li>in view of the fact that</li><li>assuming that</li><li>considering that</li><li>due to the fact that</li><li>on the grounds that</li>
+        </ul>
+        <p><strong>Example</strong>: “<em>Since</em> it’s raining, we should reschedule the picnic.”</p>
+      </div>
     </div>
-  </div>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. &ldquo;Therefore&rdquo; signals that what follows &mdash; the punishment &mdash; is the conclusion being drawn from the rule-breaking." data-hint="Which word here usually introduces what the argument is trying to prove?">
-    <div class="widget-row-prompt">2. &ldquo;He broke the rule, therefore he should be punished.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Conclusion Indicator</button>
-      <button data-choice="1">Premise Indicator</button>
-      <button data-choice="2">Not an Argument</button>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Which kind of clue word?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Context and Non-Arguments →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="2" data-fb="Right &mdash; and this is the trap. &ldquo;Because&rdquo; usually signals a premise, but here it only explains a fact everyone already accepts (the alarm went off). It isn't trying to prove anything." data-hint="This lesson warned you: clue words aren't foolproof. Is this sentence trying to prove something, or just explain something already known?">
-    <div class="widget-row-prompt">3. &ldquo;The fire alarm went off because someone burned toast.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Conclusion Indicator</button>
-      <button data-choice="1">Premise Indicator</button>
-      <button data-choice="2">Not an Argument</button>
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Context and Non-Arguments" data-short="Non-arguments" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Tip: context matters</h3>
+    <p>These words can be helpful, but don’t rely on them alone. Some are used in ordinary conversation in ways that don’t indicate reasoning. Always ask:</p>
+    <ul>
+      <li>“Is someone trying to prove something?</li>
+      <li>What are they trying to show, and what are they using to support it?”</li>
+    </ul>
+    <hr class="rule">
+    <h3>Non-arguments: watch for these</h3>
+    <p>Not every group of statements is an argument. Here are some common non-arguments, with examples to help you recognize them.</p>
+    <h4>Explanations</h4>
+    <p>These tell <em>why</em> something happened, assuming the listener already accepts the basic claim.</p>
+    <ul>
+      <li><strong>Example</strong>: “The fire alarm went off <strong>because someone burned toast</strong>.”<br>This explains a known fact (the alarm going off); it doesn’t try to <strong>prove</strong> that the alarm went off.</li>
+    </ul>
+    <h4>Assertions</h4>
+    <p>These are unsupported claims: statements that express a belief but offer no reason to accept it.</p>
+    <ul>
+      <li><strong>Example</strong>: “Ghosts are real.”<br>That might be someone’s belief, but unless they give a reason, it’s just an assertion, not an argument.</li>
+    </ul>
+    <h4>Descriptions</h4>
+    <p>These simply report or describe a scene, event, or situation, without trying to support any conclusion.</p>
+    <ul>
+      <li><strong>Example</strong>: “The room was dark and quiet, with a single candle on the table.”<br>This is vivid, but it’s not trying to <strong>prove</strong> anything.</li>
+    </ul>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>What is it, if not an argument?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. &ldquo;Since&rdquo; introduces the reason (it's raining) that supports the conclusion (reschedule the picnic)." data-hint="Which word here usually introduces a reason offered in support of a conclusion?">
-    <div class="widget-row-prompt">4. &ldquo;Since it's raining, we should reschedule the picnic.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Conclusion Indicator</button>
-      <button data-choice="1">Premise Indicator</button>
-      <button data-choice="2">Not an Argument</button>
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Clue word, or no argument at all?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
     </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Mark the premise and the conclusion</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Which one is an argument?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>Practice tomorrow</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The pavilion</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The cedar trunk</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>To identify an argument:</p>
+    <ul>
+      <li>Look for a <strong>claim</strong> being made (the conclusion).</li>
+      <li>Look for <strong>reasons</strong> being offered to support it (the premises).</li>
+      <li>Use clue words when they’re present, but don’t rely on them alone.</li>
+    </ul>
+    <p>Being able to spot arguments in everyday speech and writing is the first step in learning how to analyze and evaluate them.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w02-1.02c-deductive-inductive-and-abductive-arguments.html"><b>Lesson 1.02c · Deductive, Inductive, and Abductive Arguments →</b><span>Three ways premises can support a conclusion.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 1.02b<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16321" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 1.01c-1.02b &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w02-1.02b', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 1.02b · Identifying Arguments',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'You hear someone say, “I walked the dog and then made lunch.” Apply the two questions. What is it?', opts:[
+      ['An argument, because it has two statements.', 0, 'Having two statements is not enough. One must be offered as a reason for the other.'],
+      ['An argument, because it is something the speaker did.', 0, 'What someone did is not a claim they are asking you to accept on reasons.'],
+      ['Not an argument: the speaker is not trying to convince you of anything, and offers no reasons.', 1, 'Right. It reports what happened. Neither question gets a “yes.”'],
+      ['An argument, because it describes the order of events.', 0, 'Order of events is not support. Nothing here is being proved.'] ] },
+    a2: { type:'mark', n:'2', prompt:'Mark each numbered part of this argument.', segs:[
+      ['The lake is frozen solid', 'premise', 'This is the reason offered. Ask which statement it is meant to support.'],
+      ', so ',
+      ['we can skate on it today', 'conclusion', 'This is what the speaker wants you to believe, and the reason supports it.'],
+      '.' ] },
+    b1: { type:'sort', prompt:'Which kind of clue word is each phrase?', cats:['Conclusion indicator','Premise indicator'], items:[
+      ['“it follows that”', 0, 'Right. It introduces what is being drawn from the earlier statements.', 'Does it introduce the reason, or what the reason leads to?'],
+      ['“given that”', 1, 'Right. It introduces a reason offered in support.', 'Does it introduce the reason, or what the reason leads to?'],
+      ['“consequently”', 0, 'Right. It marks a result, which is the conclusion.', 'Does it introduce the reason, or what the reason leads to?'],
+      ['“in view of the fact that”', 1, 'Right. It introduces the fact being relied on, which is a premise.', 'Does it introduce the reason, or what the reason leads to?'],
+      ['“hence”', 0, 'Right. It marks what follows from what came before.', 'Does it introduce the reason, or what the reason leads to?'],
+      ['“seeing that”', 1, 'Right. It introduces the fact the speaker is relying on.', 'Does it introduce the reason, or what the reason leads to?'] ] },
+    b2: { type:'mark', n:'2', prompt:'Clue words can come mid-sentence, and the conclusion can come first. Mark each part.', segs:[
+      ['We should stay home', 'conclusion', 'This is the claim. The words after “since” are the reasons offered for it.'],
+      ', since ',
+      ['the roads are icy', 'premise', '“Since” introduces a premise. This is the reason offered.'],
+      '.' ] },
+    c1: { type:'sort', prompt:'Each sentence is not an argument. What is it?', cats:['Explanation','Assertion','Description'], items:[
+      ['“The bridge closed because a truck hit its support.”', 0, 'Right. The closing is already known. The sentence gives its cause.', 'Is anyone being convinced that the bridge closed, or told why?'],
+      ['“Dragons once lived in Wales.”', 1, 'Right. It is a claim with no reason offered.', 'Is a reason given, or only a claim?'],
+      ['“Gray clouds hung low over the empty harbor.”', 2, 'Right. It paints a scene and tries to prove nothing.', 'Is any claim being supported here?'] ] },
+    c2: { type:'mc', n:'2', prompt:'A sentence contains the word “because.” What does that tell you?', opts:[
+      ['It is always an argument, because “because” always introduces a premise.', 0, 'The toast example shows otherwise: “because” can introduce a cause of something already accepted.'],
+      ['It may be an argument or an explanation, so you need to ask what the speaker is trying to do.', 1, 'Right. “Because” often introduces a premise, but it can also introduce the cause of an agreed fact.'],
+      ['It is an assertion, because “because” shows the speaker is confident.', 0, 'Confidence is not what the word signals. It points to a reason or a cause.'],
+      ['It is never an argument, because “because” only gives causes.', 0, '“Because” also introduces reasons for a claim. Many arguments use it.'] ] },
+    g1: { type:'sort', prompt:'Does each sentence contain a conclusion indicator, a premise indicator, or no argument at all? One of these is a trap.', cats:['Conclusion indicator','Premise indicator','Not an argument'], items:[
+      ['“Ghosts are real.”', 2, 'Right. It is a bare, unsupported claim. No reason is given, so it is an assertion, not an argument.', 'Is any reason being offered here, or is this just a claim on its own?'],
+      ['“He broke the rule, therefore he should be punished.”', 0, 'Right. “Therefore” signals that what follows, the punishment, is the conclusion being drawn from the rule-breaking.', 'Which word here usually introduces what the argument is trying to prove?'],
+      ['“The fire alarm went off because someone burned toast.”', 2, 'Right, and this is the trap. “Because” usually signals a premise, but here it only explains a fact everyone already accepts. It isn’t trying to prove anything.', 'Clue words aren’t foolproof. Is this sentence trying to prove something, or explaining something already known?'],
+      ['“Since it’s raining, we should reschedule the picnic.”', 1, 'Right. “Since” introduces the reason (it’s raining) that supports the conclusion (reschedule the picnic).', 'Which word here usually introduces a reason offered in support of a conclusion?'] ] },
+    g2: { type:'mark', n:'2', prompt:'Mark each numbered part of this argument.', segs:[
+      ['Every hero in the poem faces a trial', 'premise', 'This is a reason offered. Look for the claim that follows from it.'],
+      ', and ',
+      ['Odysseus is a hero in the poem', 'premise', 'This is the second reason.'],
+      ', so ',
+      ['Odysseus faces a trial', 'conclusion', 'This is the claim the two premises are offered to support. “So” points to it.'],
+      '.' ] },
+    g3: { type:'mc', n:'3', prompt:'Which of these is an argument?', opts:[
+      ['“Ferries are the best way to cross the bay.”', 0, 'This is a claim with no reason given. It is an assertion.'],
+      ['“The ferry was late because the fog was too thick.”', 0, 'The late ferry is already known. This gives the cause, so it is an explanation.'],
+      ['“The fog was thick and the harbor lights were dim.”', 0, 'This describes a scene. It supports no conclusion.'],
+      ['“The ferry is not running, since the fog is too thick for it to sail.”', 1, 'Yes. Someone is asking you to accept a claim, and gives a reason for it.'] ] },
+    w1: { type:'worked', setup:'“Our team should practice indoors tomorrow, given that the forecast calls for heavy rain.”', steps:[
+      { prompt:'Is the speaker trying to convince you of something, and offering a reason?', row:1, opts:[
+        ['Yes', 1, 'Right. The speaker recommends practicing indoors and offers the forecast as the reason.'],
+        ['No', 0, 'The sentence recommends something and backs it with a reason. Both questions get a “yes.”'] ] },
+      { prompt:'Which phrase is the clue word?', opts:[
+        ['“should”', 0, '“Should” shows a recommendation. It does not mark a premise or a conclusion.'],
+        ['“indoors”', 0, 'This is part of the claim. It is not a clue word.'],
+        ['“given that”', 1, 'Yes. It introduces the reason, so it is a premise indicator.'] ] },
+      { prompt:'Which part is the conclusion?', opts:[
+        ['“Practice”', 0, 'A single word is not a statement. The conclusion has to be a claim that can be true or false.'],
+        ['“Our team should practice indoors tomorrow.”', 1, 'Right. It is the recommendation, and the forecast is offered in support.'],
+        ['“The forecast calls for heavy rain.”', 0, 'This follows the premise indicator, so it is the reason, not the conclusion.'] ] } ],
+      solution:'<ol><li>The speaker wants you to accept a recommendation and gives a reason, so this is an <strong>argument</strong>.</li><li>“Given that” is a <strong>premise indicator</strong>. What follows it is the reason.</li><li><strong>Conclusion:</strong> “Our team should practice indoors tomorrow.” <strong>Premise:</strong> The forecast calls for heavy rain.</li></ol>' },
+    w2: { type:'worked', setup:'Everyone at the picnic is standing inside the pavilion. A volunteer says, “The picnic moved indoors because it started to pour.”', steps:[
+      { prompt:'Which accepted fact is the volunteer’s sentence explaining?', opts:[
+        ['The picnic was a good idea.', 0, 'Nothing in the passage says this. Stay with what is given.'],
+        ['It started to pour.', 0, 'This is the cause the volunteer gives. Look for the fact that the cause is attached to.'],
+        ['The picnic moved indoors.', 1, 'Right. Everyone is standing in the pavilion. No one needs convincing.'] ] },
+      { prompt:'What is the word “because” doing here?', opts:[
+        ['Introducing a premise for a new conclusion', 0, 'There is no new claim to be supported. The move is already agreed.'],
+        ['Introducing a conclusion', 0, '“Because” introduces premises or causes, not conclusions.'],
+        ['Giving the cause of an accepted fact', 1, 'Yes. It says why the move happened, not why you should believe it happened.'] ] },
+      { prompt:'So what kind of passage is it?', row:1, opts:[
+        ['An argument, because “because” is a premise indicator', 0, 'The lesson warns against relying on clue words alone. Ask whether anything is being proved.'],
+        ['An explanation, not an argument', 1, 'Right. Clue words alone cannot settle it. Context shows what the speaker is doing.'] ] } ],
+      solution:'<ol><li>The accepted fact is that <strong>the picnic moved indoors</strong>.</li><li>“Because” gives its <strong>cause</strong>. It does not introduce a premise for a new claim.</li><li>So the passage is an <strong>explanation</strong>, not an argument. Context, not the clue word, decided it.</li></ol>' },
+    w3: { type:'worked', setup:'Three notes from a family trip.<br><b>A.</b> “The attic smelled of dust and cedar, and a single lamp glowed in the corner.”<br><b>B.</b> “Cedar trunks keep out moths.”<br><b>C.</b> “The trunk is cedar, so the blankets inside are probably safe from moths.”', steps:[
+      { prompt:'What is note A?', opts:[
+        ['An explanation', 0, 'No cause is given for anything already agreed.'],
+        ['An argument', 0, 'No statement here is offered as support for another.'],
+        ['A description', 1, 'Right. It paints a scene and tries to prove nothing.'] ] },
+      { prompt:'What is note B, as written?', opts:[
+        ['An argument', 0, 'Nothing is offered in support of it.'],
+        ['A description', 0, 'It does not describe a scene. It makes a general claim.'],
+        ['An assertion', 1, 'Right. It is a claim with no reason offered.'] ] },
+      { prompt:'Which note is an argument, and why?', opts:[
+        ['A, because it has two details in one sentence.', 0, 'Details are not premises. Nothing is being concluded from them.'],
+        ['B, because it is a general rule.', 0, 'A general claim is not an argument unless it is used to support something.'],
+        ['C, because “so” introduces a conclusion supported by a premise.', 1, 'Yes. “The trunk is cedar” is offered in support of “the blankets are probably safe.”'] ] } ],
+      solution:'<ol><li>Note A is a <strong>description</strong>: it reports a scene without supporting a conclusion.</li><li>Note B is an <strong>assertion</strong>: a claim with no reason offered.</li><li>Note C is an <strong>argument</strong>. “So” marks the conclusion (the blankets are probably safe), and “the trunk is cedar” is the premise.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

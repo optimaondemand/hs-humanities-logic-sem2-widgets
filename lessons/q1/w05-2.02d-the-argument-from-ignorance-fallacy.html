@@ -1,216 +1,669 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.02d The Argument from Ignorance Fallacy</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Argument from Ignorance Fallacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 5</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.02d</b> · Informal Fallacies</div>
+    <h1>The Argument from Ignorance Fallacy</h1>
+    <p class="focus">Why “you can’t prove me wrong” is not a reason, and what to say when there is no proof either way.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: not proven false leads to a fallacy if read as true or false, and to honest suspension of judgment otherwise">
+    <svg viewBox="0 0 360 210"><rect x="110" y="10" width="140" height="58" fill="#fff" stroke="#0E1C42" stroke-width="2"/><text x="180.0" y="30" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#6B6656" letter-spacing="1.5">WHAT WE KNOW</text><text x="180.0" y="52" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Not proven false</text><path d="M150 70 L70 118" stroke="#B5620A" stroke-width="2" fill="none"/><path d="M75.1 109.4 L70 118 L80.0 117.6" stroke="#B5620A" stroke-width="2" fill="none"/><path d="M210 70 L290 118" stroke="#67308F" stroke-width="2" fill="none"/><path d="M280.0 117.6 L290 118 L284.9 109.4" stroke="#67308F" stroke-width="2" fill="none"/><text x="78" y="100" text-anchor="end" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#B5620A">so it is true?</text><text x="282" y="100" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#67308F">so…</text><rect x="8" y="124" width="150" height="72" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2"/><text x="83.0" y="144" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A" letter-spacing="1.5">FALLACY</text><text x="83.0" y="162" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">It must be true.</text><text x="83.0" y="179" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">It must be false.</text><rect x="202" y="124" width="150" height="72" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/><text x="277.0" y="144" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">HONEST</text><text x="277.0" y="162" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">We don’t know yet.</text><text x="277.0" y="179" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">Suspend judgment.</text></svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define the argument from ignorance and name both of its directions.</li>
+      <li>Explain why a lack of evidence is not evidence of the opposite.</li>
+      <li>Tell a fallacy apart from an honest statement of uncertainty.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Items with feedback on every answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · The Argument from Ignorance →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="The Argument from Ignorance" data-short="Fallacy" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <span class="ex">“Aliens must exist. No one has ever proven that they don’t.”</span>
+    <p>Have you ever heard anyone argue this way? At first, this might sound reasonable. After all, we haven’t seen proof that aliens <em>don’t</em> exist. But this argument makes a mistake: it treats lack of disproof as proof.</p>
+    <p>That’s the core of the <strong>argument from ignorance</strong>.</p>
+    <h3>What Is the Argument from Ignorance?</h3>
+    <div class="def"><div class="def-h">Definition · Argument from ignorance</div><div class="def-b"><p>The <strong>argument from ignorance</strong> (<em>argumentum ad ignorantiam</em>) is a fallacy in which someone claims that a statement must be true <strong>because it hasn’t been proven false</strong>, or that it must be false <strong>because it hasn’t been proven true</strong>.</p></div></div>
+    <p>It confuses what we don’t know with evidence for a conclusion. “You can’t prove I’m wrong, so I must be right” is not a valid way to argue.</p>
+    <span class="ex">“You can’t prove I’m wrong, so I must be right”</span>
+    <p>and</p>
+    <span class="ex">“You can’t prove I’m right, so I must be wrong”</span>
+    <p>are both fallacious ways to reason. Here is another example.</p>
+    <span class="ex">“There’s no evidence that this new drug is harmful, so it must be completely safe.”</span>
+    <p>This sounds reassuring, but it assumes that no known danger means no danger at all. In reality, the drug may not have been studied long enough, or at all. The absence of evidence is not the same as evidence of absence.
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Spot the gap</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Uncertainty and Wishful Gaps →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 5</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.02d The Argument from Ignorance Fallacy</div>
-  </div>
-</div>
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="Uncertainty and Wishful Gaps" data-short="Uncertainty" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>This fallacy is especially tempting when people face uncertainty, like during new policies, emerging technologies, or social shifts. For example, both of the following are arguments from ignorance.</p>
+    <span class="ex">“It hasn’t been proven that the changes will be beneficial, so they won’t be.”</span>
+    <span class="ex">“It hasn’t been proven that the changes won’t be beneficial, so they will be.”</span>
+    <p>Both of these are fallacious. In each case, the speaker uses uncertainty as a reason to conclude something definite. But when we don’t have proof either way, the only honest conclusion is suspension of judgment, not jumping to yes or no. When the facts aren’t fully known, people may try to settle the question by filling the gap with what they <em>want</em> to believe.</p>
+    <ul>
+      <li>Some use the lack of disproof to justify <strong>optimism</strong> (“Since no one’s proven the plan won’t work, it will”).</li>
+      <li>Others use the lack of proof to justify <strong>pessimism</strong> (“Since no one’s proven the plan will work, it won’t”).</li>
+    </ul>
+    <p>But both responses leap ahead of the evidence. Good reasoning means we don’t pretend to know more than we do.
 
-<div class="lesson-body">
-
-<p style="padding-left: 40px;">“Aliens must exist—no one has ever proven that they don’t.”</p>
-<p>Have you ever heard anyone argue this way? At first, this might sound reasonable. After all, we haven’t seen proof that aliens <em>don’t</em> exist. But this argument makes a mistake: it treats lack of disproof as proof.</p>
-<p>That’s the core of the <strong>argument from ignorance</strong>.</p>
-<hr>
-<h3>🧠 What Is the Argument from Ignorance?</h3>
-<p>The <em>argument from ignorance</em> (<em>argumentum ad ignorantiam</em>) is a fallacy in which someone claims that a statement must be true <strong>because it hasn’t been proven false</strong>, or that it must be false <strong>because it hasn’t been proven true</strong>.</p>
-<p>It confuses<strong> </strong>what we don’t know with evidence for a conclusion. <span style="font-family: inherit; font-size: 1rem;">“You can’t prove I’m wrong, so I must be right” </span>is not a valid way to argue.</p>
-<p style="padding-left: 40px;">“You can’t prove I’m wrong, so I must be right”</p>
-<p>and</p>
-<p style="padding-left: 40px;">“You can’t prove I’m right, so I must be wrong”</p>
-<p>are both fallacious ways to reason. Here is another example.</p>
-<p style="padding-left: 40px;">“There’s no evidence that this new drug is harmful, so it must be completely safe.”</p>
-<p>This sounds reassuring, but it assumes that no known danger means no danger at all. In reality, the drug may not have been studied long enough—or at all. The absence of evidence is not the same as evidence of absence.</p>
-<p>This fallacy is especially tempting when people face uncertainty—like during new policies, emerging technologies, or social shifts. For example, both of the following are arguments from ignorance.</p>
-<p style="padding-left: 40px;">“It hasn’t been proven that the changes will be beneficial, so they won’t be.”<br>“It hasn’t been proven that the changes won’t be beneficial, so they will be.”</p>
-<p>Both of these are fallacious. In each case, the speaker uses uncertainty as a reason to conclude something definite. But when we don’t have proof either way, the only honest conclusion is suspension of judgment—not jumping to yes or no. When the facts aren't fully known, people may try to settle the question by filling the gap with what they <em>want</em> to believe.</p>
-<ul>
-<li>
-<p>Some use the lack of disproof to justify <strong>optimism</strong> (“Since no one’s proven the plan won’t work, it will”).</p>
-</li>
-<li>
-<p>Others use the lack of proof to justify <strong>pessimism</strong> (“Since no one’s proven the plan will work, it won’t”).</p>
-</li>
-</ul>
-<p>But both responses leap ahead of the evidence. Good reasoning means we don’t pretend to know more than we do.&nbsp;</p>
-<h3>🗝️ Why This Is a Fallacy</h3>
-<p>The argument from ignorance is a fallacy because it treats <strong>lack of evidence</strong> as if it were <strong>evidence of the opposite</strong>. Just because something hasn’t been proven true doesn’t mean it’s false—and just because it hasn’t been proven false doesn’t mean it’s true.</p>
-<p>If we didn’t recognize this as a fallacy, it would have serious consequences for how we think—especially in science. Scientists regularly work with ideas that haven't yet been proven. These are called <strong>hypotheses</strong>.</p>
-<p>If we assumed every unproven idea was false, then scientists would have to abandon their hypotheses the moment there was no clear proof. But that’s not how science works.</p>
-<ul>
-<li>
-<p>A scientist may say: “We haven’t proven this yet.”</p>
-</li>
-<li>
-<p>But that doesn’t mean the hypothesis is false—it just means more evidence is needed.</p>
-</li>
-</ul>
-<p>Scientific thinking depends on suspending judgment until the evidence supports one view over another. The argument from ignorance cuts that process short—it pressures us to take a side when the evidence doesn’t justify doing so.</p>
-<p>The most reasonable response to uncertainty is often, <span style="font-family: inherit; font-size: 1rem;">“We don’t know yet.” </span>That’s not weakness—it’s honesty, and a crucial part of good reasoning.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; ARGUMENT FROM IGNORANCE, OR HONEST UNCERTAINTY?</div>
-  <div class="widget-question">Does each line below commit the argument from ignorance, or is it an honest suspension of judgment?</div>
-
-  <div class="widget-row" data-correct="0" data-fb="Right. Lack of proof of harm is being treated as proof of safety &mdash; that's the fallacy exactly." data-hint="Is the absence of evidence being treated as if it were evidence of the opposite?">
-    <div class="widget-row-prompt">1. &ldquo;No one has proven this supplement causes harm, so it's completely safe.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Argument from Ignorance</button>
-      <button data-choice="1">Honest Uncertainty</button>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Which way does it lean?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Why This Is a Fallacy →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. This doesn't claim the policy will or won't work &mdash; it just names the state of the evidence, which is exactly what good reasoning looks like under uncertainty." data-hint="Does this jump to a yes-or-no conclusion, or does it just describe what's not yet known?">
-    <div class="widget-row-prompt">2. &ldquo;We haven't gathered enough evidence yet to say whether this policy will work.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Argument from Ignorance</button>
-      <button data-choice="1">Honest Uncertainty</button>
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Why This Is a Fallacy" data-short="Why" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The argument from ignorance is a fallacy because it treats <strong>lack of evidence</strong> as if it were <strong>evidence of the opposite</strong>. Just because something hasn’t been proven true doesn’t mean it’s false, and just because it hasn’t been proven false doesn’t mean it’s true.</p>
+    <p>If we didn’t recognize this as a fallacy, it would have serious consequences for how we think, especially in science. Scientists regularly work with ideas that haven’t yet been proven. These are called <strong>hypotheses</strong>.</p>
+    <p>If we assumed every unproven idea was false, then scientists would have to abandon their hypotheses the moment there was no clear proof. But that’s not how science works.</p>
+    <ul>
+      <li>A scientist may say: “We haven’t proven this yet.”</li>
+      <li>But that doesn’t mean the hypothesis is false. It just means more evidence is needed.</li>
+    </ul>
+    <p>Scientific thinking depends on suspending judgment until the evidence supports one view over another. The argument from ignorance cuts that process short: it pressures us to take a side when the evidence doesn’t justify doing so.</p>
+    <blockquote><p>The most reasonable response to uncertainty is often, “We don’t know yet.” That’s not weakness. It’s honesty, and a crucial part of good reasoning.</p></blockquote>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Science and uncertainty</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. This is the classic form &mdash; treating the lack of disproof as if it settles the question in favor of existence." data-hint="Would a scientist accept &ldquo;can't disprove it&rdquo; as evidence that something is real?">
-    <div class="widget-row-prompt">3. &ldquo;You can't prove ghosts don't exist, so they must be real.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Argument from Ignorance</button>
-      <button data-choice="1">Honest Uncertainty</button>
+<!-- SHEET 04 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Argument from ignorance, or honest uncertainty?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
     </div>
-  </div>
-
-  <div class="widget-row" data-correct="1" data-fb="Right. This is exactly the &ldquo;we don't know yet&rdquo; posture the lesson says science depends on &mdash; not a fallacy." data-hint="Is this claiming the hypothesis is true or false, or just that testing is still underway?">
-    <div class="widget-row-prompt">4. &ldquo;Scientists are still testing this hypothesis, so we don't yet know if it's true.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Argument from Ignorance</button>
-      <button data-choice="1">Honest Uncertainty</button>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Repair the reasoning</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
     </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>What counts as support?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 05 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The tea flyer</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The later start time</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The lake headline</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The <strong>argument from ignorance</strong> claims that a statement must be true because it hasn’t been proven false, or false because it hasn’t been proven true. Both directions treat lack of evidence as if it were evidence of the opposite.</p>
+    <p>The fallacy is tempting under uncertainty, when people fill a gap with what they want to believe, whether that is optimism or pessimism. When there is no proof either way, the honest conclusion is suspension of judgment: “We don’t know yet.” That is not weakness. It is a crucial part of good reasoning, and science depends on it.
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w05-2.02e-straw-man-and-red-herring-fallacies.html"><b>Lesson 2.02e · The Straw Man and Red Herring Fallacies →</b><span>Two ways of answering something other than the argument that was actually made.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.02d<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16338" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.02d-e &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w05-2.02d', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.02d · The Argument from Ignorance Fallacy',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "prompt": "A neighbor says, “Nobody has ever proven this old house isn’t haunted, so it must be haunted.” What is wrong with the reasoning?",
+  "opts": [
+   [
+    "It treats the lack of disproof as if it were evidence that the house is haunted.",
+    1,
+    "Yes. Failing to disprove a claim is not the same as having evidence for it. That is the argument from ignorance."
+   ],
+   [
+    "It attacks the people who doubt ghosts instead of answering their claim.",
+    0,
+    "No one is attacked here. The speaker leans on what has not been shown, not on anyone’s character."
+   ],
+   [
+    "It assumes the claim is true because many people believe in ghosts.",
+    0,
+    "Nothing is said about how many people believe it. The only support offered is that no disproof exists."
+   ],
+   [
+    "It is a good argument, but the premise is probably false.",
+    0,
+    "The premise may well be true: perhaps no one has disproved it. The trouble is that it does not support the conclusion."
+   ]
+  ],
+  "n": "1"
+ },
+ "a2": {
+  "type": "mc",
+  "prompt": "Suppose there is no proof either way about a claim. Which conclusion does the lesson say is the honest one?",
+  "opts": [
+   [
+    "The claim is false, since it has not been proven true.",
+    0,
+    "This is one direction of the fallacy. A lack of proof for a claim is not proof against it."
+   ],
+   [
+    "We don’t know yet, so judgment should be suspended.",
+    1,
+    "Right. Without proof either way, the honest response is to suspend judgment and not to pick a side."
+   ],
+   [
+    "The claim is true, since it has not been proven false.",
+    0,
+    "This is the other direction of the fallacy. A lack of disproof is not proof."
+   ],
+   [
+    "The side with fewer critics is probably right.",
+    0,
+    "The number of critics is not evidence about the claim. The lesson asks what the evidence supports."
+   ]
+  ],
+  "n": "2"
+ },
+ "b1": {
+  "type": "mc",
+  "prompt": "“It hasn’t been proven that the new bus route will fail, so it will succeed.” Which description fits?",
+  "opts": [
+   [
+    "A careful suspension of judgment",
+    0,
+    "A suspension of judgment would not announce that the route will succeed. This speaker has taken a side."
+   ],
+   [
+    "Pessimism filling a gap in the evidence",
+    0,
+    "Pessimism would conclude that the route will fail. This speaker concludes success."
+   ],
+   [
+    "Optimism filling a gap in the evidence",
+    1,
+    "Yes. The lack of disproof is used to reach a hopeful, definite conclusion."
+   ],
+   [
+    "A sound conclusion from the available evidence",
+    0,
+    "The only premise is that failure has not been proven. That does not show success."
+   ]
+  ],
+  "n": "1"
+ },
+ "b2": {
+  "type": "mc",
+  "prompt": "According to the lesson, why do people reach for this fallacy when facts are not fully known?",
+  "opts": [
+   [
+    "The evidence on both sides is equal, so one side must be picked.",
+    0,
+    "Equal evidence calls for suspended judgment. It does not force a choice."
+   ],
+   [
+    "They already know the facts and dislike them.",
+    0,
+    "The fallacy appears because facts are missing, not because they are known and disliked."
+   ],
+   [
+    "Proof is impossible for every claim.",
+    0,
+    "Some claims can be proven or disproven. The fallacy is concluding something before that has happened."
+   ],
+   [
+    "They fill the gap with what they want to believe.",
+    1,
+    "Right. A definite answer, hopeful or gloomy, can feel better than “we don’t know.”"
+   ]
+  ],
+  "n": "2"
+ },
+ "c1": {
+  "type": "mc",
+  "prompt": "A scientist says, “We haven’t proven this hypothesis yet.” What follows?",
+  "opts": [
+   [
+    "The hypothesis is false and should be abandoned.",
+    0,
+    "This is the fallacy in the pessimistic direction. Lack of proof is not proof of falsity."
+   ],
+   [
+    "Nothing about whether it is true. More evidence is needed.",
+    1,
+    "Right. An unproven hypothesis is not a false one. It is waiting on evidence."
+   ],
+   [
+    "The hypothesis is probably true, since no one has refuted it.",
+    0,
+    "This is the fallacy in the optimistic direction. Lack of refutation is not support."
+   ],
+   [
+    "The scientist has committed an argument from ignorance.",
+    0,
+    "The scientist made no argument from this. Saying “not yet proven” only reports the state of the evidence."
+   ]
+  ],
+  "n": "1"
+ },
+ "c2": {
+  "type": "mc",
+  "prompt": "What would go wrong if we treated every unproven idea as false?",
+  "opts": [
+   [
+    "Scientists would stop testing ideas, because everything would be true.",
+    0,
+    "The rule treats unproven ideas as false, not true."
+   ],
+   [
+    "Nothing could ever be proven.",
+    0,
+    "Proof would still be possible. The rule would stop people from reaching it by throwing out ideas too early."
+   ],
+   [
+    "Scientists would have to drop every hypothesis the moment it lacked clear proof.",
+    1,
+    "Yes. Hypotheses are by definition not yet proven, so this rule would end the work before it began."
+   ],
+   [
+    "Hypotheses would be accepted without any evidence.",
+    0,
+    "Treating an idea as false does the opposite of accepting it."
+   ]
+  ],
+  "n": "2"
+ },
+ "g1": {
+  "type": "sort",
+  "prompt": "Does each line commit the argument from ignorance, or is it an honest suspension of judgment?",
+  "cats": [
+   "Argument from ignorance",
+   "Honest uncertainty"
+  ],
+  "items": [
+   [
+    "“No one has proven this supplement causes harm, so it’s completely safe.”",
+    0,
+    "Right. Lack of proof of harm is being treated as proof of safety. That is the fallacy exactly.",
+    "Is the absence of evidence being treated as if it were evidence of the opposite?"
+   ],
+   [
+    "“We haven’t gathered enough evidence yet to say whether this policy will work.”",
+    1,
+    "Right. This doesn’t claim the policy will or won’t work. It names the state of the evidence, which is what good reasoning looks like under uncertainty.",
+    "Does this jump to a yes-or-no conclusion, or does it describe what is not yet known?"
+   ],
+   [
+    "“You can’t prove ghosts don’t exist, so they must be real.”",
+    0,
+    "Right. This is the classic form: the lack of disproof is treated as if it settled the question.",
+    "Would a scientist accept “can’t disprove it” as evidence that something is real?"
+   ],
+   [
+    "“Scientists are still testing this hypothesis, so we don’t yet know if it’s true.”",
+    1,
+    "Right. This is the “we don’t know yet” posture that science depends on. It is not a fallacy.",
+    "Is this claiming the hypothesis is true or false, or only that testing is still underway?"
+   ],
+   [
+    "“No one has proven this exercise plan won’t work, so I’ll assume it will.”",
+    0,
+    "Right. The speaker settles the question from a lack of disproof.",
+    "Notice the word “so.” What is it concluding from the lack of proof?"
+   ],
+   [
+    "“Nobody has proven this app is unsafe, and nobody has proven it is safe, so I’ll wait for a review.”",
+    1,
+    "Right. The speaker draws no conclusion from the gap and waits for evidence.",
+    "Is the speaker concluding yes or no, or holding back until there is more to go on?"
+   ]
+  ]
+ },
+ "g2": {
+  "type": "mc",
+  "prompt": "“No one has shown that this app sells your data, so it’s safe.” Which revision fixes the reasoning?",
+  "opts": [
+   [
+    "“No one has shown that this app sells data, so I can’t yet say whether it’s safe.”",
+    1,
+    "Yes. This keeps the observation and drops the leap, ending in suspended judgment."
+   ],
+   [
+    "“No one has shown this app is safe, so it must sell your data.”",
+    0,
+    "This runs the fallacy in the other direction. A lack of proof of safety does not show it sells data."
+   ],
+   [
+    "“Everyone uses this app, so it must be safe.”",
+    0,
+    "This swaps one fallacy for another: how many people use it says little about its safety."
+   ],
+   [
+    "“The company says it’s safe, so it is.”",
+    0,
+    "This trusts a claim from a source with an interest in it. It supplies no evidence either."
+   ]
+  ]
+ },
+ "g3": {
+  "type": "mc",
+  "prompt": "“Nobody has ever proven this diet doesn’t work, so it works.” What would actually support the claim?",
+  "opts": [
+   [
+    "A longer list of critics who have failed to refute it",
+    0,
+    "Failures to refute are the same lack of disproof again. Counting more of them adds nothing."
+   ],
+   [
+    "A louder repetition of the claim",
+    0,
+    "Repeating a claim does not give a reason for it."
+   ],
+   [
+    "Direct evidence that the diet works, such as a careful study of results",
+    1,
+    "Right. A claim is supported by evidence for it, not by the absence of evidence against it."
+   ],
+   [
+    "A statement that the diet’s critics are unqualified",
+    0,
+    "This attacks the critics. It gives no evidence that the diet works."
+   ]
+  ]
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "A flyer reads: “No study has ever shown that Zenvita tea causes side effects, so it is completely safe.”",
+  "steps": [
+   {
+    "prompt": "What evidence does the flyer actually offer?",
+    "opts": [
+     [
+      "An absence of studies that found harm",
+      1,
+      "Right. The flyer reports what has not been found."
+     ],
+     [
+      "A study showing the tea is safe",
+      0,
+      "The flyer cites no such study. It cites the lack of studies that found harm."
+     ],
+     [
+      "Reports of people harmed by the tea",
+      0,
+      "The flyer says the opposite: no harm has been shown."
+     ]
+    ]
+   },
+   {
+    "prompt": "What does that absence tell us?",
+    "opts": [
+     [
+      "That the tea is safe",
+      0,
+      "That is the conclusion in question. The premise does not establish it."
+     ],
+     [
+      "Only that harm has not been found. The tea may never have been tested.",
+      1,
+      "Yes. No finding is different from a finding of none, especially if no one has looked."
+     ],
+     [
+      "That the tea is harmful",
+      0,
+      "A lack of evidence points neither way."
+     ]
+    ]
+   },
+   {
+    "prompt": "What conclusion do the flyer’s facts support?",
+    "opts": [
+     [
+      "The tea is completely safe.",
+      0,
+      "This is the flyer’s fallacy. It treats lack of proof of harm as proof of safety."
+     ],
+     [
+      "The tea is dangerous.",
+      0,
+      "This is the same fallacy reversed."
+     ],
+     [
+      "We don’t know yet whether it is safe.",
+      1,
+      "Right. With no evidence either way, judgment should be suspended."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The flyer’s only evidence is that <strong>no study has found harm<\/strong>.<\/li><li>That shows only that harm has not been found. The tea might never have been studied, so the premise does not establish safety.<\/li><li>The honest conclusion is <strong>“we don’t know yet.”<\/strong> The flyer commits the argument from ignorance by treating a lack of disproof as proof.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "At a school board meeting, a member says: “No one has shown that a later start time will improve grades, so it won’t.”",
+  "steps": [
+   {
+    "prompt": "Which direction does this version of the fallacy run?",
+    "opts": [
+     [
+      "It concludes something is false because it hasn’t been proven true.",
+      1,
+      "Right. The lack of proof is used to conclude the claim is false."
+     ],
+     [
+      "It concludes something is true because it hasn’t been proven false.",
+      0,
+      "That is the optimistic direction. Here the speaker concludes the later start time won’t work."
+     ],
+     [
+      "It does not conclude anything.",
+      0,
+      "The speaker does conclude: “it won’t.”"
+     ]
+    ]
+   },
+   {
+    "prompt": "Which statement is the most the speaker can fairly say?",
+    "opts": [
+     [
+      "“A later start time improves grades, since no one has shown it doesn’t.”",
+      0,
+      "This is the reverse fallacy. The lack of disproof settles nothing."
+     ],
+     [
+      "“We don’t yet have evidence about whether a later start time improves grades.”",
+      1,
+      "Yes. This describes the evidence without leaping past it."
+     ],
+     [
+      "“A later start time cannot improve grades.”",
+      0,
+      "This is the original claim restated. It needs evidence of its own."
+     ]
+    ]
+   },
+   {
+    "prompt": "What would actually move the question forward?",
+    "opts": [
+     [
+      "A vote, because the board must decide by majority",
+      0,
+      "A vote decides what the board does. It does not show what is true about grades."
+     ],
+     [
+      "More members repeating that it won’t work",
+      0,
+      "Repetition adds no evidence."
+     ],
+     [
+      "Data from schools that tried a later start, or a trial in this district",
+      1,
+      "Right. Evidence is how a gap gets closed."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The member concludes the claim is <strong>false<\/strong> because it has not been <strong>proven true<\/strong>. This is the pessimistic direction of the argument from ignorance.<\/li><li>A fair statement is that <strong>there is not yet evidence either way<\/strong>.<\/li><li>Only <strong>evidence<\/strong>, such as results from schools that tried later start times or a trial here, can settle the question.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "A researcher writes in her notes: “Our hypothesis that the lake’s fish population is declining has not yet been confirmed.” A reporter’s headline says: “Study fails to confirm fish decline: lake’s fish are fine.”",
+  "steps": [
+   {
+    "prompt": "Who commits the argument from ignorance?",
+    "opts": [
+     [
+      "The researcher",
+      0,
+      "The researcher only reports the state of the evidence."
+     ],
+     [
+      "The reporter",
+      1,
+      "Yes. The headline turns “not yet confirmed” into “fine.”"
+     ],
+     [
+      "Both of them",
+      0,
+      "The researcher draws no conclusion from the gap."
+     ]
+    ],
+    "row": 1
+   },
+   {
+    "prompt": "Why does the researcher’s note not commit it?",
+    "opts": [
+     [
+      "It reports that more evidence is needed and does not conclude the hypothesis is false.",
+      1,
+      "Right. “Not yet confirmed” leaves the question open."
+     ],
+     [
+      "It states that the hypothesis is false.",
+      0,
+      "The note says nothing of the sort."
+     ],
+     [
+      "It states that the hypothesis is true.",
+      0,
+      "The note does not claim that either."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which headline would be honest?",
+    "opts": [
+     [
+      "“Lake’s fish population declining, scientists say”",
+      0,
+      "The study did not confirm this, so the headline claims too much."
+     ],
+     [
+      "“Scientists prove lake’s fish are healthy”",
+      0,
+      "No such proof was found. This is the reporter’s leap again."
+     ],
+     [
+      "“Study unable to confirm fish decline; more data needed”",
+      1,
+      "Right. It keeps the finding and keeps the question open."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The <strong>reporter<\/strong> commits the fallacy by treating “not yet confirmed” as “fine.”<\/li><li>The researcher’s note reports that <strong>more evidence is needed<\/strong> and concludes nothing about whether the hypothesis is false.<\/li><li>An honest headline keeps the question open: <strong>“Study unable to confirm fish decline; more data needed.”<\/strong><\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

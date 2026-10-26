@@ -1,267 +1,734 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.03a What Is the Counterexample Method?</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>What Is the Counterexample Method?</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 9</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.03a · Counterexamples</b></div>
+    <h1>What Is the Counterexample Method?</h1>
+    <p class="focus">Testing an argument form by keeping its structure and looking for true premises with a false conclusion.</p>
+    <div class="chips"><span class="chip">≈ 60 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: two true premises and a false conclusion in the same form">
+    <svg viewBox="0 0 360 210">
+      <rect x="8" y="14" width="164" height="54" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="90" y="34" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">TRUE PREMISE</text>
+      <text x="90" y="55" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">If doctor, then college.</text>
+      <rect x="188" y="14" width="164" height="54" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="270" y="34" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">TRUE PREMISE</text>
+      <text x="270" y="55" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">Sarah attended college.</text>
+      <path d="M90 70 L170 128 M270 70 L190 128" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M163 120 L172 130 L159 131 M197 120 L188 130 L201 131" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <text x="180" y="108" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">yet…</text>
+      <rect x="62" y="136" width="236" height="60" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+      <text x="180" y="158" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A" letter-spacing="1.5">FALSE CONCLUSION</text>
+      <text x="180" y="181" text-anchor="middle" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Sarah is a doctor.</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define a counterexample to an argument form.</li>
+      <li>Explain why one counterexample is enough to show a form is invalid.</li>
+      <li>Explain why a valid form has no counterexample.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Decide, with feedback on each answer, whether a counterexample is possible</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Why We Need a New Tool →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="Why We Need a New Tool" data-short="New tool" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Why We Need a New Tool</h4>
+    <p>In the previous module, you learned several famous forms of argument:</p>
+    <ul>
+      <li>Modus Ponens</li>
+      <li>Modus Tollens</li>
+      <li>Hypothetical Syllogism</li>
+      <li>Disjunctive Syllogism</li>
+      <li>Constructive Dilemma</li>
+    </ul>
+    <p>You also learned how these forms can be combined into compound arguments.</p>
+    <p>But an important question remains:</p>
+    <blockquote><p>How can we tell whether an unfamiliar argument form is valid?</p></blockquote>
+    <p>Suppose someone presents an argument you've never seen before. How do you know whether the reasoning works? One of the most powerful tools in logic is the counterexample method.</p>
+    <h4>What Is a Counterexample?</h4>
+    <p>A <strong>counterexample</strong> is an example that shows an argument form is invalid. To construct a counterexample, we replace the content of an argument with new content while preserving its logical structure. If we can make:</p>
+    <ul>
+      <li>all of the premises true, and</li>
+      <li>the conclusion false,</li>
+    </ul>
+    <p>then the argument form is invalid.</p>
+    <div class="cards">
+      <div class="card hl"><small>Keep</small><b>The same form</b><p>Only the content changes.</p></div>
+      <div class="card"><small>Make</small><b>True premises</b><p>Every premise holds in the scenario.</p></div>
+      <div class="card"><small>Make</small><b>A false conclusion</b><p>The conclusion fails in that same scenario.</p></div>
     </div>
-  </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
-
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 9</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.03a What Is the Counterexample Method?</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<h3>Why We Need a New Tool</h3>
-<p>In the previous module, you learned several famous forms of argument:</p>
-<ul>
-<li>Modus Ponens</li>
-<li>Modus Tollens</li>
-<li>Hypothetical Syllogism</li>
-<li>Disjunctive Syllogism</li>
-<li>Constructive Dilemma</li>
-</ul>
-<p>You also learned how these forms can be combined into compound arguments.</p>
-<p>But an important question remains:</p>
-<blockquote>
-<p>How can we tell whether an unfamiliar argument form is valid?</p>
-</blockquote>
-<p>Suppose someone presents an argument you've never seen before. How do you know whether the reasoning works? One of the most powerful tools in logic is the counterexample method.</p>
-<hr>
-<h3>What Is a Counterexample?</h3>
-<p>A <strong>counterexample</strong> is an example that shows an argument form is invalid. To construct a counterexample, we replace the content of an argument with new content while preserving its logical structure. If we can make:</p>
-<ul>
-<li>all of the premises true, and</li>
-<li>the conclusion false,</li>
-</ul>
-<p>then the argument form is invalid.</p>
-<hr>
-<h3>Why This Works</h3>
-<p>Remember what validity means.</p>
-<p>An argument is valid when:</p>
-<p style="padding-left: 40px;">It is impossible for the premises to be true and the conclusion false at the same time.</p>
-<p>Notice the word impossible. A valid argument leaves no room for a counterexample. An invalid argument does. So finding even one successful counterexample is enough to prove that a form is invalid.</p>
-<hr>
-<h3>A Simple Example</h3>
-<p>Consider this argument:</p>
-<blockquote>
-<p>If it is raining, the streets are wet.</p>
-<p>The streets are wet.</p>
-<p>Therefore, it is raining.</p>
-</blockquote>
-<p>Many people find this argument persuasive.</p>
-<p>But let's test its form.</p>
-<p>Its structure is:</p>
-<blockquote>
-<p>If P, then Q.</p>
-<p>Q.</p>
-<p>Therefore, P.</p>
-</blockquote>
-<p>Now substitute different content:</p>
-<blockquote>
-<p>If a person is a doctor, then that person has attended college.</p>
-<p>Sarah attended college.</p>
-<p>Therefore, Sarah is a doctor.</p>
-</blockquote>
-<p>The premises are true.</p>
-<p>The conclusion is false.</p>
-<p>Sarah could have attended college without being a doctor.</p>
-<p>Because we have found a case where the premises are true and the conclusion false, the form is invalid.</p>
-<hr>
-<h3>What a Counterexample Does Not Do</h3>
-<p>A counterexample does not prove that a conclusion is false.</p>
-<p>Instead, it proves that the conclusion does not necessarily follow from the premises.</p>
-<p>The original argument might still happen to be correct.</p>
-<p>What the counterexample shows is that the reasoning itself is unreliable.</p>
-<hr>
-<h3>Valid Forms Cannot Be Refuted This Way</h3>
-<p>Consider Modus Ponens:</p>
-<blockquote>
-<p>If P, then Q.</p>
-<p>P.</p>
-<p>Therefore, Q.</p>
-</blockquote>
-<p>Can we construct a counterexample?</p>
-<p>Try.</p>
-<p>To make the premises true, P must be true and the conditional must be true.</p>
-<p>But if both are true, Q must also be true.</p>
-<p>The conclusion cannot be false.</p>
-<p>No counterexample is possible.</p>
-<p>That is why Modus Ponens is valid.</p>
-<hr>
-<h3>Thinking Like a Logician</h3>
-<p>The counterexample method changes the way we think about arguments.</p>
-<p>Instead of asking:</p>
-<blockquote>
-<p>"Does this conclusion sound right?"</p>
-</blockquote>
-<p>we ask:</p>
-<blockquote>
-<p>"Could the premises be true while the conclusion is false?"</p>
-</blockquote>
-<p>If the answer is yes, the form is invalid.</p>
-<p>If the answer is no, the form may be valid.</p>
-<p>This shift from persuasion to structure is one of the defining features of logical thinking.</p>
-<hr>
-<h3>Summary</h3>
-<p>A <strong>counterexample</strong> is an argument with the same form as the original argument but with:</p>
-<ul>
-<li>true premises, and</li>
-<li>a false conclusion.</li>
-</ul>
-<p>Finding a successful counterexample proves that an argument form is invalid.</p>
-<p>Because validity means that true premises can never lead to a false conclusion, a single counterexample is enough to destroy a purportedly valid form.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; CAN YOU COUNTEREXAMPLE IT?</div>
-  <div class="widget-question">For each form, ask: can the premises be true while the conclusion is false?</div>
-
-  <div class="widget-row" data-correct="0" data-fb="Right. &ldquo;If a person is a doctor, they attended college; Sarah attended college; therefore Sarah is a doctor&rdquo; makes true premises land on a false conclusion &mdash; this form is invalid." data-hint="Try substituting doctor/college, like the lesson's example. Does it break?">
-    <div class="widget-row-prompt">1. If P, then Q. Q. Therefore, P. (Affirming the Consequent)</div>
-    <div class="widget-options">
-      <button data-choice="0">Counterexample Possible: Invalid</button>
-      <button data-choice="1">No Counterexample Possible: Valid</button>
+    <h4>Why This Works</h4>
+    <p>Remember what validity means.</p>
+    <p>An argument is valid when:</p>
+    <p style="padding-left: 40px;">It is impossible for the premises to be true and the conclusion false at the same time.</p>
+    <p>Notice the word impossible. A valid argument leaves no room for a counterexample. An invalid argument does. So finding even one successful counterexample is enough to prove that a form is invalid.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>What a counterexample is</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · A Simple Example →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. If the conditional is true and Q is genuinely false, P has to be false too &mdash; there's no way to make the premises true and the conclusion false." data-hint="Try to build a counterexample the way the lesson did with Modus Ponens. Does one exist?">
-    <div class="widget-row-prompt">2. If P, then Q. Not Q. Therefore, not P. (Modus Tollens)</div>
-    <div class="widget-options">
-      <button data-choice="0">Counterexample Possible: Invalid</button>
-      <button data-choice="1">No Counterexample Possible: Valid</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="A Simple Example" data-short="Example" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>A Simple Example</h4>
+    <p>Consider this argument:</p>
+    <blockquote>
+      <p>If it is raining, the streets are wet.</p>
+      <p>The streets are wet.</p>
+      <p>Therefore, it is raining.</p>
+    </blockquote>
+    <p>Many people find this argument persuasive.</p>
+    <p>But let's test its form.</p>
+    <p>Its structure is:</p>
+    <blockquote>
+      <p>If P, then Q.</p>
+      <p>Q.</p>
+      <p>Therefore, P.</p>
+    </blockquote>
+    <p>Now substitute different content:</p>
+    <blockquote>
+      <p>If a person is a doctor, then that person has attended college.</p>
+      <p>Sarah attended college.</p>
+      <p>Therefore, Sarah is a doctor.</p>
+    </blockquote>
+    <p>The premises are true.</p>
+    <p>The conclusion is false.</p>
+    <p>Sarah could have attended college without being a doctor.</p>
+    <p>Because we have found a case where the premises are true and the conclusion false, the form is invalid.</p>
+    <h4>What a Counterexample Does Not Do</h4>
+    <p>A counterexample does not prove that a conclusion is false.</p>
+    <p>Instead, it proves that the conclusion does not necessarily follow from the premises.</p>
+    <p>The original argument might still happen to be correct.</p>
+    <p>What the counterexample shows is that the reasoning itself is unreliable.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check a counterexample</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Valid Forms and Logical Thinking →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. &ldquo;If it's a dog, it's a mammal; this isn't a dog; therefore it's not a mammal&rdquo; has true premises but a false conclusion (it could be a cat) &mdash; invalid." data-hint="Try: if it's a dog, it's a mammal. This isn't a dog. Therefore it's not a mammal. Does the conclusion actually have to be true?">
-    <div class="widget-row-prompt">3. If P, then Q. Not P. Therefore, not Q. (Denying the Antecedent)</div>
-    <div class="widget-options">
-      <button data-choice="0">Counterexample Possible: Invalid</button>
-      <button data-choice="1">No Counterexample Possible: Valid</button>
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Valid Forms and Logical Thinking" data-short="Valid forms" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Valid Forms Cannot Be Refuted This Way</h4>
+    <p>Consider Modus Ponens:</p>
+    <blockquote>
+      <p>If P, then Q.</p>
+      <p>P.</p>
+      <p>Therefore, Q.</p>
+    </blockquote>
+    <p>Can we construct a counterexample?</p>
+    <p>Try.</p>
+    <p>To make the premises true, P must be true and the conditional must be true.</p>
+    <p>But if both are true, Q must also be true.</p>
+    <p>The conclusion cannot be false.</p>
+    <p>No counterexample is possible.</p>
+    <p>That is why Modus Ponens is valid.</p>
+    <h4>Thinking Like a Logician</h4>
+    <p>The counterexample method changes the way we think about arguments.</p>
+    <p>Instead of asking:</p>
+    <blockquote><p>"Does this conclusion sound right?"</p></blockquote>
+    <p>we ask:</p>
+    <blockquote><p>"Could the premises be true while the conclusion is false?"</p></blockquote>
+    <p>If the answer is yes, the form is invalid.</p>
+    <p>If the answer is no, the form may be valid.</p>
+    <p>This shift from persuasion to structure is one of the defining features of logical thinking.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Why no counterexample exists</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Can the premises be true while the conclusion is false?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Modus Tollens</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Denying the Antecedent</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="14">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The speeding driver</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>Trying to break Modus Tollens</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>A true conclusion from a weak form</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>A <strong>counterexample</strong> is an argument with the same form as the original argument but with:</p>
+    <ul>
+      <li>true premises, and</li>
+      <li>a false conclusion.</li>
+    </ul>
+    <p>Finding a successful counterexample proves that an argument form is invalid.</p>
+    <p>Because validity means that true premises can never lead to a false conclusion, a single counterexample is enough to destroy a purportedly valid form.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w09-3.03b-how-to-construct-a-counterexample.html"><b>Lesson 3.03b · How to Construct a Counterexample →</b><span>A step-by-step method for building one.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.03a<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w09-3.03a', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.03a · What Is the Counterexample Method?',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "prompt": "Which description fits a counterexample to an argument form?",
+  "opts": [
+   [
+    "A new argument with the same form, false premises, and a false conclusion",
+    0,
+    "False premises do not help. Validity asks whether true premises could lead to a false conclusion, so the premises must be true."
+   ],
+   [
+    "A new argument with the same form, true premises, and a false conclusion",
+    1,
+    "Yes. Keeping the form and putting true premises beside a false conclusion is what a counterexample does."
+   ],
+   [
+    "An argument with a different form whose conclusion happens to be false",
+    0,
+    "The form has to stay the same. A different form tests a different pattern, not the one in question."
+   ],
+   [
+    "A fact that shows the original argument’s conclusion is false",
+    0,
+    "A counterexample targets the form, not the conclusion. The original conclusion may still be true."
+   ]
+  ],
+  "n": "1"
+ },
+ "a2": {
+  "type": "mc",
+  "prompt": "Why is a single counterexample enough to show that a form is invalid?",
+  "opts": [
+   [
+    "Validity means the conclusion is usually true when the premises are, so one failure tips the balance",
+    0,
+    "Validity is not a matter of “usually.” It must be impossible for the premises to be true and the conclusion false."
+   ],
+   [
+    "Each invalid form has exactly one counterexample, so finding it settles the question",
+    0,
+    "An invalid form can have many counterexamples. The point is that one is enough, not that one is the only."
+   ],
+   [
+    "A counterexample shows the conclusion is false, and a false conclusion refutes any argument",
+    0,
+    "A counterexample does not show the original conclusion is false. It shows that the reasoning pattern can fail."
+   ],
+   [
+    "Validity means true premises can never lead to a false conclusion, so one case where they do settles it",
+    1,
+    "Right. Validity allows no exceptions, so one exception ends the claim."
+   ]
+  ],
+  "n": "2"
+ },
+ "b1": {
+  "type": "mc",
+  "prompt": "Consider the form <em>If P, then Q. Q. Therefore, P.<\/em> A student writes: “If a number is divisible by 4, then it is even. The number 6 is even. Therefore, 6 is divisible by 4.” Does this work as a counterexample?",
+  "opts": [
+   [
+    "Yes. It keeps the form, both premises are true, and the conclusion is false.",
+    1,
+    "Right. Divisible by 4 gives even, 6 is even, and 6 is not divisible by 4."
+   ],
+   [
+    "No. The conclusion is false, and a counterexample needs a true conclusion.",
+    0,
+    "That is backward. A counterexample needs true premises and a false conclusion."
+   ],
+   [
+    "No. It changes the subject matter, and a counterexample must keep the original topic.",
+    0,
+    "The subject matter is supposed to change. Only the form has to stay the same."
+   ],
+   [
+    "No. The first premise is false because some even numbers are not divisible by 4.",
+    0,
+    "The conditional says only that numbers divisible by 4 are even, which is true. It does not claim that every even number is divisible by 4."
+   ]
+  ],
+  "n": "1"
+ },
+ "b2": {
+  "type": "mc",
+  "prompt": "The rain argument above (If it is raining, the streets are wet. The streets are wet. Therefore, it is raining.) fails the counterexample test. What does that show?",
+  "opts": [
+   [
+    "It is not raining, because the conclusion of a failed argument is false",
+    0,
+    "A counterexample does not show that the conclusion is false. It may well be raining."
+   ],
+   [
+    "The streets are not wet, because the first premise must be false",
+    0,
+    "The premises can both be true. The failure is in the step from the premises to the conclusion."
+   ],
+   [
+    "The reasoning pattern is unreliable, though it may still be raining",
+    1,
+    "Yes. The counterexample attacks the pattern. It says nothing about whether it is actually raining."
+   ],
+   [
+    "The argument is valid but unsound",
+    0,
+    "An argument with a counterexample is invalid. Soundness is a separate question that needs validity first."
+   ]
+  ],
+  "n": "2"
+ },
+ "c1": {
+  "type": "mc",
+  "prompt": "Try to build a counterexample to Modus Ponens (<em>If P, then Q. P. Therefore, Q.<\/em>). Which statement explains why none exists?",
+  "opts": [
+   [
+    "Nobody has found one yet, though one may turn up",
+    0,
+    "The reason is structural, not a matter of searching. The premises themselves force the conclusion."
+   ],
+   [
+    "If the conditional and P are both true, Q must be true, so the conclusion cannot be false",
+    1,
+    "Right. Making the premises true forces the conclusion to be true."
+   ],
+   [
+    "The premises can never both be true at the same time",
+    0,
+    "They can both be true. Whenever they are, the conclusion is forced."
+   ],
+   [
+    "Its conclusion is always true in real life, whatever the content",
+    0,
+    "Content does not matter here. Any content that makes the premises true makes the conclusion true."
+   ]
+  ],
+  "n": "1"
+ },
+ "c2": {
+  "type": "mc",
+  "prompt": "Which question reflects the counterexample method?",
+  "opts": [
+   [
+    "Could the premises be true while the conclusion is false?",
+    1,
+    "Yes. This question looks at structure, not at how persuasive the argument sounds."
+   ],
+   [
+    "Does the conclusion sound right?",
+    0,
+    "Sounding right is persuasion. The method asks about structure."
+   ],
+   [
+    "Is the conclusion true in real life?",
+    0,
+    "A true conclusion can still come from an invalid form. The question is whether the premises guarantee it."
+   ],
+   [
+    "Would most people accept the premises?",
+    0,
+    "Acceptance of the premises is not the test. The test is whether true premises could go with a false conclusion."
+   ]
+  ],
+  "n": "2"
+ },
+ "g1": {
+  "type": "mc",
+  "prompt": "For each form, ask: can the premises be true while the conclusion is false?<br><br><strong>If P, then Q. Q. Therefore, P.<\/strong> (Affirming the Consequent)",
+  "opts": [
+   [
+    "Counterexample possible: invalid",
+    1,
+    "Right. “If a person is a doctor, they attended college; Sarah attended college; therefore Sarah is a doctor” makes true premises land on a false conclusion. This form is invalid."
+   ],
+   [
+    "No counterexample possible: valid",
+    0,
+    "A counterexample is possible. Try the lesson’s doctor and college substitution: both premises hold, but the conclusion fails."
+   ]
+  ],
+  "n": "1",
+  "row": 1
+ },
+ "g2": {
+  "type": "mc",
+  "prompt": "<strong>If P, then Q. Not Q. Therefore, not P.<\/strong> (Modus Tollens)",
+  "opts": [
+   [
+    "Counterexample possible: invalid",
+    0,
+    "Try to build one the way the lesson did with Modus Ponens. With the conditional true and Q false, P cannot be true, so the conclusion cannot be false."
+   ],
+   [
+    "No counterexample possible: valid",
+    1,
+    "Right. If the conditional is true and Q is genuinely false, P has to be false too. There is no way to make the premises true and the conclusion false."
+   ]
+  ],
+  "n": "2",
+  "row": 1
+ },
+ "g3": {
+  "type": "mc",
+  "prompt": "<strong>If P, then Q. Not P. Therefore, not Q.<\/strong> (Denying the Antecedent)",
+  "opts": [
+   [
+    "Counterexample possible: invalid",
+    1,
+    "Right. “If it’s a dog, it’s a mammal; this isn’t a dog; therefore it’s not a mammal” has true premises but a false conclusion (it could be a cat). This form is invalid."
+   ],
+   [
+    "No counterexample possible: valid",
+    0,
+    "A counterexample exists. Take “If it’s a dog, it’s a mammal. This isn’t a dog.” Both are true of a cat, yet the conclusion “it’s not a mammal” is false."
+   ]
+  ],
+  "n": "3",
+  "row": 1
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "Original argument: “If a driver is speeding, then the driver is breaking a traffic law. This driver is breaking a traffic law. Therefore, this driver is speeding.” Build a counterexample to its form.",
+  "steps": [
+   {
+    "prompt": "Which form does the argument have?",
+    "opts": [
+     [
+      "If P, then Q. Q. Therefore, P.",
+      1,
+      "Yes. The second premise affirms the then-part, and the conclusion returns to the if-part."
+     ],
+     [
+      "If P, then Q. P. Therefore, Q.",
+      0,
+      "That is Modus Ponens. Here the second premise is the then-part (breaking a traffic law), not the if-part."
+     ],
+     [
+      "If P, then Q. Not Q. Therefore, not P.",
+      0,
+      "Nothing in this argument is negated."
+     ],
+     [
+      "If P, then Q. Not P. Therefore, not Q.",
+      0,
+      "Nothing in this argument is negated."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which new argument is a counterexample to that form?",
+    "opts": [
+     [
+      "If a city is in Florida, then it is in the United States. Miami is in Florida. Therefore, Miami is in the United States.",
+      0,
+      "The conclusion is true, and the form has changed to Modus Ponens."
+     ],
+     [
+      "If a city is in Florida, then it is in the United States. Miami is in the United States. Therefore, Miami is in Florida.",
+      0,
+      "Same form and true premises, but the conclusion is true, so nothing is refuted."
+     ],
+     [
+      "If a city is in Florida, then it is in the United States. Denver is in the United States. Therefore, Denver is in Florida.",
+      1,
+      "Yes. Same form, both premises true, and the conclusion is false because Denver is in Colorado."
+     ],
+     [
+      "If a city is in the United States, then it is in Florida. Denver is in Florida. Therefore, Denver is in the United States.",
+      0,
+      "The premises are false (the first claims every U.S. city is in Florida), so this is not a counterexample."
+     ]
+    ]
+   },
+   {
+    "prompt": "What does the counterexample show about the speeding argument?",
+    "opts": [
+     [
+      "The driver is not speeding",
+      0,
+      "A counterexample does not show that the original conclusion is false. The driver may be speeding."
+     ],
+     [
+      "Its form is invalid, so its reasoning is unreliable",
+      1,
+      "Right. The pattern can fail, whatever the subject matter."
+     ],
+     [
+      "The driver is not breaking a traffic law",
+      0,
+      "Nothing here shows that. The counterexample concerns the form, not the facts about this driver."
+     ],
+     [
+      "The argument is valid but has a false premise",
+      0,
+      "An argument whose form has a counterexample is invalid."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The form is <strong>If P, then Q. Q. Therefore, P.<\/strong><\/li><li>Replace the content: P = “a city is in Florida,” Q = “a city is in the United States.” <em>If a city is in Florida, then it is in the United States. Denver is in the United States. Therefore, Denver is in Florida.<\/em> Both premises are true, and the conclusion is false.<\/li><li>The counterexample shows that the <strong>form is invalid<\/strong>. It does not show whether this particular driver is speeding.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "Try to build a counterexample to Modus Tollens: <em>If P, then Q. Not Q. Therefore, not P.<\/em>",
+  "steps": [
+   {
+    "prompt": "What must be true for both premises to be true?",
+    "opts": [
+     [
+      "The conditional is true, and Q is false",
+      1,
+      "Yes. “Not Q” means Q is false, and the conditional must still be true."
+     ],
+     [
+      "The conditional is true, and P is false",
+      0,
+      "That is the setup for Denying the Antecedent. Here the second premise is “not Q,” so Q is false."
+     ],
+     [
+      "The conditional is false, and Q is false",
+      0,
+      "The conditional is a premise, so it has to be true."
+     ],
+     [
+      "P and Q are both true",
+      0,
+      "Then the second premise, “not Q,” would be false."
+     ]
+    ]
+   },
+   {
+    "prompt": "For the conclusion “not P” to be false, what must be true?",
+    "opts": [
+     [
+      "P is true",
+      1,
+      "Yes. “Not P” is false exactly when P is true."
+     ],
+     [
+      "Q is true",
+      0,
+      "Q is already false from the second premise."
+     ],
+     [
+      "P is false",
+      0,
+      "Then “not P” would be true, which is what the conclusion says."
+     ],
+     [
+      "The conditional is false",
+      0,
+      "The conditional has to stay true to be a premise."
+     ]
+    ]
+   },
+   {
+    "prompt": "Can all of these hold at once?",
+    "opts": [
+     [
+      "No. With the conditional true and P true, Q must be true, but the second premise says Q is false.",
+      1,
+      "Right. Two of the requirements collide."
+     ],
+     [
+      "Yes, if P and Q are chosen carefully",
+      0,
+      "No choice of content helps. The collision comes from the structure."
+     ],
+     [
+      "Yes, because “not P” and “not Q” can differ",
+      0,
+      "They can differ, but that is not the issue. P true with the conditional true forces Q true."
+     ],
+     [
+      "No, because a conditional cannot have a false then-part",
+      0,
+      "A true conditional can have a false then-part when its if-part is also false. Here P must be true, which rules that out."
+     ]
+    ]
+   },
+   {
+    "prompt": "So what does this show about Modus Tollens?",
+    "opts": [
+     [
+      "No counterexample is possible, so the form is valid",
+      1,
+      "Yes. The premises cannot be true while the conclusion is false."
+     ],
+     [
+      "The form is invalid, because the requirements conflict",
+      0,
+      "A conflict among the requirements means no counterexample exists. That is what validity looks like."
+     ],
+     [
+      "The form is valid only for some content",
+      0,
+      "Validity belongs to the form. No content can produce a counterexample."
+     ]
+    ],
+    "row": 1
+   }
+  ],
+  "solution": "<ol><li>Both premises true means: the conditional is true and Q is false.<\/li><li>A false conclusion means: P is true.<\/li><li>But P true and the conditional true force Q to be true, contradicting the second premise.<\/li><li>No counterexample is possible, so <strong>Modus Tollens is valid<\/strong>.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "Argument: “If the Nile flows through Egypt, then it flows through Africa. The Nile flows through Africa. Therefore, the Nile flows through Egypt.”",
+  "steps": [
+   {
+    "prompt": "Is the conclusion of this argument true?",
+    "opts": [
+     [
+      "Yes, the Nile does flow through Egypt",
+      1,
+      "Right. The conclusion is true."
+     ],
+     [
+      "No, the Nile flows only through Uganda",
+      0,
+      "The Nile flows through several countries, including Egypt."
+     ]
+    ],
+    "row": 1
+   },
+   {
+    "prompt": "Does that make the argument’s form valid?",
+    "opts": [
+     [
+      "No. Validity asks whether true premises could ever give a false conclusion, not whether this conclusion happens to be true.",
+      1,
+      "Right. A true conclusion can arrive by an unreliable route."
+     ],
+     [
+      "Yes. True premises and a true conclusion make the form valid.",
+      0,
+      "One case with a true conclusion proves nothing. Validity requires that no case fail."
+     ],
+     [
+      "Yes, because no counterexample has been found in this case",
+      0,
+      "A counterexample uses new content with the same form, so this one case does not settle the matter."
+     ],
+     [
+      "No, because a true conclusion means a premise must be false",
+      0,
+      "Both premises are true here."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which new argument is a counterexample to the form <em>If P, then Q. Q. Therefore, P.<\/em>?",
+    "opts": [
+     [
+      "If a number is divisible by 6, then it is even. 8 is even. Therefore, 8 is divisible by 6.",
+      1,
+      "Yes. Both premises are true and the conclusion is false."
+     ],
+     [
+      "If a number is divisible by 6, then it is even. 12 is even. Therefore, 12 is divisible by 6.",
+      0,
+      "Same form and true premises, but 12 is divisible by 6, so the conclusion is true."
+     ],
+     [
+      "If a number is divisible by 6, then it is even. 9 is not even. Therefore, 9 is not divisible by 6.",
+      0,
+      "This is Modus Tollens, a different and valid form."
+     ],
+     [
+      "If a number is divisible by 6, then it is even. 5 is divisible by 6. Therefore, 5 is even.",
+      0,
+      "This is Modus Ponens, a different form, and its second premise is false because 5 is not divisible by 6."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The conclusion is true (the Nile does flow through Egypt).<\/li><li>A true conclusion does not make the form valid. The form is <strong>If P, then Q. Q. Therefore, P.<\/strong><\/li><li>Counterexample: <em>If a number is divisible by 6, then it is even. 8 is even. Therefore, 8 is divisible by 6.<\/em> True premises, false conclusion, same form. The form is <strong>invalid<\/strong>, even though this particular conclusion happens to be true.<\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

@@ -1,310 +1,448 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.02e Analyzing a Complex Argument</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Analyzing a Complex Argument</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 8</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.02e</b> · More on Arguments</div>
+    <h1>Analyzing a Complex Argument</h1>
+    <p class="focus">Finding the final conclusion, the intermediate conclusions, and the form of each step in one compound argument.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">8 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Argument map: the forecast is accurate leads to a storm, then the concert canceled, then refunds, each by Modus Ponens">
+<svg viewBox="0 0 360 322" style="max-width:486px">
+<defs><marker id="ahh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M180.0 58 L180.0 86" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<path d="M180.0 142 L180.0 170" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<path d="M180.0 226 L180.0 254" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<rect x="30" y="4" width="300" height="52" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="180.0" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="180.0" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The forecast is accurate.</text>
+<rect x="30" y="88" width="300" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="103" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="121" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">A storm will arrive tonight.</text>
+<rect x="30" y="172" width="300" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="187" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="205" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The concert will be canceled.</text>
+<rect x="30" y="256" width="300" height="62" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="271" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="289" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Ticket holders will</text>
+<text x="180.0" y="306" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">receive refunds.</text>
+<text x="192.0" y="77" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Modus Ponens</text>
+<text x="192.0" y="161" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Modus Ponens</text>
+<text x="192.0" y="245" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Modus Ponens</text>
+</svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Identify the final conclusion and the intermediate conclusions of a compound argument.</li>
+      <li>Break a compound argument into smaller arguments and name the form of each.</li>
+      <li>Map the structure and check each step.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 05 · Guided practice</b><span>Analyze one compound argument, with feedback on each answer</span></div>
+      <div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Putting It All Together →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="Putting It All Together" data-short="Together" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Putting It All Together</h3>
+    <p>Over the last few lessons, you have learned:</p>
+    <ul>
+      <li>What compound arguments are</li>
+      <li>How intermediate conclusions work</li>
+      <li>How famous argument forms can be chained together</li>
+      <li>How argument maps reveal the structure of reasoning</li>
+    </ul>
+    <p>Now it is time to put all of these skills together by analyzing a more realistic argument.</p>
+    <p>Our goal is not merely to determine whether the argument is persuasive. Our goal is to uncover its structure and identify the forms of reasoning that make it work.</p>
+    <h3>A Sample Argument</h3>
+    <p>Consider the following:</p>
+    <div class="arg">If the weather forecast is accurate, then a storm will arrive tonight.<br>If a storm arrives tonight, the outdoor concert will be canceled.<br>The weather forecast is accurate.<br>Therefore, a storm will arrive tonight.<br>Therefore, the outdoor concert will be canceled.<br>If the outdoor concert is canceled, ticket holders will receive refunds.<br>Therefore, ticket holders will receive refunds.</div>
+    <p>At first glance, this may appear to be a single argument.</p>
+    <p>In reality, it is a series of connected arguments.</p>
+
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>First look</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Steps 1 and 2: Conclusions →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 8</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.02e Analyzing a Complex Argument</div>
-  </div>
-</div>
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="Steps 1 and 2: Conclusions" data-short="Conclusions" data-kind="Learn" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Step 1: Identify the Final Conclusion</h3>
+    <p>A useful first question is:</p>
+    <blockquote><p>What is the argument ultimately trying to prove?</p></blockquote>
+    <p>In this case, the final conclusion is:</p>
+    <blockquote><p>Ticket holders will receive refunds.</p></blockquote>
+    <p>Everything else exists to support this claim.</p>
+    <h3>Step 2: Find the Intermediate Conclusions</h3>
+    <p>Working backward, we ask:</p>
+    <blockquote><p>Why should ticket holders receive refunds?</p></blockquote>
+    <p>Because:</p>
+    <blockquote><p>The outdoor concert will be canceled.</p></blockquote>
+    <p>That statement serves as a premise for the final step.</p>
+    <p>But where did it come from?</p>
+    <p>It was itself established earlier in the argument.</p>
+    <p>That makes it an <strong>intermediate conclusion</strong>.</p>
+    <p>Likewise:</p>
+    <blockquote><p>A storm will arrive tonight.</p></blockquote>
+    <p>is also an intermediate conclusion because it is supported by one argument and then used in another.</p>
 
-<div class="lesson-body">
 
-<h3>Putting It All Together</h3>
-<p>Over the last few lessons, you have learned:</p>
-<ul>
-<li>What compound arguments are</li>
-<li>How intermediate conclusions work</li>
-<li>How famous argument forms can be chained together</li>
-<li>How argument maps reveal the structure of reasoning</li>
-</ul>
-<p>Now it is time to put all of these skills together by analyzing a more realistic argument.</p>
-<p>Our goal is not merely to determine whether the argument is persuasive. Our goal is to uncover its structure and identify the forms of reasoning that make it work.</p>
-<hr>
-<h3>A Sample Argument</h3>
-<p>Consider the following:</p>
-<blockquote>
-<p>If the weather forecast is accurate, then a storm will arrive tonight.</p>
-<p>If a storm arrives tonight, the outdoor concert will be canceled.</p>
-<p>The weather forecast is accurate.</p>
-<p>Therefore, a storm will arrive tonight.</p>
-<p>Therefore, the outdoor concert will be canceled.</p>
-<p>If the outdoor concert is canceled, ticket holders will receive refunds.</p>
-<p>Therefore, ticket holders will receive refunds.</p>
-</blockquote>
-<p>At first glance, this may appear to be a single argument.</p>
-<p>In reality, it is a series of connected arguments.</p>
-<hr>
-<h3>Step 1: Identify the Final Conclusion</h3>
-<p>A useful first question is:</p>
-<blockquote>
-<p>What is the argument ultimately trying to prove?</p>
-</blockquote>
-<p>In this case, the final conclusion is:</p>
-<blockquote>
-<p>Ticket holders will receive refunds.</p>
-</blockquote>
-<p>Everything else exists to support this claim.</p>
-<hr>
-<h3>Step 2: Find the Intermediate Conclusions</h3>
-<p>Working backward, we ask:</p>
-<blockquote>
-<p>Why should ticket holders receive refunds?</p>
-</blockquote>
-<p>Because:</p>
-<blockquote>
-<p>The outdoor concert will be canceled.</p>
-</blockquote>
-<p>That statement serves as a premise for the final step.</p>
-<p>But where did it come from?</p>
-<p>It was itself established earlier in the argument.</p>
-<p>That makes it an <strong>intermediate conclusion</strong>.</p>
-<p>Likewise:</p>
-<blockquote>
-<p>A storm will arrive tonight.</p>
-</blockquote>
-<p>is also an intermediate conclusion because it is supported by one argument and then used in another.</p>
-<hr>
-<h3>Step 3: Break the Argument into Smaller Arguments</h3>
-<p>Now we can separate the reasoning into distinct steps.</p>
-<h4>Argument 1</h4>
-<blockquote>
-<p>If the weather forecast is accurate, then a storm will arrive tonight.</p>
-<p>The weather forecast is accurate.</p>
-<p>Therefore, a storm will arrive tonight.</p>
-</blockquote>
-<p>This is <strong>Modus Ponens</strong>.</p>
-<hr>
-<h4>Argument 2</h4>
-<blockquote>
-<p>If a storm arrives tonight, the outdoor concert will be canceled.</p>
-<p>A storm will arrive tonight.</p>
-<p>Therefore, the outdoor concert will be canceled.</p>
-</blockquote>
-<p>This is another <strong>Modus Ponens</strong>.</p>
-<hr>
-<h4>Argument 3</h4>
-<blockquote>
-<p>If the outdoor concert is canceled, ticket holders will receive refunds.</p>
-<p>The outdoor concert will be canceled.</p>
-<p>Therefore, ticket holders will receive refunds.</p>
-</blockquote>
-<p>This is also <strong>Modus Ponens</strong>.</p>
-<hr>
-<h3>Step 4: Map the Structure</h3>
-<p>We can now represent the argument as a chain:</p>
-<pre style="background:#0E1C42; color:#ffffff; padding:16px 20px; border-radius:8px; overflow-x:auto; font-family:Consolas,Menlo,monospace; font-size:14px; line-height:1.7;">Forecast accurate<br>        ↓<br>Storm arrives<br>        ↓<br>Concert canceled<br>        ↓<br>Refunds issued</pre>
-<p>Each conclusion becomes the premise of the next argument. This is a classic <strong>compound argument</strong>.</p>
-<hr>
-<h3>Another Example</h3>
-<p>Not every compound argument uses the same form repeatedly.</p>
-<p>Consider:</p>
-<blockquote>
-<p>Either the package was delivered or it was lost in transit.</p>
-<p>The package was not delivered.</p>
-<p>Therefore, it was lost in transit.</p>
-<p>If the package was lost in transit, the company must issue a refund.</p>
-<p>Therefore, the company must issue a refund.</p>
-</blockquote>
-<p>Now we have two different forms working together.</p>
-<h4>Argument 1</h4>
-<blockquote>
-<p>Either the package was delivered or it was lost in transit.</p>
-<p>The package was not delivered.</p>
-<p>Therefore, it was lost in transit.</p>
-</blockquote>
-<p><strong>Disjunctive Syllogism</strong></p>
-<h4>Argument 2</h4>
-<blockquote>
-<p>If the package was lost in transit, the company must issue a refund.</p>
-<p>The package was lost in transit.</p>
-<p>Therefore, the company must issue a refund.</p>
-</blockquote>
-<p><strong>Modus Ponens</strong></p>
-<p>This demonstrates how different forms can cooperate within the same compound argument.</p>
-<hr>
-<h3>What Good Analysts Look For</h3>
-<p>When analyzing a complex argument, train yourself to ask:</p>
-<ol>
-<li>What is the final conclusion?</li>
-<li>Which statements support it?</li>
-<li>Are any of those supporting statements themselves conclusions?</li>
-<li>Which famous argument forms appear in the reasoning?</li>
-<li>Does each step follow logically from the previous one?</li>
-</ol>
-<p>By answering these questions, you can uncover the structure hidden beneath the surface of ordinary language.</p>
-<hr>
-<h3>Summary</h3>
-<p>Complex arguments are usually composed of several smaller arguments connected together.</p>
-<p>To analyze them:</p>
-<ul>
-<li>Identify the final conclusion.</li>
-<li>Locate intermediate conclusions.</li>
-<li>Break the argument into smaller steps.</li>
-<li>Identify the form used in each step.</li>
-<li>Evaluate each step separately.</li>
-</ul>
-<p>A compound argument is like a chain. Every link matters. If one link fails, the entire argument is weakened.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; ANALYZE A NEW COMPOUND ARGUMENT</div>
-  <div class="widget-question">&ldquo;If the river rises above flood stage, the road will close. If the road closes, the bus route will be rerouted. The river has risen above flood stage. Therefore, the road will close. Therefore, the bus route will be rerouted.&rdquo; Answer each question about this argument.</div>
-
-  <div class="widget-row" data-correct="2" data-fb="Right. Everything else in the argument exists to establish this &mdash; it's the statement nothing else supports." data-hint="Which statement is everything else trying to prove? Ask what the argument is ultimately about.">
-    <div class="widget-row-prompt">1. What is the final conclusion?</div>
-    <div class="widget-options">
-      <button data-choice="0">The river has risen above flood stage.</button>
-      <button data-choice="1">The road will close.</button>
-      <button data-choice="2">The bus route will be rerouted.</button>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Sort the conclusions</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Steps 3 and 4: Arguments and Map →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. It's the conclusion of the first step and the premise of the second &mdash; the textbook shape of an intermediate conclusion." data-hint="Which statement is both proven earlier and used again later?">
-    <div class="widget-row-prompt">2. Which statement is the intermediate conclusion?</div>
-    <div class="widget-options">
-      <button data-choice="0">The river has risen above flood stage.</button>
-      <button data-choice="1">The road will close.</button>
-      <button data-choice="2">The bus route will be rerouted.</button>
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Steps 3 and 4: Arguments and Map" data-short="Arguments and map" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Step 3: Break the Argument into Smaller Arguments</h3>
+    <p>Now we can separate the reasoning into distinct steps.</p>
+    <h4>Argument 1</h4>
+    <div class="arg">If the weather forecast is accurate, then a storm will arrive tonight.<br>The weather forecast is accurate.<br>Therefore, a storm will arrive tonight.</div>
+    <p>This is <strong>Modus Ponens</strong>.</p>
+    <h4>Argument 2</h4>
+    <div class="arg">If a storm arrives tonight, the outdoor concert will be canceled.<br>A storm will arrive tonight.<br>Therefore, the outdoor concert will be canceled.</div>
+    <p>This is another <strong>Modus Ponens</strong>.</p>
+    <h4>Argument 3</h4>
+    <div class="arg">If the outdoor concert is canceled, ticket holders will receive refunds.<br>The outdoor concert will be canceled.<br>Therefore, ticket holders will receive refunds.</div>
+    <p>This is also <strong>Modus Ponens</strong>.</p>
+    <h3>Step 4: Map the Structure</h3>
+    <p>We can now represent the argument as a chain:</p>
+<figure class="fig" aria-label="Argument map: the forecast is accurate leads to a storm, then the concert canceled, then refunds, each by Modus Ponens">
+<svg viewBox="0 0 360 322" style="max-width:486px">
+<defs><marker id="ahf1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M180.0 58 L180.0 86" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<path d="M180.0 142 L180.0 170" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<path d="M180.0 226 L180.0 254" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<rect x="30" y="4" width="300" height="52" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="180.0" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="180.0" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The forecast is accurate.</text>
+<rect x="30" y="88" width="300" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="103" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="121" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">A storm will arrive tonight.</text>
+<rect x="30" y="172" width="300" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="187" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="205" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The concert will be canceled.</text>
+<rect x="30" y="256" width="300" height="62" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="271" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="289" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Ticket holders will</text>
+<text x="180.0" y="306" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">receive refunds.</text>
+<text x="192.0" y="77" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Modus Ponens</text>
+<text x="192.0" y="161" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Modus Ponens</text>
+<text x="192.0" y="245" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Modus Ponens</text>
+</svg>
+<figcaption>Each arrow is one Modus Ponens argument. The if-then statements are used in each step but are not drawn. Purple marks a premise, purple with an orange outline an intermediate conclusion, and orange the final conclusion.</figcaption>
+</figure>
+    <p>Each conclusion becomes the premise of the next argument. This is a classic <strong>compound argument</strong>.</p>
+
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check the breakdown</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Another Example →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. The if-part (river rising) is affirmed directly, which delivers the then-part &mdash; modus ponens, just like both steps in the concert-refund example." data-hint="Is the if-part of the conditional being directly affirmed?">
-    <div class="widget-row-prompt">3. What form does the first step (river rising &rarr; road closing) use?</div>
-    <div class="widget-options">
-      <button data-choice="0">Modus Ponens</button>
-      <button data-choice="1">Modus Tollens</button>
-      <button data-choice="2">Disjunctive Syllogism</button>
-      <button data-choice="3">Hypothetical Syllogism</button>
+<!-- SHEET 04 · LEARN -->
+<section class="sheet" data-label="Another Example" data-short="Another example" data-kind="Learn" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Another Example</h3>
+    <p>Not every compound argument uses the same form repeatedly.</p>
+    <p>Consider:</p>
+    <div class="arg">Either the package was delivered or it was lost in transit.<br>The package was not delivered.<br>Therefore, it was lost in transit.<br>If the package was lost in transit, the company must issue a refund.<br>Therefore, the company must issue a refund.</div>
+    <p>Now we have two different forms working together.</p>
+    <h4>Argument 1</h4>
+    <div class="arg">Either the package was delivered or it was lost in transit.<br>The package was not delivered.<br>Therefore, it was lost in transit.</div>
+    <p><strong>Disjunctive Syllogism</strong></p>
+    <h4>Argument 2</h4>
+    <div class="arg">If the package was lost in transit, the company must issue a refund.<br>The package was lost in transit.<br>Therefore, the company must issue a refund.</div>
+    <p><strong>Modus Ponens</strong></p>
+    <p>This demonstrates how different forms can cooperate within the same compound argument.</p>
+<figure class="fig" aria-label="Argument map: not delivered leads to lost in transit by Disjunctive Syllogism, then to a refund by Modus Ponens">
+<svg viewBox="0 0 360 238" style="max-width:486px">
+<defs><marker id="ahf2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M180.0 58 L180.0 86" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf2)"/>
+<path d="M180.0 142 L180.0 170" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf2)"/>
+<rect x="30" y="4" width="300" height="52" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="180.0" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="180.0" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">It was not delivered.</text>
+<rect x="30" y="88" width="300" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="103" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="121" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">It was lost in transit.</text>
+<rect x="30" y="172" width="300" height="62" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="187" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="205" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The company must</text>
+<text x="180.0" y="222" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">issue a refund.</text>
+<text x="192.0" y="77" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Disjunctive Syllogism</text>
+<text x="192.0" y="161" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">Modus Ponens</text>
+</svg>
+<figcaption>The same method works when the forms differ. The either/or and if-then statements are used in the steps but are not drawn.</figcaption>
+</figure>
+    <h3>What Good Analysts Look For</h3>
+    <p>When analyzing a complex argument, train yourself to ask:</p>
+    <ol>
+      <li>What is the final conclusion?</li>
+      <li>Which statements support it?</li>
+      <li>Are any of those supporting statements themselves conclusions?</li>
+      <li>Which famous argument forms appear in the reasoning?</li>
+      <li>Does each step follow logically from the previous one?</li>
+    </ol>
+    <p>By answering these questions, you can uncover the structure hidden beneath the surface of ordinary language.</p>
+
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Apply the questions</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="d1"></div>
+        <div data-q="d2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 05 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Final conclusion</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Intermediate conclusion</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Form of the first step</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The pump</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w1"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The team</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w2"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The pool</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Complex arguments are usually composed of several smaller arguments connected together.</p>
+    <p>To analyze them:</p>
+    <ul>
+      <li>Identify the final conclusion.</li>
+      <li>Locate intermediate conclusions.</li>
+      <li>Break the argument into smaller steps.</li>
+      <li>Identify the form used in each step.</li>
+      <li>Evaluate each step separately.</li>
+    </ul>
+    <p>A compound argument is like a chain. Every link matters. If one link fails, the entire argument is weakened.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w08-assignment-argument-forms-and-chains.html"><b>Week 8 Assignment · Argument Forms and Chains →</b><span>Apply the forms and chains to arguments you find and build. Ends in a PDF you upload.</span></a>
+      <div><b>Week 8 Quiz</b><span>Questions on argument forms, intermediate conclusions, chains, and maps.</span></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.02e<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-<div style="margin: 16px 0 0 0; text-align:center;">
-  <a href="https://optimaoaoteam.instructure.com/courses/227/quizzes/2662" target="_top" style="display:inline-block; background:#0E1C42; color:#fff; padding:10px 22px; border-radius:6px; text-decoration:none; font-size:15px;">Continue to this week's wrap-up &rarr;</a>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w08-3.02e', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.02e · Analyzing a Complex Argument',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'At first glance the concert passage looks like a single argument. According to the lesson, what is it in reality?', opts:[
+      ['A series of connected arguments.', 1, 'Yes. Conclusions reached along the way are used as premises in later arguments.'],
+      ['One argument with a single conclusion and six premises.', 0, 'The passage reaches conclusions partway through and then uses them, so it has more structure than one step.'],
+      ['A list of statements with no support relations.', 0, 'The word “Therefore” marks support relations. The passage is an argument, not a list.'],
+      ['An explanation of why a storm is expected tonight.', 0, 'The passage argues for refunds, so it does more than explain one fact.'] ] },
+    a2: { type:'mc', n:'2', prompt:'Which of these statements is not supported by any other statement in the concert passage?', opts:[
+      ['A storm will arrive tonight.', 0, 'The forecast and its conditional support this. It is a conclusion.'],
+      ['The outdoor concert will be canceled.', 0, 'The storm supports this. It is a conclusion.'],
+      ['The weather forecast is accurate.', 1, 'Right. The passage simply states it and builds on it, so it is a premise only.'],
+      ['Ticket holders will receive refunds.', 0, 'The cancellation supports this. It is the final conclusion.'] ] },
+    b1: { type:'mc', n:'1', prompt:'Apply Step 1 to a new passage: “The river rose. So the field flooded. So the harvest will be late.” What is the argument ultimately trying to prove?', opts:[
+      ['The river rose.', 0, 'This is where the reasoning starts, not what it works toward.'],
+      ['The field flooded.', 0, 'This supports the last claim, so the argument goes beyond it.'],
+      ['The harvest will be late.', 1, 'Right. Everything else exists to support it.'] ] },
+    b2: { type:'sort', prompt:'Sort each statement from the concert passage by its role.', cats:['Premise only','Intermediate conclusion','Final conclusion'], items:[
+      ['A storm will arrive tonight.', 1, 'Right. Argument 1 concludes it, and Argument 2 uses it.', 'Is it supported, and does it also support something else?'],
+      ['Ticket holders will receive refunds.', 2, 'Right. It is the claim everything else works toward.', 'Is anything built on top of it?'],
+      ['The weather forecast is accurate.', 0, 'Right. It is a starting statement that no other statement supports.', 'Does any argument conclude this?'],
+      ['The outdoor concert will be canceled.', 1, 'Right. Argument 2 concludes it, and Argument 3 uses it.', 'Is it supported, and does it also support something else?'] ] },
+    c1: { type:'mc', n:'1', prompt:'The concert passage breaks into three arguments. What do they have in common?', opts:[
+      ['Each is Modus Tollens.', 0, 'Modus Tollens denies the then-part. Each argument here affirms an if-part.'],
+      ['Each is Hypothetical Syllogism.', 0, 'Hypothetical Syllogism concludes an if-then statement. These conclude plain statements.'],
+      ['Each is Modus Ponens.', 1, 'Right. Each affirms the if-part of a conditional and concludes its then-part.'],
+      ['Each is Disjunctive Syllogism.', 0, 'There is no either/or statement in any of them.'] ] },
+    c2: { type:'mc', n:'2', prompt:'In the chain map, “The concert will be canceled” appears once but does two jobs. Which two?', opts:[
+      ['Premise of Argument 1 and conclusion of Argument 3', 0, 'This reverses the order. The concert statement comes from Argument 2 and is used in Argument 3.'],
+      ['Conclusion of Argument 2 and premise of Argument 3', 1, 'Yes. The storm argument produces it, and the refund argument uses it.'],
+      ['Final conclusion and starting premise', 0, 'The final conclusion is the refund claim, and the starting premise is the forecast.'],
+      ['Conclusion of Argument 1 and premise of Argument 2', 0, 'That describes “A storm will arrive tonight,” not the concert statement.'] ] },
+    d1: { type:'mc', n:'1', prompt:'The package argument has two steps. Which pair of forms does it use, in order?', opts:[
+      ['Modus Ponens, then Disjunctive Syllogism', 0, 'The order is reversed. The first step starts from an either/or statement.'],
+      ['Disjunctive Syllogism, then Modus Ponens', 1, 'Right. Ruling out “delivered” gives “lost in transit,” and that affirms the if-part of the refund rule.'],
+      ['Modus Tollens, then Modus Ponens', 0, 'The first step does not deny the then-part of a conditional.'],
+      ['Hypothetical Syllogism, then Modus Ponens', 0, 'The first step has no pair of if-then statements.'] ] },
+    d2: { type:'mc', n:'2', prompt:'Which of the analyst’s questions checks the quality of each link, rather than where a statement sits in the structure?', opts:[
+      ['What is the final conclusion?', 0, 'This locates the end of the structure. It does not test any link.'],
+      ['Are any supporting statements themselves conclusions?', 0, 'This finds the intermediate conclusions, which is a question about structure.'],
+      ['Does each step follow logically from the previous one?', 1, 'Yes. This is the question that tests whether each link holds.'],
+      ['Which statements support the conclusion?', 0, 'This identifies the support. It does not test whether the support is enough.'] ] },
+    g1: { type:'mc', n:'1', prompt:'“If the river rises above flood stage, the road will close. If the road closes, the bus route will be rerouted. The river has risen above flood stage. Therefore, the road will close. Therefore, the bus route will be rerouted.” What is the final conclusion?', opts:[
+      ['The river has risen above flood stage.', 0, 'This is the starting premise. The argument builds on it rather than ending with it.'],
+      ['The road will close.', 0, 'This is concluded early on and then used to support the last claim.'],
+      ['The bus route will be rerouted.', 1, 'Right. Everything else in the argument exists to establish it, and nothing is built on top of it.'] ] },
+    g2: { type:'mc', n:'2', prompt:'In the same passage (river, road, bus route), which statement is the intermediate conclusion?', opts:[
+      ['The river has risen above flood stage.', 0, 'Nothing in the passage supports this. It is a premise only.'],
+      ['The road will close.', 1, 'Right. It is the conclusion of the first step and the premise of the second.'],
+      ['The bus route will be rerouted.', 0, 'This is the final conclusion. It supports nothing further.'] ] },
+    g3: { type:'mc', n:'3', prompt:'In the same passage, which form does the first step (river rising to road closing) use?', opts:[
+      ['Modus Ponens', 1, 'Right. The if-part (the river rising) is affirmed, and the then-part follows. The second step is also Modus Ponens.'],
+      ['Modus Tollens', 0, 'Modus Tollens denies the then-part. Nothing is denied in this step.'],
+      ['Disjunctive Syllogism', 0, 'There is no either/or statement in the step.'],
+      ['Hypothetical Syllogism', 0, 'The step has one if-then statement and one plain statement, so it is not Hypothetical Syllogism.'] ] },
+    w1: { type:'worked', setup:'“If the pump were working, the gauge would read high. The gauge does not read high. So the pump is not working. If the pump is not working, the tank will run dry. So the tank will run dry.”', steps:[
+      { prompt:'What is the final conclusion?', opts:[
+        ['The pump is not working.', 0, 'This is used to support the last claim, so the argument continues past it.'],
+        ['The tank will run dry.', 1, 'Right. It is where the reasoning ends.'],
+        ['The gauge does not read high.', 0, 'This is a starting premise.'] ] },
+      { prompt:'What is the intermediate conclusion?', opts:[
+        ['The pump is not working.', 1, 'Yes. The gauge supports it, and it supports the tank running dry.'],
+        ['The gauge does not read high.', 0, 'Nothing supports this in the passage. It is a premise only.'],
+        ['If the pump were working, the gauge would read high.', 0, 'This is a conditional premise of Step 1. Nothing concludes it.'] ] },
+      { prompt:'Which form does Step 1 (gauge to “the pump is not working”) use?', opts:[
+        ['Modus Ponens', 0, 'Modus Ponens affirms the if-part. Here the then-part is denied.'],
+        ['Modus Tollens', 1, 'Right. “The gauge does not read high” denies the then-part, so the if-part is false.'],
+        ['Disjunctive Syllogism', 0, 'There is no either/or statement in Step 1.'] ] },
+      { prompt:'Which form does Step 2 use?', opts:[
+        ['Modus Tollens', 0, 'The then-part is not denied in Step 2. The if-part, “the pump is not working,” is affirmed.'],
+        ['Hypothetical Syllogism', 0, 'Step 2 has one conditional and one plain statement.'],
+        ['Modus Ponens', 1, 'Yes. The if-part is affirmed (the pump is not working), so the then-part follows.'] ] } ],
+      solution:'<ol><li>The final conclusion is <strong>“The tank will run dry.”</strong></li><li>The intermediate conclusion is <strong>“The pump is not working.”</strong></li><li>Argument 1: If the pump were working, the gauge would read high. The gauge does not read high. Therefore, the pump is not working. This is <strong>Modus Tollens</strong>.</li><li>Argument 2: If the pump is not working, the tank will run dry. The pump is not working. Therefore, the tank will run dry. This is <strong>Modus Ponens</strong>.</li></ol>' },
+    w2: { type:'worked', setup:'“If the team wins, the town celebrates. If the town celebrates, the shops stay open late. So, if the team wins, the shops stay open late. The team wins. So the shops stay open late.”', steps:[
+      { prompt:'Which form does the first step (to “if the team wins, the shops stay open late”) use?', opts:[
+        ['Modus Ponens', 0, 'Modus Ponens needs a plain statement affirming an if-part. Both premises here are conditionals.'],
+        ['Hypothetical Syllogism', 1, 'Right. Two if-then statements are linked into one new if-then statement.'],
+        ['Modus Tollens', 0, 'Nothing is denied in this step.'] ] },
+      { prompt:'What kind of statement is the conclusion of Step 1?', opts:[
+        ['A plain statement that the shops stay open late.', 0, 'The conclusion keeps the “if the team wins” part. It is a conditional.'],
+        ['An if-then statement, which then serves as a premise in Step 2.', 1, 'Yes. It is an intermediate conclusion, used with “The team wins.”'],
+        ['An either/or statement.', 0, 'There is no either/or statement in the passage.'] ] },
+      { prompt:'Which form does the second step use?', opts:[
+        ['Disjunctive Syllogism', 0, 'There is no either/or statement.'],
+        ['Modus Ponens', 1, 'Right. The if-part, “the team wins,” is affirmed, so the then-part follows.'],
+        ['Hypothetical Syllogism', 0, 'Step 2 has only one conditional. The other premise is a plain statement.'] ] },
+      { prompt:'What is the final conclusion?', opts:[
+        ['If the team wins, the shops stay open late.', 0, 'This is the intermediate conclusion from Step 1.'],
+        ['The town celebrates.', 0, 'This is a part of a premise, not something the passage concludes.'],
+        ['The shops stay open late.', 1, 'Right. It is the end of the chain.'] ] } ],
+      solution:'<ol><li>Step 1: If the team wins, the town celebrates. If the town celebrates, the shops stay open late. Therefore, if the team wins, the shops stay open late. This is <strong>Hypothetical Syllogism</strong>.</li><li>The conclusion of Step 1 is an <strong>if-then statement</strong>, and it is an intermediate conclusion.</li><li>Step 2: If the team wins, the shops stay open late. The team wins. Therefore, the shops stay open late. This is <strong>Modus Ponens</strong>.</li><li>The final conclusion is <strong>“The shops stay open late.”</strong></li></ol>' },
+    w3: { type:'worked', setup:'“If the pool is leaking, the water level drops. The water level dropped. So the pool is leaking. If the pool is leaking, the owner must call a plumber. So the owner must call a plumber.”', steps:[
+      { prompt:'What is the intermediate conclusion?', opts:[
+        ['The water level dropped.', 0, 'Nothing supports this in the passage. It is a premise only.'],
+        ['The pool is leaking.', 1, 'Right. Step 1 concludes it, and Step 2 uses it.'],
+        ['The owner must call a plumber.', 0, 'This is the final conclusion.'] ] },
+      { prompt:'Does Step 1 follow? (If leaking, the level drops. The level dropped. So it is leaking.)', row:1, opts:[
+        ['Yes, it is Modus Ponens.', 0, 'Modus Ponens affirms the if-part, “the pool is leaking.” Step 1 affirms the then-part.'],
+        ['No, it runs the conditional backward.', 1, 'Right. The level can drop from evaporation or splashing, so a dropping level does not show a leak.'] ] },
+      { prompt:'Taken alone, Step 2 has the shape of Modus Ponens. What does that mean for the whole argument?', opts:[
+        ['It is reliable, because the last step has a valid form.', 0, 'A valid last step cannot repair a failed earlier step.'],
+        ['It is unreliable, because its second step rests on the conclusion of a step that fails.', 1, 'Right. The chain is only as strong as its weakest step. This does not show the owner need not call a plumber, only that these steps do not establish it.'],
+        ['Its final conclusion is false.', 0, 'The pool might well be leaking. The argument just fails to show it.'] ] } ],
+      solution:'<ol><li>The intermediate conclusion is <strong>“The pool is leaking.”</strong></li><li>Step 1 runs the conditional <strong>backward</strong>, from the then-part (the level dropped) to the if-part (the pool is leaking). It does not follow: evaporation or splashing could lower the level.</li><li>Step 2 has the form of Modus Ponens, but it depends on the conclusion of the failed Step 1. A compound argument is only as strong as its weakest step, so the whole argument is <strong>unreliable</strong>. That does not make its conclusion false.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

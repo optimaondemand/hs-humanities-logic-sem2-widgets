@@ -1,210 +1,377 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.02b Intermediate Conclusions</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Intermediate Conclusions</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 8</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.02b</b> · More on Arguments</div>
+    <h1>Intermediate Conclusions</h1>
+    <p class="focus">The statement that is a conclusion of one argument and a premise of another.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: puddles support wet roads, which support recent rain">
+<svg viewBox="0 0 360 238" style="max-width:486px">
+<defs><marker id="ahh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M180.0 68 L180.0 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<path d="M180.0 152 L180.0 180" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<rect x="30" y="4" width="300" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="180.0" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="180.0" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The parking lot is</text>
+<text x="180.0" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">covered in puddles.</text>
+<rect x="30" y="98" width="300" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="113" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="131" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The roads are wet.</text>
+<rect x="30" y="182" width="300" height="52" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="197" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="215" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">It must have rained recently.</text>
+<text x="192.0" y="87" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">because…</text>
+<text x="192.0" y="171" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">so…</text>
+</svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define an intermediate conclusion as both a conclusion and a premise.</li>
+      <li>Break a short chain of reasoning into separate arguments.</li>
+      <li>Use a test question to find intermediate conclusions in a passage.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Find intermediate conclusions, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · A Conclusion That Does Double Duty →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="A Conclusion That Does Double Duty" data-short="Double duty" data-kind="Learn" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>A Conclusion That Does Double Duty</h3>
+    <p>In the previous lesson, we saw that real arguments often require support for their premises. When that happens, a simple argument can grow into a compound argument. This introduces an important new concept:</p>
+    <blockquote><p>An <strong>intermediate conclusion</strong> is a statement that serves as both a conclusion and a premise.</p></blockquote>
+    <p>It is the conclusion of one argument and the premise of another. In a compound argument, intermediate conclusions connect smaller arguments into a larger chain of reasoning.</p>
+    <h3>A Simple Example</h3>
+    <p>Consider the following argument:</p>
+    <div class="arg">The roads are wet.<br>Therefore, it must have rained recently.</div>
+    <p>Someone might ask: <em>Why do you think the roads are wet?</em></p>
+    <p>You respond: <em>The roads are wet because the parking lot is covered in puddles.</em></p>
+    <p>Now we can represent the reasoning like this:</p>
+    <p><strong>Argument 1</strong></p>
+    <div class="arg">The parking lot is covered in puddles.<br>Therefore, the roads are wet.</div>
+    <p><strong>Argument 2</strong></p>
+    <div class="arg">The roads are wet.<br>Therefore, it must have rained recently.</div>
+    <p>Notice what happened. The statement “The roads are wet” is simultaneously</p>
+    <ul>
+      <li>the <strong>conclusion</strong> of Argument 1, and</li>
+      <li>the <strong>premise</strong> of Argument 2.</li>
+    </ul>
+    <p>That makes it an intermediate conclusion. We can visualize the argument like this:</p>
+<figure class="fig" aria-label="Diagram: puddles support wet roads, which support recent rain; the wet-roads box belongs to both arguments">
+<svg viewBox="0 0 330 248" style="max-width:445px">
+<defs><marker id="ahf1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M125.0 68 L125.0 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<path d="M125.0 152 L125.0 180" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<rect x="10" y="4" width="230" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="125.0" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="125.0" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The parking lot is</text>
+<text x="125.0" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">covered in puddles.</text>
+<rect x="10" y="98" width="230" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="125.0" y="113" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="125.0" y="131" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The roads are wet.</text>
+<rect x="10" y="182" width="230" height="62" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="125.0" y="197" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="125.0" y="215" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">It must have</text>
+<text x="125.0" y="232" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">rained recently.</text>
+<text x="137.0" y="87" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">because…</text>
+<text x="137.0" y="171" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">so…</text>
+<path d="M248 4 L254 4 L254 150 L248 150" fill="none" stroke="#67308F" stroke-width="2"/><text x="268" y="77.0" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" fill="#67308F" letter-spacing="0.5" transform="rotate(90 268 77.0)" text-anchor="middle">ARGUMENT 1</text><path d="M290 98 L296 98 L296 244 L290 244" fill="none" stroke="#B5620A" stroke-width="2"/><text x="310" y="171.0" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" fill="#B5620A" letter-spacing="0.5" transform="rotate(90 310 171.0)" text-anchor="middle">ARGUMENT 2</text></svg>
+<figcaption>The middle statement closes Argument 1 and opens Argument 2. Purple marks a supporting statement, orange the final conclusion, and purple with an orange outline an intermediate conclusion.</figcaption>
+</figure>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Spot the double duty</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · A Longer Example →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 8</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.02b Intermediate Conclusions</div>
-  </div>
-</div>
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="A Longer Example" data-short="Longer example" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>A Longer Example</h3>
+    <p>Consider the following:</p>
+    <div class="arg">The alarm system was triggered.<br>Therefore, the police were notified.<br>Therefore, officers were dispatched.</div>
+    <p>This reasoning can be broken into two arguments:</p>
+    <p><strong>Argument 1</strong></p>
+    <div class="arg">If the alarm system is triggered, the police are notified.<br>The alarm system was triggered.<br>Therefore, the police were notified.</div>
+    <p><strong>Argument 2</strong></p>
+    <div class="arg">If the police are notified, officers are dispatched.<br>The police were notified.<br>Therefore, officers were dispatched.</div>
+    <p>Again, the statement “The police were notified” functions as both:</p>
+    <ul>
+      <li>a conclusion, and</li>
+      <li>a premise.</li>
+    </ul>
+    <p>It is an intermediate conclusion.</p>
+<figure class="fig" aria-label="Diagram: the alarm triggered leads to police notified, which leads to officers dispatched">
+<svg viewBox="0 0 330 238" style="max-width:445px">
+<defs><marker id="ahf2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M125.0 68 L125.0 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf2)"/>
+<path d="M125.0 152 L125.0 180" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf2)"/>
+<rect x="10" y="4" width="230" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="125.0" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="125.0" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The alarm system was</text>
+<text x="125.0" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">triggered.</text>
+<rect x="10" y="98" width="230" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="125.0" y="113" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="125.0" y="131" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The police were notified.</text>
+<rect x="10" y="182" width="230" height="52" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="125.0" y="197" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="125.0" y="215" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Officers were dispatched.</text>
+<text x="137.0" y="87" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">because…</text>
+<text x="137.0" y="171" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">so…</text>
+<path d="M248 4 L254 4 L254 150 L248 150" fill="none" stroke="#67308F" stroke-width="2"/><text x="268" y="77.0" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" fill="#67308F" letter-spacing="0.5" transform="rotate(90 268 77.0)" text-anchor="middle">ARGUMENT 1</text><path d="M290 98 L296 98 L296 234 L290 234" fill="none" stroke="#B5620A" stroke-width="2"/><text x="310" y="166.0" font-family="Source Sans 3, sans-serif" font-size="12" font-weight="700" fill="#B5620A" letter-spacing="0.5" transform="rotate(90 310 166.0)" text-anchor="middle">ARGUMENT 2</text></svg>
+<figcaption>The same shape again. The conditional statements in each argument are not drawn; the map shows only the statements that connect the two arguments.</figcaption>
+</figure>
 
-<div class="lesson-body">
-
-<h3>A Conclusion That Does Double Duty</h3>
-<p>In the previous lesson, we saw that real arguments often require support for their premises. When that happens, a simple argument can grow into a compound argument. This introduces an important new concept:</p>
-<p style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">An </span><span style="font-family: inherit; font-size: 1rem;">intermediate conclusion</span><span style="font-family: inherit; font-size: 1rem;"> is a statement that serves as both a conclusion and a premise. </span></p>
-<p>It is the conclusion of one argument and the premise of another. In a compound argument, intermediate conclusions connect smaller arguments into a larger chain of reasoning.</p>
-<hr>
-<h3>A Simple Example</h3>
-<p>Consider the following argument:</p>
-<p style="padding-left: 40px;">The roads are wet.<br>Therefore, it must have rained recently.</p>
-<p>Someone might ask: <span style="font-family: inherit; font-size: 1rem;">Why do you think the roads are wet?</span></p>
-<p>You respond: <span style="font-family: inherit; font-size: 1rem;">The roads are wet because the parking lot is covered in puddles.</span></p>
-<p>Now we can represent the reasoning like this:</p>
-<p>Argument 1</p>
-<p style="padding-left: 40px;">The parking lot is covered in puddles.<br>Therefore, the roads are wet.</p>
-<p>Argument 2</p>
-<p style="padding-left: 40px;">The roads are wet.<br>Therefore, it must have rained recently.</p>
-<p>Notice what happened. The statement, <span style="font-family: inherit; font-size: 1rem;">"The roads are wet" is simultaneously</span></p>
-<ul>
-<li>the <strong>conclusion</strong> of Argument 1, and</li>
-<li>the <strong>premise</strong> of Argument 2.</li>
-</ul>
-<p>That makes it an intermediate conclusion. We can visualize the argument like this:</p>
-<p style="padding-left: 40px;">The parking lot is covered in puddles.<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;↓<br>The roads are wet.<br>&nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;↓<br>It must have rained recently.</p>
-<hr>
-<h3>A Longer Example</h3>
-<p>Consider the following:</p>
-<p style="padding-left: 40px;">The alarm system was triggered.<br>Therefore, the police were notified.<br>Therefore, officers were dispatched.</p>
-<p>This reasoning can be broken into two arguments:</p>
-<p>Argument 1</p>
-<p style="padding-left: 40px;">If the alarm system is triggered, the police are notified.<br>The alarm system was triggered.<br>Therefore, the police were notified.</p>
-<p>Argument 2</p>
-<p style="padding-left: 40px;">If the police are notified, officers are dispatched.<br>The police were notified.<br>Therefore, officers were dispatched.</p>
-<p>Again, the statement, <span style="font-family: inherit; font-size: 1rem;">"The police were notified," </span>functions as both:</p>
-<ul>
-<li>a conclusion, and</li>
-<li>a premise.</li>
-</ul>
-<p>It is an intermediate conclusion.</p>
-<hr>
-<h3>Why Intermediate Conclusions Matter</h3>
-<p>Most important arguments are too complex to move directly from evidence to final conclusion.</p>
-<p>Instead, they proceed in stages.</p>
-<p style="padding-left: 40px;">A scientist may first establish a finding, then use that finding to support a theory.</p>
-<p style="padding-left: 40px;">A lawyer may first establish a fact, then use that fact to support a verdict.</p>
-<p style="padding-left: 40px;">A historian may first establish the reliability of a source, then use that source to support a broader interpretation.</p>
-<p>In each case, the argument is built from multiple smaller arguments connected by intermediate conclusions.</p>
-<hr>
-<h3>Finding Intermediate Conclusions</h3>
-<p>A useful question to ask is, <span style="font-family: inherit; font-size: 1rem;">"Does this statement need support, and does it also support something else?" </span>If the answer is yes, you have probably found an intermediate conclusion.</p>
-<p>Intermediate conclusions occupy the middle ground between premises and final conclusions. They are one of the defining features of compound arguments.</p>
-<hr>
-<h3>Summary</h3>
-<p>An <strong>intermediate conclusion</strong> is:</p>
-<ul>
-<li>the conclusion of one argument, and</li>
-<li>the premise of another argument.</li>
-</ul>
-<p>It acts as a logical bridge that connects smaller arguments into a larger structure. Learning to identify intermediate conclusions is the first step toward understanding how complex arguments are constructed.</p>
-
-<div style="margin: 18px 0;">
-  <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#9889; TRY IT &middot; FIND THE INTERMEDIATE CONCLUSION</div>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; &ldquo;The garden hose is frozen solid. Therefore, the temperature dropped below freezing overnight. Therefore, the outdoor pipes need to be checked for cracks.&rdquo; Which statement is the intermediate conclusion?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Ask yourself: which statement both needs support and supports something else?
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;">&ldquo;The temperature dropped below freezing overnight&rdquo; is the intermediate conclusion. It's the <strong>conclusion</strong> of the first argument (drawn from the frozen hose) and the <strong>premise</strong> of the second argument (that leads to checking the pipes).</div>
-      </details>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Read the two arguments</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
     </div>
-  </details>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Why They Matter and How to Find Them →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Why They Matter and How to Find Them" data-short="Why and how" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Why Intermediate Conclusions Matter</h3>
+    <p>Most important arguments are too complex to move directly from evidence to final conclusion.</p>
+    <p>Instead, they proceed in stages.</p>
+    <span class="ex">A scientist may first establish a finding, then use that finding to support a theory.</span>
+    <span class="ex">A lawyer may first establish a fact, then use that fact to support a verdict.</span>
+    <span class="ex">A historian may first establish the reliability of a source, then use that source to support a broader interpretation.</span>
+    <p>In each case, the argument is built from multiple smaller arguments connected by intermediate conclusions.</p>
+    <h3>Finding Intermediate Conclusions</h3>
+    <p>A useful question to ask is, “Does this statement need support, and does it also support something else?” If the answer is yes, you have probably found an intermediate conclusion.</p>
+    <p>Intermediate conclusions occupy the middle ground between premises and final conclusions. They are one of the defining features of compound arguments.</p>
+
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Find the middle statement</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Find the intermediate conclusion</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Which passage has one?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Roles in a passage</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The play</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w1"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The package</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w2"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The icy road</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>An <strong>intermediate conclusion</strong> is:</p>
+    <ul>
+      <li>the conclusion of one argument, and</li>
+      <li>the premise of another argument.</li>
+    </ul>
+    <p>It acts as a logical bridge that connects smaller arguments into a larger structure. Learning to identify intermediate conclusions is the first step toward understanding how complex arguments are constructed.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w08-3.02c-chaining-argument-forms-together.html"><b>Lesson 3.02c · Chaining Argument Forms Together →</b><span>How the famous forms link together to build longer arguments.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.02b<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w08-3.02b', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.02b · Intermediate Conclusions',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'“The lights are on in the house. Therefore, someone is home. Therefore, it is safe to knock.” Which statement is the intermediate conclusion?', opts:[
+      ['The lights are on in the house.', 0, 'This is the starting point. Nothing in the passage supports it, so it is a premise only.'],
+      ['Someone is home.', 1, 'Right. It is the conclusion of the first step and the premise of the second.'],
+      ['It is safe to knock.', 0, 'This is where the reasoning ends. It is the final conclusion and supports nothing else.'] ] },
+    a2: { type:'mc', n:'2', prompt:'Why is “The roads are wet” an intermediate conclusion?', opts:[
+      ['It is the first statement in the passage.', 0, 'Position is not the test. The roads statement is the middle of the chain, and it is defined by its two jobs.'],
+      ['It is the conclusion of Argument 1 and a premise of Argument 2.', 1, 'Yes. It is supported by the puddles and then used to support the claim about rain.'],
+      ['It is the claim the whole passage is trying to prove.', 0, 'That would make it the final conclusion. The passage ends with “it must have rained recently.”'],
+      ['It is a fact that everyone can see is true.', 0, 'Whether a statement is true does not decide its role. The role depends on how it is used in the argument.'] ] },
+    b1: { type:'mc', n:'1', prompt:'In the alarm example, which pair of statements are the premises of Argument 2?', opts:[
+      ['The alarm system was triggered. If the alarm system is triggered, the police are notified.', 0, 'These are the premises of Argument 1. Argument 2 starts from its conclusion.'],
+      ['If the police are notified, officers are dispatched. The police were notified.', 1, 'Right. The second premise is the conclusion of Argument 1, now used as support.'],
+      ['The police were notified. Officers were dispatched.', 0, '“Officers were dispatched” is the conclusion of Argument 2, not one of its premises.'],
+      ['If the alarm system is triggered, the police are notified. Officers were dispatched.', 0, 'This mixes a premise of Argument 1 with the final conclusion.'] ] },
+    b2: { type:'mc', n:'2', prompt:'Across the whole alarm passage, what does “The police were notified” do?', opts:[
+      ['It is a premise only.', 0, 'It is used as a premise in Argument 2, but Argument 1 also supports it. Both jobs count.'],
+      ['It is the final conclusion.', 0, 'The passage goes on to claim that officers were dispatched, so this is not the end of the reasoning.'],
+      ['It is both a conclusion and a premise.', 1, 'Yes. It is the conclusion of Argument 1 and a premise of Argument 2.'],
+      ['It is neither. It only restates an earlier claim.', 0, 'It is a new claim, supported by the alarm and used to support the dispatch.'] ] },
+    c1: { type:'sort', prompt:'Passage A: “Rain fell all night. So the river is high. So the bridge may flood.” Passage B: “The engine will not turn over, and the dashboard is dark. So the battery is dead. So we need a jump start.” Sort each statement by its role.', cats:['Premise only','Intermediate conclusion','Final conclusion'], items:[
+      ['(A) The river is high.', 1, 'Right. Rain supports it, and it supports the claim about the bridge.', 'Does it get support, and does it also support something else?'],
+      ['(B) The dashboard is dark.', 0, 'Right. It is a starting observation that nothing else supports here.', 'Is anything in the passage offered to support it?'],
+      ['(A) The bridge may flood.', 2, 'Right. It is where the reasoning ends, and it supports nothing further.', 'Does it support another statement in the passage?'],
+      ['(B) The battery is dead.', 1, 'Right. The engine and dashboard support it, and it supports the need for a jump start.', 'Does it get support, and does it also support something else?'],
+      ['(A) Rain fell all night.', 0, 'Right. It is the starting point of Passage A.', 'Is anything offered to support it?'],
+      ['(B) We need a jump start.', 2, 'Right. The reasoning ends here.', 'Does anything else in the passage depend on it?'] ] },
+    c2: { type:'mc', n:'2', prompt:'A scientist first establishes a finding, then uses that finding to support a theory. In the scientist’s reasoning, what role does the finding play?', opts:[
+      ['It is a premise only, because findings never need support.', 0, 'The finding is established first, so it has support of its own. That support is what makes it more than a starting point.'],
+      ['It is the final conclusion, because it is the main result.', 0, 'The scientist goes on to use it for the theory, so the reasoning does not end at the finding.'],
+      ['It is an intermediate conclusion, supported by earlier evidence and used to support the theory.', 1, 'Yes. It needs support and also supports something else.'],
+      ['It is an assertion, because the theory comes later.', 0, 'The finding is supported, so it is not an unsupported assertion.'] ] },
+    g1: { type:'mc', n:'1', prompt:'“The garden hose is frozen solid. Therefore, the temperature dropped below freezing overnight. Therefore, the outdoor pipes need to be checked for cracks.” Which statement is the intermediate conclusion?', opts:[
+      ['The garden hose is frozen solid.', 0, 'This is where the reasoning starts. Nothing in the passage supports it.'],
+      ['The outdoor pipes need to be checked for cracks.', 0, 'This is the final conclusion. Everything else exists to support it.'],
+      ['The temperature dropped below freezing overnight.', 1, 'Right. It is the conclusion of the first argument, drawn from the frozen hose, and the premise of the second, which leads to checking the pipes.'] ] },
+    g2: { type:'mc', n:'2', prompt:'Which passage contains an intermediate conclusion?', opts:[
+      ['“It is cold. It is also windy. So you should wear a coat.”', 0, 'Two premises support one conclusion directly. Nothing is both supported and used for support.'],
+      ['“Fish need water. Fish need food. Fish need space.”', 0, 'This lists three claims. None is offered to support another, so there is no argument here.'],
+      ['“The bell rang. So class has ended. So the hallway will fill with students.”', 1, 'Yes. “Class has ended” is supported by the bell and then supports the claim about the hallway.'],
+      ['“The bakery is closed, and the lights are off. So no one is there.”', 0, 'Two observations support a single conclusion. The conclusion is not used to support anything further.'] ] },
+    g3: { type:'sort', prompt:'Each item names a statement from a short passage. Decide its role. Passage A: “The test was canceled. So the grades will be posted late. So students should check the portal next week.” Passage B: “The price of flour rose, and the price of butter rose. So the bakery’s costs went up. So the bakery raised its prices.”', cats:['Premise only','Intermediate conclusion','Final conclusion'], items:[
+      ['(A) The grades will be posted late.', 1, 'Right. It follows from the cancellation and supports the advice about the portal.', 'Does it get support, and does it also support something else?'],
+      ['(B) The price of flour rose.', 0, 'Right. It is one of the two starting facts, and nothing supports it here.', 'Is anything offered to support it?'],
+      ['(B) The bakery raised its prices.', 2, 'Right. It is the end of the chain.', 'Is it used to support anything else?'],
+      ['(A) Students should check the portal next week.', 2, 'Right. It is the final conclusion of Passage A.', 'Does anything in the passage depend on it?'],
+      ['(B) The bakery’s costs went up.', 1, 'Right. The two price rises support it, and it supports the price change.', 'Does it get support, and does it also support something else?'] ] },
+    w1: { type:'worked', setup:'“The lights in the auditorium have dimmed. So the play is about to begin. So we should find our seats.”', steps:[
+      { prompt:'Which statement is the final conclusion?', opts:[
+        ['The lights in the auditorium have dimmed.', 0, 'This is the observation the reasoning starts from.'],
+        ['The play is about to begin.', 0, 'This supports the last claim, so the reasoning does not end here.'],
+        ['We should find our seats.', 1, 'Right. It is the last step, and nothing else depends on it.'] ] },
+      { prompt:'Which statement is the intermediate conclusion?', opts:[
+        ['The play is about to begin.', 1, 'Yes. The dimmed lights support it, and it supports finding seats.'],
+        ['The lights in the auditorium have dimmed.', 0, 'Nothing in the passage supports this. It is a premise only.'],
+        ['We should find our seats.', 0, 'This is the final conclusion and supports nothing else.'] ] },
+      { prompt:'Which pair of statements forms Argument 1?', opts:[
+        ['The lights have dimmed. Therefore, the play is about to begin.', 1, 'Right. Argument 1 ends at the intermediate conclusion.'],
+        ['The play is about to begin. Therefore, we should find our seats.', 0, 'This is Argument 2. Its premise is the conclusion of Argument 1.'],
+        ['The lights have dimmed. Therefore, we should find our seats.', 0, 'This skips the middle step, which is the very statement that links the two arguments.'] ] } ],
+      solution:'<ol><li>The final conclusion is <strong>“We should find our seats.”</strong></li><li>The intermediate conclusion is <strong>“The play is about to begin.”</strong> It is supported by the dimmed lights and supports the advice to find seats.</li><li>Argument 1: “The lights have dimmed. Therefore, the play is about to begin.” Argument 2: “The play is about to begin. Therefore, we should find our seats.”</li></ol>' },
+    w2: { type:'worked', setup:'“The tracking page shows the package left the warehouse. So it is on a truck. So it should arrive soon. So someone should be home to receive it.”', steps:[
+      { prompt:'Which statement is the final conclusion?', opts:[
+        ['Someone should be home to receive it.', 1, 'Right. It ends the chain.'],
+        ['It should arrive soon.', 0, 'This is used to support the advice about being home.'],
+        ['The tracking page shows the package left the warehouse.', 0, 'This is the starting observation.'] ] },
+      { prompt:'How many intermediate conclusions does the passage contain?', row:1, opts:[
+        ['One', 0, 'Check each middle statement. More than one is both supported and used as support.'],
+        ['Two', 1, 'Right. “It is on a truck” and “it should arrive soon” each follow from the statement before and support the one after.'],
+        ['Three', 0, 'The first and last statements are not intermediate. One is only a premise and one is the final conclusion.'] ] },
+      { prompt:'Which statement is a premise only?', opts:[
+        ['It is on a truck.', 0, 'The tracking page supports this, so it is not a premise only.'],
+        ['The tracking page shows the package left the warehouse.', 1, 'Yes. Nothing in the passage supports it, so it only supports something else.'],
+        ['It should arrive soon.', 0, 'The truck statement supports this, so it is also a conclusion.'] ] } ],
+      solution:'<ol><li>The final conclusion is <strong>“Someone should be home to receive it.”</strong></li><li>The chain has <strong>two</strong> intermediate conclusions: “It is on a truck” and “It should arrive soon.”</li><li>The only <strong>premise only</strong> is “The tracking page shows the package left the warehouse.”</li></ol>' },
+    w3: { type:'worked', setup:'Passage 1: “The road is icy. So the school will close.” Passage 2: “The forecast says freezing rain. So the road is icy. So the school will close.”', steps:[
+      { prompt:'In Passage 1, what role does “The road is icy” play?', opts:[
+        ['Premise only', 1, 'Right. Nothing in Passage 1 supports it, and it supports the closing.'],
+        ['Intermediate conclusion', 0, 'An intermediate conclusion needs support from another statement. None is given in Passage 1.'],
+        ['Final conclusion', 0, 'The passage goes on to claim the school will close.'] ] },
+      { prompt:'In Passage 2, what role does “The road is icy” play?', opts:[
+        ['Premise only', 0, 'In this passage the forecast is offered as its support.'],
+        ['Intermediate conclusion', 1, 'Yes. The forecast supports it, and it supports the closing.'],
+        ['Final conclusion', 0, 'The school closing is still the last step.'] ] },
+      { prompt:'What explains the change in role?', opts:[
+        ['The statement itself became truer.', 0, 'Truth does not change a statement’s role in an argument.'],
+        ['Passage 2 offers support for the statement, and Passage 1 does not.', 1, 'Right. A statement’s role depends on how the passage uses it.'],
+        ['Passage 2 uses different words.', 0, 'The words of the statement are identical in both. What differs is the support around it.'] ] } ],
+      solution:'<ol><li>In Passage 1, “The road is icy” is a <strong>premise only</strong>.</li><li>In Passage 2, it is an <strong>intermediate conclusion</strong>: the forecast supports it, and it supports the closing.</li><li>The same sentence can play different roles. What matters is whether the passage <strong>supports it</strong> and <strong>uses it to support something else</strong>.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

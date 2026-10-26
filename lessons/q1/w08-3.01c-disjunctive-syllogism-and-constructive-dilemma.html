@@ -1,289 +1,798 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.01c Disjunctive Syllogism and Constructive Dilemma</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Disjunctive Syllogism and Constructive Dilemma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 8</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.01c</b> · More on Arguments</div>
+    <h1>Disjunctive Syllogism and Constructive Dilemma</h1>
+    <p class="focus">Reasoning from either–or statements, and combining them with if–then statements.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">8 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: disjunctive syllogism and constructive dilemma">
+    <svg viewBox="0 0 360 210">
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <text x="89" y="16" font-size="10" font-weight="700" letter-spacing="1" fill="#67308F">DISJUNCTIVE SYLLOGISM</text>
+        <rect x="14" y="26" width="150" height="38" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="89" y="51" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Either P or Q</text>
+        <rect x="14" y="72" width="150" height="34" fill="#fff" stroke="#0E1C42" stroke-width="1.8"/>
+        <text x="89" y="95" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Not P</text>
+        <rect x="14" y="140" width="150" height="42" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+        <text x="89" y="167" font-family="EB Garamond, serif" font-size="18" font-weight="600" fill="#0E1C42">so Q</text>
+        <text x="270" y="16" font-size="10" font-weight="700" letter-spacing="1" fill="#67308F">CONSTRUCTIVE DILEMMA</text>
+        <rect x="196" y="26" width="150" height="38" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="271" y="51" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Either P or R</text>
+        <rect x="196" y="82" width="70" height="34" fill="#fff" stroke="#0E1C42" stroke-width="1.8"/>
+        <text x="231" y="105" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">P → Q</text>
+        <rect x="276" y="82" width="70" height="34" fill="#fff" stroke="#0E1C42" stroke-width="1.8"/>
+        <text x="311" y="105" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">R → S</text>
+        <rect x="206" y="140" width="130" height="42" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+        <text x="271" y="167" font-family="EB Garamond, serif" font-size="18" font-weight="600" fill="#0E1C42">so Q or S</text>
+      </g>
+      <line x1="180" y1="10" x2="180" y2="196" stroke="#CFC3A6" stroke-width="1.5" stroke-dasharray="5 5"/>
+      <path d="M89 108 V134 M83 127 L89 137 L95 127" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M231 118 V132 M311 118 V132 M231 132 L271 136 M311 132 L271 136" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M265 129 L271 139 L277 129" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M231 66 V80 M311 66 V80" stroke="#0E1C42" stroke-width="2" fill="none"/>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define a disjunction and its disjuncts.</li>
+      <li>State disjunctive syllogism and explain why affirming a disjunct fails.</li>
+      <li>State constructive dilemma as two conditionals plus one either–or statement.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div><div><b>Sheet 05 · Guided practice</b><span>Classify and complete arguments, with feedback on each answer</span></div><div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Disjunctive Syllogism →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="Disjunctive Syllogism" data-short="Disjunctive" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Reasoning with “Either–Or”</h4>
+    <p>So far, we’ve studied reasoning built from if–then statements. Now we turn to another common structure: the <strong>either–or</strong> statement. An either–or statement presents two possibilities:</p>
+    <span class="ex">Either A or B.</span>
+    <p>In logic, this is called a <strong>disjunction</strong> and the options (A and B) are called the <strong>disjuncts</strong>. There are reliable ways to reason from disjunctions. The most important is the <strong>Disjunctive Syllogism</strong>.</p>
+    <h4>Disjunctive Syllogism</h4>
+    <h3>The Pattern</h3>
+    <span class="ex">Either P or Q<br>Not P<br>Therefore, Q</span>
+    <p>In plain English: If there are only two possibilities, and one of them is ruled out, then the other must be true.</p>
+    <h3>Example</h3>
+    <span class="ex">Either the meeting is today or it is tomorrow.<br>It is not today.<br>Therefore, it is tomorrow.</span>
+    <p>This reasoning is solid. If those are the only two options, eliminating one forces the other. Of course, the argument may contain a false dichotomy. The meeting might be next week, not today or tomorrow. But that point would challenge the <strong>truth of the first premise</strong>, not the <strong>validity</strong> of the argument. <em>Assuming all the premises are true</em>, that the meeting is (in truth) only either today or tomorrow and it is not today, then the conclusion is true too.</p>
+    <h3>Another Example</h3>
+    <span class="ex">Either the suspect was inside the building or outside the building.<br>He was not inside the building.<br>Therefore, he was outside the building.</span>
+    <p>Again, once one option is denied, the other must follow. This form is always valid, as long as the “either–or” really does cover all possibilities.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Rule out an option</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · A Common Mistake →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 8</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.01c Disjunctive Syllogism and Constructive Dilemma</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<h2>Reasoning with “Either–Or”</h2>
-<p>So far, we’ve studied reasoning built from if–then statements. Now we turn to another common structure: the <strong>either–or</strong> statement. An either–or statement presents two possibilities: <span style="font-family: inherit; font-size: 1rem;">Either A or B.</span></p>
-<p>In logic, this is called a <strong>disjunction&nbsp;</strong>and the options--A and B--are called the&nbsp;<strong>disjuncts</strong>. There are reliable ways to reason from disjunctions. The most important is the <strong>Disjunctive Syllogism</strong>.</p>
-<hr>
-<h2>Disjunctive Syllogism</h2>
-<h3>The Pattern</h3>
-<p style="padding-left: 40px;">Either P or Q<br>Not P<br>Therefore, Q</p>
-<p>In plain English: If there are only two possibilities, and one of them is ruled out, then the other must be true.</p>
-<hr>
-<h3>Example</h3>
-<p style="padding-left: 40px;">Either the meeting is today or it is tomorrow.<br>It is not today.<br>Therefore, it is tomorrow.</p>
-<p>This reasoning is solid. If those are the only two options, eliminating one forces the other. Of course, the argument may contain a false dichotomy. The meeting might be on Thursday, not on today or tomorrow. But that point would challenge the&nbsp;<strong>truth of the first premise</strong>,&nbsp;not the <strong>validity</strong> of the argument.&nbsp;<em>Assuming all the premises are true</em>--that the meeting is (in truth) only either today or tomorrow and it is not today--then the conclusion is true too.</p>
-<hr>
-<h3>Another Example</h3>
-<p style="padding-left: 40px;">Either the suspect was inside the building or outside the building.<br>He was not inside the building.<br>Therefore, he was outside the building.</p>
-<p>Again, once one option is denied, the other must follow. This form is always valid — as long as the “either–or” really does cover all possibilities.</p>
-<hr>
-<h2>A Common Mistake</h2>
-<p>Students sometimes reason this way:</p>
-<p style="padding-left: 40px;">Either P or Q<br>P<br>Therefore, not Q</p>
-<p>This does <strong>not</strong> always work. For example:</p>
-<p style="padding-left: 40px;">Either we will study tonight or watch a movie.<br>We will study tonight.<br>Therefore, we will not watch a movie.</p>
-<p>That conclusion does not necessarily follow. We might do both. In everyday English, “either–or” often allows overlap. So we must be careful.</p>
-<hr>
-<h2>From Conditionals to Dilemmas</h2>
-<p>Now let’s connect this to what you already know.</p>
-<p>Earlier, you learned how to reason with conditionals:</p>
-<ul>
-<li>
-<p><strong>Modus Ponens</strong>:<br>If P, then Q.<br>P.<br>Therefore, Q.</p>
-</li>
-<li>
-<p><strong>Hypothetical Syllogism</strong>:<br>If P, then Q.<br>If Q, then R.<br>Therefore, if P, then R.</p>
-</li>
-</ul>
-<p>Now imagine combining conditional reasoning with an either–or structure. That combination produces the <strong>Constructive Dilemma</strong>.</p>
-<hr>
-<h2>Constructive Dilemma</h2>
-<p>You can think of Constructive Dilemma as <span style="font-family: inherit; font-size: 1rem;">two conditionals + one either–or statement.</span></p>
-<h3>The Pattern</h3>
-<p style="padding-left: 40px;">If P, then Q<br>If R, then S<br>Either P or R<br>Therefore, either Q or S</p>
-<hr>
-<h2>Why It Works</h2>
-<p>Look closely at what is happening. You are given two conditional guarantees:</p>
-<ul>
-<li>
-<p>If P happens, Q must follow.</p>
-</li>
-<li>
-<p>If R happens, S must follow.</p>
-</li>
-</ul>
-<p>Then you are told:</p>
-<ul>
-<li>
-<p>Either P or R must happen.</p>
-</li>
-</ul>
-<p>So no matter which option occurs, a corresponding consequence must occur.</p>
-<p>It is like this:</p>
-<ul>
-<li>
-<p>Path 1 leads to Outcome 1.</p>
-</li>
-<li>
-<p>Path 2 leads to Outcome 2.</p>
-</li>
-<li>
-<p>One of the paths must be taken.</p>
-</li>
-<li>
-<p>Therefore, one of the outcomes must occur.</p>
-</li>
-</ul>
-<p>This combines:</p>
-<ul>
-<li>
-<p>The <strong>certainty of conditionals</strong>, and</p>
-</li>
-<li>
-<p>The <strong>either–or structure of disjunctive reasoning</strong>.</p>
-</li>
-</ul>
-<hr>
-<h2>Example</h2>
-<p style="padding-left: 40px;">If we raise interest rates, borrowing will decrease.<br>If we lower interest rates, inflation will rise.<br>Either we will raise rates or lower rates.<br>Therefore, either borrowing will decrease or inflation will rise.</p>
-<p>Each possibility carries its own guaranteed result. Since one of the possibilities must happen, one of the results must follow.</p>
-<hr>
-<h2>Seeing the Structure Clearly</h2>
-<p>Constructive Dilemma is not mysterious. It is simply:</p>
-<ul>
-<li>
-<p>Two “if–then” guarantees,</p>
-</li>
-<li>
-<p>Plus one “either–or” choice,</p>
-</li>
-<li>
-<p>Leading to an “either–or” conclusion.</p>
-</li>
-</ul>
-<p>It puts together what you already know about:</p>
-<ul>
-<li>
-<p>Conditional reasoning, and</p>
-</li>
-<li>
-<p>Disjunctive reasoning.</p>
-</li>
-</ul>
-<hr>
-<h2>Summary</h2>
-<p>In this lesson you learned two important forms:</p>
-<h3>Disjunctive Syllogism</h3>
-<p style="padding-left: 40px;">Either P or Q<br>Not P<br>Therefore, Q</p>
-<h3>Constructive Dilemma</h3>
-<p style="padding-left: 40px;">If P → Q<br>If R → S<br>Either P or R<br>Therefore, Q or S</p>
-<p>Disjunctive Syllogism eliminates an option. Constructive Dilemma guarantees that one of several consequences must occur.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; VALID DISJUNCTIVE SYLLOGISM, INVALID, OR CONSTRUCTIVE DILEMMA?</div>
-  <div class="widget-question">Classify each argument below.</div>
-
-  <div class="widget-row" data-correct="1" data-fb="Right. &ldquo;Either or&rdquo; can allow overlap in everyday English &mdash; she could ride her bike to the bus stop. Affirming one disjunct doesn't rule out the other." data-hint="Could both options actually be true at once here, the way studying and watching a movie both could be?">
-    <div class="widget-row-prompt">1. Either she'll take the bus or ride her bike. She's taking the bus. Therefore, she won't ride her bike.</div>
-    <div class="widget-options">
-      <button data-choice="0">Valid: Disjunctive Syllogism</button>
-      <button data-choice="1">Invalid: Affirms a Disjunct</button>
-      <button data-choice="2">Valid: Constructive Dilemma</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="A Common Mistake" data-short="Mistake" data-kind="Learn" data-time="6">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>A Common Mistake</h4>
+    <p>Students sometimes reason this way:</p>
+    <span class="ex">Either P or Q<br>P<br>Therefore, not Q</span>
+    <p>This does <strong>not</strong> always work. For example:</p>
+    <span class="ex">Either we will study tonight or watch a movie.<br>We will study tonight.<br>Therefore, we will not watch a movie.</span>
+    <p>That conclusion does not necessarily follow. We might do both. In everyday English, “either–or” often allows overlap. So we must be careful.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Does it follow?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
-  </div>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. One option is explicitly ruled out (not lost), so the other must be true &mdash; textbook disjunctive syllogism." data-hint="Is a possibility being denied rather than affirmed?">
-    <div class="widget-row-prompt">2. Either the package was lost or it was stolen. It wasn't lost. Therefore, it was stolen.</div>
-    <div class="widget-options">
-      <button data-choice="0">Valid: Disjunctive Syllogism</button>
-      <button data-choice="1">Invalid: Affirms a Disjunct</button>
-      <button data-choice="2">Valid: Constructive Dilemma</button>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · From Conditionals to Dilemmas →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="From Conditionals to Dilemmas" data-short="Dilemmas" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>From Conditionals to Dilemmas</h4>
+    <p>Now let’s connect this to what you already know.</p>
+    <p>Earlier, you learned how to reason with conditionals:</p>
+    <ul>
+      <li><strong>Modus Ponens</strong>:<br>If P, then Q.<br>P.<br>Therefore, Q.</li>
+      <li><strong>Hypothetical Syllogism</strong>:<br>If P, then Q.<br>If Q, then R.<br>Therefore, if P, then R.</li>
+    </ul>
+    <p>Now imagine combining conditional reasoning with an either–or structure. That combination produces the <strong>Constructive Dilemma</strong>.</p>
+    <h4>Constructive Dilemma</h4>
+    <p>You can think of Constructive Dilemma as two conditionals + one either–or statement.</p>
+    <h3>The Pattern</h3>
+    <span class="ex">If P, then Q<br>If R, then S<br>Either P or R<br>Therefore, either Q or S</span>
+    <h4>Why It Works</h4>
+    <p>Look closely at what is happening. You are given two conditional guarantees:</p>
+    <ul>
+      <li>If P happens, Q must follow.</li>
+      <li>If R happens, S must follow.</li>
+    </ul>
+    <p>Then you are told:</p>
+    <ul>
+      <li>Either P or R must happen.</li>
+    </ul>
+    <p>So no matter which option occurs, a corresponding consequence must occur.</p>
+    <p>It is like this:</p>
+    <ul>
+      <li>Path 1 leads to Outcome 1.</li>
+      <li>Path 2 leads to Outcome 2.</li>
+      <li>One of the paths must be taken.</li>
+      <li>Therefore, one of the outcomes must occur.</li>
+    </ul>
+    <p>This combines:</p>
+    <ul>
+      <li>The <strong>certainty of conditionals</strong>, and</li>
+      <li>The <strong>either–or structure of disjunctive reasoning</strong>.</li>
+    </ul>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Parts of a dilemma</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
     </div>
-  </div>
 
-  <div class="widget-row" data-correct="2" data-fb="Right. Two conditional guarantees, plus an either-or covering the options &mdash; exactly the shape of a constructive dilemma, even though both branches land on the same outcome." data-hint="Are there two if-then guarantees combined with an either-or premise?">
-    <div class="widget-row-prompt">3. If we cut the budget, morale drops. If we increase the workload, morale drops. Either we cut the budget or increase the workload. Therefore, morale drops.</div>
-    <div class="widget-options">
-      <button data-choice="0">Valid: Disjunctive Syllogism</button>
-      <button data-choice="1">Invalid: Affirms a Disjunct</button>
-      <button data-choice="2">Valid: Constructive Dilemma</button>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Constructive Dilemma in Use →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Constructive Dilemma in Use" data-short="In use" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Example</h4>
+    <span class="ex">If we raise interest rates, borrowing will decrease.<br>If we lower interest rates, inflation will rise.<br>Either we will raise rates or lower rates.<br>Therefore, either borrowing will decrease or inflation will rise.</span>
+    <p>Each possibility carries its own guaranteed result. Since one of the possibilities must happen, one of the results must follow.</p>
+    <h4>Seeing the Structure Clearly</h4>
+    <p>Constructive Dilemma is not mysterious. It is simply:</p>
+    <ul>
+      <li>Two “if–then” guarantees,</li>
+      <li>Plus one “either–or” choice,</li>
+      <li>Leading to an “either–or” conclusion.</li>
+    </ul>
+    <p>It puts together what you already know about:</p>
+    <ul>
+      <li>Conditional reasoning, and</li>
+      <li>Disjunctive reasoning.</li>
+    </ul>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Read the dilemma</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="d1"></div><div data-q="d2"></div></div>
     </div>
+
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Classify the arguments</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Complete the syllogism</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Draw the conclusion</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="14">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The entry point</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The ticket sales</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The store opening</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>In this lesson you learned two important forms:</p>
+    <h3>Disjunctive Syllogism</h3>
+    <span class="ex">Either P or Q<br>Not P<br>Therefore, Q</span>
+    <h3>Constructive Dilemma</h3>
+    <span class="ex">If P → Q<br>If R → S<br>Either P or R<br>Therefore, Q or S</span>
+    <p>Disjunctive Syllogism eliminates an option. Constructive Dilemma guarantees that one of several consequences must occur. Affirming a disjunct (Either P or Q, P, therefore not Q) is <strong>not valid</strong>.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w08-3.02a-why-arguments-need-support.html"><b>Lesson 3.02a · Why Arguments Need Support →</b><span>Why premises themselves often need arguments of their own.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.01c<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w08-3.01c', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.01c · Disjunctive Syllogism and Constructive Dilemma',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "n": "1",
+  "prompt": "Either the file was saved to the desktop or it was saved to the cloud. It is not on the desktop. What follows by disjunctive syllogism?",
+  "opts": [
+   [
+    "It was saved to both places.",
+    0,
+    "Ruling out one option does not add the other as a second location. It leaves the other."
+   ],
+   [
+    "It was never saved.",
+    0,
+    "The first premise gives only two possibilities. The second premise rules out one of them."
+   ],
+   [
+    "It was saved to the cloud.",
+    1,
+    "Yes. With one option ruled out, the other must be true."
+   ],
+   [
+    "It is not in the cloud either.",
+    0,
+    "The second premise rules out only the desktop."
+   ]
+  ]
+ },
+ "a2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "Suppose the meeting turns out to be next week, not today or tomorrow. What does that show about the argument “Either today or tomorrow; not today; so tomorrow”?",
+  "opts": [
+   [
+    "The argument is invalid.",
+    0,
+    "Validity asks whether the conclusion follows if the premises are true. It does here."
+   ],
+   [
+    "Disjunctive syllogism is unreliable.",
+    0,
+    "The form is reliable. A premise failed, not the form."
+   ],
+   [
+    "The second premise is false.",
+    0,
+    "The second premise (“not today”) can still be true. The either–or premise is what failed."
+   ],
+   [
+    "The first premise is false, but the form is still valid.",
+    1,
+    "Right. This is a false dichotomy. It challenges the truth of a premise, not the validity of the argument."
+   ]
+  ]
+ },
+ "b1": {
+  "type": "mc",
+  "n": "1",
+  "prompt": "Sam is on the swim team or the track team. Sam is on the swim team. Therefore, Sam is not on the track team. Which verdict is correct?",
+  "opts": [
+   [
+    "Valid. This is disjunctive syllogism.",
+    0,
+    "Disjunctive syllogism rules an option out. Here an option is affirmed."
+   ],
+   [
+    "Valid, because the either–or covers every case.",
+    0,
+    "The either–or may cover every case and still allow both. Overlap is the problem."
+   ],
+   [
+    "Not valid. Sam might be on both teams.",
+    1,
+    "Right. Affirming one option does not rule out the other when overlap is possible."
+   ],
+   [
+    "Not valid, because the first premise is false.",
+    0,
+    "The premise can be true. The pattern is what fails."
+   ]
+  ]
+ },
+ "b2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "Which added premise would make “Either P or Q. P. Therefore, not Q” safe to rely on?",
+  "opts": [
+   [
+    "Q is true.",
+    0,
+    "This contradicts the conclusion."
+   ],
+   [
+    "P is probably true.",
+    0,
+    "Probably is not enough. The problem is that both could be true."
+   ],
+   [
+    "P and Q cannot both be true.",
+    1,
+    "Right. With overlap ruled out, affirming one option rules out the other."
+   ],
+   [
+    "Either P or Q is a common saying.",
+    0,
+    "How common a saying is has no bearing on whether both options can be true."
+   ]
+  ]
+ },
+ "c1": {
+  "type": "mc",
+  "n": "1",
+  "prompt": "How many premises does a constructive dilemma have?",
+  "opts": [
+   [
+    "Two, both either–or statements",
+    0,
+    "The pattern has one either–or statement and two conditionals."
+   ],
+   [
+    "Two, both if–then statements",
+    0,
+    "The pattern also needs the either–or statement."
+   ],
+   [
+    "Three: two if–then statements and one either–or statement",
+    1,
+    "Right. Two conditional guarantees plus one either–or."
+   ],
+   [
+    "Four: two if–then statements and two either–or statements",
+    0,
+    "There is only one either–or premise. The other either–or is the conclusion."
+   ]
+  ]
+ },
+ "c2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "Complete the pattern. If P, then Q. If R, then S. ____. Therefore, either Q or S. Which premise goes in the blank?",
+  "opts": [
+   [
+    "Either Q or S",
+    0,
+    "That is the conclusion, not a premise."
+   ],
+   [
+    "Either P or S",
+    0,
+    "This mixes the two conditionals. P and S do not belong together."
+   ],
+   [
+    "Either Q or R",
+    0,
+    "This mixes a result with a starting point."
+   ],
+   [
+    "Either P or R",
+    1,
+    "Yes. The either–or premise offers the two starting points, P and R."
+   ]
+  ]
+ },
+ "d1": {
+  "type": "mc",
+  "n": "1",
+  "prompt": "In the interest-rate example, which statement is the conclusion?",
+  "opts": [
+   [
+    "If we raise interest rates, borrowing will decrease.",
+    0,
+    "This is the first conditional premise."
+   ],
+   [
+    "Either we will raise rates or lower rates.",
+    0,
+    "This is the either–or premise."
+   ],
+   [
+    "Either borrowing will decrease or inflation will rise.",
+    1,
+    "Right. The conclusion is the either–or statement about the two results."
+   ],
+   [
+    "If we lower interest rates, inflation will rise.",
+    0,
+    "This is the second conditional premise."
+   ]
+  ]
+ },
+ "d2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "What does a constructive dilemma guarantee?",
+  "opts": [
+   [
+    "That both results will happen",
+    0,
+    "The premises say one path is taken, so only its result is guaranteed."
+   ],
+   [
+    "That P will happen",
+    0,
+    "The either–or premise says P or R. It does not say which."
+   ],
+   [
+    "That Q will happen",
+    0,
+    "Q follows only if P is the path taken."
+   ],
+   [
+    "That at least one of the two results will happen",
+    1,
+    "Right. One of the paths must be taken, so one of the results must occur."
+   ]
+  ]
+ },
+ "g1": {
+  "type": "sort",
+  "prompt": "Classify each argument below.",
+  "cats": [
+   "Valid: Disjunctive Syllogism",
+   "Invalid: Affirms a Disjunct",
+   "Valid: Constructive Dilemma"
+  ],
+  "items": [
+   [
+    "Either she’ll take the bus or ride her bike. She’s taking the bus. Therefore, she won’t ride her bike.",
+    1,
+    "Right. “Either or” can allow overlap in everyday English: she could ride her bike to the bus stop. Affirming one disjunct does not rule out the other.",
+    "Could both options actually be true at once here, the way studying and watching a movie both could be?"
+   ],
+   [
+    "Either the package was lost or it was stolen. It wasn’t lost. Therefore, it was stolen.",
+    0,
+    "Right. One option is explicitly ruled out (not lost), so the other must be true. Disjunctive syllogism.",
+    "Is a possibility being denied rather than affirmed?"
+   ],
+   [
+    "If we cut the budget, morale drops. If we increase the workload, morale drops. Either we cut the budget or increase the workload. Therefore, morale drops.",
+    2,
+    "Right. Two conditional guarantees plus an either–or covering the options: the shape of a constructive dilemma, even though both branches land on the same outcome.",
+    "Are there two if–then guarantees combined with an either–or premise?"
+   ],
+   [
+    "Either the key is in my bag or it is on the table. It is not in my bag. Therefore, it is on the table.",
+    0,
+    "Right. The bag option is denied, so the table option follows.",
+    "Is one option denied?"
+   ],
+   [
+    "Either the bakery sells muffins or it sells scones. It sells muffins. Therefore, it does not sell scones.",
+    1,
+    "Right. A bakery can sell both. Affirming one disjunct does not deny the other.",
+    "Could both options be true here?"
+   ],
+   [
+    "If we take the highway, we will hit traffic. If we take the back roads, we will arrive late. Either we take the highway or the back roads. Therefore, either we will hit traffic or we will arrive late.",
+    2,
+    "Right. Two conditionals, one either–or on the starting points, and an either–or on the results.",
+    "Count the conditionals and look for the either–or on their starting points."
+   ]
+  ]
+ },
+ "g2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "Either the bridge is closed or the tunnel is closed. ____. Therefore, the tunnel is closed. Which premise makes this a valid disjunctive syllogism?",
+  "opts": [
+   [
+    "The bridge is closed.",
+    0,
+    "Affirming the bridge option does not tell you about the tunnel. Both could be closed."
+   ],
+   [
+    "The tunnel is open.",
+    0,
+    "This denies the tunnel option, which contradicts the conclusion."
+   ],
+   [
+    "Either the bridge or the tunnel will reopen soon.",
+    0,
+    "This adds a new either–or. It does not rule out the bridge option."
+   ],
+   [
+    "The bridge is open.",
+    1,
+    "Yes. Denying the bridge disjunct leaves the tunnel."
+   ]
+  ]
+ },
+ "g3": {
+  "type": "mc",
+  "n": "3",
+  "prompt": "If the vote passes, taxes rise. If the vote fails, services are cut. Either the vote passes or it fails. Which conclusion follows validly?",
+  "opts": [
+   [
+    "Taxes rise.",
+    0,
+    "This is the result of only one path. The premises do not say which path is taken."
+   ],
+   [
+    "Taxes rise and services are cut.",
+    0,
+    "Only one path is taken, so only one result is guaranteed."
+   ],
+   [
+    "Either taxes rise or services are cut.",
+    1,
+    "Yes. One path must be taken, so one of the two results follows."
+   ],
+   [
+    "Either the vote passes or services are cut.",
+    0,
+    "This mixes a starting point with a result."
+   ]
+  ]
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "“Either the culprit came in through the window or through the door. The door was locked from the inside and was not forced.”",
+  "steps": [
+   {
+    "prompt": "Which two options does the first statement give?",
+    "opts": [
+     [
+      "The window was locked or the door was locked.",
+      0,
+      "The statement is about how the culprit came in, not what was locked."
+     ],
+     [
+      "The culprit came in through the window, or through the door.",
+      1,
+      "Right. These are the disjuncts."
+     ],
+     [
+      "The culprit is inside or outside.",
+      0,
+      "That is a different either–or. This one is about the entry point."
+     ]
+    ]
+   },
+   {
+    "prompt": "What does the second statement do with those options?",
+    "opts": [
+     [
+      "It rules out the door.",
+      1,
+      "Right. A door locked from the inside and not forced means the culprit did not come through it."
+     ],
+     [
+      "It affirms the window.",
+      0,
+      "The statement says nothing about the window."
+     ],
+     [
+      "It affirms the door.",
+      0,
+      "The door is described as locked and unforced, so it is ruled out, not affirmed."
+     ]
+    ]
+   },
+   {
+    "prompt": "What follows by disjunctive syllogism?",
+    "opts": [
+     [
+      "The culprit came in through both.",
+      0,
+      "Ruling out one option leaves the other. It does not add a second."
+     ],
+     [
+      "The culprit came in through the window.",
+      1,
+      "Yes."
+     ],
+     [
+      "The culprit never came in.",
+      0,
+      "The first statement gave two entry points. Ruling one out leaves the other."
+     ]
+    ]
+   },
+   {
+    "prompt": "A detective objects: “Perhaps the culprit was already inside.” What does the objection challenge?",
+    "opts": [
+     [
+      "The first premise, which may be a false dichotomy",
+      1,
+      "Right. It denies that the window and door are the only options. The form of the argument is still valid."
+     ],
+     [
+      "The validity of the form",
+      0,
+      "The form is fine. If the either–or were true, the conclusion would follow."
+     ],
+     [
+      "The second premise, which is certainly false",
+      0,
+      "The objection says nothing about the door being locked."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The <strong>disjuncts<\/strong> are “through the window” and “through the door.”<\/li><li>The door is <strong>ruled out<\/strong>.<\/li><li>By disjunctive syllogism: <strong>the culprit came in through the window<\/strong>.<\/li><li>The detective’s objection attacks the <strong>truth of the first premise<\/strong> (a false dichotomy). It does not make the argument invalid.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "“If the club sells tickets in advance, it must print them. If it sells tickets at the door, it must hire a cashier. The club will sell tickets either in advance or at the door.”",
+  "steps": [
+   {
+    "prompt": "Which statement is the either–or premise?",
+    "opts": [
+     [
+      "If the club sells tickets in advance, it must print them.",
+      0,
+      "This is a conditional premise."
+     ],
+     [
+      "The club will sell tickets either in advance or at the door.",
+      1,
+      "Yes. It offers the two starting points."
+     ],
+     [
+      "If it sells tickets at the door, it must hire a cashier.",
+      0,
+      "This is a conditional premise."
+     ]
+    ]
+   },
+   {
+    "prompt": "What conclusion follows?",
+    "opts": [
+     [
+      "The club must print tickets and hire a cashier.",
+      0,
+      "Only one path is taken, so only one result is guaranteed."
+     ],
+     [
+      "The club must print tickets.",
+      0,
+      "This is the result of only one path."
+     ],
+     [
+      "Either the club must print tickets or it must hire a cashier.",
+      1,
+      "Right. This is the constructive dilemma conclusion."
+     ]
+    ]
+   },
+   {
+    "prompt": "Does the conclusion tell you which one the club must do?",
+    "opts": [
+     [
+      "Yes. It must print tickets.",
+      0,
+      "The conclusion is an either–or. It does not say which."
+     ],
+     [
+      "No. Only that at least one of the two is required.",
+      1,
+      "Right. Which result occurs depends on which path the club takes."
+     ]
+    ],
+    "row": 1
+   }
+  ],
+  "solution": "<ol><li>The either–or premise is <strong>“in advance or at the door.”<\/strong> The conditionals tie each choice to a result.<\/li><li>Conclusion: <strong>Either the club must print tickets or it must hire a cashier.<\/strong><\/li><li>A constructive dilemma guarantees that <em>at least one<\/em> result happens. It does not say which.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "“Either the store opens at 9 or the manager is late. The store opens at 9. Therefore, the manager is not late.”",
+  "steps": [
+   {
+    "prompt": "What does the second premise do with the either–or?",
+    "opts": [
+     [
+      "It affirms one disjunct.",
+      1,
+      "Right. “The store opens at 9” is the first option, affirmed."
+     ],
+     [
+      "It denies one disjunct.",
+      0,
+      "Look at whether the store opening at 9 is said to be true or false."
+     ]
+    ],
+    "row": 1
+   },
+   {
+    "prompt": "Is the argument valid?",
+    "opts": [
+     [
+      "Yes. This is disjunctive syllogism.",
+      0,
+      "Disjunctive syllogism denies a disjunct. This one affirms it."
+     ],
+     [
+      "No. It affirms a disjunct, and both options could be true.",
+      1,
+      "Right. The store could open at 9 and the manager could still be late, perhaps because a coworker opened."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which second premise and conclusion would make it a valid disjunctive syllogism?",
+    "opts": [
+     [
+      "The manager is late. Therefore, the store does not open at 9.",
+      0,
+      "This affirms the second disjunct and denies the first. It is the same mistake."
+     ],
+     [
+      "The store does not open at 9. Therefore, the manager is late.",
+      1,
+      "Yes. Denying one disjunct leaves the other."
+     ],
+     [
+      "The store opens at 9. Therefore, the manager is late.",
+      0,
+      "Affirming the first option does not make the second true either."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The second premise <strong>affirms a disjunct<\/strong> (the store opens at 9).<\/li><li>That is <strong>not valid<\/strong>: both options could be true, so affirming one does not rule out the other.<\/li><li>Repair: <strong>deny<\/strong> one disjunct. “The store does not open at 9. Therefore, the manager is late” is a valid disjunctive syllogism.<\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

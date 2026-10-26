@@ -1,344 +1,881 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.03c Testing Famous Invalid Forms</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Testing Famous Invalid Forms</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 9</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.03c · Counterexamples</b></div>
+    <h1>Testing Famous Invalid Forms</h1>
+    <p class="focus">Four invalid forms that imitate valid ones, each tested with the counterexample method.</p>
+    <div class="chips"><span class="chip">≈ 75 min</span><span class="chip">8 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: four invalid argument forms, each marked invalid">
+    <svg viewBox="0 0 360 210">
+      <rect x="6" y="8" width="170" height="92" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="91" y="28" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="0.6">AFFIRMING THE CONSEQUENT</text>
+      <text x="91" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">If P then Q. Q.</text>
+      <text x="91" y="72" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">So P.</text>
+      <text x="91" y="91" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.5">INVALID</text>
+      <rect x="184" y="8" width="170" height="92" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="269" y="28" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="0.6">DENYING THE ANTECEDENT</text>
+      <text x="269" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">If P then Q. Not P.</text>
+      <text x="269" y="72" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">So not Q.</text>
+      <text x="269" y="91" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.5">INVALID</text>
+      <rect x="6" y="108" width="170" height="92" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="91" y="128" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="0.6">AFFIRMING ONE DISJUNCT</text>
+      <text x="91" y="154" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Either P or Q. P.</text>
+      <text x="91" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">So not Q.</text>
+      <text x="91" y="191" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.5">INVALID</text>
+      <rect x="184" y="108" width="170" height="92" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="269" y="128" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="0.6">SHARED CONSEQUENCE</text>
+      <text x="269" y="154" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">If P then Q. If R then Q.</text>
+      <text x="269" y="172" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">So if P then R.</text>
+      <text x="269" y="191" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.5">INVALID</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Recognize Affirming the Consequent, Denying the Antecedent, Affirming One Disjunct, and the Shared Consequence Fallacy.</li>
+      <li>Explain why each fails using a counterexample.</li>
+      <li>Pair each invalid form with the valid form it imitates.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 05 · Guided practice</b><span>Name the form and pick the counterexample, with feedback on each answer</span></div>
+      <div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Affirming the Consequent →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="Affirming the Consequent" data-short="Consequent" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Learning to Spot Trouble</h4>
+    <p>In the previous lesson, you learned how to construct a counterexample.</p>
+    <p>Now it's time to practice using that skill.</p>
+    <p>Experienced logicians often recognize invalid forms immediately because they have seen counterexamples to them many times. The goal of this lesson is to help you develop the same habit.</p>
+    <p>We will examine several famous invalid forms and test them using the counterexample method.</p>
+    <h4>Invalid Form #1: Affirming the Consequent</h4>
+    <p><strong>The Form</strong></p>
+    <blockquote>
+      <p>If P, then Q.</p>
+      <p>Q.</p>
+      <p>Therefore, P.</p>
+    </blockquote>
+    <p>This form resembles Modus Ponens, but it is not the same.</p>
+    <p>Modus Ponens affirms the <strong>if-part</strong>.</p>
+    <p>This form affirms the <strong>then-part</strong>.</p>
+    <p><strong>Example</strong></p>
+    <blockquote>
+      <p>If a person is a doctor, then that person attended college.</p>
+      <p>Sarah attended college.</p>
+      <p>Therefore, Sarah is a doctor.</p>
+    </blockquote>
+    <p>The premises can be true.</p>
+    <p>The conclusion can be false.</p>
+    <p>Therefore, the form is invalid.</p>
+    <p><strong>What Goes Wrong?</strong></p>
+    <p>The problem is that many different things can produce the same result.</p>
+    <p>Attending college does not prove that someone is a doctor.</p>
+    <p>The conclusion goes beyond what the premises establish.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Affirming the consequent</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Denying the Antecedent →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 9</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.03c Testing Famous Invalid Forms</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<h3>Learning to Spot Trouble</h3>
-<p>In the previous lesson, you learned how to construct a counterexample.</p>
-<p>Now it's time to practice using that skill.</p>
-<p>Experienced logicians often recognize invalid forms immediately because they have seen counterexamples to them many times. The goal of this lesson is to help you develop the same habit.</p>
-<p>We will examine several famous invalid forms and test them using the counterexample method.</p>
-<hr>
-<h2>Invalid Form #1: Affirming the Consequent</h2>
-<h3>The Form</h3>
-<blockquote>
-<p>If P, then Q.</p>
-<p>Q.</p>
-<p>Therefore, P.</p>
-</blockquote>
-<p>This form resembles Modus Ponens, but it is not the same.</p>
-<p>Modus Ponens affirms the <strong>if-part</strong>.</p>
-<p>This form affirms the <strong>then-part</strong>.</p>
-<hr>
-<h3>Example</h3>
-<blockquote>
-<p>If a person is a doctor, then that person attended college.</p>
-<p>Sarah attended college.</p>
-<p>Therefore, Sarah is a doctor.</p>
-</blockquote>
-<p>The premises can be true.</p>
-<p>The conclusion can be false.</p>
-<p>Therefore, the form is invalid.</p>
-<hr>
-<h3>What Goes Wrong?</h3>
-<p>The problem is that many different things can produce the same result.</p>
-<p>Attending college does not prove that someone is a doctor.</p>
-<p>The conclusion goes beyond what the premises establish.</p>
-<hr>
-<h2>Invalid Form #2: Denying the Antecedent</h2>
-<h3>The Form</h3>
-<blockquote>
-<p>If P, then Q.</p>
-<p>Not P.</p>
-<p>Therefore, not Q.</p>
-</blockquote>
-<p>This form resembles Modus Tollens, but it denies the wrong part of the conditional.</p>
-<hr>
-<h3>Example</h3>
-<blockquote>
-<p>If a person is a surgeon, then that person attended college.</p>
-<p>Sarah is not a surgeon.</p>
-<p>Therefore, Sarah did not attend college.</p>
-</blockquote>
-<p>Again, the premises can be true while the conclusion is false.</p>
-<p>Sarah may have attended college even though she is not a surgeon.</p>
-<p>The form is invalid.</p>
-<hr>
-<h3>What Goes Wrong?</h3>
-<p>The conditional tells us what happens when P is true.</p>
-<p>It does not tell us what happens when P is false.</p>
-<p>Many people mistakenly assume otherwise.</p>
-<hr>
-<h2>Invalid Form #3: Affirming One Disjunct</h2>
-<h3>The Form</h3>
-<blockquote>
-<p>Either P or Q.</p>
-<p>P.</p>
-<p>Therefore, not Q.</p>
-</blockquote>
-<p>At first glance this seems reasonable.</p>
-<p>But it only works when the two alternatives are mutually exclusive.</p>
-<p>Many ordinary "either-or" statements are not.</p>
-<hr>
-<h3>Example</h3>
-<blockquote>
-<p>Either I will study tonight or watch a movie.</p>
-<p>I will study tonight.</p>
-<p>Therefore, I will not watch a movie.</p>
-</blockquote>
-<p>The premises can be true.</p>
-<p>The conclusion can be false.</p>
-<p>I might do both.</p>
-<p>Therefore, the form is invalid.</p>
-<hr>
-<h3>What Goes Wrong?</h3>
-<p>The argument assumes that choosing one option automatically excludes the other.</p>
-<p>That assumption is often unwarranted.</p>
-<hr>
-<h2>Invalid Form #4: Jumping Across Shared Consequences</h2>
-<h3>The Form</h3>
-<blockquote>
-<p>If P, then Q.</p>
-<p>If R, then Q.</p>
-<p>Therefore, if P, then R.</p>
-</blockquote>
-<hr>
-<h3>Example</h3>
-<blockquote>
-<p>If I study hard, I will pass.</p>
-<p>If I hire a tutor, I will pass.</p>
-<p>Therefore, if I study hard, I will hire a tutor.</p>
-</blockquote>
-<p>The premises may be true.</p>
-<p>The conclusion can be false.</p>
-<p>The reasoning simply does not follow.</p>
-<hr>
-<h3>What Goes Wrong?</h3>
-<p>Two things can lead to the same result without being related to each other.</p>
-<p>Sharing a consequence does not establish a connection between the causes.</p>
-<hr>
-<h2>The Pattern Behind the Errors</h2>
-<p>Notice something important.</p>
-<p>Each of these invalid forms looks similar to a valid one.</p>
-<div class="TyagGW_tableContainer">
-<div class="group TyagGW_tableWrapper flex flex-col-reverse w-fit">
-<table class="w-fit min-w-(--thread-content-width)">
-<thead>
-<tr>
-<th class="last:pe-10" data-col-size="sm">Valid Form</th>
-<th class="last:pe-10" data-col-size="sm">Similar Invalid Form</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td data-col-size="sm">Modus Ponens</td>
-<td data-col-size="sm">Affirming the Consequent</td>
-</tr>
-<tr>
-<td data-col-size="sm">Modus Tollens</td>
-<td data-col-size="sm">Denying the Antecedent</td>
-</tr>
-<tr>
-<td data-col-size="sm">Disjunctive Syllogism</td>
-<td data-col-size="sm">Affirming One Disjunct</td>
-</tr>
-<tr>
-<td data-col-size="sm">Hypothetical Reasoning</td>
-<td data-col-size="sm">Shared Consequence Fallacy</td>
-</tr>
-</tbody>
-</table>
-</div>
-</div>
-<p>This is why these mistakes are so common.</p>
-<p>They imitate genuine logical reasoning.</p>
-<p>The differences are small—but crucial.</p>
-<hr>
-<h2>Summary</h2>
-<p>In this lesson, you tested several famous invalid forms:</p>
-<h3>Affirming the Consequent</h3>
-<blockquote>
-<p>If P → Q<br>Q<br>Therefore, P</p>
-</blockquote>
-<h3>Denying the Antecedent</h3>
-<blockquote>
-<p>If P → Q<br>Not P<br>Therefore, Not Q</p>
-</blockquote>
-<h3>Affirming One Disjunct</h3>
-<blockquote>
-<p>Either P or Q<br>P<br>Therefore, Not Q</p>
-</blockquote>
-<h3>Shared Consequence Fallacy</h3>
-<blockquote>
-<p>If P → Q<br>If R → Q<br>Therefore, If P → R</p>
-</blockquote>
-<p>Each of these forms fails because it allows situations in which the premises are true and the conclusion is false.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; NAME THE INVALID FORM</div>
-  <div class="widget-question">Match each argument below to its invalid form.</div>
-
-  <div class="widget-row" data-correct="1" data-fb="Right. Denying the if-part tells you nothing about the then-part &mdash; something could still be a serious crime without being a felony." data-hint="Is the if-part being denied, with the then-part denied to match?">
-    <div class="widget-row-prompt">1. If it's a felony, it's a serious crime. This isn't a felony. Therefore, it's not a serious crime.</div>
-    <div class="widget-options">
-      <button data-choice="0">Affirming the Consequent</button>
-      <button data-choice="1">Denying the Antecedent</button>
-      <button data-choice="2">Affirming One Disjunct</button>
-      <button data-choice="3">Shared Consequence Fallacy</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="Denying the Antecedent" data-short="Antecedent" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Invalid Form #2: Denying the Antecedent</h4>
+    <p><strong>The Form</strong></p>
+    <blockquote>
+      <p>If P, then Q.</p>
+      <p>Not P.</p>
+      <p>Therefore, not Q.</p>
+    </blockquote>
+    <p>This form resembles Modus Tollens, but it denies the wrong part of the conditional.</p>
+    <p><strong>Example</strong></p>
+    <blockquote>
+      <p>If a person is a surgeon, then that person attended college.</p>
+      <p>Sarah is not a surgeon.</p>
+      <p>Therefore, Sarah did not attend college.</p>
+    </blockquote>
+    <p>Again, the premises can be true while the conclusion is false.</p>
+    <p>Sarah may have attended college even though she is not a surgeon.</p>
+    <p>The form is invalid.</p>
+    <p><strong>What Goes Wrong?</strong></p>
+    <p>The conditional tells us what happens when P is true.</p>
+    <p>It does not tell us what happens when P is false.</p>
+    <p>Many people mistakenly assume otherwise.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Denying the antecedent</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Affirming One Disjunct →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. Being able to order food in Paris doesn't require fluency &mdash; a few memorized phrases would do it too. The then-part is affirmed, but that doesn't get you back to the if-part." data-hint="Is the then-part being affirmed, with the if-part concluded from it?">
-    <div class="widget-row-prompt">2. If she's fluent in French, she can order food in Paris. She can order food in Paris. Therefore, she's fluent in French.</div>
-    <div class="widget-options">
-      <button data-choice="0">Affirming the Consequent</button>
-      <button data-choice="1">Denying the Antecedent</button>
-      <button data-choice="2">Affirming One Disjunct</button>
-      <button data-choice="3">Shared Consequence Fallacy</button>
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Affirming One Disjunct" data-short="Disjunct" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Invalid Form #3: Affirming One Disjunct</h4>
+    <p><strong>The Form</strong></p>
+    <blockquote>
+      <p>Either P or Q.</p>
+      <p>P.</p>
+      <p>Therefore, not Q.</p>
+    </blockquote>
+    <p>At first glance this seems reasonable.</p>
+    <p>But it only works when the two alternatives are mutually exclusive.</p>
+    <p>Many ordinary "either-or" statements are not.</p>
+    <p><strong>Example</strong></p>
+    <blockquote>
+      <p>Either I will study tonight or watch a movie.</p>
+      <p>I will study tonight.</p>
+      <p>Therefore, I will not watch a movie.</p>
+    </blockquote>
+    <p>The premises can be true.</p>
+    <p>The conclusion can be false.</p>
+    <p>I might do both.</p>
+    <p>Therefore, the form is invalid.</p>
+    <p><strong>What Goes Wrong?</strong></p>
+    <p>The argument assumes that choosing one option automatically excludes the other.</p>
+    <p>That assumption is often unwarranted.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Affirming one disjunct</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Shared Consequences and the Pattern →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="2" data-fb="Right. Accepting cash doesn't rule out also accepting cards &mdash; the two options overlap, so affirming one doesn't deny the other." data-hint="Are the two options in the either-or statement actually mutually exclusive?">
-    <div class="widget-row-prompt">3. Either the store accepts cash or accepts cards. The store accepts cash. Therefore, the store doesn't accept cards.</div>
-    <div class="widget-options">
-      <button data-choice="0">Affirming the Consequent</button>
-      <button data-choice="1">Denying the Antecedent</button>
-      <button data-choice="2">Affirming One Disjunct</button>
-      <button data-choice="3">Shared Consequence Fallacy</button>
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Shared Consequences and the Pattern" data-short="Shared" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Invalid Form #4: Jumping Across Shared Consequences</h4>
+    <p><strong>The Form</strong></p>
+    <blockquote>
+      <p>If P, then Q.</p>
+      <p>If R, then Q.</p>
+      <p>Therefore, if P, then R.</p>
+    </blockquote>
+    <p><strong>Example</strong></p>
+    <blockquote>
+      <p>If I study hard, I will pass.</p>
+      <p>If I hire a tutor, I will pass.</p>
+      <p>Therefore, if I study hard, I will hire a tutor.</p>
+    </blockquote>
+    <p>The premises may be true.</p>
+    <p>The conclusion can be false.</p>
+    <p>The reasoning simply does not follow.</p>
+    <p><strong>What Goes Wrong?</strong></p>
+    <p>Two things can lead to the same result without being related to each other.</p>
+    <p>Sharing a consequence does not establish a connection between the causes.</p>
+    <h4>The Pattern Behind the Errors</h4>
+    <p>Notice something important.</p>
+    <p>Each of these invalid forms looks similar to a valid one.</p>
+    <table style="width:100%;border-collapse:collapse;margin:10px 0 16px">
+      <thead><tr><th style="text-align:left;padding:8px 10px;background:#F1E9F6;color:#67308F;border:1px solid #CFC3A6">Valid Form</th><th style="text-align:left;padding:8px 10px;background:#F1E9F6;color:#67308F;border:1px solid #CFC3A6">Similar Invalid Form</th></tr></thead>
+      <tbody>
+        <tr><td style="padding:8px 10px;border:1px solid #CFC3A6">Modus Ponens</td><td style="padding:8px 10px;border:1px solid #CFC3A6">Affirming the Consequent</td></tr>
+        <tr><td style="padding:8px 10px;border:1px solid #CFC3A6">Modus Tollens</td><td style="padding:8px 10px;border:1px solid #CFC3A6">Denying the Antecedent</td></tr>
+        <tr><td style="padding:8px 10px;border:1px solid #CFC3A6">Disjunctive Syllogism</td><td style="padding:8px 10px;border:1px solid #CFC3A6">Affirming One Disjunct</td></tr>
+        <tr><td style="padding:8px 10px;border:1px solid #CFC3A6">Hypothetical Reasoning</td><td style="padding:8px 10px;border:1px solid #CFC3A6">Shared Consequence Fallacy</td></tr>
+      </tbody>
+    </table>
+    <p>This is why these mistakes are so common.</p>
+    <p>They imitate genuine logical reasoning.</p>
+    <p>The differences are small, but crucial.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Shared consequences</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="d1"></div><div data-q="d2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="3" data-fb="Right. Snow and a broken boiler both lead to school closing, but sharing an effect doesn't mean one causes the other &mdash; same shape as the study-hard/hire-a-tutor example." data-hint="Do two different conditions just happen to share the same result, without being connected to each other?">
-    <div class="widget-row-prompt">4. If it snows, school closes. If the boiler breaks, school closes. Therefore, if it snows, the boiler breaks.</div>
-    <div class="widget-options">
-      <button data-choice="0">Affirming the Consequent</button>
-      <button data-choice="1">Denying the Antecedent</button>
-      <button data-choice="2">Affirming One Disjunct</button>
-      <button data-choice="3">Shared Consequence Fallacy</button>
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="14">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Name the invalid form</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
     </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Denying the Antecedent</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Affirming One Disjunct</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Shared consequence</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g4"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="14">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The honor roll</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The generator and the fuse</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The library book</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>In this lesson, you tested several famous invalid forms:</p>
+    <h4>Affirming the Consequent</h4>
+    <blockquote><p>If P → Q<br>Q<br>Therefore, P</p></blockquote>
+    <h4>Denying the Antecedent</h4>
+    <blockquote><p>If P → Q<br>Not P<br>Therefore, Not Q</p></blockquote>
+    <h4>Affirming One Disjunct</h4>
+    <blockquote><p>Either P or Q<br>P<br>Therefore, Not Q</p></blockquote>
+    <h4>Shared Consequence Fallacy</h4>
+    <blockquote><p>If P → Q<br>If R → Q<br>Therefore, If P → R</p></blockquote>
+    <p>Each of these forms fails because it allows situations in which the premises are true and the conclusion is false.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w09-3.03d-strategies-for-creating-counterexamples.html"><b>Lesson 3.03d · Strategies for Creating Counterexamples →</b><span>Systematic ways to find a counterexample quickly.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.03c<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w09-3.03c', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.03c · Testing Famous Invalid Forms',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "prompt": "Which sentence states how Affirming the Consequent differs from Modus Ponens?",
+  "opts": [
+   [
+    "Modus Ponens affirms the if-part, and Affirming the Consequent affirms the then-part",
+    1,
+    "Yes. The second premise is P in one and Q in the other."
+   ],
+   [
+    "Modus Ponens affirms the then-part, and Affirming the Consequent affirms the if-part",
+    0,
+    "Reversed. Modus Ponens takes P as its second premise."
+   ],
+   [
+    "Modus Ponens denies the if-part, and Affirming the Consequent denies the then-part",
+    0,
+    "Neither form has a negated premise. Both affirm a part of the conditional."
+   ],
+   [
+    "The two forms are the same pattern written in different words",
+    0,
+    "They differ in which part is affirmed, and one is valid while the other is not."
+   ]
+  ],
+  "n": "1"
+ },
+ "a2": {
+  "type": "mc",
+  "prompt": "“If the power is out, the fridge is silent. The fridge is silent. Therefore, the power is out.” Which fact makes the premises true and the conclusion false?",
+  "opts": [
+   [
+    "The power is out and the fridge is silent",
+    0,
+    "Here the conclusion is true, so nothing is refuted."
+   ],
+   [
+    "The fridge was unplugged while the power stayed on",
+    1,
+    "Yes. The fridge is silent and the conditional holds, but the power is not out."
+   ],
+   [
+    "The power is on and the fridge is humming",
+    0,
+    "The second premise (the fridge is silent) is false in this case."
+   ],
+   [
+    "The power is out and the fridge is humming",
+    0,
+    "The first premise would be false, since the power is out and the fridge is not silent."
+   ]
+  ],
+  "n": "2"
+ },
+ "b1": {
+  "type": "mc",
+  "prompt": "Which part of the conditional does Denying the Antecedent deny?",
+  "opts": [
+   [
+    "The if-part",
+    1,
+    "Yes. The antecedent is the if-part, P."
+   ],
+   [
+    "The then-part",
+    0,
+    "Denying the then-part is Modus Tollens, which is valid."
+   ],
+   [
+    "The whole conditional",
+    0,
+    "The conditional is kept as a premise."
+   ],
+   [
+    "Neither. It affirms both parts",
+    0,
+    "It denies P and concludes the denial of Q."
+   ]
+  ],
+  "n": "1",
+  "row": 1
+ },
+ "b2": {
+  "type": "mc",
+  "prompt": "What does “If P, then Q” tell us about the case where P is false?",
+  "opts": [
+   [
+    "That Q is false as well",
+    0,
+    "That is the mistake behind Denying the Antecedent. Q may still be true."
+   ],
+   [
+    "That Q is true anyway",
+    0,
+    "It does not say that either. Q may be true or false."
+   ],
+   [
+    "Nothing. It says only what follows when P is true",
+    1,
+    "Right. The conditional is silent about what happens when P is false."
+   ],
+   [
+    "That the conditional itself is false",
+    0,
+    "A conditional can be true when P is false."
+   ]
+  ],
+  "n": "2"
+ },
+ "c1": {
+  "type": "mc",
+  "prompt": "When does <em>Either P or Q. P. Therefore, not Q.<\/em> work?",
+  "opts": [
+   [
+    "Only when P and Q cannot both be true",
+    1,
+    "Yes. If the alternatives exclude each other, affirming one rules out the other."
+   ],
+   [
+    "Whenever the first premise is true",
+    0,
+    "A true either-or statement can still allow both alternatives."
+   ],
+   [
+    "Only when P and Q are both false",
+    0,
+    "The first premise says at least one is true, so both false would make it false."
+   ],
+   [
+    "Always, because “either” means “only one”",
+    0,
+    "Many ordinary either-or statements allow both alternatives, and the form cannot assume otherwise."
+   ]
+  ],
+  "n": "1"
+ },
+ "c2": {
+  "type": "mc",
+  "prompt": "Which either-or statement is most likely to have overlapping alternatives?",
+  "opts": [
+   [
+    "Either the coin lands heads or it lands tails.",
+    0,
+    "One toss cannot land both ways, so these alternatives exclude each other."
+   ],
+   [
+    "Either the light is on or it is off.",
+    0,
+    "The light cannot be both at once."
+   ],
+   [
+    "Either the number is odd or it is even.",
+    0,
+    "No whole number is both."
+   ],
+   [
+    "Either the soup has onions or it has garlic.",
+    1,
+    "Yes. A soup can have both, so affirming one would not rule out the other."
+   ]
+  ],
+  "n": "2"
+ },
+ "d1": {
+  "type": "mc",
+  "prompt": "Why do these invalid forms feel persuasive?",
+  "opts": [
+   [
+    "Each one uses premises that are obviously true",
+    0,
+    "True premises are not what makes them persuasive. Many are persuasive with doubtful premises."
+   ],
+   [
+    "Each one resembles a valid form and differs only slightly",
+    1,
+    "Yes. The small difference is easy to miss."
+   ],
+   [
+    "Each one has a conclusion that is always true",
+    0,
+    "Their conclusions can be false, which is why they are invalid."
+   ],
+   [
+    "Each one is a valid form with a rarely noticed exception",
+    0,
+    "These forms are invalid. They are not valid forms with exceptions."
+   ]
+  ],
+  "n": "1"
+ },
+ "d2": {
+  "type": "mc",
+  "prompt": "Two different conditions lead to the same result, as in “If P, then Q” and “If R, then Q.” What follows about P and R?",
+  "opts": [
+   [
+    "Nothing. A shared consequence does not connect the two conditions",
+    1,
+    "Right. The premises tell us nothing about how P and R relate."
+   ],
+   [
+    "If P, then R",
+    0,
+    "This is the shared consequence fallacy. Nothing in the premises links P to R."
+   ],
+   [
+    "If R, then P",
+    0,
+    "The same mistake in the other direction."
+   ],
+   [
+    "P and R must both be true",
+    0,
+    "Neither premise says P or R is true."
+   ]
+  ],
+  "n": "2"
+ },
+ "g1": {
+  "type": "sort",
+  "prompt": "Match each argument to its invalid form.",
+  "cats": [
+   "Affirming the Consequent",
+   "Denying the Antecedent",
+   "Affirming One Disjunct",
+   "Shared Consequence Fallacy"
+  ],
+  "items": [
+   [
+    "1. If it’s a felony, it’s a serious crime. This isn’t a felony. Therefore, it’s not a serious crime.",
+    1,
+    "Right. Denying the if-part tells you nothing about the then-part. Something could still be a serious crime without being a felony.",
+    "Is the if-part being denied, with the then-part denied to match?"
+   ],
+   [
+    "2. If she’s fluent in French, she can order food in Paris. She can order food in Paris. Therefore, she’s fluent in French.",
+    0,
+    "Right. Being able to order food in Paris doesn’t require fluency. A few memorized phrases would do it too. The then-part is affirmed, but that doesn’t get you back to the if-part.",
+    "Is the then-part being affirmed, with the if-part concluded from it?"
+   ],
+   [
+    "3. Either the store accepts cash or accepts cards. The store accepts cash. Therefore, the store doesn’t accept cards.",
+    2,
+    "Right. Accepting cash doesn’t rule out also accepting cards. The two options overlap, so affirming one doesn’t deny the other.",
+    "Are the two options in the either-or statement actually mutually exclusive?"
+   ],
+   [
+    "4. If it snows, school closes. If the boiler breaks, school closes. Therefore, if it snows, the boiler breaks.",
+    3,
+    "Right. Snow and a broken boiler both lead to school closing, but sharing an effect doesn’t mean one causes the other. This has the same shape as the study-hard and hire-a-tutor example.",
+    "Do two different conditions just happen to share the same result, without being connected to each other?"
+   ]
+  ]
+ },
+ "g2": {
+  "type": "mc",
+  "prompt": "Which is a counterexample to <em>If P, then Q. Not P. Therefore, not Q.<\/em>?",
+  "opts": [
+   [
+    "If a city is in Texas, then it is in the United States. Denver is not in Texas. Therefore, Denver is not in the United States.",
+    1,
+    "Yes. Both premises are true, and the conclusion is false because Denver is in the United States."
+   ],
+   [
+    "If a city is in Texas, then it is in the United States. Denver is in the United States. Therefore, Denver is in Texas.",
+    0,
+    "This has the false conclusion, but its form is Affirming the Consequent, not Denying the Antecedent."
+   ],
+   [
+    "If a city is in Texas, then it is in the United States. Toronto is not in the United States. Therefore, Toronto is not in Texas.",
+    0,
+    "This is Modus Tollens, a valid form, and its conclusion is true."
+   ],
+   [
+    "If a city is in Texas, then it is in the United States. Houston is not in Texas. Therefore, Houston is not in the United States.",
+    0,
+    "The second premise is false, since Houston is in Texas."
+   ]
+  ],
+  "n": "2"
+ },
+ "g3": {
+  "type": "mc",
+  "prompt": "“Either the café sells coffee or it sells tea. The café sells coffee. Therefore, it does not sell tea.” Which kind of café shows that this form can fail?",
+  "opts": [
+   [
+    "A café that sells coffee and no tea",
+    0,
+    "Here the conclusion is true, so nothing is refuted."
+   ],
+   [
+    "A café that sells neither coffee nor tea",
+    0,
+    "The first premise would be false."
+   ],
+   [
+    "A café that sells both coffee and tea",
+    1,
+    "Yes. Both premises are true, but the conclusion is false."
+   ],
+   [
+    "A café that sells tea and no coffee",
+    0,
+    "The second premise would be false."
+   ]
+  ],
+  "n": "3"
+ },
+ "g4": {
+  "type": "mc",
+  "prompt": "Which is a counterexample to <em>If P, then Q. If R, then Q. Therefore, if P, then R.<\/em>?",
+  "opts": [
+   [
+    "If a number is divisible by 12, then it is divisible by 6. If a number is divisible by 6, then it is even. Therefore, if a number is divisible by 12, then it is even.",
+    0,
+    "This is a valid chain with a true conclusion, not the shared consequence form."
+   ],
+   [
+    "If a number is divisible by 6, then it is even. If a number is divisible by 4, then it is even. Therefore, if a number is divisible by 6, then it is divisible by 4.",
+    1,
+    "Yes. Both premises are true, and the conclusion is false because 6 is divisible by 6 but not by 4."
+   ],
+   [
+    "If a number is divisible by 12, then it is even. If a number is divisible by 6, then it is even. Therefore, if a number is divisible by 12, then it is divisible by 6.",
+    0,
+    "The form is right and the premises are true, but the conclusion is true, since every multiple of 12 is a multiple of 6."
+   ],
+   [
+    "If a number is divisible by 6, then it is odd. If a number is divisible by 4, then it is odd. Therefore, if a number is divisible by 6, then it is divisible by 4.",
+    0,
+    "Both premises are false, so this is not a counterexample."
+   ]
+  ],
+  "n": "4"
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "“If a student is on the honor roll, then the student has a B average or higher. Lucas is not on the honor roll. Therefore, Lucas does not have a B average or higher.”",
+  "steps": [
+   {
+    "prompt": "Which invalid form is this?",
+    "opts": [
+     [
+      "Denying the Antecedent",
+      1,
+      "Yes. The second premise denies the if-part."
+     ],
+     [
+      "Affirming the Consequent",
+      0,
+      "The second premise would affirm the then-part. Here it denies the if-part."
+     ],
+     [
+      "Affirming One Disjunct",
+      0,
+      "There is no either-or statement here."
+     ],
+     [
+      "Shared Consequence Fallacy",
+      0,
+      "There is only one conditional premise."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which valid form does it resemble, and how does it differ?",
+    "opts": [
+     [
+      "It resembles Modus Ponens but denies the then-part",
+      0,
+      "Modus Ponens affirms the if-part. It has no negated premise."
+     ],
+     [
+      "It resembles Disjunctive Syllogism but uses a conditional",
+      0,
+      "Disjunctive Syllogism uses an either-or premise."
+     ],
+     [
+      "It resembles Modus Tollens but denies the if-part instead of the then-part",
+      1,
+      "Right. Modus Tollens denies the then-part."
+     ],
+     [
+      "It resembles Modus Tollens and is the same form",
+      0,
+      "It is a different form, and it is invalid."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which scenario makes both premises true and the conclusion false?",
+    "opts": [
+     [
+      "Lucas has an A average but is not on the honor roll because he took only two classes",
+      1,
+      "Yes. He is not on the honor roll, the conditional still holds, and he does have a B average or higher."
+     ],
+     [
+      "Lucas is on the honor roll with a B average",
+      0,
+      "Lucas is on the honor roll, so the second premise is false."
+     ],
+     [
+      "Lucas has a C average and is not on the honor roll",
+      0,
+      "The conclusion is true here, so nothing is refuted."
+     ],
+     [
+      "Lucas is on the honor roll but has a C average",
+      0,
+      "The first premise would be false, and Lucas is on the honor roll, so the second premise fails too."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The form is <strong>Denying the Antecedent<\/strong>: If P, then Q. Not P. Therefore, not Q.<\/li><li>It resembles Modus Tollens, but it denies the if-part, which the conditional does not speak to.<\/li><li>Scenario: Lucas has an A average but is not on the honor roll (he took only two classes). Both premises are true and the conclusion is false.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "“If the generator fails, the lights go out. If the fuse blows, the lights go out. Therefore, if the generator fails, the fuse blows.”",
+  "steps": [
+   {
+    "prompt": "Which invalid form is this?",
+    "opts": [
+     [
+      "Affirming the Consequent",
+      0,
+      "No premise affirms the then-part on its own."
+     ],
+     [
+      "Denying the Antecedent",
+      0,
+      "Nothing is denied."
+     ],
+     [
+      "Affirming One Disjunct",
+      0,
+      "There is no either-or statement."
+     ],
+     [
+      "Shared Consequence Fallacy",
+      1,
+      "Yes. Two conditions share one result, and the conclusion links them."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which scenario makes both premises true and the conclusion false?",
+    "opts": [
+     [
+      "The generator and the fuse both fail",
+      0,
+      "The conclusion is true here, so nothing is refuted."
+     ],
+     [
+      "The generator fails and the fuse holds, and the lights go out",
+      1,
+      "Yes. The generator failing puts the lights out, so the premises hold, but the fuse did not blow, so the conclusion fails."
+     ],
+     [
+      "Neither fails and the lights stay on",
+      0,
+      "The generator does not fail, so the conclusion is never put to the test. To make it false the generator must fail while the fuse holds."
+     ],
+     [
+      "The fuse blows and the generator works",
+      0,
+      "The generator does not fail, so the conclusion is never put to the test."
+     ]
+    ]
+   },
+   {
+    "prompt": "What does this show?",
+    "opts": [
+     [
+      "Sharing a result does not connect the two causes",
+      1,
+      "Right. The premises give no link between the generator and the fuse."
+     ],
+     [
+      "The generator never fails",
+      0,
+      "Nothing here says that."
+     ],
+     [
+      "The lights cannot go out for any other reason",
+      0,
+      "Other causes are exactly what the premises leave open."
+     ]
+    ],
+    "row": 1
+   }
+  ],
+  "solution": "<ol><li>The form is the <strong>Shared Consequence Fallacy<\/strong>: If P, then Q. If R, then Q. Therefore, if P, then R.<\/li><li>Scenario: the generator fails, the fuse holds, and the lights go out. Both premises are true; “if the generator fails, the fuse blows” is false.<\/li><li>Two causes can lead to the same result without being related to each other.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "“Either the book is on the shelf or it is checked out. The book is not on the shelf. Therefore, it is checked out.” Is this an invalid form to refute, or a valid one?",
+  "steps": [
+   {
+    "prompt": "What is the form?",
+    "opts": [
+     [
+      "Either P or Q. Not P. Therefore, Q.",
+      1,
+      "Yes. This is Disjunctive Syllogism."
+     ],
+     [
+      "Either P or Q. P. Therefore, not Q.",
+      0,
+      "That is Affirming One Disjunct. Here the second premise denies a disjunct."
+     ],
+     [
+      "If P, then Q. Not P. Therefore, not Q.",
+      0,
+      "There is no conditional here."
+     ],
+     [
+      "If P, then Q. Q. Therefore, P.",
+      0,
+      "There is no conditional here."
+     ]
+    ]
+   },
+   {
+    "prompt": "Can a counterexample be built?",
+    "opts": [
+     [
+      "Yes, if the alternatives can both be true",
+      0,
+      "Overlap does not matter here. The second premise says P is false, so Q carries the weight."
+     ],
+     [
+      "No. If one alternative is false, the other must be true",
+      1,
+      "Right. The first premise guarantees at least one is true."
+     ],
+     [
+      "Yes, if the book is lost",
+      0,
+      "A lost book would make the first premise false, so it would not be a counterexample."
+     ]
+    ]
+   },
+   {
+    "prompt": "How does this differ from Affirming One Disjunct?",
+    "opts": [
+     [
+      "It affirms one disjunct and concludes the other is false",
+      0,
+      "That describes Affirming One Disjunct, the invalid form."
+     ],
+     [
+      "It denies one disjunct and concludes the other is false",
+      0,
+      "That would be the wrong conclusion. Here the other disjunct is concluded true."
+     ],
+     [
+      "It denies one disjunct and concludes the other, instead of affirming one and denying the other",
+      1,
+      "Yes. Denying one alternative leaves the other standing, while affirming one tells us nothing about the other."
+     ],
+     [
+      "The two forms are identical",
+      0,
+      "They differ, and only one is valid."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The form is <strong>Either P or Q. Not P. Therefore, Q.<\/strong> This is Disjunctive Syllogism.<\/li><li>To make the premises true, at least one alternative must be true and P must be false, so Q is true. The conclusion cannot be false. <strong>No counterexample is possible<\/strong>, so the form is valid.<\/li><li>Affirming One Disjunct looks similar, but affirming one alternative leaves the other open.<\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

@@ -1,177 +1,328 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.02a Why Arguments Need Support</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Why Arguments Need Support</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 8</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.02a</b> · More on Arguments</div>
+    <h1>Why Arguments Need Support</h1>
+    <p class="focus">Why a premise can be challenged, and how defending it builds a larger argument.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">6 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: security cameras support the premise that the witness was present, which supports trusting the witness">
+<svg viewBox="0 0 360 226" style="max-width:486px">
+<defs><marker id="ahh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M180 60 L180 86" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<path d="M180 142 L180 168" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<rect x="30" y="6" width="300" height="52" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="180.0" y="21" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="180.0" y="39" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Cameras recorded her arrival.</text>
+<rect x="30" y="88" width="300" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="103" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="121" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">She was present at the scene.</text>
+<rect x="30" y="170" width="300" height="52" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="185" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="203" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">We should trust the witness.</text>
+<text x="192" y="79" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">because…</text>
+<text x="192" y="161" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">so…</text>
+</svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Explain why a simple argument may need further support for its premises.</li>
+      <li>Describe how a challenged premise becomes the conclusion of a new argument.</li>
+      <li>Recognize a compound argument as a set of connected arguments.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–02 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 03 · Guided practice</b><span>Sort replies to a challenge, with feedback on each answer</span></div>
+      <div><b>Sheet 04 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Simple and Real Arguments →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="Simple and Real Arguments" data-short="Simple and real" data-kind="Learn" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Simple Arguments and Real Arguments</h3>
+    <p>The arguments we have studied so far have been simple. They contain a set of premises and a conclusion. For example:</p>
+    <div class="arg">If it is raining, then the ground is wet.<br>It is raining.<br>Therefore, the ground is wet.</div>
+    <p>This argument is complete. If someone accepts the premises, the conclusion follows. But many real arguments are more complicated. Consider the following: “We should trust the witness because she was present at the scene.” Someone might immediately ask, “How do we know she was present at the scene?”</p>
+    <p>An argument is only as compelling as its premises. If they can be called into question, then so also can the ability of the argument to establish the truth of the conclusion. Hence, many premises require support.</p>
+    <h3>Defending a Premise</h3>
+    <p>When a premise is challenged, we often respond by giving another argument. For example:</p>
+    <span class="ex">The witness was present at the scene because multiple security cameras recorded her arrival.</span>
+    <p>Notice what happened. A statement that originally functioned as a premise has now become a conclusion supported by a new argument.</p>
+<figure class="fig" aria-label="Diagram: security cameras support the premise that the witness was present, which supports trusting the witness">
+<svg viewBox="0 0 360 226" style="max-width:486px">
+<defs><marker id="ahh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M180 60 L180 86" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<path d="M180 142 L180 168" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh)"/>
+<rect x="30" y="6" width="300" height="52" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="180.0" y="21" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="180.0" y="39" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Cameras recorded her arrival.</text>
+<rect x="30" y="88" width="300" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="103" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="121" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">She was present at the scene.</text>
+<rect x="30" y="170" width="300" height="52" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="185" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="203" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">We should trust the witness.</text>
+<text x="192" y="79" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">because…</text>
+<text x="192" y="161" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">so…</text>
+</svg>
+<figcaption>The challenged premise (middle) is now the conclusion of a new argument (top). Purple marks a supporting statement, orange the final conclusion, and purple with an orange outline a statement that is both.</figcaption>
+</figure>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Challenge the premise</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Arguments Within Arguments →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="Arguments Within Arguments" data-short="Within arguments" data-kind="Learn" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Arguments Within Arguments</h3>
+    <p>This happens constantly in serious reasoning. Suppose someone argues in the following way.</p>
+    <span class="ex">The defendant is guilty because his fingerprints were found on the weapon.</span>
+    <p>A critic might ask:</p>
+    <span class="ex">How do we know the fingerprints were really his?</span>
+    <p>The response may be:</p>
+    <span class="ex">The fingerprints match those stored in the police database.</span>
+    <p>Now the argument has expanded. One conclusion is being used as a premise in another argument.</p>
+<figure class="fig" aria-label="Diagram: the police database supports the fingerprints being his, which supports the defendant being guilty">
+<svg viewBox="0 0 360 252" style="max-width:486px">
+<defs><marker id="ahf1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M180 68 L180 94" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<path d="M180 160 L180 186" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<rect x="30" y="4" width="300" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="180.0" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="180.0" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The prints match those in</text>
+<text x="180.0" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">the police database.</text>
+<rect x="30" y="96" width="300" height="62" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="111" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="129" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">His fingerprints were found</text>
+<text x="180.0" y="146" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">on the weapon.</text>
+<rect x="30" y="188" width="300" height="60" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="203" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="221" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The defendant is guilty.</text>
+<text x="192" y="87" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">because…</text>
+<text x="192" y="179" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">so…</text>
+</svg>
+<figcaption>Each answer to “how do we know?” adds a new layer beneath the one before it.</figcaption>
+</figure>
+    <p>Most real reasoning works this way. In philosophy, science, law, politics, and everyday life, important conclusions usually require multiple layers of support. Rather than a single argument, we often encounter a network of connected arguments. These are called <strong>compound arguments</strong>.</p>
+    <h3>Looking Ahead</h3>
+    <p>In the next lesson, we will study the most important feature of compound arguments: an <strong>intermediate conclusion</strong>. An intermediate conclusion is a statement that serves as both:</p>
+    <ul>
+      <li>a conclusion of one argument, and</li>
+      <li>a premise of another.</li>
+    </ul>
+    <p>It is the logical link that holds a compound argument together.</p>
+
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Find the layers</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Guided Practice →</button></div>
   </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 8</div>
+</section>
+
+<!-- SHEET 03 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Defend the premise</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Which statement does two jobs?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Check-in</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Worked Problems →</button></div>
   </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.02a Why Arguments Need Support</div>
+</section>
+
+<!-- SHEET 04 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The library hours</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w1"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The student survey</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w2"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>How deep does support go?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Summary →</button></div>
   </div>
-</div>
+</section>
 
-<div class="lesson-body">
-
-<h3>Simple Arguments and Real Arguments</h3>
-<p>The arguments we have studied so far have been simple. They contain a set of premises and a conclusion. For example:</p>
-<p style="padding-left: 40px;">If it is raining, then the ground is wet.<br>It is raining.<br>Therefore, the ground is wet.</p>
-<p>This argument is complete. If someone accepts the premises, the conclusion follows. But many real arguments are more complicated. Consider the following: "<span style="font-family: inherit; font-size: 1rem;">We should trust the witness because she was present at the scene." </span>Someone might immediately ask, "<span style="font-family: inherit; font-size: 1rem;">How do we know she was present at the scene?"</span></p>
-<p>An argument is only as compelling as its premises. If they can be called into question, then so also can the ability of the argument to establish the truth of the conclusion. Hence, many premises require support.</p>
-<hr>
-<h3>Defending a Premise</h3>
-<p>When a premise is challenged, we often respond by giving another argument. For example:</p>
-<p style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">The witness was present at the scene because multiple security cameras recorded her arrival.</span></p>
-<p>Notice what happened. A statement that originally functioned as a premise has now become a conclusion supported by a new argument.</p>
-<hr>
-<h3>Arguments Within Arguments</h3>
-<p>This happens constantly in serious reasoning. Suppose someone argues in the following way.</p>
-<p style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">The defendant is guilty because his fingerprints were found on the weapon.</span></p>
-<p>A critic might ask:</p>
-<p style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">How do we know the fingerprints were really his?</span></p>
-<p>The response may be:</p>
-<p style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">The fingerprints match those stored in the police database.</span></p>
-<p>Now the argument has expanded. One conclusion is being used as a premise in another argument.</p>
-<p>Most real reasoning works this way. In philosophy, science, law, politics, and everyday life, important conclusions usually require multiple layers of support. Rather than a single argument, we often encounter a network of connected arguments. These are called <strong>compound arguments</strong>.</p>
-<hr>
-<h3>Looking Ahead</h3>
-<p>In the next lesson, we will study the most important feature of compound arguments: <span style="font-family: inherit; font-size: 1rem;">an </span><strong style="font-family: inherit; font-size: 1rem;">intermediate conclusion</strong><span style="font-family: inherit; font-size: 1rem;">. </span>An intermediate conclusion is a statement that serves as both:</p>
-<ul>
-<li>a conclusion of one argument, and</li>
-<li>a premise of another.</li>
-</ul>
-<p>It is the logical link that holds a compound argument together.</p>
-
-<div class="optima-widget ow-reflect">
-  <div class="widget-kicker">&#9889; QUICK CHECK-IN</div>
-  <div class="widget-question">Think of a time someone pushed back on a claim you made with &ldquo;how do you know that?&rdquo; What did you do next? (No wrong answer &mdash; just check in with yourself.)</div>
-  <div class="widget-options">
-    <button data-response="That's exactly what this lesson describes &mdash; your original premise became the conclusion of a brand-new argument, the same way &ldquo;she was at the scene&rdquo; got backed up by security footage.">&#128172; I gave another reason to back it up</button>
-    <button data-response="That's an honest and common outcome &mdash; not every claim we make turns out to have support ready to go, and noticing that gap is itself a useful moment.">&#129300; I realized I couldn't actually back it up</button>
-    <button data-response="Worth sitting with: repeating a claim more firmly isn't the same as supporting it with a further reason. This lesson's whole point is that a challenged premise needs its own argument, not just louder repetition.">&#128264; I just repeated myself more firmly</button>
+<!-- SHEET 05 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>A simple argument is a set of premises and a conclusion. But an argument is only as compelling as its premises, so a premise that is challenged needs support of its own.</p>
+    <p>When a premise is defended with another argument, a statement that was a premise becomes the conclusion of a new argument. One conclusion is then used as a premise in another argument. Most real reasoning works this way, and a network of connected arguments like this is called a <strong>compound argument</strong>.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w08-3.02b-intermediate-conclusions.html"><b>Lesson 3.02b · Intermediate Conclusions →</b><span>The statement that is a conclusion of one argument and a premise of another.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
   </div>
-  <div class="widget-feedback"></div>
-  <button class="widget-reset">Reset</button>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.02a<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w08-3.02a', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.02a · Why Arguments Need Support',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'A friend argues, “You should buy this used car, because it has been well maintained.” You ask, “How do we know it has been well maintained?” What does your question show?', opts:[
+      ['The premise is itself a claim, and it may need support of its own.', 1, 'Yes. The friend’s reason is a statement that can be doubted, so the argument is only as strong as that statement.'],
+      ['The friend has stated an assertion rather than an argument.', 0, 'A reason was given (“it has been well maintained”), so this is an argument. Your question targets that reason.'],
+      ['The conclusion about buying the car has been shown false.', 0, 'A question does not show anything false. It asks whether the premise can be backed up.'],
+      ['The argument is complete, so no more can be said about it.', 0, 'The lesson’s point is the opposite: a premise can be called into question, and then it needs support.'] ] },
+    a2: { type:'mc', n:'2', prompt:'The claim is “The restaurant is safe to eat in, because it passed its health inspection.” Someone asks, “How do we know it passed?” Which reply defends the premise with a new argument?', opts:[
+      ['“It passed. I already told you that, and I am sure of it.”', 0, 'This repeats the premise more firmly. No new reason is given.'],
+      ['“The report posted by the door shows a passing score from this month.”', 1, 'Right. A new statement is offered as the reason for the challenged premise, so the premise becomes the conclusion of a new argument.'],
+      ['“You should trust me, because I eat there all the time.”', 0, 'Frequent visits say little about the inspection. The reply does not support the claim that it passed.'],
+      ['“Restaurants that are safe to eat in tend to pass inspections.”', 0, 'This leans on the very conclusion it is meant to support. It does not show that this restaurant passed.'] ] },
+    b1: { type:'mc', n:'1', prompt:'In the fingerprint example, which statement is a premise of the first argument and also the conclusion of the second?', opts:[
+      ['The defendant is guilty.', 0, 'This is the final conclusion. Nothing is built on top of it.'],
+      ['The fingerprints match those stored in the police database.', 0, 'This is the support offered for the challenged statement. It is used only as a premise.'],
+      ['His fingerprints were found on the weapon.', 1, 'Yes. It is the premise the critic challenged, and the database match is offered as its support.'],
+      ['How do we know the fingerprints were really his?', 0, 'This is a question, not a statement, so it cannot be a premise or a conclusion.'] ] },
+    b2: { type:'mc', n:'2', prompt:'Which best describes a compound argument?', opts:[
+      ['An argument with several premises that all support the conclusion directly.', 0, 'Several premises alone do not make an argument compound. Here, the support itself has support.'],
+      ['A set of connected arguments in which one conclusion is used as a premise in another.', 1, 'Right. The arguments are linked because a conclusion of one does a second job as a premise of another.'],
+      ['An argument whose conclusion is stated twice in different words.', 0, 'Repeating a conclusion adds no new support. A compound argument adds layers of support.'],
+      ['An argument that was challenged and then abandoned.', 0, 'A challenge is answered with a further argument, not dropped.'] ] },
+    g1: { type:'sort', prompt:'Each premise below was challenged with “How do you know?” Decide what the reply does.', cats:['Gives new support','Only repeats the claim','Does not answer the challenge'], items:[
+      ['“The lake is safe to swim in.” Reply: “The county lab tested it, and the results are posted online.”', 0, 'Right. A new statement is offered as the reason, so the premise becomes the conclusion of a second argument.', 'Is a new reason offered, or the same claim again?'],
+      ['“The bus is late.” Reply: “It is late. It is very, very late.”', 1, 'Right. Saying it with more force adds no reason.', 'Is anything new said that could support the claim?'],
+      ['“The store is open.” Reply: “Parking has gotten so expensive lately.”', 2, 'Right. The reply changes the subject and gives nothing for the claim about the store.', 'Does the reply have anything to do with whether the store is open?'],
+      ['“The vote was close.” Reply: “The official tally shows it was decided by twelve votes.”', 0, 'Right. The tally is a new statement offered in support of the claim.', 'Is there a new reason a listener could check?'],
+      ['“The test was hard.” Reply: “It was hard. Trust me, it was really hard.”', 1, 'Right. Asking for trust is not a reason. The claim is just said again.', 'Does the reply say why the test was hard?'] ] },
+    g2: { type:'mc', n:'2', prompt:'“We should cancel the picnic, because it will rain tomorrow.” Someone asks how we know it will rain. The reply: “The forecast gives a ninety percent chance.” Which statement now does two jobs?', opts:[
+      ['We should cancel the picnic.', 0, 'This is still the final conclusion. It supports nothing else.'],
+      ['It will rain tomorrow.', 1, 'Right. It is a premise of the first argument and the conclusion of the new one about the forecast.'],
+      ['The forecast gives a ninety percent chance.', 0, 'This is the new support. It is used only as a premise.'],
+      ['None of them. The reply just repeats the original claim.', 0, 'The reply adds a new statement, so the structure has grown.'] ] },
+    g3: { type:'reflect', n:'3', prompt:'Think of a time someone pushed back on a claim you made with “how do you know that?” What did you do next?', opts:[
+      ['I gave another reason to back it up', 'That is what this lesson describes. The original premise became the conclusion of a new argument, the same way “she was at the scene” was backed up by security footage.'],
+      ['I realized I could not actually back it up', 'That is a common result. Not every claim comes with support ready, and noticing the gap is useful.'],
+      ['I just repeated myself more firmly', 'Repeating a claim more firmly is not the same as supporting it. A challenged premise needs its own reason, not a louder version of itself.'] ] },
+    w1: { type:'worked', setup:'A student says, “We can use the library tonight, because it is open until nine.” A friend asks, “How do you know it is open until nine?” The student answers, “The library’s website lists tonight’s hours.”', steps:[
+      { prompt:'Which statement is the conclusion of the first argument?', opts:[
+        ['The library’s website lists tonight’s hours.', 0, 'This is the answer to the challenge. It supports a premise, not the first conclusion.'],
+        ['It is open until nine.', 0, 'This is the premise that gets challenged. It supports the first conclusion.'],
+        ['We can use the library tonight.', 1, 'Yes. This is what the first reason, “it is open until nine,” is offered to support.'] ] },
+      { prompt:'Which statement did the friend challenge?', opts:[
+        ['It is open until nine.', 1, 'Right. The friend asked how the student knows it, so this premise needs support.'],
+        ['We can use the library tonight.', 0, 'The friend did not question the conclusion. The question is about the reason given for it.'],
+        ['The library’s website lists tonight’s hours.', 0, 'This is the student’s reply, not the thing questioned.'] ] },
+      { prompt:'In the new argument, what job does “It is open until nine” do?', row:1, opts:[
+        ['Premise', 0, 'It is a premise of the first argument. In the new one, the website listing is the premise.'],
+        ['Conclusion', 1, 'Right. The website listing supports it, so it is now the conclusion of a second argument.'] ] },
+      { prompt:'Which description of the whole passage is correct?', opts:[
+        ['Two connected arguments, one of them supporting a premise of the other.', 1, 'Yes. The second argument supports a premise of the first, so together they form a compound argument.'],
+        ['One argument with three premises.', 0, 'The website listing supports the premise “open until nine.” It does not support the conclusion directly.'],
+        ['An explanation and an assertion.', 0, 'Reasons are offered to support claims in both places, so both are arguments.'] ] } ],
+      solution:'<ol><li>The conclusion of the first argument is <strong>“We can use the library tonight.”</strong></li><li>The friend challenged the premise <strong>“It is open until nine.”</strong></li><li>The student answered with a new argument: “The library’s website lists tonight’s hours, so it is open until nine.” The challenged premise is now a <strong>conclusion</strong>.</li><li>The passage is a <strong>compound argument</strong>: two connected arguments, where the conclusion of the second is a premise of the first.</li></ol>' },
+    w2: { type:'worked', setup:'A club argues, “The city should keep the library open late, because many students have no quiet place to study at home.” A councilmember asks, “How do you know that?” The club replies, “We surveyed 300 students, and more than half said their home is too noisy to study.”', steps:[
+      { prompt:'What is the final conclusion?', opts:[
+        ['The city should keep the library open late.', 1, 'Right. Every other statement is there to support it, directly or indirectly.'],
+        ['Many students have no quiet place to study at home.', 0, 'This is the premise the councilmember challenged. It supports the final conclusion.'],
+        ['More than half of the students said their home is too noisy.', 0, 'This is the survey result. It supports the premise about students.'] ] },
+      { prompt:'What did the councilmember’s question challenge?', opts:[
+        ['The claim that the city should keep the library open late.', 0, 'The question was about the reason, not the recommendation itself.'],
+        ['The claim that many students have no quiet place to study at home.', 1, 'Yes. “How do you know that?” asks for support for the premise.'],
+        ['The size of the survey.', 0, 'The survey comes after the question, as part of the reply.'] ] },
+      { prompt:'What does the club’s reply do?', opts:[
+        ['It repeats the premise in different words.', 0, 'The survey adds a new statement that can be checked. It is more than a repetition.'],
+        ['It changes the subject to how the survey was done.', 0, 'The reply stays on the challenged premise and offers evidence for it.'],
+        ['It offers a new argument whose conclusion is the challenged premise.', 1, 'Right. The survey result is the support, and the premise about students is what it supports.'] ] } ],
+      solution:'<ol><li>The final conclusion is <strong>“The city should keep the library open late.”</strong></li><li>The councilmember challenged the premise <strong>“many students have no quiet place to study at home.”</strong></li><li>The survey result is a new premise offered for it. The challenged premise is now the conclusion of a second argument, and the two arguments together form a <strong>compound argument</strong>.</li></ol>' },
+    w3: { type:'worked', setup:'“Ana should get the job, because she is experienced.” Someone asks how we know she is experienced. The answer: “She has worked in the field for six years.” Someone asks how we know that. The answer: “Her employer’s letter confirms it.”', steps:[
+      { prompt:'How many new layers of support were added in answer to “how do we know?”', opts:[
+        ['One', 0, 'Count each answer to “how do we know?” There is more than one.'],
+        ['Two', 1, 'Right. “She is experienced” is supported by the six years, and the six years are supported by the letter.'],
+        ['Three', 0, 'The original reason, “she is experienced,” was there from the start. Count only the layers added in answer to a challenge: the six years and the letter.'] ] },
+      { prompt:'Which statement is challenged second?', opts:[
+        ['She is experienced.', 0, 'This was challenged first.'],
+        ['She has worked in the field for six years.', 1, 'Yes. This was the answer to the first challenge, and it is now questioned itself.'],
+        ['Her employer’s letter confirms it.', 0, 'This is the final answer. Nobody has questioned it yet.'] ] },
+      { prompt:'When can a chain of “how do we know?” questions stop?', opts:[
+        ['After exactly two replies.', 0, 'There is no fixed number. It depends on what the audience is willing to accept.'],
+        ['Never, because every premise must always be supported.', 0, 'That would make every argument impossible. At some point a premise is accepted without further support.'],
+        ['When it reaches a premise the audience is willing to accept as it stands.', 1, 'Right. Support runs only as deep as the doubt does. Here the employer’s letter may settle the matter.'] ] } ],
+      solution:'<ol><li><strong>Two new layers</strong> of support were added: “she is experienced” is backed by “six years of work,” and that is backed by the employer’s letter.</li><li>The <strong>second challenge</strong> is to “She has worked in the field for six years.”</li><li>The questions can stop <strong>when a premise is accepted as it stands</strong>. How deep the support has to go depends on what the audience doubts.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

@@ -1,191 +1,653 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.03a Univocity</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Univocity</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 5</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.03a</b> · Informal Fallacies</div>
+    <h1>Univocity</h1>
+    <p class="focus">Why the words in an argument must keep one stable meaning from start to finish.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: the word bark with two unrelated senses, a dog's sound and a tree's outer layer">
+    <svg viewBox="0 0 360 210"><rect x="110" y="10" width="140" height="50" fill="#fff" stroke="#0E1C42" stroke-width="2"/><text x="180.0" y="30" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#6B6656" letter-spacing="1.5">ONE WORD</text><text x="180.0" y="52" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">bark</text><path d="M160 62 L80 118" stroke="#67308F" stroke-width="2" fill="none"/><path d="M84.4 109.0 L80 118 L89.9 116.9" stroke="#67308F" stroke-width="2" fill="none"/><path d="M200 62 L280 118" stroke="#B5620A" stroke-width="2" fill="none"/><path d="M270.1 116.9 L280 118 L275.6 109.0" stroke="#B5620A" stroke-width="2" fill="none"/><rect x="8" y="124" width="150" height="66" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/><text x="83.0" y="144" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">SENSE 1</text><text x="83.0" y="166" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">a dog’s loud sound</text><rect x="202" y="124" width="150" height="66" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2"/><text x="277.0" y="144" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A" letter-spacing="1.5">SENSE 2</text><text x="277.0" y="166" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">a tree’s outer layer</text><text x="180" y="100" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="13" fill="#36405A">same spelling</text></svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Explain why one word can carry several meanings.</li>
+      <li>Define a univocal term as one with the same meaning each time it is used.</li>
+      <li>Show how a shifting term breaks an argument even when the grammar is sound.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Items with feedback on every answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · One Word, Many Meanings →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="One Word, Many Meanings" data-short="Meanings" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>One word can have multiple meanings. Consider the word “bark.” It can refer to a loud sound made by an animal such as a dog or a seal, or it could refer to the protective outer layer of a tree. It could also refer to a boat or a ship, though that is not a common meaning in contemporary English.</p>
+    <p>This is an ordinary feature of English words: they have multiple meanings. In fact, according to a past edition of the <em>Oxford English Dictionary</em>, the word “set” has 430 different senses.</p>
+    <p>This means that when we are giving arguments, we have to be very careful to specify how we are using words and to use them consistently. Terms in arguments should have a <strong>clear and stable meaning</strong>. When our arguments succeed in this way, they have <strong>univocity</strong>.
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Words and senses</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · What Is Univocity? →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 5</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.03a Univocity</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<p>One word can have multiple meanings. Consider the word "bark." It can refer to a loud sound made by an animal such as a dog or a seal or it could refer to the protective outer layer of a tree. It could also refer to a boat or a ship, though that is not a common meaning in contemporary English.</p>
-<p>This is an ordinary feature of English words: they have multiple meanings. In fact, according to a past edition of the <em>Oxford English Dictionary</em>, the word "set" has 430 different senses.&nbsp;</p>
-<p>This means that when we are giving arguments, we have to be very careful to specify how we are using words and to use them consistently. Terms in arguments should have a&nbsp;<strong>clear and stable meaning</strong>. When our arguments succeed in this way, they have&nbsp;<strong>univocity</strong>.</p>
-<h3>🧠 What Is Univocity?</h3>
-<p>In logic, a term is <strong>univocal</strong> when it has the <strong>same meaning each time it is used</strong>. Arguments only work when words have clear and stable meanings. Think about it. If a word means one thing in the premises, but another in the conclusion, then the argument has actually supported the conclusion. Thus, if a term changes its meaning mid-argument, the reasoning can fall apart even if the grammar stays the same.</p>
-<p style="padding-left: 80px;">A univocal word = one meaning<br>An ambiguous word = multiple possible meanings</p>
-<p>When a term<strong> </strong>quietly shifts its meaning during an argument, it introduces confusion. You might not notice the change right away, but the logic breaks down.</p>
-<p>This leads directly to fallacies like equivocation and amphiboly, which we’ll explore in the next mini-lesson. We aim for univocity because clear reasoning depends on the clear and stable meaning of terms.</p>
-<hr>
-<h3>🧩 Example</h3>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>Only man is rational.</li>
-<li>No woman is a man.</li>
-<li>Therefore, no woman is rational.</li>
-</ol>
-</li>
-</ol>
-<p>Obviously, the conclusion—statement 3—is false. But is the argument valid? (Remember: validity and truth are not the same thing.)</p>
-<p>At first glance, the argument might seem valid. But look closely at the word “man.” In the first sentence, it likely means "human being"; in the second, it means "human male." The word “man” shifts meaning, and so the conclusion doesn’t actually follow.</p>
-<p>This is a failure of the argument to posses <strong>univocity </strong><strong>of meaning. </strong>It is a good reminder that even simple words can lead to serious confusion if we're not precise.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; UNIVOCAL, OR DOES THE MEANING SHIFT?</div>
-  <div class="widget-question">In each mini-argument, does the bolded word keep one stable meaning, or does it quietly shift?</div>
-
-  <div class="widget-row" data-correct="1" data-fb="Right. The tree's <strong>bark</strong> (an outer layer) and the dog's <strong>bark</strong> (a sound) share nothing but the spelling. The conclusion doesn't actually follow." data-hint="Does &ldquo;bark&rdquo; mean the same thing in both premises, the way &ldquo;man&rdquo; didn't in the lesson's example?">
-    <div class="widget-row-prompt">1. Trees have <strong>bark</strong>. My dog has a loud <strong>bark</strong>. Therefore, my dog has something in common with trees.</div>
-    <div class="widget-options">
-      <button data-choice="0">Univocal</button>
-      <button data-choice="1">Shifts Meaning</button>
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="What Is Univocity?" data-short="Univocity" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>What Is Univocity?</h3>
+    <div class="def"><div class="def-h">Definition · Univocal</div><div class="def-b"><p>In logic, a term is <strong>univocal</strong> when it has the <strong>same meaning each time it is used</strong>.</p></div></div>
+    <p>Arguments only work when words have clear and stable meanings. Think about it. If a word means one thing in the premises, but another in the conclusion, then the argument has not actually supported the conclusion. Thus, if a term changes its meaning mid-argument, the reasoning can fall apart even if the grammar stays the same.</p>
+    <div class="vs">
+      <div><h5>Univocal</h5><p>A univocal word = one meaning</p></div>
+      <div><h5>Ambiguous</h5><p>An ambiguous word = multiple possible meanings</p></div>
     </div>
-  </div>
+    <p>When a term quietly shifts its meaning during an argument, it introduces confusion. You might not notice the change right away, but the logic breaks down.</p>
+    <p>This leads directly to fallacies like equivocation and amphiboly, which we’ll explore in the next mini-lesson. We aim for univocity because clear reasoning depends on the clear and stable meaning of terms.
 
-  <div class="widget-row" data-correct="0" data-fb="Right. &ldquo;Mammals&rdquo; means the same biological category in both premises, so the conclusion actually follows." data-hint="Compare this to the sound &ldquo;bark&rdquo; versus tree &ldquo;bark&rdquo; &mdash; is anything like that happening here?">
-    <div class="widget-row-prompt">2. All whales are <strong>mammals</strong>. All <strong>mammals</strong> are warm-blooded. Therefore, all whales are warm-blooded.</div>
-    <div class="widget-options">
-      <button data-choice="0">Univocal</button>
-      <button data-choice="1">Shifts Meaning</button>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Stable or shifting?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Example: Only Man Is Rational →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. &ldquo;Light&rdquo; means low in weight in the first premise and electromagnetic radiation in the second &mdash; two unrelated meanings wearing the same word." data-hint="Does &ldquo;light&rdquo; describe the suitcase's weight in the same sense it describes what travels fast?">
-    <div class="widget-row-prompt">3. The suitcase is <strong>light</strong>. <strong>Light</strong> travels faster than sound. Therefore, the suitcase travels faster than sound.</div>
-    <div class="widget-options">
-      <button data-choice="0">Univocal</button>
-      <button data-choice="1">Shifts Meaning</button>
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Example: Only Man Is Rational" data-short="Example" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Example</h3>
+    <ol>
+      <li>Only man is rational.</li>
+      <li>No woman is a man.</li>
+      <li>Therefore, no woman is rational.</li>
+    </ol>
+    <p>Obviously, the conclusion, statement 3, is false. But is the argument valid? (Remember: validity and truth are not the same thing.)</p>
+    <p>At first glance, the argument might seem valid. But look closely at the word “man.” In the first sentence, it likely means “human being”; in the second, it means “human male.” The word “man” shifts meaning, and so the conclusion doesn’t actually follow.</p>
+    <p>This is a failure of the argument to possess <strong>univocity of meaning</strong>. It is a good reminder that even simple words can lead to serious confusion if we’re not precise.
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Find the shift</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 04 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Univocal, or does the meaning shift?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Repairing a shifting word</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Same sense, different sense</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>Nothing and a sandwich</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The river and the bank</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>Free things</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>A term is <strong>univocal</strong> when it has the same meaning each time it is used. Words often have many meanings, so an arguer has to specify how a word is used and keep that use consistent.</p>
+    <p>When a term quietly shifts meaning during an argument, the reasoning can fall apart even though the grammar stays the same. The argument “Only man is rational. No woman is a man. Therefore, no woman is rational” fails because “man” shifts from “human being” to “human male.” We aim for univocity because clear reasoning depends on the clear and stable meaning of terms.
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w05-2.03b-equivocation-and-amphiboly.html"><b>Lesson 2.03b · The Fallacies of Equivocation and Amphiboly →</b><span>What happens when a word, or a sentence, shifts meaning inside an argument.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.03a<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16339" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.03a-c &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w05-2.03a', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.03a · Univocity',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "prompt": "According to one edition of the <em>Oxford English Dictionary<\/em>, “set” has 430 senses. What does this tell us about giving arguments?",
+  "opts": [
+   [
+    "We must specify how we use words and use them consistently.",
+    1,
+    "Yes. Many words carry several meanings, so an arguer has to keep track of which one is in play."
+   ],
+   [
+    "Words with many senses should be avoided altogether.",
+    0,
+    "The lesson does not say to avoid such words. It says to use them with care and consistency."
+   ],
+   [
+    "Dictionaries disagree, so careful argument is impossible.",
+    0,
+    "Many senses do not make argument impossible. They make precision important."
+   ],
+   [
+    "Only rare words need to be defined.",
+    0,
+    "The example is a very common word. Common words can be the most slippery."
+   ]
+  ],
+  "n": "1"
+ },
+ "a2": {
+  "type": "mc",
+  "prompt": "In which sentence does “bark” have the less common meaning mentioned in the lesson?",
+  "opts": [
+   [
+    "“The old bark sailed into the harbor at dawn.”",
+    1,
+    "Right. Here “bark” names a boat or ship."
+   ],
+   [
+    "“The seal’s bark carried across the bay.”",
+    0,
+    "This is the animal sound, one of the two common meanings."
+   ],
+   [
+    "“The bark on the old oak was rough.”",
+    0,
+    "This is the tree’s outer layer, the other common meaning."
+   ],
+   [
+    "“The dog’s bark woke the baby.”",
+    0,
+    "This is the animal sound."
+   ]
+  ],
+  "n": "2"
+ },
+ "b1": {
+  "type": "mc",
+  "prompt": "In logic, when is a term univocal?",
+  "opts": [
+   [
+    "When the dictionary lists only one entry for it",
+    0,
+    "A word with many senses can still be used univocally if one sense is kept throughout."
+   ],
+   [
+    "When it has the same meaning each time it is used",
+    1,
+    "Right. Univocity is about stable use within an argument."
+   ],
+   [
+    "When only one speaker uses it",
+    0,
+    "Who uses a word does not decide whether its meaning is steady."
+   ],
+   [
+    "When it appears in the premises but not the conclusion",
+    0,
+    "Where a word appears is not the issue. What matters is whether its meaning stays the same."
+   ]
+  ],
+  "n": "1"
+ },
+ "b2": {
+  "type": "mc",
+  "prompt": "A term changes meaning halfway through an argument, but the grammar stays the same. What follows?",
+  "opts": [
+   [
+    "The reasoning can fall apart even though the argument looks tidy.",
+    1,
+    "Yes. The words look consistent, but the support they seem to give is gone."
+   ],
+   [
+    "Nothing, since grammar decides whether the reasoning works.",
+    0,
+    "Grammar can stay perfect while the meaning shifts. The lesson warns about exactly that."
+   ],
+   [
+    "The conclusion must be false.",
+    0,
+    "A conclusion can still be true. It just no longer follows from these premises."
+   ],
+   [
+    "The premises must be false.",
+    0,
+    "Each premise may be true on its own reading. The problem is how they connect."
+   ]
+  ],
+  "n": "2"
+ },
+ "c1": {
+  "type": "mc",
+  "prompt": "In “Only man is rational. No woman is a man. Therefore, no woman is rational,” what does “man” mean in the second premise?",
+  "opts": [
+   [
+    "A human male",
+    1,
+    "Right. The second premise sets women apart from men, so “man” must mean a male."
+   ],
+   [
+    "A human being",
+    0,
+    "That is the likely meaning in the first premise. The second premise cannot use it, since women are human beings."
+   ],
+   [
+    "Any adult",
+    0,
+    "Neither premise is about age."
+   ],
+   [
+    "Humankind as a whole",
+    0,
+    "That sense would make the second premise say that no woman belongs to humankind."
+   ]
+  ],
+  "n": "1"
+ },
+ "c2": {
+  "type": "mc",
+  "prompt": "Why does the conclusion of that argument not follow?",
+  "opts": [
+   [
+    "“Man” shifts from “human being” to “human male” between the premises.",
+    1,
+    "Yes. The premises are about two different things, so they do not connect."
+   ],
+   [
+    "The conclusion is false, and a false conclusion never follows.",
+    0,
+    "Validity and truth are different. A false conclusion could follow from false premises."
+   ],
+   [
+    "The word “rational” changes meaning.",
+    0,
+    "“Rational” keeps one meaning. The shift is in “man.”"
+   ],
+   [
+    "The argument has too few premises.",
+    0,
+    "The number of premises is not the trouble. The linking word changes meaning."
+   ]
+  ],
+  "n": "2"
+ },
+ "g1": {
+  "type": "sort",
+  "prompt": "In each mini-argument, does the bolded word keep one stable meaning, or does it quietly shift?",
+  "cats": [
+   "Univocal",
+   "Shifts meaning"
+  ],
+  "items": [
+   [
+    "Trees have <strong>bark<\/strong>. My dog has a loud <strong>bark<\/strong>. Therefore, my dog has something in common with trees.",
+    1,
+    "Right. The tree’s bark (an outer layer) and the dog’s bark (a sound) share nothing but the spelling. The conclusion doesn’t follow.",
+    "Does “bark” mean the same thing in both premises, the way “man” didn’t in the lesson’s example?"
+   ],
+   [
+    "All whales are <strong>mammals<\/strong>. All <strong>mammals<\/strong> are warm-blooded. Therefore, all whales are warm-blooded.",
+    0,
+    "Right. “Mammals” means the same biological category in both premises, so the conclusion follows.",
+    "Compare this to “bark” as a sound and as a tree layer. Is anything like that happening here?"
+   ],
+   [
+    "The suitcase is <strong>light<\/strong>. <strong>Light<\/strong> travels faster than sound. Therefore, the suitcase travels faster than sound.",
+    1,
+    "Right. “Light” means low in weight in the first premise and electromagnetic radiation in the second.",
+    "Does “light” describe the suitcase’s weight in the same sense it describes what travels fast?"
+   ],
+   [
+    "All <strong>triangles<\/strong> have three sides. This shape is a <strong>triangle<\/strong>. Therefore, this shape has three sides.",
+    0,
+    "Right. “Triangle” keeps its geometric meaning in both statements.",
+    "Does “triangle” name the same kind of thing each time?"
+   ],
+   [
+    "A good <strong>pitcher<\/strong> throws strikes. The jug on the table is a <strong>pitcher<\/strong>. Therefore, the jug throws strikes.",
+    1,
+    "Right. A baseball pitcher and a jug for pouring share only a name.",
+    "Is the pitcher who throws strikes the same kind of thing as the jug?"
+   ]
+  ]
+ },
+ "g2": {
+  "type": "mc",
+  "prompt": "What is the best way to repair an argument whose key word shifts meaning?",
+  "opts": [
+   [
+    "Choose one sense of the word and use it in every statement.",
+    1,
+    "Yes. Once the meaning is fixed, you can check whether the conclusion actually follows."
+   ],
+   [
+    "Repeat the word more often so it sounds firm.",
+    0,
+    "Repetition does not fix a meaning. It can hide the shift."
+   ],
+   [
+    "Add a premise saying that the word is important.",
+    0,
+    "Importance has no bearing on meaning."
+   ],
+   [
+    "Replace the conclusion with a stronger one.",
+    0,
+    "A stronger conclusion still depends on the same shifting word."
+   ]
+  ]
+ },
+ "g3": {
+  "type": "mc",
+  "prompt": "Which pair of sentences uses “fair” with the same meaning in both?",
+  "opts": [
+   [
+    "“The referee was fair.” “The judge was fair.”",
+    1,
+    "Right. Both mean just and unbiased."
+   ],
+   [
+    "“The referee was fair.” “The weather was fair.”",
+    0,
+    "Fair play and fair weather are different senses."
+   ],
+   [
+    "“The fair opens this weekend.” “The referee was fair.”",
+    0,
+    "A county fair and a just referee share only a spelling."
+   ],
+   [
+    "“The fair opens this weekend.” “The weather was fair.”",
+    0,
+    "An event and a kind of weather are different senses."
+   ]
+  ]
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "Mina’s argument: “Nothing is more important than health. A sandwich is more important than nothing. Therefore, a sandwich is more important than health.”",
+  "steps": [
+   {
+    "prompt": "Which word shifts its meaning?",
+    "opts": [
+     [
+      "“Nothing”",
+      1,
+      "Yes. It is the word that carries the trick."
+     ],
+     [
+      "“Important”",
+      0,
+      "“Important” means the same thing in each sentence."
+     ],
+     [
+      "“Sandwich”",
+      0,
+      "“Sandwich” names the same thing each time."
+     ]
+    ]
+   },
+   {
+    "prompt": "What are its two senses?",
+    "opts": [
+     [
+      "In the first premise, a small thing; in the second, a large one.",
+      0,
+      "Neither use is about size."
+     ],
+     [
+      "In the first premise, “there is no thing that”; in the second, “having nothing at all,” treated as an item.",
+      1,
+      "Right. “Nothing is more important” says every thing is less important. “More important than nothing” treats nothing as a thing to compare."
+     ],
+     [
+      "In the first premise, a person; in the second, a place.",
+      0,
+      "Neither sentence is about a person or a place."
+     ]
+    ]
+   },
+   {
+    "prompt": "Is the term univocal?",
+    "opts": [
+     [
+      "Yes. The spelling is the same each time.",
+      0,
+      "Spelling is not meaning. Univocity concerns meaning."
+     ],
+     [
+      "Yes. The conclusion is silly, so the word must be fine.",
+      0,
+      "Whether a conclusion sounds silly does not show whether a word is steady."
+     ],
+     [
+      "No. Its meaning changes, so the conclusion does not follow.",
+      1,
+      "Right. With “nothing” read the same way in both premises, the premises do not combine to give that conclusion."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The word that shifts is <strong>“nothing.”<\/strong><\/li><li>In the first premise it means that <strong>there is no thing that<\/strong> is more important than health. In the second it treats <strong>having nothing at all<\/strong> as an item to compare against, the way you might compare a sandwich with an empty plate.<\/li><li>The term is <strong>not univocal<\/strong>, so the conclusion does not follow, even though each sentence is grammatical.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "Dev’s argument: “A river has a bank. A bank holds money safely. Therefore, a river holds money safely.”",
+  "steps": [
+   {
+    "prompt": "Which word is repeated?",
+    "opts": [
+     [
+      "“Bank”",
+      1,
+      "Right. It appears in both premises."
+     ],
+     [
+      "“Safely”",
+      0,
+      "“Safely” appears only in the second premise and the conclusion."
+     ],
+     [
+      "“Holds”",
+      0,
+      "“Holds” is used the same way each time."
+     ]
+    ]
+   },
+   {
+    "prompt": "What does it mean in each premise?",
+    "opts": [
+     [
+      "A building; then a building",
+      0,
+      "The first premise is about a river, which has no building as its bank."
+     ],
+     [
+      "Edge of a river; then a place that keeps money",
+      1,
+      "Yes. The two meanings are unrelated."
+     ],
+     [
+      "A river; then a river",
+      0,
+      "The first premise says a river has a bank, so the bank is a part of it."
+     ]
+    ]
+   },
+   {
+    "prompt": "What happens when “bank” keeps one meaning in both premises?",
+    "opts": [
+     [
+      "The argument becomes valid.",
+      0,
+      "Fixing one sense removes the connection between the premises. It does not create a valid argument."
+     ],
+     [
+      "The argument becomes stronger.",
+      0,
+      "It loses the appearance of support."
+     ],
+     [
+      "The premises no longer link, so the conclusion has no support.",
+      1,
+      "Right. Whichever sense you choose, one premise becomes false or irrelevant."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The repeated word is <strong>“bank.”<\/strong><\/li><li>In the first premise it means <strong>the edge of a river<\/strong>. In the second it means <strong>an institution that keeps money<\/strong>.<\/li><li>If “bank” is held to one sense, the two premises no longer connect, so <strong>the conclusion has no support<\/strong>.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "Argument: “Whatever is free is worth fighting for. The sample at the grocery store is free. Therefore, the sample is worth fighting for.”",
+  "steps": [
+   {
+    "prompt": "Which word shifts its meaning?",
+    "opts": [
+     [
+      "“Sample”",
+      0,
+      "“Sample” is used the same way each time."
+     ],
+     [
+      "“Free”",
+      1,
+      "Yes. It means liberty in the first premise and no cost in the second."
+     ],
+     [
+      "“Fighting”",
+      0,
+      "“Fighting” appears only once."
+     ]
+    ]
+   },
+   {
+    "prompt": "What does “free” mean in each premise?",
+    "opts": [
+     [
+      "Not under another’s control; then costing nothing",
+      1,
+      "Right. The first is about liberty, the second about price."
+     ],
+     [
+      "Costing nothing; then costing nothing",
+      0,
+      "Read that way, the first premise says everything that costs nothing is worth fighting for, which no one would accept. The premise is believable only when “free” means liberty."
+     ],
+     [
+      "Not under another’s control; then not under another’s control",
+      0,
+      "A sample at a store has no liberty to lose."
+     ]
+    ]
+   },
+   {
+    "prompt": "What happens if “free” keeps one sense throughout?",
+    "opts": [
+     [
+      "The conclusion becomes certain.",
+      0,
+      "The shift was the only thing holding it up."
+     ],
+     [
+      "Nothing changes.",
+      0,
+      "The argument depends on the shift."
+     ],
+     [
+      "The first premise becomes doubtful, or the second premise no longer fits it.",
+      1,
+      "Right. The argument only looked solid because the word shifted."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The word that shifts is <strong>“free.”<\/strong><\/li><li>In the first premise it means <strong>unconstrained or at liberty<\/strong>. In the second it means <strong>costing nothing<\/strong>.<\/li><li>Keeping one sense makes <strong>one premise doubtful or irrelevant<\/strong>, so the argument only worked while the word was shifting.<\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

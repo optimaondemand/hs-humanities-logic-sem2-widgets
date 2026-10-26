@@ -1,216 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.02b The Ad hominem Fallacy</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Ad Hominem Fallacy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 4</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.02b</b> · Fallacies of Relevance</div>
+    <h1>The Ad Hominem Fallacy</h1>
+    <p class="focus">Attacking the person who makes an argument is not the same as answering the argument.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: answering the reasons versus attacking the person">
+    <svg viewBox="0 0 360 210">
+      <rect x="10" y="14" width="160" height="40" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="90" y="39" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">ANSWER THE ARGUMENT</text>
+      <rect x="190" y="14" width="160" height="40" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+      <text x="270" y="39" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A" letter-spacing="1.5">AD HOMINEM</text>
+      <path d="M90 56 V108" stroke="#67308F" stroke-width="2.5"/><path d="M82 100 L90 110 L98 100" fill="none" stroke="#67308F" stroke-width="2.5"/>
+      <path d="M270 56 V108" stroke="#B5620A" stroke-width="2.5"/><path d="M262 100 L270 110 L278 100" fill="none" stroke="#B5620A" stroke-width="2.5"/>
+      <rect x="22" y="114" width="136" height="60" fill="#fff" stroke="#0E1C42" stroke-width="2"/>
+      <text x="90" y="138" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#36405A" letter-spacing="1.5">THE ARGUMENT</text>
+      <text x="90" y="160" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Are they good?</text>
+      <rect x="202" y="114" width="136" height="60" fill="#fff" stroke="#0E1C42" stroke-width="2"/>
+      <text x="270" y="138" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#36405A" letter-spacing="1.5">THE PERSON</text>
+      <text x="270" y="160" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">“You’re dumb!”</text>
+      <text x="180" y="198" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="16" fill="#36405A">Latin: “to the person.”</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define the ad hominem fallacy.</li>
+      <li>Name its three forms: abusive, circumstantial, and tu quoque.</li>
+      <li>Explain why who says something is not the same as whether it is supported.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Name each form, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · A Familiar Example →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="A Familiar Example" data-short="Example" data-kind="Learn" data-time="6">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>If you have ever bickered with a sibling, it probably went something like this.</p>
+    <span class="ex">You: <em>You're wrong!</em></span>
+    <span class="ex">Your sibling: <em>No, you're wrong!</em></span>
+    <span class="ex">You: <em>Oh yeah? Well, you're dumb!</em></span>
+    <p>At which point, your father might have made good on his promise to “turn this car around.” This is a classic example of an <em>ad hominem</em> fallacy. It is a fallacy because it attacks the <em>person</em> rather than the argument. Your sibling would be more than justified to respond like this.</p>
+    <span class="ex">Your sibling: <em>Well maybe I am, but I'm still right!</em></span>
+    <p>The point is that the attack on your sibling's intelligence is <em>irrelevant</em> to whether you are correct or not.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>The sibling exchange</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · What Is an Ad Hominem? →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 4</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.02b The Ad hominem Fallacy</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<p>If you have ever bickered with a sibling, it probably went something like this.</p>
-<p style="padding-left: 40px;">You:&nbsp;<em>You're wrong!</em></p>
-<p style="padding-left: 40px;">Your sibling: <em>No, you're wrong!</em></p>
-<p style="padding-left: 40px;">You:&nbsp;<em>Oh yeah? Well, you're dumb!</em></p>
-<p>At which point, your father might have made good on his promise to "turn this car around." This is a classic example of an&nbsp;<em>ad hominem&nbsp;</em>fallacy. It is a fallacy because it attacks the&nbsp;<em>person</em> rather than the argument. Your sibling would be more than justified to respond like this.</p>
-<p style="padding-left: 40px;">Your sibling:&nbsp;<em>Well maybe I am, but I'm still right!</em></p>
-<p>The point is that the attack on your sibling's intelligence is <em>irrelevant</em> to whether you are correct or not.</p>
-<h3>What Is an Ad Hominem?</h3>
-<p>The phrase <em>ad hominem</em> is Latin for “to the person.” In argumentation, an <strong>ad hominem fallacy</strong> happens when someone attacks the person making an argument instead of addressing the argument itself. It’s a fallacy because<strong> </strong>who says something is not the same as whether it’s supported by good reasons.</p>
-<p><em><strong>Example</strong></em></p>
-<p style="padding-left: 40px;">“You can’t trust what she says about climate change—she’s not even a scientist.”</p>
-<p>This is an ad hominem fallacy. The speaker ignores the actual argument and instead focuses on the person who made it. Even if the person lacks expertise, the argument still has to be evaluated on its own merits.</p>
-<hr>
-<h3>Different Forms of Ad Hominem</h3>
-<p>There are several ways this fallacy shows up:</p>
-<ul>
-<li>
-<p><strong>Abusive ad hominem</strong>: Direct insult</p>
-<blockquote>
-<p>“Only an idiot would believe that.”</p>
-</blockquote>
-</li>
-<li>
-<p><strong>Circumstantial ad hominem</strong>: Attacking motives or background</p>
-<blockquote>
-<p>“Of course he wants tax cuts—he’s rich.”</p>
-</blockquote>
-</li>
-<li>
-<p><strong>Tu quoque</strong> (“you too”): Accusing someone of hypocrisy</p>
-<blockquote>
-<p>“You say smoking is bad, but you used to smoke.”</p>
-</blockquote>
-</li>
-</ul>
-<p>Each one shifts attention away from the argument and toward the person making it.</p>
-<hr>
-<h3>Why This Is a Fallacy</h3>
-<p>Arguments stand or fall based on the strength of their reasoning—not the character, background, or behavior of the person presenting them.</p>
-<p>Dismissing someone’s view because of who they are doesn’t answer the question:</p>
-<blockquote>
-<p>“Are their reasons any good?”</p>
-</blockquote>
-<p>That’s why ad hominem attacks are always a sign that real argument has been abandoned.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; NAME THE AD HOMINEM</div>
-  <div class="widget-question">Which form of ad hominem is each line below?</div>
-
-  <div class="widget-row" data-correct="1" data-fb="Right. This dismisses her view by pointing to her personal stake in the outcome, not by engaging with her reasons." data-hint="Is this insulting her directly, accusing her of hypocrisy, or pointing to her personal motive?">
-    <div class="widget-row-prompt">1. &ldquo;You're just saying the minimum wage should rise because you work a minimum-wage job.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Abusive</button>
-      <button data-choice="1">Circumstantial</button>
-      <button data-choice="2">Tu quoque</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="What Is an Ad Hominem?" data-short="Definition" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>What Is an Ad Hominem?</h3>
+    <p>The phrase <em>ad hominem</em> is Latin for “to the person.” In argumentation, an <strong>ad hominem fallacy</strong> happens when someone attacks the person making an argument instead of addressing the argument itself. It’s a fallacy because who says something is not the same as whether it’s supported by good reasons.</p>
+    <p><strong>Example</strong></p>
+    <span class="ex">“You can’t trust what she says about climate change. She’s not even a scientist.”</span>
+    <p>This is an ad hominem fallacy. The speaker ignores the actual argument and instead focuses on the person who made it. Even if the person lacks expertise, the argument still has to be evaluated on its own merits.</p>
+    <hr class="rule">
+    <h3>Different Forms of Ad Hominem</h3>
+    <p>There are several ways this fallacy shows up:</p>
+    <ul>
+      <li><strong>Abusive ad hominem</strong>: Direct insult
+        <span class="ex">“Only an idiot would believe that.”</span></li>
+      <li><strong>Circumstantial ad hominem</strong>: Attacking motives or background
+        <span class="ex">“Of course he wants tax cuts. He’s rich.”</span></li>
+      <li><strong>Tu quoque</strong> (“you too”): Accusing someone of hypocrisy
+        <span class="ex">“You say smoking is bad, but you used to smoke.”</span></li>
+    </ul>
+    <p>Each one shifts attention away from the argument and toward the person making it.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Forms of ad hominem</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Why This Is a Fallacy →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="2" data-fb="Right. This is a &ldquo;you too&rdquo; move &mdash; pointing out that the speaker doesn't practice what they preach, instead of addressing whether eating healthy is actually good advice." data-hint="Is this accusing the speaker of being a hypocrite?">
-    <div class="widget-row-prompt">2. &ldquo;You lecture me about eating healthy, but I've seen your fridge.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Abusive</button>
-      <button data-choice="1">Circumstantial</button>
-      <button data-choice="2">Tu quoque</button>
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Why This Is a Fallacy" data-short="Why" data-kind="Learn" data-time="6">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Why This Is a Fallacy</h3>
+    <p>Arguments stand or fall based on the strength of their reasoning, not the character, background, or behavior of the person presenting them.</p>
+    <p>Dismissing someone’s view because of who they are doesn’t answer the question:</p>
+    <blockquote><p>“Are their reasons any good?”</p></blockquote>
+    <p>That’s why ad hominem attacks are always a sign that real argument has been abandoned.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Why it fails</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. This is a direct insult standing in for an actual response to the policy." data-hint="Is this a straightforward insult, with no argument attached at all?">
-    <div class="widget-row-prompt">3. &ldquo;Only a moron would think that policy makes sense.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Abusive</button>
-      <button data-choice="1">Circumstantial</button>
-      <button data-choice="2">Tu quoque</button>
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Name the form</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
     </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>The coach</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Sort each line</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The library proposal</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The proofreading advice</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The recycling plan</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>An <strong>ad hominem</strong> (“to the person”) fallacy attacks the person making an argument instead of the argument itself. It comes in three forms: <strong>abusive</strong> (a direct insult), <strong>circumstantial</strong> (attacking motives or background), and <strong>tu quoque</strong> (accusing someone of hypocrisy).</p>
+    <p>Who says something is not the same as whether it is supported by good reasons. The question to ask is still: are their reasons any good?</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w04-2.02c-fallacies-of-force-popularity-and-pity.html"><b>Lesson 2.02c · Fallacies of Force, Popularity, and Pity →</b><span>Three more ways to replace reasons with pressure, crowds, or sympathy.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.02b<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16332" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.02a-c &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w04-2.02b', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.02b · The Ad Hominem Fallacy',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'In the sibling exchange, which line is the ad hominem?', opts:[
+      ['“You’re wrong!”', 0, 'This is a claim. It may be unsupported, but it does not attack the person.'],
+      ['“No, you’re wrong!”', 0, 'This returns the claim. It is a bare assertion, not an attack on the person.'],
+      ['“Oh yeah? Well, you’re dumb!”', 1, 'Yes. It attacks the sibling instead of responding to what was claimed.'],
+      ['“Well maybe I am, but I’m still right!”', 0, 'This answers the attack by pointing out it does not settle the question. It is not itself an ad hominem.'] ] },
+    a2: { type:'mc', n:'2', prompt:'Why is the sibling justified in answering “Maybe I am, but I’m still right!”?', opts:[
+      ['Because arguments are won by whoever says the last word.', 0, 'The last word has nothing to do with whether an argument is good.'],
+      ['Because insults are always answered with insults.', 0, 'The reply does not insult back. It points out that the insult is beside the point.'],
+      ['Because being right does not depend on being smart, so the insult is irrelevant.', 1, 'Right. The attack on intelligence has no bearing on whether the claim is correct.'],
+      ['Because the sibling’s claim must be true if it was attacked.', 0, 'An attack does not show a claim is true either. It only fails to show it is false.'] ] },
+    b1: { type:'mc', n:'1', prompt:'What does “ad hominem” mean, and what does the fallacy attack?', opts:[
+      ['“To the person”: it attacks the person making the argument.', 1, 'Yes. It shifts attention from the argument to the person.'],
+      ['“To the crowd”: it appeals to what most people believe.', 0, 'That describes a different fallacy, the appeal to popularity, which is in the next lesson.'],
+      ['“To the argument”: it attacks the reasoning.', 0, 'Attacking the reasoning is the right move. Ad hominem does the opposite.'],
+      ['“To the point”: it addresses the main issue.', 0, 'Ad hominem moves away from the main issue.'] ] },
+    b2: { type:'mc', n:'2', prompt:'Which of these is NOT an ad hominem?', opts:[
+      ['“Only an idiot would believe that.”', 0, 'This is an abusive ad hominem: a direct insult in place of a reply.'],
+      ['“Of course he wants tax cuts. He’s rich.”', 0, 'This is a circumstantial ad hominem: it points to his background instead of his reasons.'],
+      ['“Her total is too high. Her report counts the same survey responses twice.”', 1, 'Right. This addresses the argument itself, pointing to a specific problem in how her total was reached.'],
+      ['“You say smoking is bad, but you used to smoke.”', 0, 'This is a tu quoque: it accuses the speaker of hypocrisy.'] ] },
+    c1: { type:'mc', n:'1', prompt:'A speaker has a poor reputation but presents an argument. What does the lesson say we must still do?', opts:[
+      ['Evaluate the argument on its own merits.', 1, 'Yes. Arguments stand or fall on the strength of their reasoning.'],
+      ['Dismiss it, since a poor reputation weakens any argument.', 0, 'This is the very mistake the lesson describes. Who says something is not the same as whether it is supported.'],
+      ['Accept it, since attacking the speaker would be an ad hominem.', 0, 'Declining to attack the speaker does not make the argument good. We still have to check the reasons.'],
+      ['Ask other people what they think of the speaker.', 0, 'This moves further from the argument.'] ] },
+    c2: { type:'mc', n:'2', prompt:'What does the lesson say an ad hominem attack signals?', opts:[
+      ['That the attacker has found a real weakness in the argument.', 0, 'An attack on the person does not point to any weakness in the reasoning.'],
+      ['That real argument has been abandoned.', 1, 'Right. The reasons are no longer being addressed.'],
+      ['That the original speaker was wrong.', 0, 'The attack does not show the speaker was wrong. It leaves the question of the reasons open.'],
+      ['That the discussion has reached a fair conclusion.', 0, 'Nothing has been settled when the reasons are never addressed.'] ] },
+    g1: { type:'sort', prompt:'Name the form of ad hominem in each line.', cats:['Abusive', 'Circumstantial', 'Tu quoque'], items:[
+      ['“You’re just saying the minimum wage should rise because you work a minimum-wage job.”', 1, 'Right. This dismisses her view by pointing to her personal stake in the outcome, not by engaging with her reasons.', 'Is this insulting her directly, accusing her of hypocrisy, or pointing to her personal motive?'],
+      ['“You lecture me about eating healthy, but I’ve seen your fridge.”', 2, 'Right. This is a “you too” move: pointing out that the speaker does not practice what they preach, instead of addressing whether eating healthy is good advice.', 'Is this accusing the speaker of being a hypocrite?'],
+      ['“Only a moron would think that policy makes sense.”', 0, 'Right. This is a direct insult standing in for an actual response to the policy.', 'Is this a straightforward insult, with no argument attached at all?'] ] },
+    g2: { type:'mc', n:'2', prompt:'A player answers a teammate’s advice: “You tell me to practice more, but you skipped practice twice.” What form is this?', row:true, opts:[
+      ['Tu quoque', 1, 'Right. It accuses the speaker of hypocrisy and does not address whether practicing more is good advice.'],
+      ['Abusive', 0, 'No insult is used. The move is an accusation that the speaker does not follow their own advice.'],
+      ['Circumstantial', 0, 'It does not point to a motive or a stake in the outcome. It points to the speaker’s own behavior.'],
+      ['Not an ad hominem', 0, 'It dismisses the advice because of what the speaker did, not because of any flaw in the advice itself.'] ] },
+    g3: { type:'sort', prompt:'Sort each line.', cats:['Abusive', 'Circumstantial', 'Tu quoque', 'Not an ad hominem'], items:[
+      ['“She’s a lawyer, so of course she thinks we need more laws.”', 1, 'Right. This points to her profession as the reason she holds the view, instead of answering her reasons.', 'Is this an insult, a charge of hypocrisy, or a point about her background?'],
+      ['“Her proposal asks for new laws but gives no cost estimate, so we cannot tell if it is affordable.”', 3, 'Right. This points to a gap in the argument itself and says nothing about her as a person.', 'Does this line talk about the person, or about the proposal?'],
+      ['“Only a fool trusts a poll like that.”', 0, 'Right. A direct insult stands in for a reply to the poll.', 'Is there any reason given, or just a label?'],
+      ['“You tell me to save money, yet you bought a new phone last week.”', 2, 'Right. It accuses the speaker of hypocrisy instead of addressing whether saving money is good advice.', 'Is this about the speaker’s own behavior?'] ] },
+    w1: { type:'worked', setup:'Councilmember Ruiz argues that the library should stay open later. A resident replies: “Ruiz didn’t even grow up in this town, so ignore the proposal.”', steps:[
+      { prompt:'What does the reply respond to?', opts:[
+        ['Where Ruiz grew up', 1, 'Right. The reply is about Ruiz’s background, not about the proposal.'],
+        ['The cost of the longer hours', 0, 'Cost is not mentioned in the reply.'],
+        ['How many people use the library', 0, 'Use is not mentioned in the reply.'] ] },
+      { prompt:'Which form of ad hominem is it?', opts:[
+        ['Abusive', 0, 'No insult is made. Re-read the reply.'],
+        ['Circumstantial', 1, 'Yes. It attacks Ruiz’s background in place of the proposal.'],
+        ['Tu quoque', 0, 'No hypocrisy is alleged.'] ] },
+      { prompt:'Which reply would address the argument?', opts:[
+        ['“Ruiz has not lived here long enough to count.”', 0, 'This is another attack on Ruiz’s background.'],
+        ['“Staying open later would need two more staff, and the budget has no room for them.”', 1, 'Yes. It responds to the proposal and gives a reason that can be examined.'],
+        ['“Everyone I know is against it.”', 0, 'This points to what others think, not to the proposal itself.'] ] } ],
+      solution:'<ol><li>The reply is about <strong>where Ruiz grew up<\/strong>, not the proposal.<\/li><li>That is a <strong>circumstantial<\/strong> ad hominem: it attacks background in place of reasons.<\/li><li>A reply that addresses the argument gives a reason about the proposal, such as the staffing and budget cost.<\/li><\/ol>' },
+    w2: { type:'worked', setup:'Mr. Ortiz tells his class to proofread every essay. A student mutters: “His last email had three typos, so why listen to him?”', steps:[
+      { prompt:'What is the student offering as a reason to ignore the advice?', opts:[
+        ['Mr. Ortiz’s own mistakes', 1, 'Right. The reason is about the speaker’s behavior.'],
+        ['Evidence that proofreading does not help', 0, 'No evidence about proofreading is given.'],
+        ['The rules of the school', 0, 'Nothing about rules is mentioned.'] ] },
+      { prompt:'Does the typo claim show that proofreading is poor advice?', row:1, opts:[
+        ['Yes. Anyone who makes typos cannot give writing advice.', 0, 'Even someone who makes errors can give advice that is correct. The advice stands on its own reasons.'],
+        ['No. It shows at most that he did not practice his own advice.', 1, 'Right. Whether proofreading is good advice is a separate question.'] ] },
+      { prompt:'What form is it?', opts:[
+        ['Tu quoque', 1, 'Yes. It accuses the speaker of not practicing what he preaches.'],
+        ['Abusive', 0, 'There is no insult in the remark.'],
+        ['Circumstantial', 0, 'It does not point to a motive or a stake. It points to his behavior.'] ] } ],
+      solution:'<ol><li>The student’s reason concerns <strong>Mr. Ortiz’s own typos<\/strong>.<\/li><li>That does not show proofreading is bad advice. The advice is still unanswered.<\/li><li>This is a <strong>tu quoque<\/strong>: a charge of hypocrisy in place of a reply to the advice.<\/li><\/ol>' },
+    w3: { type:'worked', setup:'At a meeting: “Only a fool would trust Dana’s plan for the recycling program. And she doesn’t even recycle herself.”', steps:[
+      { prompt:'How many ad hominem moves are in the remark?', row:1, opts:[
+        ['One', 0, 'Count again: the first sentence and the second sentence each do something different.'],
+        ['Two', 1, 'Right. The first sentence insults, and the second charges hypocrisy.'],
+        ['None', 0, 'Both sentences focus on Dana, not on her plan.'] ] },
+      { prompt:'Which two forms are they?', opts:[
+        ['Abusive and tu quoque', 1, 'Yes. “Only a fool” is abusive, and “she doesn’t even recycle” is tu quoque.'],
+        ['Circumstantial and tu quoque', 0, '“Only a fool” is an insult, not a point about Dana’s background or motive.'],
+        ['Abusive and circumstantial', 0, 'The second sentence is about her own behavior, which is tu quoque.'] ] },
+      { prompt:'What question is still unanswered?', opts:[
+        ['Whether Dana is a hypocrite.', 0, 'Even if she is, that does not settle anything about the plan.'],
+        ['Whether the recycling plan is any good.', 1, 'Yes. Neither sentence says anything about the plan itself.'],
+        ['Whether the speaker is a fool.', 0, 'This is not the question under discussion.'] ] } ],
+      solution:'<ol><li>There are <strong>two<\/strong> moves.<\/li><li>“Only a fool…” is <strong>abusive<\/strong>. “She doesn’t even recycle herself” is <strong>tu quoque<\/strong>.<\/li><li>Neither addresses the plan, so the real question, <strong>whether the recycling plan is any good<\/strong>, is untouched.<\/li><\/ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

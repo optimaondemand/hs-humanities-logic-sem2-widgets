@@ -1,244 +1,302 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 1.02a The Parts of Arguments</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Parts of Arguments</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
-    </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
-    </div>
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 1 · Week 2</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 1.02a</b> · Argument Basics</div>
+    <h1>The Parts of Arguments</h1>
+    <p class="focus">Arguments are made of statements, and every statement in an argument is either a premise or the conclusion.</p>
+    <div class="chips"><span class="chip">≈ 40 min</span><span class="chip">7 sheets</span></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+  <figure class="hero-fig" aria-label="Diagram: two premises lead to a conclusion in a syllogism">
+    <svg viewBox="0 0 360 210">
+      <rect x="20" y="12" width="320" height="42" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="32" y="29" font-family="Source Sans 3, sans-serif" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.5">1 · PREMISE</text>
+      <text x="32" y="46" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">All men are mortal.</text>
+      <rect x="20" y="62" width="320" height="42" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="32" y="79" font-family="Source Sans 3, sans-serif" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.5">2 · PREMISE</text>
+      <text x="32" y="96" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Socrates is a man.</text>
+      <path d="M180 108 V130" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M172 122 L180 132 L188 122" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <text x="196" y="124" font-family="EB Garamond, serif" font-style="italic" font-size="16" fill="#36405A">therefore</text>
+      <rect x="20" y="138" width="320" height="56" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+      <text x="32" y="157" font-family="Source Sans 3, sans-serif" font-size="10.5" font-weight="700" fill="#B5620A" letter-spacing="1.5">3 · CONCLUSION</text>
+      <text x="32" y="180" font-family="EB Garamond, serif" font-size="18" fill="#0E1C42">Socrates is mortal.</text>
+    </svg>
+  </figure>
+</header>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 1</div>
-    <div style="font-size:12px; color:#666;">Argument Basics</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 2</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 1.02a The Parts of Arguments</div>
-  </div>
-</div>
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
 
-<div class="lesson-body">
+<main>
 
-<h3>Some Examples of Arguments</h3>
-<p>In Categorical Logic, arguments are also called "syllogisms." Let's start with a few examples of syllogisms. Each one follows a clear logical structure. They will help us as a reference later on.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All men are mortal.</li>
-<li>Socrates is a man.</li>
-<li>Therefore, Socrates is mortal.</li>
-</ol>
-</li>
-</ol>
-<p>&nbsp;</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>No cats are reptiles.</li>
-<li>All tigers are cats.</li>
-<li>Therefore, no tigers are reptiles.</li>
-</ol>
-</li>
-</ol>
-<p style="padding-left: 40px;">&nbsp;</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>Some students are musicians.</li>
-<li>All musicians are creative.</li>
-<li>Therefore, some students are creative.</li>
-</ol>
-</li>
-</ol>
-<p>These are all categorical arguments—they use statements about categories or classes of things (<em>men</em>, <em>cats</em>, <em>musicians</em>, etc.) to draw conclusions about how those categories relate.</p>
-<p>Do these arguments make sense to you? Do you see how the statements numbered 1 and 2 in each case support the statements numbered 3? If not, go back and look at them again until they do.</p>
-<hr>
-<h3>The Basic Ingredients of Syllogisms</h3>
-<p>Before we talk about premises and conclusions, we need to recognize what these arguments are made of: they are made of <strong>statements</strong>.</p>
-<p>A statement is a sentence that can be either <strong>true or false</strong>. It makes a claim about the world.</p>
-<p>For example:</p>
-<ul>
-<li>
-<p>“All men are mortal” is a statement. It can be true or false.</p>
-</li>
-<li>
-<p>“Socrates is a man” is also a statement.</p>
-</li>
-</ul>
-<p>Questions, commands, and exclamations are <em>not</em> statements. For example:</p>
-<ul>
-<li>
-<p>“Close the door!” — not a statement.</p>
-</li>
-<li>
-<p>“Did you go outside?” — also not a statement.</p>
-</li>
-</ul>
-<p>Only statements can be used in arguments, because arguments deal with truth and falsehood.</p>
-<hr>
-<h3>Two Kinds of Statements in a Syllogism</h3>
-<p>Now that we know arguments are made of statements, we can describe their structure.</p>
-<p>Every argument has two basic components:</p>
-<ol>
-<li>
-<p><strong>Premises</strong> – the statements that provide reasons or evidence</p>
-</li>
-<li>
-<p><strong>Conclusion</strong> – the statement that the argument is trying to prove</p>
-</li>
-</ol>
-<p>When someone gives you an argument, they’re saying: <span style="font-family: inherit; font-size: 1rem;">“I believe this conclusion, and here’s why</span><strong style="font-family: inherit; font-size: 1rem;">.</strong><span style="font-family: inherit; font-size: 1rem;">”</span></p>
-<h3>Summary</h3>
-<p>Syllogisms are composed of statements, which are sentences that can be true or false. Moreover, in an argument, each statement is either a premise (a supporting statement) or a conclusion (what the argument is trying to prove).</p>
-<p>Let’s return to the three classic categorical arguments from the beginning of this lesson. For each one, your task is to <strong>identify which statements are premises and which is the conclusion</strong>.</p>
-
-<div style="margin: 18px 0;">
-  <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#9889; TRY IT &middot; PREMISE OR CONCLUSION?</div>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #C7922C;">&#9654;</span>&nbsp; Try it: &ldquo;All men are mortal. Socrates is a man. Therefore, Socrates is mortal.&rdquo; Which statement is the conclusion, and which two are premises?</summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Decide before you look. Then check yourself below.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;">&ldquo;All men are mortal&rdquo; and &ldquo;Socrates is a man&rdquo; are the premises &mdash; they give the reasons. &ldquo;Socrates is mortal&rdquo; is the conclusion &mdash; it's what the premises are offered to prove.</div>
-      </details>
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Recognize a categorical argument (a syllogism) when you see one.</li>
+      <li>Define a statement, and tell statements from questions, commands, and exclamations.</li>
+      <li>Identify the premises and the conclusion of an argument.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Mark premises and conclusions, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-  </details>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #C7922C;">&#9654;</span>&nbsp; Try it: &ldquo;No cats are reptiles. All tigers are cats. Therefore, no tigers are reptiles.&rdquo; Same question &mdash; which is the conclusion?</summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Decide before you look. Then check yourself below.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;">&ldquo;No cats are reptiles&rdquo; and &ldquo;All tigers are cats&rdquo; are the premises. &ldquo;No tigers are reptiles&rdquo; is the conclusion &mdash; the new claim the premises are meant to support.</div>
-      </details>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Some Examples of Arguments →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="Some Examples of Arguments" data-short="Examples" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Some examples of arguments</h3>
+    <p>In Categorical Logic, arguments are also called “syllogisms.” Let’s start with a few examples of syllogisms. Each one follows a clear logical structure. They will help us as a reference later on.</p>
+    <div class="cards">
+      <div class="card"><small>Example 1</small><ol><li>All men are mortal.</li><li>Socrates is a man.</li><li>Therefore, Socrates is mortal.</li></ol></div>
+      <div class="card"><small>Example 2</small><ol><li>No cats are reptiles.</li><li>All tigers are cats.</li><li>Therefore, no tigers are reptiles.</li></ol></div>
+      <div class="card"><small>Example 3</small><ol><li>Some students are musicians.</li><li>All musicians are creative.</li><li>Therefore, some students are creative.</li></ol></div>
     </div>
-  </details>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #C7922C;">&#9654;</span>&nbsp; Try it: &ldquo;Some students are musicians. All musicians are creative. Therefore, some students are creative.&rdquo; Last one &mdash; same question.</summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Decide before you look. Then check yourself below.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;">&ldquo;Some students are musicians&rdquo; and &ldquo;All musicians are creative&rdquo; are the premises. &ldquo;Some students are creative&rdquo; is the conclusion.</div>
-      </details>
+    <p>These are all categorical arguments: they use statements about categories or classes of things (<em>men</em>, <em>cats</em>, <em>musicians</em>, etc.) to draw conclusions about how those categories relate.</p>
+    <p>Do these arguments make sense to you? Do you see how the statements numbered 1 and 2 in each case support the statements numbered 3? If not, go back and look at them again until they do.</p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Looking at the examples</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
-  </details>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · The Basic Ingredients →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 -->
+<section class="sheet" data-label="The Basic Ingredients" data-short="Statements" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>The basic ingredients of syllogisms</h3>
+    <p>Before we talk about premises and conclusions, we need to recognize what these arguments are made of: they are made of <strong>statements</strong>.</p>
+    <div class="def"><div class="def-h">Definition · Statement</div><div class="def-b"><p>A <strong>statement</strong> is a sentence that can be either <strong>true or false</strong>. It makes a claim about the world.</p></div></div>
+    <p>For example:</p>
+    <ul>
+      <li>“All men are mortal” is a statement. It can be true or false.</li>
+      <li>“Socrates is a man” is also a statement.</li>
+    </ul>
+    <p>Questions, commands, and exclamations are <em>not</em> statements. For example:</p>
+    <ul>
+      <li>“Close the door!”: not a statement.</li>
+      <li>“Did you go outside?”: also not a statement.</li>
+    </ul>
+    <p>Only statements can be used in arguments, because arguments deal with truth and falsehood.</p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Statement or not?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Premises and Conclusion →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Premises and Conclusion" data-short="Parts" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Two kinds of statements in a syllogism</h3>
+    <p>Now that we know arguments are made of statements, we can describe their structure.</p>
+    <p>Every argument has two basic components:</p>
+    <div class="cards">
+      <div class="card"><small>Premises</small><b>Reasons</b><p>The statements that provide reasons or evidence.</p></div>
+      <div class="card hl"><small>Conclusion</small><b>The claim</b><p>The statement that the argument is trying to prove.</p></div>
+    </div>
+    <p>When someone gives you an argument, they’re saying: “I believe this conclusion, and here’s why.”</p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Find the parts</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Let’s return to the three classic categorical arguments from the beginning of this lesson. For each one, your task is to <strong>identify which statements are premises and which is the conclusion</strong>.</p>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Premise or conclusion?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div><div data-q="g2"></div><div data-q="g3"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Which can be in an argument?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g4"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The poets</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The soup menu</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The frogs</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Syllogisms are composed of statements, which are sentences that can be true or false. Moreover, in an argument, each statement is either a premise (a supporting statement) or a conclusion (what the argument is trying to prove).</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w02-1.02b-identifying-arguments.html"><b>Lesson 1.02b · Identifying Arguments →</b><span>How to spot an argument in everyday speech and writing, and what to watch for.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 1.02a<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16321" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 1.01c-1.02b &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w02-1.02a', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 1.02a · The Parts of Arguments',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'What makes the three examples at the top of this sheet “categorical” arguments?', opts:[
+      ['Their conclusions are all known to be true.', 0, 'Whether a conclusion is true is a separate question. The label describes the kind of statement used, not its truth.'],
+      ['They each contain exactly three statements.', 0, 'All three do, but that is a count, not the reason they are called categorical. Look at what the statements are about.'],
+      ['They use statements about categories of things to draw a conclusion about how those categories relate.', 1, 'Yes. Men, cats, and musicians are categories, and each conclusion says how two categories relate.'],
+      ['They each begin with the word “All.”', 0, 'The second example begins with “No” and the third with “Some.” The shared feature is what the statements talk about.'] ] },
+    a2: { type:'mc', n:'2', prompt:'In each example, how do the numbered statements relate to one another?', opts:[
+      ['Statements 1 and 3 support statement 2.', 0, 'Statement 2 is one of the supporting statements, not the claim being supported.'],
+      ['Statement 3 is offered in support of statements 1 and 2.', 0, 'The support runs the other way. Statement 3 begins with “Therefore,” which points back to 1 and 2.'],
+      ['Statements 1 and 2 are offered in support of statement 3.', 1, 'Right. The lesson asks you to see how 1 and 2 support 3.'],
+      ['Each statement stands on its own, with no support between them.', 0, 'Then there would be no argument. The three statements are connected.'] ] },
+    b1: { type:'sort', prompt:'Is each sentence a statement (something that can be true or false)?', cats:['Statement','Not a statement'], items:[
+      ['“Whales are mammals.”', 0, 'Right. It makes a claim about the world that can be true or false.', 'Could this sentence be true or false?'],
+      ['“Is the library open?”', 1, 'Right. A question asks for an answer. It does not claim anything.', 'Does this sentence claim something, or ask something?'],
+      ['“Turn in your homework.”', 1, 'Right. A command tells someone to act. It cannot be true or false.', 'Can an order be true or false?'],
+      ['“What a beautiful sunset!”', 1, 'Right. An exclamation expresses a reaction. It makes no claim that can be checked.', 'Is this a claim, or a reaction?'],
+      ['“Two plus two is five.”', 0, 'Right. It is false, but it is still a statement. A statement only has to be capable of being true or false.', 'Does a false sentence stop being a statement?'],
+      ['“Some birds cannot fly.”', 0, 'Right. It makes a claim about the world, and the claim is true.', 'Could this sentence be true or false?'] ] },
+    b2: { type:'mc', n:'2', prompt:'Why can only statements be used in arguments?', opts:[
+      ['Because statements are always short.', 0, 'Length does not matter. A statement can be long or short.'],
+      ['Because questions are always rude.', 0, 'Questions are fine in conversation. They just make no claim that could be true or false.'],
+      ['Because statements are always true.', 0, 'Statements can be false. “Two plus two is five” is a statement.'],
+      ['Because arguments deal with truth and falsehood.', 1, 'Yes. Premises and conclusions both have to be things that can be true or false.'] ] },
+    c1: { type:'mc', n:'1', prompt:'A speaker gives an argument. Which sentence best describes what the speaker is saying?', opts:[
+      ['“Here are some facts, and I will not say what they show.”', 0, 'Without a conclusion there is nothing for the facts to support.'],
+      ['“I have a question, and here are some guesses.”', 0, 'A question is not a statement, and an argument asserts a conclusion.'],
+      ['“I believe this conclusion, and here’s why.”', 1, 'Right. The conclusion is the belief, and the premises are the “why.”'],
+      ['“This is true because I am saying it.”', 0, 'An argument offers premises as the reason. The speaker’s say-so is not a premise.'] ] },
+    c2: { type:'mark', n:'2', prompt:'Mark each numbered part of this argument.', segs:[
+      ['Every planet orbits a star', 'premise', 'This is offered as a reason. Nothing here is being supported by the other parts.'],
+      ', and ',
+      ['Earth is a planet', 'premise', 'This is the second reason. It is not the claim the argument is aiming at.'],
+      ', so ',
+      ['Earth orbits a star', 'conclusion', 'This is the claim the two reasons are meant to support.'],
+      '.' ] },
+    g1: { type:'mark', n:'1', prompt:'“All men are mortal. Socrates is a man. Therefore, Socrates is mortal.” Which statement is the conclusion, and which two are premises?', segs:[
+      ['All men are mortal', 'premise', 'This gives a reason. Look for the statement that the reasons are offered to prove.'],
+      '. ',
+      ['Socrates is a man', 'premise', 'This also gives a reason.'],
+      '. Therefore, ',
+      ['Socrates is mortal', 'conclusion', 'This is what the premises are offered to prove.'],
+      '.' ] },
+    g2: { type:'mark', n:'2', prompt:'“No cats are reptiles. All tigers are cats. Therefore, no tigers are reptiles.” Same question: which is the conclusion?', segs:[
+      ['No cats are reptiles', 'premise', 'This gives a reason. The conclusion is the new claim the reasons are meant to support.'],
+      '. ',
+      ['All tigers are cats', 'premise', 'This is the second reason.'],
+      '. Therefore, ',
+      ['no tigers are reptiles', 'conclusion', 'This is the new claim the premises are meant to support.'],
+      '.' ] },
+    g3: { type:'mark', n:'3', prompt:'“Some students are musicians. All musicians are creative. Therefore, some students are creative.” Last one, same question.', segs:[
+      ['Some students are musicians', 'premise', 'This gives a reason. Ask which statement is being supported.'],
+      '. ',
+      ['All musicians are creative', 'premise', 'This is the second reason.'],
+      '. Therefore, ',
+      ['some students are creative', 'conclusion', 'This is the claim the two premises are offered to prove.'],
+      '.' ] },
+    g4: { type:'mc', n:'4', prompt:'Which of these could <em>not</em> serve as a premise or a conclusion?', opts:[
+      ['“All squares are rectangles.”', 0, 'This is a statement, and a true one. It could be a premise.'],
+      ['“No rectangles are circles.”', 0, 'This is a statement. It could be a premise or a conclusion.'],
+      ['“Some whales are fish.”', 0, 'This is a false statement, but it is still a statement. A false claim can still be a premise.'],
+      ['“Is every rectangle a square?”', 1, 'Right. A question makes no claim, so it cannot be true or false and cannot be a premise or a conclusion.'] ] },
+    w1: { type:'worked', setup:'“All poets are writers. Some poets are teachers. Therefore, some writers are teachers.”', steps:[
+      { prompt:'Is each of the three sentences a statement?', row:1, opts:[
+        ['No', 0, 'None of them is a question, a command, or an exclamation. Each makes a claim.'],
+        ['Yes', 1, 'Right. Each one makes a claim about categories that could be true or false.'] ] },
+      { prompt:'Which sentence is the conclusion?', opts:[
+        ['“All poets are writers.”', 0, 'This is offered as a reason. The conclusion is the statement the reasons point toward.'],
+        ['“Some writers are teachers.”', 1, 'Yes. “Therefore” introduces the claim that the other two statements are offered to support.'],
+        ['“Some poets are teachers.”', 0, 'This is the second reason. The conclusion comes after “Therefore.”'] ] },
+      { prompt:'How many premises does the argument have?', row:1, opts:[
+        ['Three', 0, 'The conclusion is not a premise. Count only the supporting statements.'],
+        ['Two', 1, 'Right: the first two statements.'],
+        ['One', 0, 'Count again. Both statements before “Therefore” are doing the supporting.'] ] } ],
+      solution:'<ol><li>All three sentences are <strong>statements</strong>: each makes a claim that can be true or false.</li><li><strong>Conclusion:</strong> “Some writers are teachers.” It follows “Therefore.”</li><li><strong>Premises:</strong> (1) All poets are writers. (2) Some poets are teachers.</li></ol>' },
+    w2: { type:'worked', setup:'A menu card reads: “Is the soup ready? Every soup on this menu is vegetarian. The lentil soup is on this menu. So the lentil soup is vegetarian.”', steps:[
+      { prompt:'Which sentence is not a statement?', opts:[
+        ['“Every soup on this menu is vegetarian.”', 0, 'This makes a claim that could be true or false, so it is a statement.'],
+        ['“Is the soup ready?”', 1, 'Right. It is a question. It claims nothing, so it can be neither true nor false.'],
+        ['“The lentil soup is on this menu.”', 0, 'This is a claim that could be checked against the menu. It is a statement.'] ] },
+      { prompt:'Which statement is the conclusion?', opts:[
+        ['“The lentil soup is on this menu.”', 0, 'This is a reason. It connects the lentil soup to the menu.'],
+        ['“So the lentil soup is vegetarian.”', 1, 'Yes. “So” marks the claim the earlier statements support.'],
+        ['“Every soup on this menu is vegetarian.”', 0, 'This is a reason. It gives the general claim the conclusion applies to a single soup.'] ] },
+      { prompt:'How many premises are there?', row:1, opts:[
+        ['One', 0, 'Both “Every soup…” and “The lentil soup is on this menu” support the conclusion.'],
+        ['Three', 0, 'The question cannot be a premise, because it is not a statement.'],
+        ['Two', 1, 'Right. The question is not part of the argument, so only the two statements before “So” count.'] ] } ],
+      solution:'<ol><li>“Is the soup ready?” is a <strong>question</strong>, so it is not a statement and is not part of the argument.</li><li><strong>Conclusion:</strong> “The lentil soup is vegetarian.”</li><li><strong>Premises:</strong> (1) Every soup on this menu is vegetarian. (2) The lentil soup is on this menu.</li></ol>' },
+    w3: { type:'worked', setup:'“No frogs are mammals, because all mammals have hair and no frogs have hair.”', steps:[
+      { prompt:'Which statement is the argument trying to prove?', opts:[
+        ['“No frogs have hair.”', 0, 'This is the other half of the reason. The claim being proved comes first.'],
+        ['“No frogs are mammals.”', 1, 'Yes. The “because” points back to it: everything after it is offered as the reason.'],
+        ['“All mammals have hair.”', 0, 'This is part of the reason that follows “because.”'] ] },
+      { prompt:'Does the conclusion have to come last in an argument?', row:1, opts:[
+        ['Yes', 0, 'This passage shows otherwise. The conclusion is whatever the others are offered to support, wherever it appears.'],
+        ['No', 1, 'Right. Here it comes first. What makes a statement the conclusion is that the others support it.'] ] },
+      { prompt:'How many premises support it?', row:1, opts:[
+        ['Three', 0, 'The conclusion is not a premise. Count only the supporting statements.'],
+        ['One', 0, 'Count the statements after “because.” There are two.'],
+        ['Two', 1, 'Right: “all mammals have hair” and “no frogs have hair.”'] ] } ],
+      solution:'<ol><li>The argument is trying to prove “No frogs are mammals.” That is the <strong>conclusion</strong>, even though it comes first.</li><li>A conclusion can appear anywhere. It is the statement the others support.</li><li><strong>Premises:</strong> (1) All mammals have hair. (2) No frogs have hair.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

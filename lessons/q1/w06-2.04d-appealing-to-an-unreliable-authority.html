@@ -1,254 +1,306 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.04d The Fallacy of Appealing to an Unreliable Authority</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Appealing to an Unreliable Authority</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 6</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.04d</b> · Fallacies of Presumption</div>
+    <h1>Appealing to an Unreliable Authority</h1>
+    <p class="focus">When citing an expert helps an argument, and when it only borrows credibility.</p>
+    <div class="chips"><span class="chip">≈ 55 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: a reliable authority speaks in their own field, an unreliable one speaks outside it">
+    <svg viewBox="0 0 360 210">
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <text x="88" y="20" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.2">RELIABLE</text>
+        <rect x="14" y="30" width="148" height="156" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="88" y="52" font-family="EB Garamond, serif" font-size="16" font-weight="600" fill="#0E1C42">Dr. Chen</text>
+        <text x="88" y="76" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">FIELD</text>
+        <text x="88" y="95" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">virology</text>
+        <text x="88" y="124" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">CLAIM ABOUT</text>
+        <text x="88" y="143" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">a virus treatment</text>
+        <text x="88" y="173" font-family="EB Garamond, serif" font-style="italic" font-size="15" fill="#67308F">same field</text>
+        <line x1="180" y1="14" x2="180" y2="196" stroke="#CFC3A6" stroke-width="1.5" stroke-dasharray="5 5"/>
+        <text x="272" y="20" font-size="10.5" font-weight="700" fill="#B5620A" letter-spacing="1.2">UNRELIABLE</text>
+        <rect x="198" y="30" width="148" height="156" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+        <text x="272" y="52" font-family="EB Garamond, serif" font-size="16" font-weight="600" fill="#0E1C42">Dr. Famous</text>
+        <text x="272" y="76" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">FIELD</text>
+        <text x="272" y="95" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">physics</text>
+        <text x="272" y="124" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CLAIM ABOUT</text>
+        <text x="272" y="143" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">brain nutrition</text>
+        <text x="272" y="173" font-family="EB Garamond, serif" font-style="italic" font-size="15" fill="#B5620A">different field</text>
+      </g>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Explain why depending on authority is unavoidable and often reasonable.</li>
+      <li>Define the fallacy of appeal to unreliable authority.</li>
+      <li>Judge whether a cited authority is relevant and reliable.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Sort appeals to authority, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · We Depend on Authority →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="We Depend on Authority" data-short="Dependence" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Think about some things you probably already believe:</p>
+    <ul>
+      <li>That there are atoms</li>
+      <li>That the Earth orbits the sun</li>
+      <li>That World War II ended in 1945</li>
+      <li>That the medicine in your cabinet is safe</li>
+      <li>That photosynthesis exists</li>
+    </ul>
+    <p>How many of these beliefs have you personally tested? Probably none of them. That’s not a flaw; it’s a fact of human life.</p>
+    <p>We depend on <strong>authority</strong> for most of what we know. Without it, our belief systems would collapse. We’d have to run our own chemistry experiments, travel to space, translate ancient documents, and more. No one can verify everything alone.</p>
+    <p>So the real question isn’t, “Should we believe authority?” The real question is, “<em>Which</em> authorities should we believe and when?”</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>The real question</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Responsible Trust and the Fallacy →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 6</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.04d The Fallacy of Appealing to an Unreliable Authority</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<p>Think about some things you probably already believe:</p>
-<ul>
-<li>
-<p>That there are atoms</p>
-</li>
-<li>
-<p>That the Earth orbits the sun</p>
-</li>
-<li>
-<p>That World War II ended in 1945</p>
-</li>
-<li>
-<p>That the medicine in your cabinet is safe</p>
-</li>
-<li>
-<p>That photosynthesis exists</p>
-</li>
-</ul>
-<p><span style="font-family: inherit; font-size: 1rem;">How many of these beliefs have you personally tested? </span>Probably none of them. That’s not a flaw; it’s a fact of human life.</p>
-<p>We depend on <strong>authority</strong> for most of what we know. Without it, our belief systems would collapse. We’d have to run our own chemistry experiments, travel to space, translate ancient documents, and more. No one can verify everything alone.</p>
-<p>So the real question isn’t, <span style="font-family: inherit; font-size: 1rem;">“Should we believe authority?” </span>The real question is, <span style="font-family: inherit; font-size: 1rem;">“</span><span style="font-family: inherit; font-size: 1rem;">Which</span><span style="font-family: inherit; font-size: 1rem;"> authorities should we believe and when?”</span></p>
-<hr>
-<h3>🧭 Responsible Trust in Authority</h3>
-<p>Since we can’t escape depending on others, the only responsible approach is to:</p>
-<ul>
-<li>
-<p>Rely on qualified people in relevant fields</p>
-</li>
-<li>
-<p>Avoid depending on those who have no real expertise</p>
-</li>
-<li>
-<p>Check whether experts are widely trusted and supported by evidence</p>
-</li>
-</ul>
-<p>When we follow these principles, an appeal to authority is not a fallacy—it’s reasonable trust.</p>
-<p>But when we ignore them, and rely on people who lack expertise, or who are speaking outside their domain, we fall into the fallacy of appeal to unreliable authority.</p>
-<h3>📣 Appeal to Unreliable Authority</h3>
-<p>This fallacy occurs when someone supports a claim solely by citing someone who is not a qualified expert in the relevant area—or whose credibility is in doubt. For example, consider the following.</p>
-<p style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">“This energy drink is the best for your brain. Dr. Famous says so, and he’s a physicist.”</span></p>
-<p>Even if Dr. Famous is a real scientist, physics doesn’t make him an expert on nutrition or brain health. His authority is not relevant to the claim.</p>
-<p style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">“This new immigration policy must be bad. Look at all the celebrities speaking out against it.”</span></p>
-<p>Can you spot the problem? Fame does not equal expertise in law, public policy, or economics. The fallacy is using celebrity status as if it proves the argument.</p>
-<hr>
-<h3>✅ When Authority <em>Is</em> Appropriate</h3>
-<p>A reliable authority:</p>
-<ul>
-<li>
-<p>Has recognized expertise in the relevant subject</p>
-</li>
-<li>
-<p>Speaks within their field of knowledge</p>
-</li>
-<li>
-<p>Can be backed by evidence or expert consensus</p>
-</li>
-</ul>
-<p style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">“Dr. Chen, a virologist, says this treatment has strong clinical data.”</span></p>
-<p>This is not a fallacy—Dr. Chen is speaking within her expertise, and evidence is involved.</p>
-<hr>
-<h3>🗝️ Key Takeaway</h3>
-<p>Appealing to authority is only strong when the authority is relevant and reliable. Ask:</p>
-<ul>
-<li>
-<p>Is this person truly an expert on this topic?</p>
-</li>
-<li>
-<p>Are they giving evidence, or just an opinion?</p>
-</li>
-<li>
-<p>Are they respected in their field—or just famous?</p>
-</li>
-</ul>
-<p>Otherwise, the argument might be borrowing credibility instead of earning it.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; RELIABLE AUTHORITY, OR FALLACY?</div>
-  <div class="widget-question">Is each appeal to authority below legitimate, or does it commit the fallacy?</div>
-
-  <div class="widget-row" data-correct="1" data-fb="Right. A licensed toxicologist testing the actual chemical levels is exactly the kind of relevant, evidence-backed expertise the lesson describes as reasonable trust." data-hint="Is the person cited an expert in the specific area the claim is about?">
-    <div class="widget-row-prompt">1. &ldquo;This paint is toxic &mdash; a licensed toxicologist tested it and confirmed the chemical levels.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Fallacy of Unreliable Authority</button>
-      <button data-choice="1">Legitimate Appeal to Authority</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="Responsible Trust and the Fallacy" data-short="Unreliable authority" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Responsible Trust in Authority</h4>
+    <p>Since we can’t escape depending on others, the only responsible approach is to:</p>
+    <ul>
+      <li>Rely on qualified people in relevant fields</li>
+      <li>Avoid depending on those who have no real expertise</li>
+      <li>Check whether experts are widely trusted and supported by evidence</li>
+    </ul>
+    <p>When we follow these principles, an appeal to authority is not a fallacy. It’s reasonable trust.</p>
+    <p>But when we ignore them, and rely on people who lack expertise, or who are speaking outside their domain, we fall into the fallacy of appeal to unreliable authority.</p>
+    <h4>Appeal to Unreliable Authority</h4>
+    <p>This fallacy occurs when someone supports a claim solely by citing someone who is not a qualified expert in the relevant area, or whose credibility is in doubt. For example, consider the following.</p>
+    <span class="ex">“This energy drink is the best for your brain. Dr. Famous says so, and he’s a physicist.”</span>
+    <p>Even if Dr. Famous is a real scientist, physics doesn’t make him an expert on nutrition or brain health. His authority is not relevant to the claim.</p>
+    <span class="ex">“This new immigration policy must be bad. Look at all the celebrities speaking out against it.”</span>
+    <p>Can you spot the problem? Fame does not equal expertise in law, public policy, or economics. The fallacy is using celebrity status as if it proves the argument.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Is this authority relevant?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · When Authority Is Appropriate →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. Being a favorite actor doesn't make someone an expert in finance &mdash; this borrows credibility from fame, not expertise." data-hint="Does being a popular actor make someone qualified to evaluate a stock?">
-    <div class="widget-row-prompt">2. &ldquo;You should invest in this stock &mdash; my favorite actor recommended it on his podcast.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Fallacy of Unreliable Authority</button>
-      <button data-choice="1">Legitimate Appeal to Authority</button>
+<!-- SHEET 03 -->
+<section class="sheet" data-label="When Authority Is Appropriate" data-short="Reliable authority" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>A reliable authority:</p>
+    <ul>
+      <li>Has recognized expertise in the relevant subject</li>
+      <li>Speaks within their field of knowledge</li>
+      <li>Can be backed by evidence or expert consensus</li>
+    </ul>
+    <span class="ex">“Dr. Chen, a virologist, says this treatment has strong clinical data.”</span>
+    <p>This is not a fallacy. Dr. Chen is speaking within her expertise, and evidence is involved.</p>
+    <h4>Key Takeaway</h4>
+    <p>Appealing to authority is only strong when the authority is relevant and reliable. Ask:</p>
+    <ul>
+      <li>Is this person truly an expert on this topic?</li>
+      <li>Are they giving evidence, or just an opinion?</li>
+      <li>Are they respected in their field, or just famous?</li>
+    </ul>
+    <p>Otherwise, the argument might be borrowing credibility instead of earning it.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Apply the three questions</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. The designing engineer and independent inspectors are both speaking within their actual field of expertise, backed by inspection &mdash; reasonable trust, not a fallacy." data-hint="Are the people cited actually qualified to evaluate a bridge's structural soundness?">
-    <div class="widget-row-prompt">3. &ldquo;This bridge is structurally sound &mdash; the engineer who designed it says so, and independent inspectors agree.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Fallacy of Unreliable Authority</button>
-      <button data-choice="1">Legitimate Appeal to Authority</button>
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Reliable authority, or fallacy?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
     </div>
-  </div>
-
-  <div class="widget-row" data-correct="0" data-fb="Right. A fitness influencer's enthusiasm isn't medical expertise on anxiety treatment &mdash; fame is standing in for qualification again." data-hint="Is a fitness influencer a recognized expert on treating anxiety?">
-    <div class="widget-row-prompt">4. &ldquo;This supplement cures anxiety &mdash; a popular fitness influencer swears by it.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Fallacy of Unreliable Authority</button>
-      <button data-choice="1">Legitimate Appeal to Authority</button>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Which claim can this expert support?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
     </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Expert, but no evidence</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The sleep supplement</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>Two voices on a bridge</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>Right person, wrong subject</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>We depend on <strong>authority</strong> for most of what we know, because no one can verify everything alone. The question is which authorities to believe, and when. An appeal to authority is reasonable when the authority has recognized expertise in the relevant subject, speaks within their field, and can be backed by evidence or expert consensus.</p>
+    <p>The fallacy of <strong>appeal to unreliable authority</strong> occurs when a claim is supported solely by someone who is not a qualified expert in the relevant area, or whose credibility is in doubt. Ask whether the person is truly an expert on this topic, whether they give evidence or just an opinion, and whether they are respected in their field or just famous.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w06-assignment-fallacies-of-presumption.html"><b>Week 6 Assignment · Fallacies of Presumption →</b><span>Find these fallacies in the wild, build and repair arguments of your own, and test an authority. Ends in a PDF you upload.</span></a>
+      <div><b>Week 6 Quiz</b><span>Questions on warrant, begging the question, complex question, false cause, false dilemma, and unreliable authority.</span></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.04d<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16344" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.04c-d &rarr;</a></div>
-</div>
-<div style="margin: 16px 0 0 0; text-align:center;">
-  <a href="https://optimaoaoteam.instructure.com/courses/227/quizzes/2658" target="_top" style="display:inline-block; background:#0E1C42; color:#fff; padding:10px 22px; border-radius:6px; text-decoration:none; font-size:15px;">Continue to this week's wrap-up &rarr;</a>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w06-2.04d', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.04d · Appealing to an Unreliable Authority',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'What does the lesson say the real question about authority is?', opts:[
+      ['Should we believe authority at all?', 0, 'The lesson says this is not the real question, because we cannot avoid depending on authority.'],
+      ['Which authorities should we believe, and when?', 1, 'Yes. Since depending on others is unavoidable, the task is to judge which authorities deserve trust.'],
+      ['How can we stop depending on others?', 0, 'The lesson says no one can verify everything alone, so the goal is not to stop depending on others.'],
+      ['Which of our beliefs have we tested ourselves?', 0, 'The lesson grants that we have tested almost none of them. That is not the question it poses.'] ] },
+    a2: { type:'mc', n:'2', prompt:'Why does the lesson say that not having tested these beliefs yourself is “not a flaw”?', opts:[
+      ['Authorities are never wrong.', 0, 'The lesson does not say this. It asks which authorities to trust, which means some deserve less trust.'],
+      ['No one can verify everything alone, so depending on others is a fact of human life.', 1, 'Yes. Without relying on authority, we would have to repeat every experiment ourselves.'],
+      ['A belief you have not tested is automatically true.', 0, 'Not testing a belief does not make it true. The lesson is about when trust is responsible.'],
+      ['Authority can replace evidence.', 0, 'The lesson says good authority is backed by evidence. It does not replace it.'] ] },
+    b1: { type:'mc', n:'1', prompt:'A famous chef says a new phone is the most secure on the market, so you should buy it. Why is this an appeal to unreliable authority?', opts:[
+      ['Cooking expertise does not extend to phone security.', 1, 'Yes. The chef is speaking outside their field of knowledge about a claim they are not qualified to judge.'],
+      ['The chef is not famous enough.', 0, 'Fame is not the test. Even a very famous person is unreliable on a subject outside their expertise.'],
+      ['The phone might not be secure.', 0, 'The claim could be true or false. The fallacy lies in the kind of support offered.'],
+      ['Authorities should never be cited.', 0, 'The lesson says reasonable trust in qualified experts is not a fallacy.'] ] },
+    b2: { type:'mc', n:'2', prompt:'Which of these is NOT part of responsible trust in authority?', opts:[
+      ['Relying on qualified people in relevant fields', 0, 'This is one of the lesson’s principles of responsible trust.'],
+      ['Trusting whoever speaks most confidently', 1, 'Right. Confidence is not expertise. The lesson asks for relevant qualifications and supporting evidence.'],
+      ['Avoiding those who have no real expertise', 0, 'This is one of the lesson’s principles.'],
+      ['Checking whether experts are widely trusted and supported by evidence', 0, 'This is one of the lesson’s principles.'] ] },
+    c1: { type:'mc', n:'1', prompt:'A marine biologist says a coral reef is bleaching and shows survey data from the reef. Is this a fallacy?', opts:[
+      ['No. She is speaking within her field and backing the claim with evidence.', 1, 'Yes. This meets all three marks of a reliable authority.'],
+      ['Yes. Any appeal to authority is a fallacy.', 0, 'The lesson says an appeal to a relevant, reliable authority is reasonable trust.'],
+      ['Yes. She has not personally tested every reef.', 0, 'No one can verify everything alone. Her survey data is the kind of evidence that makes her claim reliable.'],
+      ['Only if she is also famous.', 0, 'Fame is not a requirement. Expertise and evidence are.'] ] },
+    c2: { type:'mc', n:'2', prompt:'A retired professional wrestler says a certain diet cures diabetes. Which of the three questions most directly exposes the problem?', opts:[
+      ['Is this person truly an expert on this topic?', 1, 'Yes. Wrestling does not make someone an expert on treating diabetes.'],
+      ['Are they respected in their field?', 0, 'He may be respected in wrestling, but that is not the field the claim belongs to. The question about expertise on this topic addresses this directly.'],
+      ['Are they widely known?', 0, 'Fame appears in the lesson only as a warning sign. Whether he is known does not reach the real problem, which is his lack of medical expertise.'],
+      ['Is the claim about a disease?', 0, 'That is not one of the three questions in the lesson.'] ] },
+    g1: { type:'sort', prompt:'Is each appeal to authority legitimate, or does it commit the fallacy?', cats:['Legitimate appeal to authority','Fallacy of unreliable authority'], items:[
+      ['“This paint is toxic. A licensed toxicologist tested it and confirmed the chemical levels.”', 0, 'Right. A licensed toxicologist testing the actual chemical levels is exactly the kind of relevant, evidence-backed expertise the lesson describes as reasonable trust.', 'Is the person cited an expert in the specific area the claim is about?'],
+      ['“You should invest in this stock. My favorite actor recommended it on his podcast.”', 1, 'Right. Being a favorite actor does not make someone an expert in finance. This borrows credibility from fame, not expertise.', 'Does being a popular actor make someone qualified to evaluate a stock?'],
+      ['“This bridge is structurally sound. The engineer who designed it says so, and independent inspectors agree.”', 0, 'Right. The designing engineer and independent inspectors are both speaking within their actual field of expertise, backed by inspection. This is reasonable trust, not a fallacy.', 'Are the people cited actually qualified to evaluate a bridge’s structural soundness?'],
+      ['“This supplement cures anxiety. A popular fitness influencer swears by it.”', 1, 'Right. A fitness influencer’s enthusiasm is not medical expertise on anxiety treatment. Fame is standing in for qualification again.', 'Is a fitness influencer a recognized expert on treating anxiety?'],
+      ['“The city’s water is safe to drink. A certified lab tested samples from every district and published the results.”', 0, 'Right. A qualified lab, working in its own field and publishing evidence, is a reliable authority.', 'Does the source have relevant expertise, and does it show evidence?'],
+      ['“This laptop is the fastest available. A well-known singer says she uses it on tour.”', 1, 'Right. Using a laptop on tour is not expertise in testing computer speed, and no evidence is given.', 'Does the singer’s fame qualify her to judge computer speed?'] ] },
+    g2: { type:'mc', n:'1', prompt:'Dr. Okafor is a respected cardiologist. Which claim could she reliably support?', opts:[
+      ['That a mutual fund will beat the market this year', 0, 'Investing is outside cardiology. Her medical standing does not carry over.'],
+      ['That a certain medication lowers the risk of a second heart attack', 1, 'Yes. This is within her field, and she can point to clinical evidence for it.'],
+      ['That a new law will lower taxes', 0, 'Tax policy is outside her field of expertise.'],
+      ['That a certain painter is the best of her century', 0, 'This is an art judgment, not a question of heart medicine.'] ] },
+    g3: { type:'mc', n:'2', prompt:'A claim cites an expert in exactly the right field, but the expert gives no evidence and just says, “Trust me.” Which question raises the concern?', opts:[
+      ['Is this person truly an expert on this topic?', 0, 'In this case the answer is yes. The concern lies elsewhere.'],
+      ['Are they giving evidence, or just an opinion?', 1, 'Yes. A reliable authority can be backed by evidence. “Trust me” is only an opinion.'],
+      ['Are they just famous?', 0, 'Nothing here says they are famous, and fame would not be the concern.'] ] },
+    w1: { type:'worked', setup:'“This sleep supplement works. A popular gaming streamer with ten million followers says he sleeps better since he started taking it.”', steps:[
+      { prompt:'Who is the authority being cited, and what field is the claim about?', opts:[
+        ['A streamer; the claim is about sleep and health.', 1, 'Right. The source is a streamer, and the claim concerns how a supplement affects sleep.'],
+        ['A doctor; the claim is about gaming.', 0, 'No doctor is cited. Reread the passage.'],
+        ['A researcher; the claim is about social media.', 0, 'No researcher appears in the passage.'] ] },
+      { prompt:'Does the source have relevant expertise?', row:1, opts:[
+        ['Yes. He has ten million followers.', 0, 'Followers measure popularity. They do not show knowledge of sleep or medicine.'],
+        ['No. Streaming and a large audience do not make someone an expert on sleep.', 1, 'Yes. Fame is standing in for qualification.'] ] },
+      { prompt:'Which source would make the appeal reliable?', opts:[
+        ['A sleep physician who has reviewed clinical trial results on the supplement', 1, 'Yes. This is a qualified expert, in the relevant field, with evidence.'],
+        ['A second streamer who also uses the supplement', 0, 'Another popular person is still not an expert, and the number of people does not add expertise.'],
+        ['The supplement company’s own advertisement', 0, 'A seller’s claim about its own product does not show independent expertise.'] ] } ],
+      solution:'<ol><li>The authority is a <strong>gaming streamer</strong>, and the claim is about <strong>how a supplement affects sleep</strong>.</li><li>Streaming and a large audience are <strong>not expertise</strong> in sleep. This is an appeal to <strong>unreliable authority</strong>.</li><li>A reliable appeal would cite a <strong>sleep physician who reviewed clinical trial results</strong>: relevant expertise backed by evidence.</li></ol>' },
+    w2: { type:'worked', setup:'The city is deciding whether to close a bridge. Two voices speak. <strong>A:</strong> the city structural engineer, who inspected the bridge last month. <strong>B:</strong> a talk-radio host, who drives over the bridge every day and says it feels fine.', steps:[
+      { prompt:'Which voice is the more reliable authority on the bridge’s safety?', row:1, opts:[
+        ['A, the structural engineer', 1, 'Yes. Structural safety is her field, and she examined the bridge.'],
+        ['B, the radio host', 0, 'Daily driving gives familiarity, not structural expertise.'] ] },
+      { prompt:'Which of the three questions does the radio host fail most clearly?', opts:[
+        ['Is this person truly an expert on this topic?', 1, 'Yes. How the bridge feels to drive over is not an engineering assessment.'],
+        ['Are they respected in their field?', 0, 'The host may be respected in broadcasting, but lacking expertise on this topic is the clearer failure.'],
+        ['Is the topic famous?', 0, 'That is not one of the questions.'] ] },
+      { prompt:'What would the engineer still need to provide for her appeal to be reliable?', opts:[
+        ['Evidence from the inspection, such as measurements and findings', 1, 'Right. A reliable authority can be backed by evidence, not only by title.'],
+        ['A larger audience', 0, 'Audience size is not part of reliability.'],
+        ['Agreement from the radio host', 0, 'The host’s opinion adds nothing to the engineer’s evidence.'] ] } ],
+      solution:'<ol><li><strong>A</strong>, the structural engineer, is the more reliable authority on bridge safety.</li><li>The radio host fails the expertise question: <strong>he is not an expert on this topic</strong>.</li><li>Even the engineer’s claim is strongest when <strong>backed by evidence</strong> from the inspection, not by her title alone.</li></ol>' },
+    w3: { type:'worked', setup:'A respected astronomer says, “This tax plan will wreck the economy.” A listener replies, “She is a real scientist, so she must be right.”', steps:[
+      { prompt:'Is the astronomer a real expert?', opts:[
+        ['Yes, in astronomy.', 1, 'Right. Her expertise is real, but it belongs to a specific subject.'],
+        ['No. Her credentials do not count for anything.', 0, 'Her credentials are real. The question is what subject they cover.'] ] },
+      { prompt:'Is the claim about her field?', row:1, opts:[
+        ['Yes. Economics is part of astronomy.', 0, 'Tax policy and economics are not part of astronomy.'],
+        ['No. A tax plan’s effect on the economy is an economics question.', 1, 'Yes. The claim is outside her domain.'] ] },
+      { prompt:'What is the verdict on the listener’s reply?', opts:[
+        ['It is a reasonable appeal, because she is a scientist.', 0, 'Being an expert in one field does not carry over to another.'],
+        ['It is an appeal to unreliable authority: real expertise, but in the wrong field.', 1, 'Yes. She is speaking outside her field of knowledge.'],
+        ['It is a reasonable appeal, because she is respected.', 0, 'Being respected in her field does not make her an authority on tax plans.'] ] } ],
+      solution:'<ol><li>The astronomer is a real expert, <strong>in astronomy</strong>.</li><li>The claim concerns <strong>economics</strong>, which is outside her field.</li><li>The listener’s reply is an appeal to <strong>unreliable authority</strong>: real expertise, cited for a claim it does not cover.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

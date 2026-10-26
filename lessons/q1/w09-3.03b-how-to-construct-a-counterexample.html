@@ -1,283 +1,847 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.03b How to Construct a Counterexample</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>How to Construct a Counterexample</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 9</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.03b · Counterexamples</b></div>
+    <h1>How to Construct a Counterexample</h1>
+    <p class="focus">A step-by-step method: identify the form, keep it, and make the premises true and the conclusion false.</p>
+    <div class="chips"><span class="chip">≈ 70 min</span><span class="chip">8 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: the five steps for building a counterexample">
+    <svg viewBox="0 0 360 210">
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <circle cx="40" cy="56" r="22" fill="#67308F"/><text x="40" y="62" font-size="17" font-weight="700" fill="#fff">1</text>
+        <text x="40" y="100" font-size="12" font-weight="700" fill="#0E1C42">FORM</text><text x="40" y="116" font-size="11" fill="#36405A">identify</text>
+        <circle cx="110" cy="56" r="22" fill="#67308F"/><text x="110" y="62" font-size="17" font-weight="700" fill="#fff">2</text>
+        <text x="110" y="100" font-size="12" font-weight="700" fill="#0E1C42">KEEP</text><text x="110" y="116" font-size="11" fill="#36405A">structure</text>
+        <circle cx="180" cy="56" r="22" fill="#67308F"/><text x="180" y="62" font-size="17" font-weight="700" fill="#fff">3</text>
+        <text x="180" y="100" font-size="12" font-weight="700" fill="#0E1C42">TRUE</text><text x="180" y="116" font-size="11" fill="#36405A">premises</text>
+        <circle cx="250" cy="56" r="22" fill="#67308F"/><text x="250" y="62" font-size="17" font-weight="700" fill="#fff">4</text>
+        <text x="250" y="100" font-size="12" font-weight="700" fill="#0E1C42">FALSE</text><text x="250" y="116" font-size="11" fill="#36405A">conclusion</text>
+        <circle cx="320" cy="56" r="22" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/><text x="320" y="62" font-size="17" font-weight="700" fill="#B5620A">5</text>
+        <text x="320" y="100" font-size="12" font-weight="700" fill="#0E1C42">CHECK</text><text x="320" y="116" font-size="11" fill="#36405A">all three</text>
+      </g>
+      <path d="M64 56 H84 M134 56 H154 M204 56 H224 M274 56 H294" stroke="#0E1C42" stroke-width="2"/>
+      <text x="180" y="176" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="17" fill="#36405A">Same form. True premises. False conclusion.</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Identify the form of an argument and keep it fixed.</li>
+      <li>Choose content that makes the premises obviously true and the conclusion clearly false.</li>
+      <li>Check an attempt against the three conditions.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 05 · Guided practice</b><span>Pick and repair counterexamples, with feedback on each answer</span></div>
+      <div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · The Goal, Form, and Structure →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="The Goal, Form, and Structure" data-short="Form" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>The Goal</h4>
+    <p>In the previous lesson, you learned what a counterexample is:</p>
+    <blockquote><p>A counterexample is an argument with the same form as the original argument but with true premises and a false conclusion.</p></blockquote>
+    <p>Now the question becomes:</p>
+    <blockquote><p>How do we actually create one?</p></blockquote>
+    <p>Fortunately, there is a straightforward method.</p>
+    <h4>Step 1: Ignore the Subject Matter</h4>
+    <p>When testing an argument form, the specific topic doesn't matter.</p>
+    <p>Suppose someone argues:</p>
+    <blockquote>
+      <p>If the witness is truthful, then the testimony is reliable.</p>
+      <p>The testimony is reliable.</p>
+      <p>Therefore, the witness is truthful.</p>
+    </blockquote>
+    <p>The first step is to ignore the subject matter and focus on the structure.</p>
+    <p>This argument has the form:</p>
+    <blockquote>
+      <p>If P, then Q.</p>
+      <p>Q.</p>
+      <p>Therefore, P.</p>
+    </blockquote>
+    <p>Once you've identified the form, you can forget about witnesses and testimony entirely.</p>
+    <h4>Step 2: Preserve the Structure</h4>
+    <p>A counterexample must keep the same logical form.</p>
+    <p>You cannot change the arrangement of the premises and conclusion.</p>
+    <p>You may only change the content.</p>
+    <p>For example:</p>
+    <blockquote>
+      <p>If a person is a surgeon, then that person is educated.</p>
+      <p>Sarah is educated.</p>
+      <p>Therefore, Sarah is a surgeon.</p>
+    </blockquote>
+    <p>The content has changed, but the form remains exactly the same:</p>
+    <blockquote>
+      <p>If P, then Q.</p>
+      <p>Q.</p>
+      <p>Therefore, P.</p>
+    </blockquote>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Form and structure</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · True Premises, False Conclusion →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 9</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.03b How to Construct a Counterexample</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<h3>The Goal</h3>
-<p>In the previous lesson, you learned what a counterexample is:</p>
-<blockquote>
-<p>A counterexample is an argument with the same form as the original argument but with true premises and a false conclusion.</p>
-</blockquote>
-<p>Now the question becomes:</p>
-<blockquote>
-<p>How do we actually create one?</p>
-</blockquote>
-<p>Fortunately, there is a straightforward method.</p>
-<hr>
-<h3>Step 1: Ignore the Subject Matter</h3>
-<p>When testing an argument form, the specific topic doesn't matter.</p>
-<p>Suppose someone argues:</p>
-<blockquote>
-<p>If the witness is truthful, then the testimony is reliable.</p>
-<p>The testimony is reliable.</p>
-<p>Therefore, the witness is truthful.</p>
-</blockquote>
-<p>The first step is to ignore the subject matter and focus on the structure.</p>
-<p>This argument has the form:</p>
-<blockquote>
-<p>If P, then Q.</p>
-<p>Q.</p>
-<p>Therefore, P.</p>
-</blockquote>
-<p>Once you've identified the form, you can forget about witnesses and testimony entirely.</p>
-<hr>
-<h3>Step 2: Preserve the Structure</h3>
-<p>A counterexample must keep the same logical form.</p>
-<p>You cannot change the arrangement of the premises and conclusion.</p>
-<p>You may only change the content.</p>
-<p>For example:</p>
-<blockquote>
-<p>If a person is a surgeon, then that person is educated.</p>
-<p>Sarah is educated.</p>
-<p>Therefore, Sarah is a surgeon.</p>
-</blockquote>
-<p>The content has changed, but the form remains exactly the same:</p>
-<blockquote>
-<p>If P, then Q.</p>
-<p>Q.</p>
-<p>Therefore, P.</p>
-</blockquote>
-<hr>
-<h3>Step 3: Make the Premises Obviously True</h3>
-<p>When constructing a counterexample, choose examples that are difficult to dispute.</p>
-<p>The easier it is to see that the premises are true, the stronger your counterexample becomes.</p>
-<p>For example:</p>
-<blockquote>
-<p>If a person is a surgeon, then that person attended college.</p>
-<p>Sarah attended college.</p>
-<p>Therefore, Sarah is a surgeon.</p>
-</blockquote>
-<p>Most people will immediately recognize that:</p>
-<ul>
-<li>Premise 1 is true.</li>
-<li>Premise 2 could easily be true.</li>
-</ul>
-<hr>
-<h3>Step 4: Make the Conclusion Clearly False</h3>
-<p>The conclusion should be obviously false.</p>
-<p>You do not want anyone arguing about the facts.</p>
-<p>You want the failure of the reasoning to be unmistakable.</p>
-<p>In our example:</p>
-<blockquote>
-<p>Sarah is a surgeon.</p>
-</blockquote>
-<p>This conclusion can easily be false even if both premises are true.</p>
-<p>Sarah may be a teacher, accountant, or engineer.</p>
-<p>The conclusion does not follow.</p>
-<hr>
-<h3>Step 5: Check Your Work</h3>
-<p>Before declaring victory, verify three things:</p>
-<h4>First</h4>
-<p>Does the new argument have the same form as the original?</p>
-<p>If not, you have not constructed a genuine counterexample.</p>
-<h4>Second</h4>
-<p>Are the premises actually true?</p>
-<p>If one premise is false, the counterexample fails.</p>
-<h4>Third</h4>
-<p>Is the conclusion false?</p>
-<p>If the conclusion is true, you have not disproven the form.</p>
-<p>Only when all three conditions are met have you successfully constructed a counterexample.</p>
-<hr>
-<h3>An Example Together</h3>
-<p>Consider this argument:</p>
-<blockquote>
-<p>Either the suspect was in New York or in Chicago.</p>
-<p>The suspect was in New York.</p>
-<p>Therefore, the suspect was not in Chicago.</p>
-</blockquote>
-<p>The form is:</p>
-<blockquote>
-<p>Either P or Q.</p>
-<p>P.</p>
-<p>Therefore, not Q.</p>
-</blockquote>
-<p>Let's test it.</p>
-<p>Counterexample:</p>
-<blockquote>
-<p>Either I will study tonight or watch a movie.</p>
-<p>I will study tonight.</p>
-<p>Therefore, I will not watch a movie.</p>
-</blockquote>
-<p>The premises can be true.</p>
-<p>The conclusion can be false.</p>
-<p>I might study and watch a movie.</p>
-<p>Therefore, the form is invalid.</p>
-<hr>
-<h3>Why Counterexamples Are So Powerful</h3>
-<p>Notice what happened.</p>
-<p>We didn't prove that the original conclusion was false.</p>
-<p>We didn't even discuss the original subject matter.</p>
-<p>Instead, we showed that the reasoning pattern itself is unreliable.</p>
-<p>Once a single successful counterexample is found, the form is defeated.</p>
-<p>It only takes one.</p>
-<hr>
-<h3>Summary</h3>
-<p>To construct a counterexample:</p>
-<ol>
-<li>Identify the form.</li>
-<li>Ignore the original subject matter.</li>
-<li>Preserve the structure.</li>
-<li>Make the premises true.</li>
-<li>Make the conclusion false.</li>
-<li>Verify that all three conditions are satisfied.</li>
-</ol>
-<p>A successful counterexample proves that an argument form is invalid.</p>
-<p data-is-last-node="" data-is-only-node="">In the next lesson, we will practice applying this method to several common invalid forms and learn how experienced logicians quickly spot opportunities for counterexamples.</p>
-
-<div style="margin: 18px 0;">
-  <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#9889; TRY IT &middot; BUILD YOUR OWN COUNTEREXAMPLE</div>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; &ldquo;If a person is a senator, then that person is over 30. Maria is over 30. Therefore, Maria is a senator.&rdquo; Follow the five steps and construct your own counterexample to this form before you check.
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Identify the form, pick new content, and check all three conditions: true premises, false conclusion, same structure.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;">This is &ldquo;If P, then Q; Q; therefore P&rdquo; &mdash; the same form as the surgeon example. A working counterexample: &ldquo;If a person is a pilot, then that person can drive a car. Sarah can drive a car. Therefore, Sarah is a pilot.&rdquo; Both premises are clearly true, but the conclusion is clearly false &mdash; plenty of people who can drive aren't pilots. Any counterexample sharing this exact structure works just as well.</div>
-      </details>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="True Premises, False Conclusion" data-short="Premises" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Step 3: Make the Premises Obviously True</h4>
+    <p>When constructing a counterexample, choose examples that are difficult to dispute.</p>
+    <p>The easier it is to see that the premises are true, the stronger your counterexample becomes.</p>
+    <p>For example:</p>
+    <blockquote>
+      <p>If a person is a surgeon, then that person attended college.</p>
+      <p>Sarah attended college.</p>
+      <p>Therefore, Sarah is a surgeon.</p>
+    </blockquote>
+    <p>Most people will immediately recognize that:</p>
+    <ul>
+      <li>Premise 1 is true.</li>
+      <li>Premise 2 could easily be true.</li>
+    </ul>
+    <h4>Step 4: Make the Conclusion Clearly False</h4>
+    <p>The conclusion should be obviously false.</p>
+    <p>You do not want anyone arguing about the facts.</p>
+    <p>You want the failure of the reasoning to be unmistakable.</p>
+    <p>In our example:</p>
+    <blockquote><p>Sarah is a surgeon.</p></blockquote>
+    <p>This conclusion can easily be false even if both premises are true.</p>
+    <p>Sarah may be a teacher, accountant, or engineer.</p>
+    <p>The conclusion does not follow.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Choosing the content</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
-  </details>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Check Your Work →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Check Your Work" data-short="Check" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Step 5: Check Your Work</h4>
+    <p>Before declaring victory, verify three things:</p>
+    <div class="cards">
+      <div class="card hl"><small>First</small><b>Same form?</b><p>If not, it is not a genuine counterexample.</p></div>
+      <div class="card"><small>Second</small><b>Premises true?</b><p>If one premise is false, the counterexample fails.</p></div>
+      <div class="card"><small>Third</small><b>Conclusion false?</b><p>If it is true, you have not disproven the form.</p></div>
+    </div>
+    <h4>First</h4>
+    <p>Does the new argument have the same form as the original?</p>
+    <p>If not, you have not constructed a genuine counterexample.</p>
+    <h4>Second</h4>
+    <p>Are the premises actually true?</p>
+    <p>If one premise is false, the counterexample fails.</p>
+    <h4>Third</h4>
+    <p>Is the conclusion false?</p>
+    <p>If the conclusion is true, you have not disproven the form.</p>
+    <p>Only when all three conditions are met have you successfully constructed a counterexample.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>The three checks</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · An Example Together →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="An Example Together" data-short="Example" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>An Example Together</h4>
+    <p>Consider this argument:</p>
+    <blockquote>
+      <p>Either the suspect was in New York or in Chicago.</p>
+      <p>The suspect was in New York.</p>
+      <p>Therefore, the suspect was not in Chicago.</p>
+    </blockquote>
+    <p>The form is:</p>
+    <blockquote>
+      <p>Either P or Q.</p>
+      <p>P.</p>
+      <p>Therefore, not Q.</p>
+    </blockquote>
+    <p>Let's test it.</p>
+    <p>Counterexample:</p>
+    <blockquote>
+      <p>Either I will study tonight or watch a movie.</p>
+      <p>I will study tonight.</p>
+      <p>Therefore, I will not watch a movie.</p>
+    </blockquote>
+    <p>The premises can be true.</p>
+    <p>The conclusion can be false.</p>
+    <p>I might study and watch a movie.</p>
+    <p>Therefore, the form is invalid.</p>
+    <h4>Why Counterexamples Are So Powerful</h4>
+    <p>Notice what happened.</p>
+    <p>We didn't prove that the original conclusion was false.</p>
+    <p>We didn't even discuss the original subject matter.</p>
+    <p>Instead, we showed that the reasoning pattern itself is unreliable.</p>
+    <p>Once a single successful counterexample is found, the form is defeated.</p>
+    <p>It only takes one.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Reading the example</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="d1"></div><div data-q="d2"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Build a counterexample</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Which check fails?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Either P or Q</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="14">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>Multiples of 10 and 5</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The senator’s vote</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>Triangles and three sides</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>To construct a counterexample:</p>
+    <ol>
+      <li>Identify the form.</li>
+      <li>Ignore the original subject matter.</li>
+      <li>Preserve the structure.</li>
+      <li>Make the premises true.</li>
+      <li>Make the conclusion false.</li>
+      <li>Verify that all three conditions are satisfied.</li>
+    </ol>
+    <p>A successful counterexample proves that an argument form is invalid.</p>
+    <p>In the next lesson, we will practice applying this method to several common invalid forms and learn how experienced logicians quickly spot opportunities for counterexamples.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w09-3.03c-testing-famous-invalid-forms.html"><b>Lesson 3.03c · Testing Famous Invalid Forms →</b><span>Apply the method to four forms that imitate valid ones.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.03b<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w09-3.03b', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.03b · How to Construct a Counterexample',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "prompt": "Identify the form of this argument: “If the bridge is closed, traffic is rerouted. Traffic is rerouted. Therefore, the bridge is closed.”",
+  "opts": [
+   [
+    "If P, then Q. Q. Therefore, P.",
+    1,
+    "Yes. The second premise is the then-part, and the conclusion is the if-part."
+   ],
+   [
+    "If P, then Q. P. Therefore, Q.",
+    0,
+    "That would need “the bridge is closed” as the second premise."
+   ],
+   [
+    "Either P or Q. P. Therefore, not Q.",
+    0,
+    "There is no either-or statement in this argument."
+   ],
+   [
+    "If P, then Q. Not P. Therefore, not Q.",
+    0,
+    "Nothing in this argument is negated."
+   ]
+  ],
+  "n": "1"
+ },
+ "a2": {
+  "type": "mc",
+  "prompt": "Which change is allowed when building a counterexample?",
+  "opts": [
+   [
+    "Turning the second premise into its negation so it is easier to verify",
+    0,
+    "That changes the structure. A counterexample must keep the same form."
+   ],
+   [
+    "Moving the conclusion above the premises",
+    0,
+    "The arrangement of premises and conclusion must stay the same."
+   ],
+   [
+    "Replacing the if-then premise with an either-or premise",
+    0,
+    "That produces a different form, so it would test a different argument."
+   ],
+   [
+    "Replacing the topic, names, and descriptions with new content",
+    1,
+    "Yes. Only the content may change. The structure stays."
+   ]
+  ],
+  "n": "2"
+ },
+ "b1": {
+  "type": "mc",
+  "prompt": "A student is building a counterexample to <em>If P, then Q. Q. Therefore, P.<\/em> Which first premise is the better choice?",
+  "opts": [
+   [
+    "If a person is a surgeon, then that person attended college.",
+    1,
+    "Yes. Hardly anyone would dispute it, and college attendance can hold without surgery."
+   ],
+   [
+    "If a person is a surgeon, then that person is happy.",
+    0,
+    "People could dispute this, which weakens the counterexample. Step 3 asks for premises that are difficult to dispute."
+   ],
+   [
+    "If a person is a surgeon, then that person is a teacher.",
+    0,
+    "This is false, so the first premise would fail the second check."
+   ],
+   [
+    "If a person is a surgeon, then that person is a surgeon.",
+    0,
+    "This is true but trivial. If Q were true, P would be true too, so the conclusion could never be false."
+   ]
+  ],
+  "n": "1"
+ },
+ "b2": {
+  "type": "mc",
+  "prompt": "Why should the conclusion of a counterexample be clearly false?",
+  "opts": [
+   [
+    "Because a counterexample proves the original conclusion is false",
+    0,
+    "A counterexample does not prove that. It shows the reasoning pattern is unreliable."
+   ],
+   [
+    "Because a false conclusion forces the premises to be false",
+    0,
+    "The goal is a false conclusion with true premises, which is exactly what makes the form fail."
+   ],
+   [
+    "So no one argues about the facts and the failure of the reasoning is unmistakable",
+    1,
+    "Right. A disputed conclusion invites a debate about facts instead of showing the reasoning fails."
+   ],
+   [
+    "Because a true conclusion would make the form valid",
+    0,
+    "A true conclusion would make this attempt fail. It would not make the form valid."
+   ]
+  ],
+  "n": "2"
+ },
+ "c1": {
+  "type": "mc",
+  "prompt": "A student’s attempt keeps the form and has true premises, but its conclusion is also true. What does this attempt show?",
+  "opts": [
+   [
+    "Nothing about the form, because the conclusion must be false for the attempt to count",
+    1,
+    "Right. The third check fails, so this attempt neither supports nor refutes the form."
+   ],
+   [
+    "The form is valid, because the premises and the conclusion are all true",
+    0,
+    "All true statements in one case prove nothing about validity. Validity is about every case."
+   ],
+   [
+    "The form is invalid, because the premises are true",
+    0,
+    "True premises alone do not refute a form. The conclusion has to be false as well."
+   ],
+   [
+    "The attempt works, because the premises are true and the form is the same",
+    0,
+    "Two of the three checks pass. The conclusion must also be false."
+   ]
+  ],
+  "n": "1"
+ },
+ "c2": {
+  "type": "mc",
+  "prompt": "An attempt has the right form and a false conclusion, but one premise is false. Which check does it fail?",
+  "opts": [
+   [
+    "First: the new argument must have the same form",
+    0,
+    "The form is right in this attempt."
+   ],
+   [
+    "Second: the premises must all be true",
+    1,
+    "Yes. A counterexample needs every premise true."
+   ],
+   [
+    "Third: the conclusion must be false",
+    0,
+    "The conclusion is false, so this check passes."
+   ],
+   [
+    "None. A false conclusion is all that matters",
+    0,
+    "A false premise breaks the counterexample even when the conclusion is false."
+   ]
+  ],
+  "n": "2"
+ },
+ "d1": {
+  "type": "mc",
+  "prompt": "In the study-or-movie counterexample, why can the conclusion be false while both premises are true?",
+  "opts": [
+   [
+    "An either-or statement can be true when both alternatives hold, so I might study and watch a movie",
+    1,
+    "Yes. The two alternatives overlap, which makes “not Q” false."
+   ],
+   [
+    "Studying always rules out watching a movie, so the conclusion is false",
+    0,
+    "If studying ruled out a movie, the conclusion would be true."
+   ],
+   [
+    "The first premise is false, since nobody studies and watches a movie",
+    0,
+    "The first premise is true. The overlap is what breaks the conclusion."
+   ],
+   [
+    "The second premise has no connection to the first",
+    0,
+    "The premises are connected. The problem is the step to “not Q.”"
+   ]
+  ],
+  "n": "1"
+ },
+ "d2": {
+  "type": "mc",
+  "prompt": "The suspect argument was tested without discussing New York or Chicago. What did the counterexample show?",
+  "opts": [
+   [
+    "That the suspect was in both cities",
+    0,
+    "The counterexample says nothing about where the suspect was."
+   ],
+   [
+    "That the conclusion about Chicago is false",
+    0,
+    "A counterexample does not show the original conclusion is false."
+   ],
+   [
+    "That the suspect was in neither city",
+    0,
+    "Nothing about the suspect’s location follows from a test of form."
+   ],
+   [
+    "That the reasoning pattern is unreliable, whatever the subject matter",
+    1,
+    "Right. The test was about form, not about the suspect."
+   ]
+  ],
+  "n": "2"
+ },
+ "g1": {
+  "type": "mc",
+  "prompt": "“If a person is a senator, then that person is over 30. Maria is over 30. Therefore, Maria is a senator.” Follow the five steps. Which is a working counterexample to this form?",
+  "opts": [
+   [
+    "If a person is a senator, then that person is over 30. Maria is over 30. Therefore, Maria is a senator.",
+    0,
+    "This is the original argument. A counterexample uses new content, and here Maria could well be a senator."
+   ],
+   [
+    "If a person is a pilot, then that person can drive a car. Sarah is not a pilot. Therefore, Sarah cannot drive a car.",
+    0,
+    "The conclusion can be false, but the form has changed. It denies P instead of affirming Q."
+   ],
+   [
+    "If a person is a pilot, then that person can drive a car. Sarah can drive a car. Therefore, Sarah is a pilot.",
+    1,
+    "Yes. Both premises are clearly true, but the conclusion is clearly false: plenty of people who can drive are not pilots."
+   ],
+   [
+    "If a person can drive a car, then that person is a pilot. Sarah is a pilot. Therefore, Sarah can drive a car.",
+    0,
+    "The first premise is false, since many drivers are not pilots, and the form is now Modus Ponens."
+   ]
+  ],
+  "n": "1"
+ },
+ "g2": {
+  "type": "sort",
+  "prompt": "Each attempt below was meant to be a counterexample to <em>If P, then Q. Q. Therefore, P.<\/em> Sort each one by the check it fails.",
+  "cats": [
+   "Not the same form",
+   "A premise is false",
+   "The conclusion is true"
+  ],
+  "items": [
+   [
+    "“If a person is a surgeon, then that person attended college. Sarah is not a surgeon. Therefore, Sarah did not attend college.”",
+    0,
+    "Right. It denies P instead of affirming Q. That is a different form, so it cannot refute this one.",
+    "Compare the second premise and the conclusion with <em>Q. Therefore, P.<\/em>"
+   ],
+   [
+    "“If a number is greater than 10, then it is greater than 5. 3 is greater than 5. Therefore, 3 is greater than 10.”",
+    1,
+    "Right. The form and the false conclusion are fine, but 3 is not greater than 5, so the second premise is false.",
+    "Test each premise on its own, using the number 3."
+   ],
+   [
+    "“If a month has 31 days, then it is not February. March is not February. Therefore, March has 31 days.”",
+    2,
+    "Right. The form is correct and both premises are true, but March does have 31 days, so the conclusion is true.",
+    "Both premises are true here. What about the conclusion?"
+   ]
+  ]
+ },
+ "g3": {
+  "type": "mc",
+  "prompt": "Form: <em>Either P or Q. P. Therefore, not Q.<\/em> Which is a counterexample?",
+  "opts": [
+   [
+    "Either a number is even or it is odd. 8 is even. Therefore, 8 is not odd.",
+    0,
+    "The alternatives cannot both be true, so the conclusion is true. This attempt fails the third check."
+   ],
+   [
+    "Either 8 is even or it is greater than 5. 8 is even. Therefore, 8 is not greater than 5.",
+    1,
+    "Yes. Both premises are true, and the conclusion is false because 8 is greater than 5."
+   ],
+   [
+    "Either 3 is even or it is greater than 5. 3 is even. Therefore, 3 is not greater than 5.",
+    0,
+    "The second premise is false, since 3 is not even. This attempt fails the second check."
+   ],
+   [
+    "Either 8 is even or it is greater than 5. 8 is even. Therefore, 8 is greater than 5.",
+    0,
+    "The conclusion has changed to “Q,” so the form is different, and that conclusion is true."
+   ]
+  ],
+  "n": "3"
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "Build a counterexample to <em>If P, then Q. Q. Therefore, P.<\/em> Use numbers so the facts cannot be disputed.",
+  "steps": [
+   {
+    "prompt": "In a counterexample to this form, what must hold?",
+    "opts": [
+     [
+      "The conditional is true, Q is false, and P is true",
+      0,
+      "The second premise is Q, so Q must be true."
+     ],
+     [
+      "The conditional is true, Q is true, and P is false",
+      1,
+      "Yes. The premises need the conditional and Q true, and the conclusion fails only if P is false."
+     ],
+     [
+      "The conditional is false, Q is true, and P is false",
+      0,
+      "The conditional is a premise, so it has to be true."
+     ],
+     [
+      "The conditional is true, Q is true, and P is true",
+      0,
+      "Then the conclusion P is true, which defeats the attempt."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which choice of P and Q makes the conditional obviously true while letting Q hold without P?",
+    "opts": [
+     [
+      "P: a number is a multiple of 10. Q: a number is a multiple of 5.",
+      1,
+      "Yes. Every multiple of 10 is a multiple of 5, and 15 is a multiple of 5 without being a multiple of 10."
+     ],
+     [
+      "P: a number is a multiple of 5. Q: a number is a multiple of 10.",
+      0,
+      "This conditional is false. 15 is a multiple of 5 but not of 10."
+     ],
+     [
+      "P: a number is a multiple of 10. Q: a number is a multiple of 7.",
+      0,
+      "This conditional is false. 10 is a multiple of 10 but not of 7."
+     ],
+     [
+      "P: a number is a multiple of 10. Q: a number ends in 0.",
+      0,
+      "The conditional is true, but P and Q hold for exactly the same numbers, so Q true would always make P true."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which number makes Q true and P false?",
+    "opts": [
+     [
+      "20",
+      0,
+      "20 is a multiple of 10, so P is true and the conclusion is true."
+     ],
+     [
+      "7",
+      0,
+      "7 is not a multiple of 5, so Q is false and the second premise fails."
+     ],
+     [
+      "15",
+      1,
+      "Yes. 15 is a multiple of 5 and not a multiple of 10."
+     ]
+    ],
+    "row": 1
+   }
+  ],
+  "solution": "<ol><li>A counterexample needs the conditional true, Q true, and P false.<\/li><li>Choose P = “a number is a multiple of 10” and Q = “a number is a multiple of 5.”<\/li><li>Use 15. <em>If a number is a multiple of 10, then it is a multiple of 5. 15 is a multiple of 5. Therefore, 15 is a multiple of 10.<\/em> Same form, true premises, false conclusion.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "Argument: “Either the senator voted yes or she abstained. The senator voted yes. Therefore, she did not abstain.” A person cannot vote yes and abstain on the same question. Test the form <em>Either P or Q. P. Therefore, not Q.<\/em>",
+  "steps": [
+   {
+    "prompt": "To refute the form, the new content for P and Q must be:",
+    "opts": [
+     [
+      "Alternatives that cannot both be true",
+      0,
+      "Then the conclusion “not Q” would be true, so no counterexample would result."
+     ],
+     [
+      "Alternatives that are both false",
+      0,
+      "The first premise says at least one is true, so both false would make it false."
+     ],
+     [
+      "Alternatives that can both be true",
+      1,
+      "Yes. If both can hold, then P being true does not make Q false."
+     ],
+     [
+      "Alternatives about the same topic as the senator",
+      0,
+      "The topic does not matter. Only the relationship between the alternatives does."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which replacement argument is a counterexample?",
+    "opts": [
+     [
+      "Either 7 is prime or 7 is odd. 7 is prime. Therefore, 7 is not odd.",
+      1,
+      "Yes. Both premises are true, and the conclusion is false because 7 is odd."
+     ],
+     [
+      "Either a number is even or it is odd. 8 is even. Therefore, 8 is not odd.",
+      0,
+      "The conclusion is true, since no number is both even and odd."
+     ],
+     [
+      "Either 9 is prime or 9 is odd. 9 is prime. Therefore, 9 is not odd.",
+      0,
+      "The second premise is false, since 9 is not prime."
+     ],
+     [
+      "Either 7 is prime or 7 is odd. 7 is odd. Therefore, 7 is prime.",
+      0,
+      "The conclusion has changed, so the form is different, and that conclusion is true."
+     ]
+    ]
+   },
+   {
+    "prompt": "What does this show about the senator argument?",
+    "opts": [
+     [
+      "The senator did not abstain, so the argument is fine as it stands",
+      0,
+      "The conclusion may be true here, but the form does not guarantee it without the extra fact."
+     ],
+     [
+      "The senator both voted yes and abstained",
+      0,
+      "The scenario does not show that. It shows the form can fail with other content."
+     ],
+     [
+      "The argument has a false premise",
+      0,
+      "Nothing shows a premise is false. The issue is the form."
+     ],
+     [
+      "Its form is invalid. It works only with an added premise that the alternatives cannot both be true.",
+      1,
+      "Yes. In the senator case that extra fact happens to hold, but the form itself does not guarantee it."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>To refute the form, make the alternatives overlap.<\/li><li>Counterexample: <em>Either 7 is prime or 7 is odd. 7 is prime. Therefore, 7 is not odd.<\/em> True premises, false conclusion.<\/li><li>The form is invalid. The senator argument is reliable only because voting yes and abstaining cannot happen together, a fact the form itself does not supply.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "A student offers this as a counterexample to <em>If P, then Q. Q. Therefore, P.<\/em> “If a shape is a triangle, then it has three sides. This shape has three sides. Therefore, it is a triangle.” Check the attempt.",
+  "steps": [
+   {
+    "prompt": "Does the attempt keep the form?",
+    "opts": [
+     [
+      "Yes: if P then Q, Q, therefore P",
+      1,
+      "Right. First check passed."
+     ],
+     [
+      "No: the conclusion has moved",
+      0,
+      "The conclusion is P, as the form requires."
+     ]
+    ],
+    "row": 1
+   },
+   {
+    "prompt": "Are both premises true?",
+    "opts": [
+     [
+      "No: the first premise is false",
+      0,
+      "Every triangle has three sides, so it is true."
+     ],
+     [
+      "Yes, both are true",
+      1,
+      "Right. Second check passed."
+     ]
+    ],
+    "row": 1
+   },
+   {
+    "prompt": "Could the conclusion be false while both premises are true?",
+    "opts": [
+     [
+      "No. A shape with three sides is a triangle, so the conclusion cannot fail.",
+      1,
+      "Right. The third check fails."
+     ],
+     [
+      "Yes, the shape could be a square",
+      0,
+      "A square has four sides, so the second premise would be false."
+     ],
+     [
+      "Yes, the shape could be a circle",
+      0,
+      "A circle has no sides, so the second premise would be false."
+     ],
+     [
+      "Yes, since any conclusion can be doubted",
+      0,
+      "Doubt is not the test. The question is whether it can fail while the premises hold."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which change repairs the attempt?",
+    "opts": [
+     [
+      "P: a shape has three sides. Q: the shape is a triangle.",
+      0,
+      "This swaps P and Q, but the two still hold for exactly the same shapes."
+     ],
+     [
+      "P: a shape is a square. Q: the shape has four sides.",
+      1,
+      "Yes. A rectangle has four sides without being a square, so Q can hold without P."
+     ],
+     [
+      "P: a shape is a triangle. Q: the shape has three straight sides.",
+      0,
+      "This restates the same facts, so the conclusion still cannot fail."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The form is correct and both premises are true.<\/li><li>But a shape with three sides is a triangle, so the conclusion cannot be false. The attempt fails the third check.<\/li><li>The fix is to choose P and Q so that Q can hold without P: <em>If a shape is a square, then it has four sides. This shape has four sides. Therefore, it is a square.<\/em> A rectangle shows the conclusion can be false.<\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

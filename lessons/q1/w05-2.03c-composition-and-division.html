@@ -1,239 +1,751 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.03c The Fallacies of Composition and Division</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Fallacies of Composition and Division</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 5</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.03c</b> · Informal Fallacies</div>
+    <h1>The Fallacies of Composition and Division</h1>
+    <p class="focus">Mistakes in reasoning between parts and wholes, in both directions.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">8 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: a team as a whole and three players as parts, with composition running from parts to whole and division from whole to parts">
+    <svg viewBox="0 0 360 210"><rect x="100" y="8" width="160" height="52" fill="#fff" stroke="#0E1C42" stroke-width="2"/><text x="180.0" y="28" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#6B6656" letter-spacing="1.5">WHOLE</text><text x="180.0" y="50" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">The team</text><rect x="8" y="140" width="104" height="54" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/><text x="60.0" y="160" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">PART</text><text x="60.0" y="182" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Player A</text><rect x="128" y="140" width="104" height="54" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/><text x="180.0" y="160" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">PART</text><text x="180.0" y="182" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Player B</text><rect x="248" y="140" width="104" height="54" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/><text x="300.0" y="160" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">PART</text><text x="300.0" y="182" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Player C</text><path d="M92 138 L130 64" stroke="#B5620A" stroke-width="2" fill="none"/><path d="M130.3 74.0 L130 64 L121.7 69.6" stroke="#B5620A" stroke-width="2" fill="none"/><path d="M230 64 L268 138" stroke="#67308F" stroke-width="2" fill="none"/><path d="M259.7 132.4 L268 138 L268.3 128.0" stroke="#67308F" stroke-width="2" fill="none"/><text x="92" y="98" text-anchor="end" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#B5620A">composition</text><text x="92" y="114" text-anchor="end" font-family="EB Garamond, serif" font-style="italic" font-size="13" fill="#B5620A">parts to whole?</text><text x="268" y="98" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#67308F">division</text><text x="268" y="114" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="13" fill="#67308F">whole to parts?</text></svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Explain what parts and wholes are and why qualities do not automatically transfer.</li>
+      <li>Define the fallacies of composition and division and tell them apart by direction.</li>
+      <li>Recognize properties, such as weight, that do add up.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 05 · Guided practice</b><span>Items with feedback on every answer</span></div>
+      <div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Parts and Wholes →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="Parts and Wholes" data-short="Parts, wholes" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The fallacies of composition and division are mistakes in thinking about the relationship between <strong>parts</strong> and <strong>wholes</strong>. So, before we discuss the fallacies, we have to clarify further what parts and wholes are.</p>
+    <h3>What Are Parts and Wholes?</h3>
+    <p>Much of our thinking involves how things fit together. We often describe or evaluate something by talking about its <strong>parts</strong>, or we describe the parts in terms of the <strong>whole</strong> they belong to.</p>
+    <p>A whole is typically something made up of parts. Here are a few examples.</p>
+    <ul>
+      <li>A cake is made of ingredients.</li>
+      <li>A team is made of players.</li>
+      <li>A school is made of students, teachers, and buildings.</li>
+    </ul>
+    <p>Sometimes the whole shares the same qualities as its parts. But not always.</p>
+    <blockquote><p>Just because <strong>each part</strong> has a quality doesn’t mean the <strong>whole</strong> does.<br>And just because the <strong>whole</strong> has a quality doesn’t mean <strong>each part</strong> does.</p></blockquote>
+    <p>When we confuse these levels, we fall into the <strong>fallacy of composition</strong> or the <strong>fallacy of division</strong>.
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Parts or whole?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Fallacy of Composition →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 5</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.03c The Fallacies of Composition and Division</div>
-  </div>
-</div>
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="Fallacy of Composition" data-short="Composition" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Fallacy of Composition</h3>
+    <div class="def"><div class="def-h">Definition · Composition</div><div class="def-b"><p>The <strong>fallacy of composition</strong> assumes that what is true of the parts must also be true of the whole.</p></div></div>
+    <p>For example,</p>
+    <ol>
+      <li>Every player on the team is a star athlete.</li>
+      <li>Therefore, the team must be unbeatable.</li>
+    </ol>
+    <p>Those who follow sports know that occasionally teams with good players are still bad teams. That’s because being a good team involves more than having good individual players. Even if the players are individually great, the team might still play poorly due to bad coaching or lack of teamwork. <strong>The excellence of the parts doesn’t automatically make the whole excellent.</strong>
 
-<div class="lesson-body">
-
-<p>The fallacies of composition and divisions are mistakes in thinking about the relationship between&nbsp;<strong>parts</strong> and&nbsp;<strong>wholes</strong>. So, before we discuss the fallacies, we have to clarify further what&nbsp;parts and wholes are.</p>
-<h3>🧱 What Are Parts and Wholes?</h3>
-<p>Much of our thinking involves how things fit together. We often describe or evaluate something by talking about its <strong>parts</strong>, or we describe the parts in terms of the <strong>whole</strong> they belong to.</p>
-<p>A<strong> </strong>whole is typically something made up of parts. Here are a few examples.</p>
-<ul>
-<li style="list-style-type: none;">
-<ul>
-<li>A cake is made of ingredients.</li>
-<li>A team is made of players.</li>
-<li>A school is made of students, teachers, and buildings.</li>
-</ul>
-</li>
-</ul>
-<p>Sometimes the whole shares the same qualities as its parts. But not always.</p>
-<blockquote>
-<p>Just because <strong>each part</strong> has a quality doesn't mean the <strong>whole</strong> does.<br>And just because the <strong>whole</strong> has a quality doesn't mean <strong>each part</strong> does.</p>
-</blockquote>
-<p>When we confuse these levels, we fall into the <strong>fallacy of composition</strong> or the <strong>fallacy of division</strong>.</p>
-<hr>
-<h3>🔄 Fallacy of Composition</h3>
-<p>The fallacy of composition assumes that what is true of the parts must also be true of the whole. For example,</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>Every player on the team is a star athlete.</li>
-<li>Therefore, the team must be unbeatable.</li>
-</ol>
-</li>
-</ol>
-<p>Those who follow sports know that occasionally teams with good players are still bad teams. That's because being a good team involves more than having good individual players. Even if the players are individually great, the team might still play poorly due to bad coaching or lack of teamwork. <strong>The excellence of the parts don’t automatically make the whole excellent.</strong></p>
-<hr>
-<h3>🔄 Fallacy of Division</h3>
-<p>The fallacy of division goes the other way. It assumes that what is true of the whole must be true of each part. For example,</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>The car ways 7,000 lbs.</li>
-<li>So, its parts (the engine, muffler, etc.) each weigh 7,000 lbs.</li>
-</ol>
-</li>
-</ol>
-<p>Or,</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>This blanket is soft and warm.</li>
-<li>Therefore, every thread in it must be soft and warm</li>
-</ol>
-</li>
-</ol>
-<p>Obviously, neither argument works. The weight of the car is an accumulation of the weight of its parts. The blanket is soft and warm<strong> </strong>as a whole, but an individual thread might feel rough or cold. The quality doesn’t automatically transfer from the group to the piece.</p>
-<hr>
-<h3>🗝️ Key Takeaway</h3>
-<p>Good reasoning means understanding how properties work. Some properties are shared, and some are emergent, meaning that they only appear when parts are combined in a certain way.</p>
-<p>To avoid these fallacies, ask yourself:</p>
-<ul>
-<li>
-<p>Am I assuming something about a <strong>whole</strong> based only on its <strong>parts</strong>?</p>
-</li>
-<li>
-<p>Am I assuming something about a <strong>part</strong> based only on the <strong>whole</strong>?</p>
-</li>
-</ul>
-<p>If so, check your logic—there might be a fallacy hiding there.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; COMPOSITION, DIVISION, OR NOT A FALLACY?</div>
-  <div class="widget-question">Sort each argument below. One of them isn't actually a fallacy &mdash; some properties really do add up.</div>
-
-  <div class="widget-row" data-correct="0" data-fb="Right. A quality of the parts (each brick's weight) is wrongly assumed to belong to the whole in the same amount &mdash; that's composition." data-hint="Is a property of the parts being assumed to transfer, unchanged, to the whole?">
-    <div class="widget-row-prompt">1. Every brick in this wall weighs 4 lbs. Therefore, the wall weighs 4 lbs.</div>
-    <div class="widget-options">
-      <button data-choice="0">Fallacy of Composition</button>
-      <button data-choice="1">Fallacy of Division</button>
-      <button data-choice="2">Not a Fallacy</button>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>From parts to whole</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Fallacy of Division →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="1" data-fb="Right. A quality of the whole (the choir's blended sound) is wrongly assumed to belong to each individual part &mdash; that's division, just like the lesson's soft-blanket example." data-hint="Is a quality of the whole being pushed down onto each individual part?">
-    <div class="widget-row-prompt">2. This choir sounds amazing together. Therefore, each individual singer must have an amazing solo voice.</div>
-    <div class="widget-options">
-      <button data-choice="0">Fallacy of Composition</button>
-      <button data-choice="1">Fallacy of Division</button>
-      <button data-choice="2">Not a Fallacy</button>
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Fallacy of Division" data-short="Division" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Fallacy of Division</h3>
+    <div class="def"><div class="def-h">Definition · Division</div><div class="def-b"><p>The <strong>fallacy of division</strong> goes the other way. It assumes that what is true of the whole must be true of each part.</p></div></div>
+    <p>For example,</p>
+    <ol>
+      <li>The car weighs 7,000 lbs.</li>
+      <li>So, its parts (the engine, muffler, etc.) each weigh 7,000 lbs.</li>
+    </ol>
+    <p>Or,</p>
+    <ol>
+      <li>This blanket is soft and warm.</li>
+      <li>Therefore, every thread in it must be soft and warm.</li>
+    </ol>
+    <p>Obviously, neither argument works. The weight of the car is an accumulation of the weight of its parts. The blanket is soft and warm as a whole, but an individual thread might feel rough or cold. The quality doesn’t automatically transfer from the group to the piece.
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>From whole to parts</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Key Takeaway →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="2" data-fb="Right. Weight is exactly the kind of property the lesson said isn't fallacious to add up &mdash; the car's weight really is the accumulation of its parts' weights." data-hint="The lesson pointed out one property that really does transfer between parts and whole. Is this that property?">
-    <div class="widget-row-prompt">3. This car weighs 3,000 lbs. Its parts, weighed individually and added together, total 3,000 lbs.</div>
-    <div class="widget-options">
-      <button data-choice="0">Fallacy of Composition</button>
-      <button data-choice="1">Fallacy of Division</button>
-      <button data-choice="2">Not a Fallacy</button>
+<!-- SHEET 04 · LEARN -->
+<section class="sheet" data-label="Key Takeaway" data-short="Takeaway" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Good reasoning means understanding how properties work. Some properties are shared, and some are emergent, meaning that they only appear when parts are combined in a certain way.</p>
+    <p>To avoid these fallacies, ask yourself:</p>
+    <ul>
+      <li>Am I assuming something about a <strong>whole</strong> based only on its <strong>parts</strong>?</li>
+      <li>Am I assuming something about a <strong>part</strong> based only on the <strong>whole</strong>?</li>
+    </ul>
+    <p>If so, check your logic. There might be a fallacy hiding there.
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check the direction</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="d1"></div>
+        <div data-q="d2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 05 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Composition, division, or neither?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Name the direction</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Reply to the reasoning</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The stew</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The university</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The crates</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The fallacies of composition and division are mistakes about the relationship between <strong>parts</strong> and <strong>wholes</strong>. The <strong>fallacy of composition</strong> assumes that what is true of the parts must be true of the whole. The <strong>fallacy of division</strong> assumes that what is true of the whole must be true of each part.</p>
+    <p>Some properties, such as weight, accumulate from the parts. Some are shared by the parts and the whole. Others are emergent: they only appear when parts are combined in a certain way. When you reason between levels, ask whether you are assuming something about a whole from its parts, or about a part from the whole.
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w05-assignment-catching-fallacies.html"><b>Week 5 Assignment · Catching Fallacies →</b><span>Find fallacies in the wild, repair one, and build an ambiguity of your own. Ends in a PDF you upload.</span></a>
+      <div><b>Week 5 Quiz</b><span>Questions on ignorance, straw man, red herring, univocity, equivocation, amphiboly, composition, and division.</span></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.03c<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16339" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.03a-c &rarr;</a></div>
-</div>
-<div style="margin: 16px 0 0 0; text-align:center;">
-  <a href="https://optimaoaoteam.instructure.com/courses/227/quizzes/2656" target="_top" style="display:inline-block; background:#0E1C42; color:#fff; padding:10px 22px; border-radius:6px; text-decoration:none; font-size:15px;">Continue to this week's wrap-up &rarr;</a>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w05-2.03c', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.03c · The Fallacies of Composition and Division',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "prompt": "Which of these is a whole made up of parts, as the lesson uses the terms?",
+  "opts": [
+   [
+    "A school made of students, teachers, and buildings",
+    1,
+    "Right. The school is the whole, and the students, teachers, and buildings are its parts."
+   ],
+   [
+    "A single player on a team",
+    0,
+    "A player is a part of a team. The team is the whole."
+   ],
+   [
+    "A word with two meanings",
+    0,
+    "This is about the meaning of words, not about how things are put together."
+   ],
+   [
+    "An opinion about a team",
+    0,
+    "An opinion is not a collection of parts."
+   ]
+  ],
+  "n": "1"
+ },
+ "a2": {
+  "type": "mc",
+  "prompt": "Which statement matches the lesson’s two “just because” sentences?",
+  "opts": [
+   [
+    "A quality of the whole always belongs to each part.",
+    0,
+    "The lesson says this does not follow. A quality of the whole is not automatically a quality of each part."
+   ],
+   [
+    "A quality of each part always belongs to the whole.",
+    0,
+    "The lesson says this does not follow either."
+   ],
+   [
+    "Wholes and parts never share qualities.",
+    0,
+    "The lesson says they sometimes do. It just cannot be assumed."
+   ],
+   [
+    "A quality of each part does not automatically belong to the whole, and the reverse.",
+    1,
+    "Yes. Neither direction can be assumed."
+   ]
+  ],
+  "n": "2"
+ },
+ "b1": {
+  "type": "mc",
+  "prompt": "“Every player on the team is a star athlete. Therefore, the team must be unbeatable.” Why does the conclusion not follow?",
+  "opts": [
+   [
+    "A team cannot have star athletes.",
+    0,
+    "The premise is allowed to be true. The reasoning is what fails."
+   ],
+   [
+    "The word “team” has two meanings.",
+    0,
+    "“Team” means one thing here. The problem is the step from parts to whole."
+   ],
+   [
+    "Having excellent parts does not make the whole excellent. Coaching and teamwork matter too.",
+    1,
+    "Right. A team’s quality depends on more than the quality of each player."
+   ],
+   [
+    "The conclusion is about a group, and groups cannot be unbeatable.",
+    0,
+    "A group can be unbeatable. The trouble is that these premises do not show it."
+   ]
+  ],
+  "n": "1"
+ },
+ "b2": {
+  "type": "mc",
+  "prompt": "Which description fits the fallacy of composition?",
+  "opts": [
+   [
+    "It assumes that what is true of the whole is true of each part.",
+    0,
+    "That is the fallacy of division."
+   ],
+   [
+    "It assumes that what is true of the parts is true of the whole.",
+    1,
+    "Yes. The move is from parts to whole."
+   ],
+   [
+    "It uses one word in two senses.",
+    0,
+    "That is equivocation."
+   ],
+   [
+    "It changes the subject.",
+    0,
+    "That is a red herring."
+   ]
+  ],
+  "n": "2"
+ },
+ "c1": {
+  "type": "mc",
+  "prompt": "“This blanket is soft and warm, so every thread in it must be soft and warm.” What is the mistake?",
+  "opts": [
+   [
+    "It assumes that what is true of the whole is true of each part.",
+    1,
+    "Right. The softness belongs to the blanket as a whole, and an individual thread might be rough."
+   ],
+   [
+    "It assumes that what is true of each part is true of the whole.",
+    0,
+    "This runs the other direction. The blanket is the whole, and the claim moves to its threads."
+   ],
+   [
+    "It treats a lack of proof as proof.",
+    0,
+    "No gap in proof is being used."
+   ],
+   [
+    "It attacks a distorted version of the claim.",
+    0,
+    "No one’s claim is being distorted."
+   ]
+  ],
+  "n": "1"
+ },
+ "c2": {
+  "type": "mc",
+  "prompt": "Why is “The car weighs 7,000 lbs, so each of its parts weighs 7,000 lbs” a fallacy?",
+  "opts": [
+   [
+    "Cars are not made of parts.",
+    0,
+    "A car is made of parts such as the engine and muffler."
+   ],
+   [
+    "A car’s weight cannot be measured.",
+    0,
+    "It can be measured. The point is what the measurement says about the parts."
+   ],
+   [
+    "The conclusion is about a different kind of weight.",
+    0,
+    "The weight is the same kind. It is divided among parts, not repeated in each."
+   ],
+   [
+    "The car’s weight is the sum of its parts’ weights, not the weight of each one.",
+    1,
+    "Yes. The weight of the whole is accumulated from the parts."
+   ]
+  ],
+  "n": "2"
+ },
+ "d1": {
+  "type": "mc",
+  "prompt": "A friend argues, “This band is the best in the state, so each of its members must be the best player of their instrument in the state.” Which question from the lesson exposes the problem?",
+  "opts": [
+   [
+    "Am I assuming something about a whole based only on its parts?",
+    0,
+    "That is the question for composition. This reasoning goes from whole to parts."
+   ],
+   [
+    "Am I using one word in two senses?",
+    0,
+    "That is the question for equivocation. “Best” keeps its meaning here."
+   ],
+   [
+    "Am I assuming something about a part based only on the whole?",
+    1,
+    "Yes. Being the best band does not make each member the best player."
+   ],
+   [
+    "Am I changing the subject?",
+    0,
+    "That is the question for a red herring. The friend stays on the band."
+   ]
+  ],
+  "n": "1"
+ },
+ "d2": {
+  "type": "mc",
+  "prompt": "What does it mean for a property to be emergent?",
+  "opts": [
+   [
+    "It belongs to every part and to the whole.",
+    0,
+    "That describes a shared property."
+   ],
+   [
+    "It appears only when parts are combined in a certain way.",
+    1,
+    "Right. Emergent properties belong to the combination, not to individual parts."
+   ],
+   [
+    "It disappears when parts are combined.",
+    0,
+    "The reverse: an emergent property appears when parts are combined."
+   ],
+   [
+    "It can only be measured in the whole’s smallest part.",
+    0,
+    "An emergent property is not found in a single part."
+   ]
+  ],
+  "n": "2"
+ },
+ "g1": {
+  "type": "sort",
+  "prompt": "Is each argument a fallacy of composition, a fallacy of division, or not a fallacy?",
+  "cats": [
+   "Fallacy of composition",
+   "Fallacy of division",
+   "Not a fallacy"
+  ],
+  "items": [
+   [
+    "Every brick in this wall weighs 4 lbs. Therefore, the wall weighs 4 lbs.",
+    0,
+    "Right. A quality of the parts (each brick’s weight) is wrongly assumed to belong to the whole in the same amount.",
+    "Is a property of the parts being assumed to transfer, unchanged, to the whole?"
+   ],
+   [
+    "This choir sounds amazing together. Therefore, each individual singer must have an amazing solo voice.",
+    1,
+    "Right. A quality of the whole (the choir’s blended sound) is wrongly assumed to belong to each part, like the lesson’s soft blanket.",
+    "Is a quality of the whole being pushed down onto each individual part?"
+   ],
+   [
+    "This car weighs 3,000 lbs. Its parts, weighed individually and added together, total 3,000 lbs.",
+    2,
+    "Right. Weight is the kind of property that does add up. The car’s weight really is the accumulation of its parts’ weights.",
+    "The lesson pointed out a property that really does add up. Is this that property?"
+   ],
+   [
+    "This orchestra is over a hundred years old. So every musician in it must be over a hundred years old.",
+    1,
+    "Right. The age of the orchestra as a whole is assumed to belong to each member.",
+    "Is something true of the whole group being assumed about each member?"
+   ],
+   [
+    "Each ingredient in this soup is delicious by itself. So the soup must be delicious.",
+    0,
+    "Right. Delicious ingredients can combine badly, so the taste of the parts does not guarantee the taste of the whole.",
+    "Is a quality of the parts being assumed for the whole?"
+   ],
+   [
+    "Each of the five boxes weighs 10 lbs. So together the five boxes weigh 50 lbs.",
+    2,
+    "Right. Weights add. This is the kind of property that is accumulated from the parts.",
+    "Does the whole’s weight come from adding up the parts?"
+   ]
+  ]
+ },
+ "g2": {
+  "type": "mc",
+  "prompt": "“Every member of the school board is sensible, so every decision of the board must be sensible.” Which description fits?",
+  "opts": [
+   [
+    "Fallacy of composition: it assumes a quality of the parts carries over to the whole.",
+    1,
+    "Yes. Sensible members can still produce poor decisions when they work together."
+   ],
+   [
+    "Fallacy of division: it assumes a quality of the whole carries over to the parts.",
+    0,
+    "The reasoning here starts from the members, the parts. It moves toward the board’s decisions, the whole."
+   ],
+   [
+    "Not a fallacy: sensible people always decide sensibly.",
+    0,
+    "A group’s decisions depend on more than each member’s judgment."
+   ],
+   [
+    "Equivocation: “sensible” changes meaning.",
+    0,
+    "“Sensible” keeps one meaning here."
+   ]
+  ]
+ },
+ "g3": {
+  "type": "mc",
+  "prompt": "A reporter says, “This city is wealthy, so every resident must be wealthy.” What is the most direct reply?",
+  "opts": [
+   [
+    "Some cities are not wealthy.",
+    0,
+    "This is true but does not respond to the reasoning."
+   ],
+   [
+    "The reporter has not shown that the city is wealthy.",
+    0,
+    "The claim about the city may be true. The question is what follows from it."
+   ],
+   [
+    "Wealth is not measurable.",
+    0,
+    "It can be measured. The problem is the step from the city to each resident."
+   ],
+   [
+    "A city’s wealth can be concentrated in a few people, so individuals may not be wealthy.",
+    1,
+    "Right. The wealth belongs to the city as a whole and does not have to be spread across each resident."
+   ]
+  ]
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "Argument: “Every ingredient in this stew is a fine cut of meat or a fresh vegetable. Therefore, the stew will taste great.”",
+  "steps": [
+   {
+    "prompt": "Which is the whole and which are the parts?",
+    "opts": [
+     [
+      "The ingredients are the whole, and the stew is the part.",
+      0,
+      "The stew is made up of its ingredients."
+     ],
+     [
+      "The stew is the whole, and the ingredients are the parts.",
+      1,
+      "Right. The stew is made of its ingredients."
+     ],
+     [
+      "The stew and the ingredients are both parts of a meal.",
+      0,
+      "The argument compares the stew to its ingredients."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which direction does the reasoning run?",
+    "opts": [
+     [
+      "From a quality of the whole to a quality of the parts",
+      0,
+      "The reasoning starts from the ingredients, not from the stew."
+     ],
+     [
+      "From a quality of the parts to a quality of the whole",
+      1,
+      "Yes. Quality ingredients are used to conclude that the stew is good."
+     ],
+     [
+      "It does not move between parts and whole.",
+      0,
+      "The conclusion is about the stew as a whole."
+     ]
+    ]
+   },
+   {
+    "prompt": "Why does it fail, and what is its name?",
+    "opts": [
+     [
+      "Fine ingredients can combine badly: fallacy of division.",
+      0,
+      "The reasoning moves from parts to whole. Division moves from whole to parts."
+     ],
+     [
+      "Fine ingredients can combine badly: fallacy of composition.",
+      1,
+      "Right. The quality of the stew depends on how the parts are combined."
+     ],
+     [
+      "Stews are never good: equivocation.",
+      0,
+      "Nothing here turns on a word’s meaning."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The <strong>stew<\/strong> is the whole and its <strong>ingredients<\/strong> are the parts.<\/li><li>The reasoning runs <strong>from a quality of the parts<\/strong> (fine ingredients) <strong>to a quality of the whole<\/strong> (a great stew).<\/li><li>Fine ingredients can combine badly, so the conclusion does not follow. This is the <strong>fallacy of composition<\/strong>.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "Argument: “The university’s research output is among the best in the nation. Therefore, Dr. Hale, who teaches there, must be producing outstanding research.”",
+  "steps": [
+   {
+    "prompt": "Which is the whole and which is the part?",
+    "opts": [
+     [
+      "Dr. Hale is the whole, and the university is a part.",
+      0,
+      "The university is made up of people such as Dr. Hale."
+     ],
+     [
+      "The university is the whole, and Dr. Hale is a part.",
+      1,
+      "Right. Dr. Hale is one member of the university."
+     ],
+     [
+      "Neither one: the two are unrelated.",
+      0,
+      "The argument depends on Dr. Hale belonging to the university."
+     ]
+    ]
+   },
+   {
+    "prompt": "Which direction does the reasoning run?",
+    "opts": [
+     [
+      "From a quality of the parts to a quality of the whole",
+      0,
+      "The reasoning starts from the university, the whole."
+     ],
+     [
+      "From a quality of the whole to a quality of one part",
+      1,
+      "Yes. A quality of the university is applied to one member."
+     ],
+     [
+      "It does not move between whole and part.",
+      0,
+      "It applies something about the university to Dr. Hale."
+     ]
+    ]
+   },
+   {
+    "prompt": "What is wrong with the reasoning, and what is it called?",
+    "opts": [
+     [
+      "Dr. Hale teaches there, so the reasoning is sound.",
+      0,
+      "Working at a strong university does not show a person’s research is strong."
+     ],
+     [
+      "The university’s output can come from others, so one member’s may be weak: fallacy of division.",
+      1,
+      "Right. The whole’s quality does not guarantee that of each part."
+     ],
+     [
+      "Universities cannot produce research: fallacy of composition.",
+      0,
+      "They can. The error is the step from whole to part, which is division."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>The <strong>university<\/strong> is the whole and <strong>Dr. Hale<\/strong> is one of its parts.<\/li><li>The reasoning runs <strong>from a quality of the whole to a quality of a part<\/strong>.<\/li><li>Strong output from the university as a whole may come from others, so Dr. Hale’s own work may not match it. This is the <strong>fallacy of division<\/strong>.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "Two claims. A: “Each of these 12 crates weighs 20 lbs, so together they weigh 240 lbs.” B: “Each of these 12 crates is sturdy, so the stack of 12 must be sturdy.”",
+  "steps": [
+   {
+    "prompt": "Is claim A a fallacy?",
+    "opts": [
+     [
+      "Yes. It is a fallacy of composition.",
+      0,
+      "Composition fails when a property does not transfer. Weight does add up."
+     ],
+     [
+      "No. Weights add up across the parts.",
+      1,
+      "Right. The total weight is the sum of the weights of the parts."
+     ],
+     [
+      "Yes. It is a fallacy of division.",
+      0,
+      "The reasoning goes from the parts to the whole, not the other way."
+     ]
+    ]
+   },
+   {
+    "prompt": "Is claim B a fallacy?",
+    "opts": [
+     [
+      "No. A stack of sturdy crates must be sturdy.",
+      0,
+      "The way the crates are stacked matters as well as each crate."
+     ],
+     [
+      "Yes. A stack can topple even if each crate is sturdy.",
+      1,
+      "Right. Sturdiness of the stack depends on how the crates are arranged, not only on each crate."
+     ],
+     [
+      "No. It is the same kind of reasoning as claim A.",
+      0,
+      "The two claims differ: weight adds up, but stability depends on the arrangement."
+     ]
+    ]
+   },
+   {
+    "prompt": "What separates A from B?",
+    "opts": [
+     [
+      "Claim A is about heavier crates than claim B.",
+      0,
+      "The crates are the same in both claims. What differs is the property being reasoned about."
+     ],
+     [
+      "Weight is accumulated from the parts, while the stack’s sturdiness depends on how the parts are combined.",
+      1,
+      "Yes. Some properties add up, and some are emergent."
+     ],
+     [
+      "Claim B uses a longer sentence.",
+      0,
+      "Length has no bearing on the reasoning."
+     ]
+    ],
+    "row": 1
+   }
+  ],
+  "solution": "<ol><li>Claim A is <strong>not a fallacy<\/strong>. Weights add up across the parts.<\/li><li>Claim B <strong>is<\/strong> a fallacy of composition. A stack of sturdy crates can still topple.<\/li><li>The difference is the kind of property: weight is <strong>accumulated from the parts<\/strong>, while the stack’s sturdiness is <strong>emergent<\/strong> and depends on how the crates are combined.<\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

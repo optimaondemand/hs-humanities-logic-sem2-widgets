@@ -1,231 +1,653 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.01b Hypothetical Syllogism</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Hypothetical Syllogism</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
-    </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
-    </div>
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 8</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.01b</b> · More on Arguments</div>
+    <h1>Hypothetical Syllogism</h1>
+    <p class="focus">Chaining two if–then statements into one, and telling a real chain from a look-alike.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">7 sheets</span></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+  <figure class="hero-fig" aria-label="Diagram: three statements chained, so that if P then R">
+    <svg viewBox="0 0 360 210">
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <rect x="14" y="30" width="92" height="56" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="60" y="52" font-size="11" font-weight="700" letter-spacing="1.5" fill="#67308F">P</text>
+        <text x="60" y="74" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">I study hard</text>
+        <rect x="134" y="30" width="92" height="56" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="180" y="52" font-size="11" font-weight="700" letter-spacing="1.5" fill="#67308F">Q</text>
+        <text x="180" y="74" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">I pass</text>
+        <rect x="254" y="30" width="92" height="56" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="300" y="52" font-size="11" font-weight="700" letter-spacing="1.5" fill="#67308F">R</text>
+        <text x="300" y="74" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">I graduate</text>
+      </g>
+      <path d="M108 58 H130 M228 58 H250" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M123 51 L131 58 L123 65 M243 51 L251 58 L243 65" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <text x="119" y="22" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">if…then</text>
+      <text x="239" y="22" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">if…then</text>
+      <path d="M60 92 C60 160 300 160 300 92" stroke="#F78F1E" stroke-width="3" fill="none"/>
+      <path d="M293 103 L300 91 L307 103" stroke="#F78F1E" stroke-width="3" fill="none"/>
+      <rect x="110" y="150" width="140" height="34" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2"/>
+      <text x="180" y="172" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="13" font-weight="700" fill="#B5620A">so, if P then R</text>
+    </svg>
+  </figure>
+</header>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 8</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.01b Hypothetical Syllogism</div>
-  </div>
-</div>
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
 
-<div class="lesson-body">
+<main>
 
-<h2>Chaining “If–Then” Statements</h2>
-<p>In the last lesson, you learned two powerful patterns built from if–then statements:</p>
-<ul>
-<li>
-<p>Modus Ponens</p>
-</li>
-<li>
-<p>Modus Tollens</p>
-</li>
-</ul>
-<p>Now we examine another famous and reliable pattern: the <strong>Hypothetical Syllogism</strong>. This form allows us to chain together two conditional statements.</p>
-<hr>
-<h2>The Pattern</h2>
-<p style="padding-left: 40px;">If P, then Q<br>If Q, then R<br>Therefore, if P, then R</p>
-<p>In plain English:</p>
-<p style="padding-left: 40px;">If one thing leads to another,<br>and that second thing leads to a third,<br>then the first thing leads to the third.</p>
-<p>It’s a chain of consequences.</p>
-<hr>
-<h2>Example</h2>
-<p style="padding-left: 40px;">If I study hard, then I will pass the exam.<br>If I pass the exam, then I will graduate.<br>Therefore, if I study hard, then I will graduate.</p>
-<p>The reasoning is straightforward:</p>
-<ul>
-<li>
-<p>Studying leads to passing.</p>
-</li>
-<li>
-<p>Passing leads to graduating.</p>
-</li>
-<li>
-<p>Therefore, studying leads to graduating.</p>
-</li>
-</ul>
-<p>This pattern is always valid.</p>
-<hr>
-<h2>Another Example</h2>
-<p style="padding-left: 40px;">If the alarm system is triggered, the police will be notified.<br>If the police are notified, officers will be dispatched.<br>Therefore, if the alarm system is triggered, officers will be dispatched.</p>
-<p>The middle statement links the two others together.</p>
-<hr>
-<h2>Why It Works</h2>
-<p>The hypothetical syllogism works because of logical necessity.</p>
-<p style="padding-left: 40px;">If the first condition guarantees the second,<br>and the second guarantees the third,<br>then the first must guarantee the third.</p>
-<p>It is like a row of dominoes:</p>
-<ul>
-<li>
-<p>If the first falls, the second must fall.</p>
-</li>
-<li>
-<p>If the second falls, the third must fall.</p>
-</li>
-<li>
-<p>So if the first falls, the third must fall.</p>
-</li>
-</ul>
-<hr>
-<h2>A Common Confusion</h2>
-<p>Students sometimes confuse this with a different pattern:</p>
-<p style="padding-left: 40px;">If P, then Q<br>If R, then Q<br>Therefore, if P, then R</p>
-<p>This does <strong>not</strong> work. Just because two things lead to the same result does not mean they lead to each other.</p>
-<p>Example:</p>
-<p style="padding-left: 40px;">If I study, I will pass.<br>If I cheat, I will pass.<br>Therefore, if I study, I will cheat.</p>
-<p>This argument is clearly invalid.</p>
-<hr>
-<h2>Summary</h2>
-<p>The <strong>Hypothetical Syllogism</strong> is a valid pattern of reasoning:</p>
-<p style="padding-left: 40px;">If P → Q<br>If Q → R<br>Therefore, P → R</p>
-<p>It allows us to chain conditional statements together and extend logical consequences.</p>
-
-<div style="margin: 18px 0;">
-  <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#9889; TRY IT &middot; FINISH THE CHAIN</div>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; If the bridge is closed, traffic reroutes through downtown. If traffic reroutes through downtown, the commute takes an extra 20 minutes. What conclusion follows by hypothetical syllogism?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Write the conclusion in your own words before you check.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;">&ldquo;If the bridge is closed, the commute takes an extra 20 minutes.&rdquo; The middle link (traffic rerouting downtown) drops out, just like the police-notified step dropped out of the alarm example.</div>
-      </details>
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>State the hypothetical syllogism pattern.</li>
+      <li>Explain why chaining conditional statements is valid.</li>
+      <li>Tell a valid chain from two conditionals that share the same result.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div><div><b>Sheet 04 · Guided practice</b><span>Finish and test chains, with feedback on each answer</span></div><div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-  </details>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; &ldquo;If it's a weekday, school is in session. If it's a snow day, school is not in session. Therefore, if it's a weekday, it's not a snow day.&rdquo; Is this a valid hypothetical syllogism?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Compare it to the pattern before you check.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;">No. The two conditionals don't share a linking term the way the pattern requires (If P, then Q; If Q, then R). This is closer to the &ldquo;same result&rdquo; confusion the lesson warns about &mdash; two different conditions producing related-sounding but not chained conclusions.</div>
-      </details>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Chaining If–Then Statements →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="Chaining If–Then Statements" data-short="Chaining" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Chaining If–Then Statements</h4>
+    <p>In the last lesson, you learned two powerful patterns built from if–then statements:</p>
+    <ul>
+      <li>Modus Ponens</li>
+      <li>Modus Tollens</li>
+    </ul>
+    <p>Now we examine another famous and reliable pattern: the <strong>Hypothetical Syllogism</strong>. This form allows us to chain together two conditional statements.</p>
+    <h4>The Pattern</h4>
+    <span class="ex">If P, then Q<br>If Q, then R<br>Therefore, if P, then R</span>
+    <p>In plain English:</p>
+    <span class="ex">If one thing leads to another,<br>and that second thing leads to a third,<br>then the first thing leads to the third.</span>
+    <p>It’s a chain of consequences.</p>
+    <h4>Example</h4>
+    <span class="ex">If I study hard, then I will pass the exam.<br>If I pass the exam, then I will graduate.<br>Therefore, if I study hard, then I will graduate.</span>
+    <p>The reasoning is straightforward:</p>
+    <ul>
+      <li>Studying leads to passing.</li>
+      <li>Passing leads to graduating.</li>
+      <li>Therefore, studying leads to graduating.</li>
+    </ul>
+    <p>This pattern is always valid.</p>
+    <h4>Another Example</h4>
+    <span class="ex">If the alarm system is triggered, the police will be notified.<br>If the police are notified, officers will be dispatched.<br>Therefore, if the alarm system is triggered, officers will be dispatched.</span>
+    <p>The middle statement links the two others together.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Finish the chain</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
-  </details>
+
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Why It Works →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 -->
+<section class="sheet" data-label="Why It Works" data-short="Why it works" data-kind="Learn" data-time="6">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>Why It Works</h4>
+    <p>The hypothetical syllogism works because of logical necessity.</p>
+    <span class="ex">If the first condition guarantees the second,<br>and the second guarantees the third,<br>then the first must guarantee the third.</span>
+    <p>It is like a row of dominoes:</p>
+    <ul>
+      <li>If the first falls, the second must fall.</li>
+      <li>If the second falls, the third must fall.</li>
+      <li>So if the first falls, the third must fall.</li>
+    </ul>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>What the chain gives you</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
+    </div>
+
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · A Common Confusion →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="A Common Confusion" data-short="Confusion" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h4>A Common Confusion</h4>
+    <p>Students sometimes confuse this with a different pattern:</p>
+    <span class="ex">If P, then Q<br>If R, then Q<br>Therefore, if P, then R</span>
+    <p>This does <strong>not</strong> work. Just because two things lead to the same result does not mean they lead to each other.</p>
+    <p>Example:</p>
+    <span class="ex">If I study, I will pass.<br>If I cheat, I will pass.<br>Therefore, if I study, I will cheat.</span>
+    <p>This argument is clearly invalid.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Spot the real chain</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
+    </div>
+
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Finish the chain</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Is it the pattern?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Valid chain or look-alike?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="14">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The reservoir</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The shared room</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The alarm</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The <strong>Hypothetical Syllogism</strong> is a valid pattern of reasoning:</p>
+    <span class="ex">If P → Q<br>If Q → R<br>Therefore, P → R</span>
+    <p>It allows us to chain conditional statements together and extend logical consequences. Do not confuse it with two conditionals that merely share a result: that pattern is not valid.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w08-3.01c-disjunctive-syllogism-and-constructive-dilemma.html"><b>Lesson 3.01c · Disjunctive Syllogism and Constructive Dilemma →</b><span>Reasoning from either–or statements.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.01b<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w08-3.01b', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.01b · Hypothetical Syllogism',
+  Q: {
+ "a1": {
+  "type": "mc",
+  "n": "1",
+  "prompt": "If the power goes out, the freezer warms. If the freezer warms, the food spoils. What conclusion follows by hypothetical syllogism?",
+  "opts": [
+   [
+    "If the food spoils, the power went out.",
+    0,
+    "This reverses the chain. The premises run from the power to the food, not back."
+   ],
+   [
+    "The food spoils.",
+    0,
+    "A chain of conditionals does not say the power goes out, so it cannot say the food spoils outright."
+   ],
+   [
+    "If the power goes out, the food spoils.",
+    1,
+    "Yes. The freezer warming is the middle link, and it drops out of the conclusion."
+   ],
+   [
+    "If the freezer warms, the power goes out.",
+    0,
+    "This reverses the first premise."
+   ]
+  ]
+ },
+ "a2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "In the pattern “If P, then Q. If Q, then R,” which statement links the two conditionals and does not appear in the conclusion?",
+  "opts": [
+   [
+    "P",
+    0,
+    "P begins the chain and stays in the conclusion."
+   ],
+   [
+    "Q",
+    1,
+    "Right. Q ends the first conditional and begins the second, so it is the middle link."
+   ],
+   [
+    "R",
+    0,
+    "R ends the chain and stays in the conclusion."
+   ],
+   [
+    "None of them. All three appear in the conclusion.",
+    0,
+    "The conclusion is “If P, then R.” One statement has dropped out."
+   ]
+  ]
+ },
+ "b1": {
+  "type": "mc",
+  "n": "1",
+  "prompt": "From “If P, then Q” and “If Q, then R,” what does a hypothetical syllogism conclude?",
+  "opts": [
+   [
+    "That R is true",
+    0,
+    "Nothing here says P is true, so R is not established. The conclusion is itself an if–then statement."
+   ],
+   [
+    "That if P, then R",
+    1,
+    "Right. The conclusion is a conditional: the first thing leads to the third."
+   ],
+   [
+    "That P and Q are both true",
+    0,
+    "The premises are conditionals. They do not say either part is actually true."
+   ],
+   [
+    "That Q is true",
+    0,
+    "Q is only the middle link. Nothing here says Q happens."
+   ]
+  ]
+ },
+ "b2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "True or false: from “If P, then Q” and “If Q, then R” alone, we can conclude that R is true.",
+  "opts": [
+   [
+    "True, because the chain always ends in R.",
+    0,
+    "The chain ends in R only if it starts. Nothing says P is true."
+   ],
+   [
+    "True, because Q must be true.",
+    0,
+    "Q is true only if P is. The premises do not say P is true."
+   ],
+   [
+    "False, because the argument is invalid.",
+    0,
+    "The hypothetical syllogism is valid. It just concludes less than “R is true.”"
+   ],
+   [
+    "False, because R follows only if P is also given.",
+    1,
+    "Right. With P added, modus ponens would take you from P to Q to R. Without it, you have only “If P, then R.”"
+   ]
+  ]
+ },
+ "c1": {
+  "type": "mc",
+  "n": "1",
+  "prompt": "Which pair of premises lets you validly conclude “If the pipe freezes, the basement floods”?",
+  "opts": [
+   [
+    "If the pipe freezes, the water stops. If the pipe is blocked, the water stops.",
+    0,
+    "Two conditions with the same result do not lead to each other. This is the confusion from the lesson."
+   ],
+   [
+    "If the pipe freezes, it bursts. If the pipe bursts, the basement floods.",
+    1,
+    "Yes. “The pipe bursts” is the middle link, ending one conditional and starting the next."
+   ],
+   [
+    "If the pipe freezes, it bursts. If the basement floods, the drain backs up.",
+    0,
+    "The second premise starts from the flood, not from the bursting pipe, so the two do not connect."
+   ],
+   [
+    "If the pipe bursts, the basement floods. If the basement floods, the pipe froze.",
+    0,
+    "This chains from bursting to the freezing, so the conclusion would be about bursting, not freezing."
+   ]
+  ]
+ },
+ "c2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "If it snows, the match is canceled. If the stadium floods, the match is canceled. Therefore, if it snows, the stadium floods. What is wrong with this argument?",
+  "opts": [
+   [
+    "The first premise is false.",
+    0,
+    "The premises can be true. The trouble is how they connect."
+   ],
+   [
+    "A hypothetical syllogism needs three premises.",
+    0,
+    "It uses two. The trouble is that they do not link."
+   ],
+   [
+    "Two conditions that lead to the same result need not lead to each other.",
+    1,
+    "Right. Snow and flooding both cancel the match, but neither has to cause the other."
+   ],
+   [
+    "The conclusion is false in the real world.",
+    0,
+    "Validity does not depend on whether the conclusion is true. Here the pattern fails even if the conclusion happened to be true."
+   ]
+  ]
+ },
+ "g1": {
+  "type": "mc",
+  "n": "1",
+  "prompt": "If the bridge is closed, traffic reroutes through downtown. If traffic reroutes through downtown, the commute takes an extra 20 minutes. What conclusion follows by hypothetical syllogism?",
+  "opts": [
+   [
+    "If the commute takes an extra 20 minutes, the bridge is closed.",
+    0,
+    "This reverses the chain. The premises run from the bridge to the commute."
+   ],
+   [
+    "If traffic reroutes through downtown, the bridge is closed.",
+    0,
+    "This reverses the first premise."
+   ],
+   [
+    "The commute takes an extra 20 minutes.",
+    0,
+    "This drops the “if.” The premises never say the bridge is closed."
+   ],
+   [
+    "If the bridge is closed, the commute takes an extra 20 minutes.",
+    1,
+    "Right. The middle link (traffic rerouting downtown) drops out, just as the police-notified step dropped out of the alarm example."
+   ]
+  ]
+ },
+ "g2": {
+  "type": "mc",
+  "n": "2",
+  "prompt": "“If it is a regular school day, school is in session. If it is a snow day, school is not in session. Therefore, if it is a regular school day, it is not a snow day.” Is this an instance of the hypothetical syllogism pattern?",
+  "opts": [
+   [
+    "Yes, because it chains two conditionals.",
+    0,
+    "Chaining needs the first conditional to end where the second begins. Check the middle terms."
+   ],
+   [
+    "No, because the middle terms do not match: “in session” and “not in session.”",
+    1,
+    "Right. The pattern needs the same statement to end one conditional and start the next. Here the first premise ends with “in session” and the second begins with “a snow day,” so nothing links them. (The conclusion can still be reached another way, by first turning the second premise into “If school is in session, it is not a snow day,” but not by this pattern as written.)"
+   ],
+   [
+    "No, because a hypothetical syllogism can have only true conclusions.",
+    0,
+    "Validity is not about the conclusion being true. The issue is that the pattern is not matched."
+   ],
+   [
+    "Yes, because both premises are true.",
+    0,
+    "True premises are not enough. The form has to match the pattern."
+   ]
+  ]
+ },
+ "g3": {
+  "type": "sort",
+  "prompt": "Sort each argument.",
+  "cats": [
+   "Valid hypothetical syllogism",
+   "Not valid: same result",
+   "Not valid: links do not match"
+  ],
+  "items": [
+   [
+    "If the sun sets, it gets dark. If it gets dark, the streetlights turn on. So if the sun sets, the streetlights turn on.",
+    0,
+    "Right. “It gets dark” ends the first conditional and starts the second.",
+    "Does the same statement end one premise and begin the next?"
+   ],
+   [
+    "If I miss the bus, I am late. If I oversleep, I am late. So if I miss the bus, I oversleep.",
+    1,
+    "Right. Both conditions lead to being late, but that does not link them to each other.",
+    "What do the two premises share, the start or the result?"
+   ],
+   [
+    "If I water the plant, it grows. If the sun shines, the plant blooms. So if I water the plant, it blooms.",
+    2,
+    "Right. “It grows” never begins the second premise, so nothing connects the two conditionals.",
+    "Does the result of the first premise begin the second?"
+   ],
+   [
+    "If the road floods, the bridge closes. If the bridge closes, buses are rerouted. So if the road floods, buses are rerouted.",
+    0,
+    "Right. “The bridge closes” is the middle link, and it drops out.",
+    "Look for the statement that ends one premise and begins the next."
+   ],
+   [
+    "If you read the notice, you know the rule. If you ask the teacher, you know the rule. So if you read the notice, you ask the teacher.",
+    1,
+    "Right. Two ways to the same result do not make one lead to the other.",
+    "What do the two premises share?"
+   ]
+  ]
+ },
+ "w1": {
+  "type": "worked",
+  "setup": "“If the reservoir drops, the city restricts watering. If the city restricts watering, lawns turn brown.”",
+  "steps": [
+   {
+    "prompt": "Which statement is the middle link?",
+    "opts": [
+     [
+      "The reservoir drops.",
+      0,
+      "That begins the first conditional and begins the conclusion. It is not the link."
+     ],
+     [
+      "The city restricts watering.",
+      1,
+      "Right. It ends the first conditional and begins the second."
+     ],
+     [
+      "Lawns turn brown.",
+      0,
+      "That ends the chain. It is not the link."
+     ]
+    ]
+   },
+   {
+    "prompt": "What conclusion follows?",
+    "opts": [
+     [
+      "If lawns turn brown, the reservoir dropped.",
+      0,
+      "This reverses the chain."
+     ],
+     [
+      "If the reservoir drops, lawns turn brown.",
+      1,
+      "Yes. The middle link drops out."
+     ],
+     [
+      "The reservoir drops.",
+      0,
+      "Nothing here says it does. The conclusion is itself an if–then statement."
+     ]
+    ]
+   },
+   {
+    "prompt": "Does the argument show that the reservoir has dropped?",
+    "opts": [
+     [
+      "Yes. The chain starts there.",
+      0,
+      "A chain tells you what leads to what. It does not say the first thing has happened."
+     ],
+     [
+      "No. It only links the reservoir to the lawns.",
+      1,
+      "Right. To conclude the lawns turn brown, you would also need the reservoir to have dropped."
+     ]
+    ],
+    "row": 1
+   }
+  ],
+  "solution": "<ol><li>The middle link is <strong>“the city restricts watering.”<\/strong> It ends one conditional and starts the next.<\/li><li>Drop it and join the ends: <strong>If the reservoir drops, lawns turn brown.<\/strong><\/li><li>The conclusion is conditional. To get “lawns turn brown” outright, you would also need “the reservoir drops,” and then modus ponens would finish the job.<\/li><\/ol>"
+ },
+ "w2": {
+  "type": "worked",
+  "setup": "“If the club meets, the room is reserved. If the choir rehearses, the room is reserved. So if the club meets, the choir rehearses.”",
+  "steps": [
+   {
+    "prompt": "Which statement do both premises end with?",
+    "opts": [
+     [
+      "The room is reserved.",
+      1,
+      "Right. Both conditionals lead to the same result."
+     ],
+     [
+      "The club meets.",
+      0,
+      "Only the first premise starts there."
+     ],
+     [
+      "The choir rehearses.",
+      0,
+      "Only the second premise starts there."
+     ]
+    ]
+   },
+   {
+    "prompt": "Is the argument a valid hypothetical syllogism?",
+    "opts": [
+     [
+      "No",
+      1,
+      "Right. Two conditions that share a result do not have to lead to each other."
+     ],
+     [
+      "Yes",
+      0,
+      "A valid chain needs the result of the first premise to begin the second."
+     ]
+    ],
+    "row": 1
+   },
+   {
+    "prompt": "Keep the first premise and the conclusion. Which second premise makes it a valid chain?",
+    "opts": [
+     [
+      "If the choir rehearses, the club meets.",
+      0,
+      "The link must start from the result of the first premise, not from the choir."
+     ],
+     [
+      "If the room is reserved, the choir rehearses.",
+      1,
+      "Yes. Now “the room is reserved” ends one conditional and starts the next."
+     ],
+     [
+      "If the club does not meet, the choir does not rehearse.",
+      0,
+      "This does not connect to the first premise’s result."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>Both premises end in <strong>“the room is reserved.”<\/strong> That is the confusion: a shared result, not a link.<\/li><li>The argument is <strong>not valid<\/strong>. The club and the choir could both use the room without one causing the other.<\/li><li>Repair: replace the second premise with <strong>“If the room is reserved, the choir rehearses.”<\/strong> Now the chain runs club, room, choir, and the conclusion follows.<\/li><\/ol>"
+ },
+ "w3": {
+  "type": "worked",
+  "setup": "“If the alarm sounds, the doors lock. If the doors lock, no one can enter. If no one can enter, deliveries wait.”",
+  "steps": [
+   {
+    "prompt": "Combine the first two conditionals. What do you get?",
+    "opts": [
+     [
+      "If the doors lock, deliveries wait.",
+      0,
+      "That combines the last two, not the first two."
+     ],
+     [
+      "If the alarm sounds, no one can enter.",
+      1,
+      "Yes. “The doors lock” is the link and drops out."
+     ],
+     [
+      "If no one can enter, the alarm sounds.",
+      0,
+      "This reverses the chain."
+     ]
+    ]
+   },
+   {
+    "prompt": "Now combine that result with the third conditional. What do you get?",
+    "opts": [
+     [
+      "If the alarm sounds, the doors lock.",
+      0,
+      "This is the first premise again."
+     ],
+     [
+      "If the alarm sounds, deliveries wait.",
+      1,
+      "Right. “No one can enter” is the new link."
+     ],
+     [
+      "Deliveries wait.",
+      0,
+      "The premises never say the alarm sounds, so this does not follow."
+     ]
+    ]
+   }
+  ],
+  "solution": "<ol><li>Chain the first two: <strong>If the alarm sounds, no one can enter.<\/strong> (“The doors lock” drops out.)<\/li><li>Chain that with the third: <strong>If the alarm sounds, deliveries wait.<\/strong> (“No one can enter” drops out.)<\/li><li>Hypothetical syllogism can be used again and again to lengthen a chain.<\/li><\/ol>"
+ }
+}
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

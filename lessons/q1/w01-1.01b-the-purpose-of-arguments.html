@@ -1,214 +1,301 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 1.01b The Purpose of Arguments</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Purpose of Arguments</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 1 · Week 1</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 1.01b</b> · Argument Basics</div>
+    <h1>The Purpose of Arguments</h1>
+    <p class="focus">Why we reason with arguments at all, in daily life, in science, in law, and in public life.</p>
+    <div class="chips"><span class="chip">≈ 40 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: a guess, an opinion, and a justified belief, with only the justified belief resting on reasons">
+    <svg viewBox="0 0 360 210">
+      <g font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" text-anchor="middle">
+        <rect x="14" y="20" width="100" height="44" fill="#fff" stroke="#CFC3A6" stroke-width="2" stroke-dasharray="5 4"/>
+        <text x="64" y="47" fill="#6B6656">A GUESS</text>
+        <rect x="130" y="20" width="100" height="44" fill="#fff" stroke="#CFC3A6" stroke-width="2" stroke-dasharray="5 4"/>
+        <text x="180" y="47" fill="#6B6656">AN OPINION</text>
+        <rect x="246" y="20" width="100" height="44" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+        <text x="296" y="40" fill="#B5620A">JUSTIFIED</text><text x="296" y="54" fill="#B5620A">BELIEF</text>
+      </g>
+      <path d="M64 66 V112 M180 66 V112" stroke="#CFC3A6" stroke-width="2" stroke-dasharray="4 4"/>
+      <text x="64" y="130" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="15" fill="#6B6656">nothing</text>
+      <text x="64" y="146" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="15" fill="#6B6656">underneath</text>
+      <text x="180" y="130" text-anchor="middle" font-family="EB Garamond, serif" font-style="italic" font-size="15" fill="#6B6656">a feeling</text>
+      <path d="M296 66 V108" stroke="#0E1C42" stroke-width="2"/><path d="M288 74 L296 64 L304 74" fill="none" stroke="#0E1C42" stroke-width="2"/>
+      <rect x="236" y="110" width="120" height="34" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="296" y="132" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#67308F">REASON</text>
+      <rect x="236" y="152" width="120" height="34" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="296" y="174" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5" fill="#67308F">REASON</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Explain how arguments let us support beliefs with reasons.</li>
+      <li>Name three things good arguments help us do.</li>
+      <li>Recognize arguments at work in everyday decisions, science, law, and public life.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Sort beliefs and mark arguments, with feedback</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Why Do We Use Arguments? →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="Why Do We Use Arguments?" data-short="Why argue" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Arguments are not just for debates or essays. They are how we <strong>make sense of the world</strong>.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Check-in</span><h3>Your last decision</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="r1"></div></div>
     </div>
+    <p>Whenever we ask questions like:</p>
+    <span class="ex">“What should I believe?”</span>
+    <span class="ex">“What should I do?”</span>
+    <span class="ex">“How do I know this is true?”</span>
+    <p>we are engaging in <strong>reasoning</strong>, and reasoning happens through arguments.</p>
+    <p>An argument gives us <strong>a way to support our beliefs with reasons</strong>. Without arguments, we are left with guesses, opinions, or whatever sounds most convincing, regardless of truth.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Reasons or something else?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Thinking Clearly →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 1</div>
-    <div style="font-size:12px; color:#666;">Argument Basics</div>
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="Arguments Help Us Think Clearly" data-short="Think clearly" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>In every subject (math, science, history, literature) we are asked to form conclusions based on evidence. Logic provides the tools for doing that <strong>well</strong>.</p>
+    <p>Good arguments help us:</p>
+    <div class="cards">
+      <div class="card"><small>1</small><b>Test ideas</b><p>and decide which are strongest</p></div>
+      <div class="card"><small>2</small><b>Avoid being misled</b><p>by false claims or emotional persuasion</p></div>
+      <div class="card"><small>3</small><b>Explain our thinking</b><p>to others clearly and convincingly</p></div>
+    </div>
+    <p>Arguments give structure to thought. They help us say not just <em>what</em> we believe, but <em>why</em> we believe it.</p>
+    <hr class="rule">
+    <h3>Arguments in Everyday Life</h3>
+    <p>We use arguments all the time, often without realizing it:</p>
+    <ul>
+      <li><strong>Choosing a course</strong>: “I’ll take this class because it fits my schedule and interests me.”</li>
+      <li><strong>Making a decision</strong>: “We should leave now, since traffic will get worse later.”</li>
+      <li><strong>Evaluating claims</strong>: “That video seems fake, because the shadows don’t match.”</li>
+    </ul>
+    <p>In each case, you are forming a belief or making a decision <strong>because</strong> of supporting reasons. That’s argumentation in action.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>What is the argument doing?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Society and Science →</button></div>
   </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 1</div>
+</section>
+
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Arguments in Society and Science" data-short="Society" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Arguments are also central to how our world works:</p>
+    <figure class="fig" aria-label="Three settings where arguments do public work: science, law, and democracy">
+      <svg viewBox="0 0 760 170">
+        <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+          <rect x="10" y="10" width="230" height="150" fill="#fff" stroke="#0E1C42" stroke-width="1.8"/>
+          <text x="125" y="36" font-size="13" font-weight="700" letter-spacing="2" fill="#B5620A">SCIENCE</text>
+          <rect x="30" y="50" width="190" height="36" fill="#F1E9F6" stroke="#67308F" stroke-width="1.5"/><text x="125" y="73" font-size="14" fill="#0E1C42">the evidence</text>
+          <path d="M125 88 V104" stroke="#0E1C42" stroke-width="2"/><path d="M119 98 L125 106 L131 98" fill="none" stroke="#0E1C42" stroke-width="2"/>
+          <rect x="30" y="108" width="190" height="36" fill="#FEF1DF" stroke="#F78F1E" stroke-width="1.5"/><text x="125" y="131" font-size="14" fill="#0E1C42">this theory explains it best</text>
+          <rect x="265" y="10" width="230" height="150" fill="#fff" stroke="#0E1C42" stroke-width="1.8"/>
+          <text x="380" y="36" font-size="13" font-weight="700" letter-spacing="2" fill="#B5620A">LAW</text>
+          <rect x="285" y="50" width="190" height="36" fill="#F1E9F6" stroke="#67308F" stroke-width="1.5"/><text x="380" y="73" font-size="14" fill="#0E1C42">the facts and the law</text>
+          <path d="M380 88 V104" stroke="#0E1C42" stroke-width="2"/><path d="M374 98 L380 106 L386 98" fill="none" stroke="#0E1C42" stroke-width="2"/>
+          <rect x="285" y="108" width="190" height="36" fill="#FEF1DF" stroke="#F78F1E" stroke-width="1.5"/><text x="380" y="131" font-size="14" fill="#0E1C42">support or challenge a claim</text>
+          <rect x="520" y="10" width="230" height="150" fill="#fff" stroke="#0E1C42" stroke-width="1.8"/>
+          <text x="635" y="36" font-size="13" font-weight="700" letter-spacing="2" fill="#B5620A">DEMOCRACY</text>
+          <rect x="540" y="50" width="190" height="36" fill="#F1E9F6" stroke="#67308F" stroke-width="1.5"/><text x="635" y="73" font-size="14" fill="#0E1C42">reasons citizens can weigh</text>
+          <path d="M635 88 V104" stroke="#0E1C42" stroke-width="2"/><path d="M629 98 L635 106 L641 98" fill="none" stroke="#0E1C42" stroke-width="2"/>
+          <rect x="540" y="108" width="190" height="36" fill="#FEF1DF" stroke="#F78F1E" stroke-width="1.5"/><text x="635" y="131" font-size="14" fill="#0E1C42">a decision on policy or rights</text>
+        </g>
+      </svg>
+    </figure>
+    <ul>
+      <li><strong>In science</strong>, researchers use arguments to show that a theory explains the evidence better than alternatives.</li>
+      <li><strong>In law</strong>, lawyers construct arguments to support or challenge claims.</li>
+      <li><strong>In democracy</strong>, citizens and leaders use arguments to make decisions about policies and rights.</li>
+    </ul>
+    <p>Wherever people care about truth, fairness, and progress, arguments are essential tools.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Arguments in public</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
   </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 1.01b The Purpose of Arguments</div>
+</section>
+
+<!-- SHEET 04 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Held for a reason?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Mark the premises and the conclusion</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
   </div>
-</div>
+</section>
 
-<div class="lesson-body">
-
-<h3>Why Do We Use Arguments?</h3>
-<p>Arguments are not just for debates or essays—they are how we <strong>make sense of the world</strong>.</p>
-
-<div class="optima-widget ow-reflect">
-  <div class="widget-kicker">&#9889; QUICK CHECK-IN</div>
-  <div class="widget-question">Think of the last real decision you made &mdash; picking a class, leaving early to beat traffic, deciding a video looked fake. How did you land on it? (No wrong answer &mdash; just check in with yourself.)</div>
-  <div class="widget-options">
-    <button data-response="That's exactly what this lesson calls an argument in action &mdash; a belief formed for a reason, even if you never used the word &ldquo;argument&rdquo; for it.">&#128161; I had a specific reason and could name it</button>
-    <button data-response="That's normal &mdash; a lot of daily decisions run on instinct. The question this lesson raises is whether you could back that instinct up with a reason if someone asked.">&#129300; I just went with my gut</button>
-    <button data-response="Worth noticing: that's a decision made without your own supporting reason. This lesson's whole point is that beliefs held for reasons are more trustworthy than beliefs borrowed from someone else's.">&#128101; I went with what someone else was doing</button>
+<!-- SHEET 05 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The edited photo</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The crosswalk</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
   </div>
-  <div class="widget-feedback"></div>
-  <button class="widget-reset">Reset</button>
+</section>
+
+<!-- SHEET 06 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The purpose of an argument is to help us form <strong>justified beliefs</strong>: beliefs that are supported by reasons, not just opinions or guesswork. More than anything else, logic trains us to make better arguments and to evaluate the arguments of others. It is the foundation of critical thinking and responsible decision-making.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w01-1.01c-arguments-vs-persuasion.html"><b>Lesson 1.01c · Arguments vs. Persuasion →</b><span>Persuading with reasons, and persuading without them.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 1.01b<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-<p>Whenever we ask questions like:</p>
-<ul>
-<li>
-<p>“What should I believe?”</p>
-</li>
-<li>
-<p>“What should I do?”</p>
-</li>
-<li>
-<p>“How do I know this is true?”<br>we are engaging in <strong>reasoning</strong>—and reasoning happens through arguments.</p>
-</li>
-</ul>
-<p>An argument gives us <strong>a way to support our beliefs with reasons</strong>. Without arguments, we are left with guesses, opinions, or whatever sounds most convincing, regardless of truth.</p>
-<hr>
-<h3>Arguments Help Us Think Clearly</h3>
-<p>In every subject—math, science, history, literature—we are asked to form conclusions based on evidence. Logic provides the tools for doing that <strong>well</strong>.</p>
-<p>Good arguments help us:</p>
-<ul>
-<li>
-<p><strong>Test ideas</strong> and decide which are strongest</p>
-</li>
-<li>
-<p><strong>Avoid being misled</strong> by false claims or emotional persuasion</p>
-</li>
-<li>
-<p><strong>Explain our thinking</strong> to others clearly and convincingly</p>
-</li>
-</ul>
-<p>Arguments give structure to thought. They help us say not just <em>what</em> we believe, but <em>why</em> we believe it.</p>
-<hr>
-<h3>Arguments in Everyday Life</h3>
-<p>We use arguments all the time, often without realizing it:</p>
-<ul>
-<li>
-<p><strong>Choosing a course</strong>: “I’ll take this class because it fits my schedule and interests me.”</p>
-</li>
-<li>
-<p><strong>Making a decision</strong>: “We should leave now, since traffic will get worse later.”</p>
-</li>
-<li>
-<p><strong>Evaluating claims</strong>: “That video seems fake, because the shadows don’t match.”</p>
-</li>
-</ul>
-<p>In each case, you are forming a belief or making a decision <strong>because</strong> of supporting reasons. That’s argumentation in action.</p>
-<hr>
-<h3>Arguments in Society and Science</h3>
-<p>Arguments are also central to how our world works:</p>
-<ul>
-<li>
-<p><strong>In science</strong>, researchers use arguments to show that a theory explains the evidence better than alternatives.</p>
-</li>
-<li>
-<p><strong>In law</strong>, lawyers construct arguments to support or challenge claims.</p>
-</li>
-<li>
-<p><strong>In democracy</strong>, citizens and leaders use arguments to make decisions about policies and rights.</p>
-</li>
-</ul>
-<p>Wherever people care about truth, fairness, and progress, arguments are essential tools.</p>
-<hr>
-<h3>Summary</h3>
-<p>The purpose of an argument is to help us form <strong>justified beliefs</strong>—beliefs that are supported by reasons, not just opinions or guesswork. More than anything else, logic trains us to make better arguments and to evaluate the arguments of others. It is the foundation of critical thinking and responsible decision-making.</p>
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16316" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 1.01a-b &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w01-1.01b', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 1.01b · The Purpose of Arguments',
+  Q: {
+    r1: { type:'reflect', prompt:'Think of the last real decision you made: picking a class, leaving early to beat traffic, deciding a video looked fake. How did you land on it?', opts:[
+      ['I had a specific reason and could name it', 'That is what this lesson calls an argument in action: a belief formed for a reason, even if you never used the word “argument” for it.'],
+      ['I just went with my gut', 'A lot of daily decisions run on instinct. The question this lesson raises is whether you could back that instinct up with a reason if someone asked.'],
+      ['I went with what someone else was doing', 'That is a decision made without your own supporting reason. This lesson’s point is that beliefs held for reasons are more trustworthy than beliefs borrowed from someone else.'] ] },
+    a1: { type:'mc', n:'1', prompt:'Three students all believe it will snow tonight. Whose belief is supported by an argument?', opts:[
+      ['Ana’s: “The forecast shows a cold front arriving and the temperature dropping below freezing, so it will probably snow.”', 1, 'Yes. Ana gives reasons that can be checked, and her belief rests on them.'],
+      ['Ben’s: “I can just feel it. It’s going to snow.”', 0, 'A feeling may turn out right, but Ben offers nothing anyone could examine. That is a guess, not a supported belief.'],
+      ['Cam’s: “It will snow tonight. I am completely sure.”', 0, 'Being certain is not the same as having a reason. Cam states the belief firmly but gives no support.'],
+      ['All three, since they agree', 0, 'Agreement on the conclusion says nothing about how each one got there. Only one of them supports the belief with reasons.'] ] },
+    b1: { type:'mc', n:'1', prompt:'Before writing a lab report, Dani lists the reasons for and against each of two possible explanations of her results, then keeps the one with stronger support. Which use of argument is this?', opts:[
+      ['Testing ideas and deciding which are strongest', 1, 'Right. She weighs competing ideas by their reasons before choosing one.'],
+      ['Avoiding being misled by emotional persuasion', 0, 'Nobody is trying to sway Dani here. She is comparing her own two ideas.'],
+      ['Explaining her thinking to others', 0, 'That may come later, in the report. Right now she is deciding which idea is stronger.'] ] },
+    b2: { type:'mc', n:'2', prompt:'Which everyday statement gives a reason that someone else could check?', opts:[
+      ['“We should leave now, since the bridge closes for repairs at six.”', 1, 'Yes. Anyone can check when the bridge closes, so the reason can be tested.'],
+      ['“We should leave now. I have a feeling about it.”', 0, 'A feeling cannot be checked by anyone else. No reason is offered.'],
+      ['“We should leave now, because I said so.”', 0, '“Because” appears, but “I said so” only repeats the speaker’s wish. It gives no reason that bears on whether leaving now is wise.'],
+      ['“We should leave now. Let’s go.”', 0, 'This repeats the suggestion. No reason is given at all.'] ] },
+    c1: { type:'mc', n:'1', prompt:'In a courtroom, the defense lawyer says, “My client was seen on a store camera across town at the time of the robbery, so he could not have committed it.” What is the conclusion?', opts:[
+      ['The client could not have committed the robbery.', 1, 'Right. The camera footage is offered to support this claim.'],
+      ['The client was seen on a store camera across town.', 0, 'This is the evidence the lawyer relies on: a premise.'],
+      ['The robbery happened at a particular time.', 0, 'The lawyer assumes this, but it is not the claim being argued for.'],
+      ['The jury should watch the camera footage.', 0, 'The lawyer may want that, but the sentence argues for something else. Look after the word “so.”'] ] },
+    c2: { type:'mc', n:'2', prompt:'Why do arguments matter so much in a democracy, according to the lesson?', opts:[
+      ['Citizens and leaders use them to make decisions about policies and rights.', 1, 'Right. Public decisions are made, and challenged, by giving reasons.'],
+      ['They guarantee that the majority will always choose correctly.', 0, 'Arguments help people reason together; nothing guarantees a correct outcome. Look again at what the lesson says arguments are used for.'],
+      ['They let leaders avoid explaining their decisions.', 0, 'The reverse: arguments are how decisions are explained and weighed in public.'],
+      ['They are needed only when an election is close.', 0, 'The lesson describes arguments in decisions about policies and rights generally, not only at election time.'] ] },
+    g1: { type:'sort', prompt:'Each person below holds a belief. Is it held for a reason, or without one?', cats:['Held for a reason','Held without a reason'], items:[
+      ['Leo trusts the bridge is safe because it passed its inspection last month.', 0, 'Right. The inspection is a reason he could point to.', 'What does Leo point to? Could someone else check it?'],
+      ['Mia is sure the new phone is the best one, though she has never used it and cannot say why.', 1, 'Right. Mia holds the belief firmly, but she has nothing she could point to in support of it.', 'Is there anything Mia could point to that backs up her belief?'],
+      ['Sam thinks the essay is due soon because the syllabus lists the date.', 0, 'Right. The syllabus is evidence he can show anyone.', 'Is there something Sam could show someone to back this up?'],
+      ['Ava thinks her team will win because she is wearing her lucky socks.', 1, 'Right. The socks have no bearing on the game. Something is offered, but it does not support the belief.', 'Is the sock a reason that bears on the outcome, or a superstition?'],
+      ['Noor believes the store is closed because the sign on the door says “Closed.”', 0, 'Right. The sign is direct evidence.', 'What is Noor looking at?'] ] },
+    g2: { type:'mark', prompt:'Mark each numbered part of this argument.', segs:[
+      ['I’ll take the later bus', 'conclusion', 'This is the decision being supported. What reasons are given for it?'],
+      ', since ',
+      ['the early one is always packed', 'premise', 'This is a reason offered for the decision.'],
+      ' and ',
+      ['the later one still gets me there before first period', 'premise', 'This is a second reason offered for the decision.'],
+      '.' ] },
+    w1: { type:'worked', setup:'A post claims a photo shows a shark swimming down a flooded highway. You notice the shark is lit from the left, while the cars and the water around it are lit from the right.', steps:[
+      { prompt:'What conclusion do the details support?', opts:[
+        ['The photo has probably been edited.', 1, 'Right. Light from two directions in one scene suggests two images were combined.'],
+        ['Sharks can swim in flood water.', 0, 'The details you noticed are about lighting, not about sharks. Stay with what the evidence points to.'],
+        ['The highway was not flooded.', 0, 'The flooded water is lit consistently with the cars. The detail that stands out is the shark.'],
+        ['The person who posted it is lying.', 0, 'The photo may be edited without the poster knowing. The lighting supports a claim about the photo, not about the poster.'] ] },
+      { prompt:'What is the premise?', opts:[
+        ['The shark is lit from a different direction than everything else.', 1, 'Yes. That observation is the reason for the conclusion.'],
+        ['The photo was posted online.', 0, 'True, but it gives no reason to think the photo was edited.'],
+        ['Many photos online are fake.', 0, 'That may be true, but you did not reason from it here. You reasoned from what you saw in this photo.'] ] },
+      { prompt:'Which purpose of arguments does this reasoning serve?', opts:[
+        ['Avoiding being misled by a false claim', 1, 'Right. A reasoned check kept you from accepting the post’s claim.'],
+        ['Explaining your thinking to others', 0, 'You could share your reasoning later, but its first job here was to protect you from a false claim.'],
+        ['Making a decision about what to do', 0, 'You formed a belief about the photo, not a plan of action.'] ] } ],
+      solution:'<ol><li><strong>Premise:</strong> the shark is lit from the left while everything else is lit from the right.</li><li><strong>Conclusion:</strong> the photo has probably been edited.</li><li>The argument does the work the lesson calls <strong>avoiding being misled</strong>: it gives you a reason to doubt the post instead of trusting how convincing the picture looks.</li></ol>' },
+    w2: { type:'worked', setup:'At a town council meeting, a parent says: “We should paint a crosswalk at Oak Street, because three children were nearly hit there last year and the elementary school entrance is on that corner.”', steps:[
+      { prompt:'What is the conclusion?', opts:[
+        ['The town should paint a crosswalk at Oak Street.', 1, 'Right. “Because” introduces the reasons for this proposal.'],
+        ['Three children were nearly hit there last year.', 0, 'This is a reason offered for the proposal.'],
+        ['The elementary school entrance is on that corner.', 0, 'This is the second reason.'] ] },
+      { prompt:'A council member replies. Which reply engages the parent’s argument?', opts:[
+        ['“The near-misses were at the other end of the block, so a crosswalk at the corner would not help.”', 1, 'Yes. It examines one of the parent’s premises and shows why it may not support the conclusion.'],
+        ['“You only moved here two years ago.”', 0, 'How long the parent has lived in town has nothing to do with whether the reasons are good.'],
+        ['“We have always done things this way.”', 0, 'This defends the old practice without addressing either reason the parent gave.'],
+        ['“I just don’t like the idea.”', 0, 'This is a preference. It leaves the parent’s reasons untouched.'] ] },
+      { prompt:'Why does it help that the parent gave reasons instead of only a demand?', opts:[
+        ['Reasons can be examined and challenged by everyone in the room.', 1, 'Right. Because the parent gave reasons, the council member could test one of them. A bare demand gives nothing to test.'],
+        ['Reasons guarantee the council will agree.', 0, 'The council may still disagree. What reasons provide is something to evaluate.'],
+        ['Reasons make the speech longer and more formal.', 0, 'Length is not the point. Think about what the council member was able to do in step 2.'] ] } ],
+      solution:'<ol><li><strong>Conclusion:</strong> the town should paint a crosswalk at Oak Street. <strong>Premises:</strong> three children were nearly hit there last year; the school entrance is on that corner.</li><li>A reply that questions where the near-misses happened engages a premise. Replies about the speaker, about tradition, or about likes and dislikes do not.</li><li>Giving reasons is what makes public decisions open to examination. That is the role the lesson gives arguments in a democracy.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

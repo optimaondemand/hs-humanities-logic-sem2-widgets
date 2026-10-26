@@ -1,220 +1,428 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 3.02d Argument Trees and Maps</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Argument Trees and Maps</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 3 · Week 8</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 3.02d</b> · More on Arguments</div>
+    <h1>Argument Trees and Maps</h1>
+    <p class="focus">Drawing the structure of a compound argument so the support can be seen at a glance.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">7 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Argument map: cameras support presence, which with a clear view supports reliability, which supports trusting the testimony">
+<svg viewBox="0 0 360 346" style="max-width:486px">
+<defs><marker id="ahh3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M92 68 L92 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh3)"/>
+<path d="M92 162 L140 190" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh3)"/>
+<path d="M267 68 L230 190" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh3)"/>
+<path d="M180 256 L180 284" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahh3)"/>
+<rect x="10" y="4" width="165" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="92.5" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="92.5" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Security cameras</text>
+<text x="92.5" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">recorded her arrival.</text>
+<rect x="185" y="4" width="165" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="267.5" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="267.5" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness had a clear</text>
+<text x="267.5" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">view of the event.</text>
+<rect x="10" y="98" width="165" height="62" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="92.5" y="113" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="92.5" y="131" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness was</text>
+<text x="92.5" y="148" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">present at the scene.</text>
+<rect x="60" y="192" width="240" height="62" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="207" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="225" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness is</text>
+<text x="180.0" y="242" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">likely reliable.</text>
+<rect x="60" y="286" width="240" height="56" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="301" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="319" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">We should trust</text>
+<text x="180.0" y="336" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">her testimony.</text>
+</svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 · START -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Read an argument map to see which statements support which.</li>
+      <li>Tell a straight chain from a branching argument.</li>
+      <li>Find the final conclusion by starting at the end and working back.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Read and match maps, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Seeing the Structure →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 · LEARN -->
+<section class="sheet" data-label="Seeing the Structure" data-short="Structure" data-kind="Learn" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Seeing an Argument’s Structure</h3>
+    <p>When arguments become complex, it can be difficult to keep track of how all the pieces fit together. A long paragraph may contain:</p>
+    <ul>
+      <li>Several premises</li>
+      <li>Multiple conclusions</li>
+      <li>Intermediate conclusions</li>
+      <li>Several famous forms of reasoning</li>
+    </ul>
+    <p>One way to make sense of such arguments is to draw an <strong>argument map</strong>. An argument map is a visual representation of an argument’s structure. It shows which statements support which conclusions.</p>
+    <h3>Why Use Argument Maps?</h3>
+    <p>Consider this argument:</p>
+    <div class="arg">If the roads are icy, schools will close.<br>The roads are icy.<br>Therefore, schools will close.<br>If schools close, many students will stay home.<br>Therefore, many students will stay home.</div>
+    <p>The reasoning is valid, but the structure may not be immediately obvious. An argument map helps us see the chain.</p>
+    <h3>A Simple Argument Tree</h3>
+    <p>We might represent the argument like this:</p>
+<figure class="fig" aria-label="Argument map: the if-then statement and the icy roads support schools closing, which supports many students staying home">
+<svg viewBox="0 0 360 238" style="max-width:486px">
+<defs><marker id="ahf1" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M92 68 L160 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<path d="M267 68 L200 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<path d="M180 152 L180 180" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf1)"/>
+<rect x="10" y="4" width="165" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="92.5" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="92.5" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">If the roads are icy,</text>
+<text x="92.5" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">schools close.</text>
+<rect x="185" y="4" width="165" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="267.5" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="267.5" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The roads are icy.</text>
+<rect x="80" y="98" width="200" height="52" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="113" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="131" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Schools close.</text>
+<rect x="60" y="182" width="240" height="52" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="197" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="215" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Many students stay home.</text>
+</svg>
+<figcaption>Read the map from the top down. Arrows point from the statements that support to the statement they support. The second if-then statement (“If schools close, many students will stay home”) is used in the last step but is not drawn. Purple marks a premise, purple with an orange outline an intermediate conclusion, and orange the final conclusion.</figcaption>
+</figure>
+    <p>Notice that “Schools close” functions as an intermediate conclusion. The map makes this visible immediately.</p>
+
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Read the map</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Branching Arguments →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 3</div>
-    <div style="font-size:12px; color:#666;">More on Arguments</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 8</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 3.02d Argument Trees and Maps</div>
-  </div>
-</div>
+<!-- SHEET 02 · LEARN -->
+<section class="sheet" data-label="Branching Arguments" data-short="Branching" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Branching Arguments</h3>
+    <p>Not all arguments proceed in a single straight line. Sometimes multiple premises independently support the same conclusion.</p>
+    <p>Consider:</p>
+    <div class="arg">The witness was present at the scene.<br>The witness had a clear view of the event.<br>Therefore, the witness is likely reliable.</div>
+    <p>We can draw:</p>
+<figure class="fig" aria-label="Argument map: two premises about the witness both point to the witness being likely reliable">
+<svg viewBox="0 0 360 160" style="max-width:486px">
+<defs><marker id="ahf2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M92 68 L150 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf2)"/>
+<path d="M267 68 L210 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf2)"/>
+<rect x="10" y="4" width="165" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="92.5" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="92.5" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness was</text>
+<text x="92.5" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">present at the scene.</text>
+<rect x="185" y="4" width="165" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="267.5" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="267.5" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness had a clear</text>
+<text x="267.5" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">view of the event.</text>
+<rect x="70" y="98" width="220" height="56" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="113" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="131" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness is</text>
+<text x="180.0" y="148" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">likely reliable.</text>
+</svg>
+<figcaption>Two arrows meet at one conclusion. Each premise points to it.</figcaption>
+</figure>
+    <p>Both premises support the same conclusion. Notice, however, that the argument here is <em>inductive</em>. The premises do not guarantee the conclusion, but only make it <em>likely</em>. Branching argument like this, in which two premises independently support a conclusion, will never be deductive. Deductive arguments can independently support a conclusion, but in that case there must be separate arguments, not just distinct premises.</p>
 
-<div class="lesson-body">
 
-<h3>Seeing an Argument's Structure</h3>
-<p>When arguments become complex, it can be difficult to keep track of how all the pieces fit together. A long paragraph may contain:</p>
-<ul>
-<li>Several premises</li>
-<li>Multiple conclusions</li>
-<li>Intermediate conclusions</li>
-<li>Several famous forms of reasoning</li>
-</ul>
-<p>One way to make sense of such arguments is to draw an <strong>argument map</strong>. An argument map is a visual representation of an argument's structure. It shows which statements support which conclusions.</p>
-<hr>
-<h3>Why Use Argument Maps?</h3>
-<p>Consider this argument:</p>
-<p style="padding-left: 40px;">If the roads are icy, schools will close.<br>The roads are icy.<br>Therefore, schools will close.<br>If schools close, many students will stay home.<br>Therefore, many students will stay home.</p>
-<p>The reasoning is valid, but the structure may not be immediately obvious. An argument map helps us see the chain.</p>
-<hr>
-<h3>A Simple Argument Tree</h3>
-<p>We might represent the argument like this:</p>
-<pre style="background:#0E1C42; color:#ffffff; padding:16px 20px; border-radius:8px; overflow-x:auto; font-family:Consolas,Menlo,monospace; font-size:14px; line-height:1.7;">If roads are icy → schools close<br>Roads are icy<br>          ↓<br>    Schools close<br>          ↓<br>Many students stay home</pre>
-<p>Notice that "Schools close" functions as an intermediate conclusion. The map makes this visible immediately.</p>
-<hr>
-<h3>Branching Arguments</h3>
-<p>Not all arguments proceed in a single straight line. Sometimes multiple premises independently support the same conclusion.</p>
-<p>Consider:</p>
-<p style="padding-left: 40px;">The witness was present at the scene.<br>The witness had a clear view of the event.<br>Therefore, the witness is likely reliable.</p>
-<p>We can draw:</p>
-<pre style="background:#0E1C42; color:#ffffff; padding:16px 20px; border-radius:8px; overflow-x:auto; font-family:Consolas,Menlo,monospace; font-size:14px; line-height:1.7;">Witness was present<br>          \<br>           \<br>             → Witness is reliable<br>           /<br>Witness had a clear view</pre>
-<p>Both premises support the same conclusion. Notice, however, that the argument here is&nbsp;<em>inductive</em>. The premises do not guarantee the conclusion, but only make it&nbsp;<em>likely</em>. Branching argument like this, in which two premises independently support a conclusion, will never be deductive. Deductive arguments can independently support a conclusion, but in that case there must be separate arguments, not just distinct premises.</p>
-<hr>
-<h3>Multiple Layers of Support</h3>
-<p>Now consider a more complicated argument:</p>
-<p style="padding-left: 40px;">Security cameras recorded the witness arriving.<br>Therefore, the witness was present at the scene.The witness was present at the scene.<br>The witness had a clear view of the event.<br>Therefore, the witness is likely reliable.The witness is likely reliable.<br>Therefore, we should trust her testimony.</p>
-<p>This can be mapped like this:</p>
-<pre style="background:#0E1C42; color:#ffffff; padding:16px 20px; border-radius:8px; overflow-x:auto; font-family:Consolas,Menlo,monospace; font-size:14px; line-height:1.7;">Security cameras recorded arrival<br>               ↓<br>Witness was present<br>               ↓<br>        Witness reliable<br>               ↓<br>   Trust the testimony<br><br>Witness had clear view<br>               ↓<br>        Witness reliable</pre>
-<p>The structure is much easier to understand when we can see it.</p>
-<hr>
-<h3>Finding the Final Conclusion</h3>
-<p>One of the most useful things an argument map does is identify the <strong>final conclusion</strong>. A good question to ask is, "<span style="font-family: inherit; font-size: 1rem;">Which statement is everything else trying to establish?" </span>In the example above, "<span style="font-family: inherit; font-size: 1rem;">We should trust her testimony," e</span>very other statement exists to support that conclusion. Everything points upward toward it.</p>
-<p>When analyzing a complicated argument, it is often helpful to start at the end.</p>
-<p>Ask:</p>
-<ol>
-<li>What is the final conclusion?</li>
-<li>What supports that conclusion?</li>
-<li>What supports those supporting claims?</li>
-</ol>
-<p>By repeatedly asking these questions, you can uncover the entire structure of the argument.</p>
-<hr>
-<h3>Why Argument Mapping Matters</h3>
-<p>Argument maps help us:</p>
-<ul>
-<li>Identify premises</li>
-<li>Identify intermediate conclusions</li>
-<li>Identify the final conclusion</li>
-<li>Detect missing support</li>
-<li>Spot weak links in reasoning</li>
-</ul>
-<p>Most importantly, they help us evaluate arguments step by step rather than being overwhelmed by a large block of text.</p>
-<hr>
-<h3>Summary</h3>
-<p>An <strong>argument map</strong> is a visual representation of an argument's structure.</p>
-<p>It shows:</p>
-<ul>
-<li>How premises support conclusions</li>
-<li>How intermediate conclusions connect arguments</li>
-<li>How multiple arguments combine into a larger chain of reasoning</li>
-</ul>
-<p>Learning to map arguments makes complex reasoning easier to understand and evaluate.</p>
-
-<div style="margin: 18px 0;">
-  <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#9889; TRY IT &middot; MAP THIS ARGUMENT YOURSELF</div>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; &ldquo;The engine light turned on. Therefore, the car needs a diagnostic check. If the car needs a diagnostic check, we should schedule a service appointment. Therefore, we should schedule a service appointment.&rdquo; What's the final conclusion, and what's the intermediate conclusion?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Ask yourself: which statement is everything else trying to establish?
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px; margin-bottom:10px;">The final conclusion is &ldquo;we should schedule a service appointment&rdquo; &mdash; everything else exists to establish it. &ldquo;The car needs a diagnostic check&rdquo; is the intermediate conclusion: it's proven by the engine light, and it in turn proves the service appointment is needed.</div>
-        <pre style="background:#0E1C42; color:#ffffff; padding:14px 18px; border-radius:8px; overflow-x:auto; font-family:Consolas,Menlo,monospace; font-size:13px; line-height:1.7; margin:0;">Engine light turned on<br>          &#8595;<br>Car needs diagnostic check<br>          &#8595;<br>Schedule a service appointment</pre>
-      </details>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Read the branches</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
     </div>
-  </details>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Layers and the Final Conclusion →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 · LEARN -->
+<section class="sheet" data-label="Layers and the Final Conclusion" data-short="Layers" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Multiple Layers of Support</h3>
+    <p>Now consider a more complicated argument:</p>
+    <div class="arg">Security cameras recorded the witness arriving.<br>Therefore, the witness was present at the scene.<br>The witness was present at the scene.<br>The witness had a clear view of the event.<br>Therefore, the witness is likely reliable.<br>The witness is likely reliable.<br>Therefore, we should trust her testimony.</div>
+    <p>This can be mapped like this:</p>
+<figure class="fig" aria-label="Argument map: cameras support presence, which with a clear view supports reliability, which supports trusting the testimony">
+<svg viewBox="0 0 360 346" style="max-width:486px">
+<defs><marker id="ahf3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#0E1C42"/></marker></defs>
+<path d="M92 68 L92 96" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf3)"/>
+<path d="M92 162 L140 190" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf3)"/>
+<path d="M267 68 L230 190" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf3)"/>
+<path d="M180 256 L180 284" stroke="#0E1C42" stroke-width="2" fill="none" marker-end="url(#ahf3)"/>
+<rect x="10" y="4" width="165" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="92.5" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="92.5" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Security cameras</text>
+<text x="92.5" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">recorded her arrival.</text>
+<rect x="185" y="4" width="165" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+<text x="267.5" y="19" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#67308F" letter-spacing="1.2">PREMISE</text>
+<text x="267.5" y="37" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness had a clear</text>
+<text x="267.5" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">view of the event.</text>
+<rect x="10" y="98" width="165" height="62" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="92.5" y="113" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="92.5" y="131" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness was</text>
+<text x="92.5" y="148" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">present at the scene.</text>
+<rect x="60" y="192" width="240" height="62" fill="#F1E9F6" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="207" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION AND PREMISE</text>
+<text x="180.0" y="225" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">The witness is</text>
+<text x="180.0" y="242" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">likely reliable.</text>
+<rect x="60" y="286" width="240" height="56" fill="#FEF1DF" stroke="#F78F1E" stroke-width="3"/>
+<text x="180.0" y="301" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">CONCLUSION</text>
+<text x="180.0" y="319" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">We should trust</text>
+<text x="180.0" y="336" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">her testimony.</text>
+</svg>
+<figcaption>Two lines of support join in the middle and carry on to the final conclusion. The structure is much easier to understand when we can see it.</figcaption>
+</figure>
+    <h3>Finding the Final Conclusion</h3>
+    <p>One of the most useful things an argument map does is identify the <strong>final conclusion</strong>. A good question to ask is, “Which statement is everything else trying to establish?” In the example above, “We should trust her testimony,” every other statement exists to support that conclusion. Everything points toward it.</p>
+    <p>When analyzing a complicated argument, it is often helpful to start at the end.</p>
+    <p>Ask:</p>
+    <ol>
+      <li>What is the final conclusion?</li>
+      <li>What supports that conclusion?</li>
+      <li>What supports those supporting claims?</li>
+    </ol>
+    <p>By repeatedly asking these questions, you can uncover the entire structure of the argument.</p>
+    <h3>Why Argument Mapping Matters</h3>
+    <p>Argument maps help us:</p>
+    <ul>
+      <li>Identify premises</li>
+      <li>Identify intermediate conclusions</li>
+      <li>Identify the final conclusion</li>
+      <li>Detect missing support</li>
+      <li>Spot weak links in reasoning</li>
+    </ul>
+    <p>Most importantly, they help us evaluate arguments step by step rather than being overwhelmed by a large block of text.</p>
+
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Read the tree</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 · GUIDED PRACTICE -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Name the conclusions</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Start at the end</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Match the map</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 · WORKED PROBLEMS -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The overdue book</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w1"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The shop</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w2"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The leaking roof</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 · SUMMARY -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>An <strong>argument map</strong> is a visual representation of an argument’s structure.</p>
+    <p>It shows:</p>
+    <ul>
+      <li>How premises support conclusions</li>
+      <li>How intermediate conclusions connect arguments</li>
+      <li>How multiple arguments combine into a larger chain of reasoning</li>
+    </ul>
+    <p>Learning to map arguments makes complex reasoning easier to understand and evaluate.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w08-3.02e-analyzing-a-complex-argument.html"><b>Lesson 3.02e · Analyzing a Complex Argument →</b><span>Putting intermediate conclusions, chained forms, and maps to work on one argument.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 3.02d<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#F4F6FA; border-left:5px solid #9AA5B8; border-radius:7px;">
-  <div style="font-size:14px; color:#666; font-style:italic;">No assessment has been built for this week yet.</div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w08-3.02d', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 3.02d · Argument Trees and Maps',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'In the icy-roads map, what role does “Schools close” play?', opts:[
+      ['A premise only', 0, 'It is a premise of the last step, but an arrow also points into it from the icy roads. It is supported.'],
+      ['The final conclusion', 0, 'The map continues below it to “Many students stay home,” which is where the reasoning ends.'],
+      ['An intermediate conclusion', 1, 'Right. Arrows lead into it and out of it, so it is both supported and used as support.'],
+      ['An unsupported assertion', 0, 'The icy roads and the if-then statement are offered in support, so it is not unsupported.'] ] },
+    a2: { type:'mc', n:'2', prompt:'What does an argument map show?', opts:[
+      ['The order in which the speaker happened to say each statement.', 0, 'The order of speaking can differ from the order of support. A map shows support, not sequence of speech.'],
+      ['Which statements support which conclusions.', 1, 'Yes. The arrows show how premises, intermediate conclusions, and the final conclusion connect.'],
+      ['Which statements in the argument are true.', 0, 'A map shows structure only. Whether the statements are true is a separate question.'],
+      ['Which statements the audience will find most persuasive.', 0, 'Persuasiveness is not shown. The map records support relations, not audience reactions.'] ] },
+    b1: { type:'mc', n:'1', prompt:'In the branching map, two arrows point into “The witness is likely reliable.” What does that mean?', opts:[
+      ['The conclusion supports both premises.', 0, 'Arrows point from support to the thing supported, so the direction is the other way.'],
+      ['One premise is the conclusion of the other.', 0, 'Neither premise has an arrow into it. Both are starting points.'],
+      ['Both premises support the same conclusion.', 1, 'Right. Each premise points to the conclusion.'],
+      ['The conclusion is used as a premise for another argument.', 0, 'No arrow leaves the conclusion, so nothing further is built on it.'] ] },
+    b2: { type:'mc', n:'2', prompt:'The lesson calls the witness argument inductive. What does that mean here?', opts:[
+      ['The premises make the conclusion likely but do not guarantee it.', 1, 'Yes. Being present with a clear view makes reliability probable, not certain.'],
+      ['The conclusion is certain whenever the premises are true.', 0, 'That describes a deductive argument. Here the premises only make the conclusion likely.'],
+      ['The argument has too many premises to be valid.', 0, 'The number of premises is not what makes an argument inductive.'],
+      ['The argument contains an intermediate conclusion.', 0, 'The map has only two premises and one conclusion, and no intermediate statement.'] ] },
+    c1: { type:'mc', n:'1', prompt:'In the witness map with the cameras, which statement is the final conclusion?', opts:[
+      ['The witness is likely reliable.', 0, 'This is supported and then used to support the last claim, so it is intermediate.'],
+      ['We should trust her testimony.', 1, 'Right. Every other statement exists to support it, and it supports nothing further.'],
+      ['The witness was present at the scene.', 0, 'This is supported by the cameras and supports reliability. It is intermediate.'],
+      ['Security cameras recorded her arrival.', 0, 'This is where one line of support begins. It supports another statement, so it is not the end.'] ] },
+    c2: { type:'sort', prompt:'Use the witness map. Sort each statement by its role.', cats:['Premise only','Intermediate conclusion','Final conclusion'], items:[
+      ['The witness is likely reliable.', 1, 'Right. Two lines of support lead into it, and it supports the last claim.', 'Does anything support it, and does it support anything else?'],
+      ['Security cameras recorded her arrival.', 0, 'Right. Nothing supports it, and it supports the claim about presence.', 'Do any arrows lead into it?'],
+      ['We should trust her testimony.', 2, 'Right. It is the statement everything else works toward.', 'Does any arrow leave it?'],
+      ['The witness was present at the scene.', 1, 'Right. The cameras support it, and it supports reliability.', 'Does anything support it, and does it support anything else?'],
+      ['The witness had a clear view of the event.', 0, 'Right. It supports reliability, and no arrow leads into it.', 'Do any arrows lead into it?'] ] },
+    g1: { type:'mc', n:'1', prompt:'“The engine light turned on. Therefore, the car needs a diagnostic check. If the car needs a diagnostic check, we should schedule a service appointment. Therefore, we should schedule a service appointment.” What are the final conclusion and the intermediate conclusion?', opts:[
+      ['Final: the engine light turned on. Intermediate: we should schedule a service appointment.', 0, 'This reverses them. The engine light is where the reasoning starts, and the appointment is where it ends.'],
+      ['Final: the car needs a diagnostic check. Intermediate: the engine light turned on.', 0, 'The engine light has no support in the passage, and the reasoning continues past the diagnostic check.'],
+      ['Final: we should schedule a service appointment. Intermediate: the car needs a diagnostic check.', 1, 'Right. The engine light supports the diagnostic check, which in turn supports the appointment. The map runs light, check, appointment.'],
+      ['Final: we should schedule a service appointment. Intermediate: the engine light turned on.', 0, 'The engine light is a starting premise. The intermediate statement is the one that is both supported and supporting.'] ] },
+    g2: { type:'mc', n:'2', prompt:'The lesson says that when analyzing a complicated argument it often helps to start at the end. Which sequence of questions does it suggest?', opts:[
+      ['What supports the first premise? What follows from it? What is the conclusion?', 0, 'This starts at the beginning and works forward. The lesson suggests the reverse.'],
+      ['What is the final conclusion? What supports it? What supports those supporting claims?', 1, 'Yes. Start from the final conclusion and keep asking what supports each claim, down to the starting premises.'],
+      ['How many premises are there? Are they true? Is the conclusion true?', 0, 'These questions are about counting and truth. The lesson’s questions are about support.'],
+      ['Which statement is longest? Which is most important? Which comes last?', 0, 'Length and importance do not show structure. The last statement is often the conclusion, but the lesson asks what supports it.'] ] },
+    g3: { type:'mc', n:'3', prompt:'“It snowed heavily. So the roads are blocked. The roads are blocked, and the bridge is closed. So the town is cut off.” Which map matches the argument? Arrows point from support to the claim supported.', opts:[
+      ['It snowed heavily → The roads are blocked. The roads are blocked and the bridge is closed → The town is cut off.', 1, 'Right. Snow supports the blocked roads, and the blocked roads together with the closed bridge support the town being cut off.'],
+      ['It snowed heavily, the roads are blocked, and the bridge is closed → The town is cut off.', 0, 'This skips the middle step. “The roads are blocked” is itself supported by the snow.'],
+      ['The town is cut off → The roads are blocked → It snowed heavily.', 0, 'The arrows run the wrong way. Support points toward the conclusion, not away from it.'],
+      ['It snowed heavily → The bridge is closed → The town is cut off.', 0, 'The passage does not say snow is the reason the bridge is closed. The bridge is a separate premise.'] ] },
+    w1: { type:'worked', setup:'“The library book was due last month. So the fine has grown. The fine has grown, and the account is frozen. So the student cannot borrow another book.”', steps:[
+      { prompt:'What is the final conclusion?', opts:[
+        ['The fine has grown.', 0, 'This is used to support the last claim, so the reasoning continues past it.'],
+        ['The student cannot borrow another book.', 1, 'Right. Everything else works toward it.'],
+        ['The account is frozen.', 0, 'This is a premise of the last step. Nothing is built on top of the final claim.'] ] },
+      { prompt:'Which statement is the intermediate conclusion?', opts:[
+        ['The library book was due last month.', 0, 'Nothing supports this in the passage, so it is a premise only.'],
+        ['The fine has grown.', 1, 'Yes. The due date supports it, and it helps support the final claim.'],
+        ['The account is frozen.', 0, 'Nothing supports it in the passage. It is a second premise of the final step.'] ] },
+      { prompt:'How many arrows point directly into the final conclusion?', row:1, opts:[
+        ['One', 0, 'Check the last sentence. Two statements are offered together.'],
+        ['Two', 1, 'Right. “The fine has grown” and “the account is frozen” both lead to it.'],
+        ['Three', 0, 'The due date supports the fine, not the final claim directly.'] ] } ],
+      solution:'<ol><li>The final conclusion is <strong>“The student cannot borrow another book.”</strong></li><li>The intermediate conclusion is <strong>“The fine has grown.”</strong> The due date supports it, and it supports the final claim.</li><li>Two arrows point into the final conclusion, from “The fine has grown” and “The account is frozen.” The map: due date → fine has grown; fine has grown and account frozen → cannot borrow.</li></ol>' },
+    w2: { type:'worked', setup:'“The sign says Open. So the shop is open. The shop is open, and the shop has the part I need. So I should go there now.”', steps:[
+      { prompt:'What is the final conclusion?', opts:[
+        ['The shop is open.', 0, 'This supports the last claim, so it is intermediate.'],
+        ['I should go there now.', 1, 'Right. It is where the reasoning ends.'],
+        ['The sign says Open.', 0, 'This is the starting premise.'] ] },
+      { prompt:'Which statements point directly into the final conclusion?', opts:[
+        ['The sign says Open, and the shop is open.', 0, 'The sign supports “the shop is open,” not the final claim directly.'],
+        ['The shop is open, and the shop has the part I need.', 1, 'Yes. Together they are the support for going there now.'],
+        ['The sign says Open, and the shop has the part I need.', 0, 'This skips the middle statement. The sign leads to “the shop is open” first.'] ] },
+      { prompt:'Which statements are premises only?', opts:[
+        ['The sign says Open, and the shop has the part I need.', 1, 'Right. Nothing in the passage supports either one.'],
+        ['The shop is open.', 0, 'The sign supports it, so it is an intermediate conclusion.'],
+        ['I should go there now.', 0, 'This is the final conclusion.'] ] } ],
+      solution:'<ol><li>The final conclusion is <strong>“I should go there now.”</strong></li><li>The statements pointing into it are <strong>“The shop is open”</strong> and <strong>“The shop has the part I need.”</strong></li><li>“The shop is open” is an intermediate conclusion, supported by the sign. The premises only are <strong>“The sign says Open”</strong> and <strong>“The shop has the part I need.”</strong></li></ol>' },
+    w3: { type:'worked', setup:'“We should repair the ceiling soon. That is because the ceiling is at risk of collapsing. The ceiling is at risk because the roof leaks, and we know the roof leaks because the attic floor is damp.”', steps:[
+      { prompt:'Ask the first question: what is the final conclusion?', opts:[
+        ['The roof leaks.', 0, 'This is offered as support for the risk to the ceiling.'],
+        ['We should repair the ceiling soon.', 1, 'Right. Everything else is there to support it.'],
+        ['The attic floor is damp.', 0, 'This is the support offered at the very bottom of the chain.'] ] },
+      { prompt:'What directly supports the final conclusion?', opts:[
+        ['The roof leaks.', 0, 'This supports the next layer down, the risk to the ceiling.'],
+        ['The ceiling is at risk of collapsing.', 1, 'Yes. It is the reason given for repairing the ceiling soon.'],
+        ['The attic floor is damp.', 0, 'This supports the leak, which is two layers down.'] ] },
+      { prompt:'What supports “The ceiling is at risk of collapsing”?', opts:[
+        ['We should repair the ceiling soon.', 0, 'This is the claim being supported, not the support.'],
+        ['The roof leaks.', 1, 'Right. The passage gives the leak as the reason the ceiling is at risk.'],
+        ['The attic floor is damp.', 0, 'The damp floor is offered for the leak, not directly for the risk.'] ] },
+      { prompt:'Which statement is a premise only, at the very bottom of the map?', opts:[
+        ['The attic floor is damp.', 1, 'Yes. It supports the leak, and nothing in the passage supports it.'],
+        ['The roof leaks.', 0, 'The damp floor supports it, so it is an intermediate conclusion.'],
+        ['The ceiling is at risk of collapsing.', 0, 'The leak supports it, so it is also intermediate.'] ] } ],
+      solution:'<ol><li>Final conclusion: <strong>“We should repair the ceiling soon.”</strong></li><li>What supports it: <strong>“The ceiling is at risk of collapsing.”</strong></li><li>What supports that: <strong>“The roof leaks.”</strong></li><li>What supports that: <strong>“The attic floor is damp,”</strong> which nothing else supports, so it is a premise only.</li><li>The map, from the bottom up: attic floor is damp → roof leaks → ceiling at risk → repair the ceiling soon. The two middle statements are intermediate conclusions.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

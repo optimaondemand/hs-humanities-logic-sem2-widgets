@@ -1,310 +1,364 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 1.03a The Two Tests of a Sound Argument</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Two Tests of a Sound Argument</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 1 · Week 2</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 1.03a</b> · Argument Basics</div>
+    <h1>The Two Tests of a Sound Argument</h1>
+    <p class="focus">A good syllogism passes two tests: its premises are true, and its reasoning is valid.</p>
+    <div class="chips"><span class="chip">≈ 50 min</span><span class="chip">8 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: an argument that passes the true premises test and the validity test is sound">
+    <svg viewBox="0 0 360 210">
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <rect x="10" y="24" width="140" height="70" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="80" y="48" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.5">TEST 1</text>
+        <text x="80" y="72" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">True premises?</text>
+        <rect x="10" y="116" width="140" height="70" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="80" y="140" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.5">TEST 2</text>
+        <text x="80" y="164" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Valid reasoning?</text>
+        <rect x="232" y="64" width="118" height="82" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+        <text x="291" y="92" font-size="10.5" font-weight="700" fill="#B5620A" letter-spacing="1.5">PASS BOTH</text>
+        <text x="291" y="122" font-family="EB Garamond, serif" font-size="24" fill="#0E1C42">sound</text>
+      </g>
+      <path d="M152 59 C190 59, 196 98, 228 102 M152 151 C190 151, 196 112, 228 108" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M220 97 L230 105 L219 112" stroke="#0E1C42" stroke-width="2" fill="none"/>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>State the two tests a syllogism must pass to be sound.</li>
+      <li>Say why logic leaves the truth of premises to other fields.</li>
+      <li>Define validity and tell valid from invalid arguments by their form.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 05 · Guided practice</b><span>Apply both tests to syllogisms, with feedback on each answer</span></div>
+      <div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Two Tests, Three Ways to Fail →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="Two Tests, Three Ways to Fail" data-short="Two tests" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>All this talk about syllogisms. When is a syllogistic argument a <em>good</em> one? To be very brief, when it passes two tests.</p>
+    <div class="vs">
+      <div><h5>Test 1</h5><p><strong>The True Premises Test:</strong> A syllogism passes this test if all its premises are true.</p></div>
+      <div><h5>Test 2</h5><p><strong>The Validity Test:</strong> A syllogism passes this test if it is valid.</p></div>
     </div>
-  </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+    <p>Only when a syllogism passes <strong>both</strong> of these tests can it be called a good one. We have a special word for this in logic. We say that an argument is <strong>sound</strong> when it is valid and all its premises are true or, in other words, when it passes both tests.</p>
+    <div class="def"><div class="def-h">Definition · Sound</div><div class="def-b"><p><strong>Sound</strong>: the quality a successful argument possesses because it is valid and has all true premises.</p></div></div>
+    <p>There are three main ways that a syllogism can fail to be sound.</p>
+    <p>First, it can pass the validity test but fail the true premises test. This is probably the most common type of bad argument. Here is one example.</p>
+    <ol>
+      <li>All birds are reptiles.</li>
+      <li>Owls are birds.</li>
+      <li>Therefore, owls are reptiles.</li>
+    </ol>
+    <p>This is obviously a bad argument. But why? The first thing to say is that it passes the validity test because the premises support the conclusion in the right way (more on that later). The problem is that the premises are obviously <em>false</em>. It is not the case that all birds are reptiles.</p>
+    <p>Second, a syllogism might have all true premises, and yet be invalid. Read the following carefully.</p>
+    <ol>
+      <li>All dogs are animals.</li>
+      <li>My cat is an animal.</li>
+      <li>Therefore, my cat is a dog.</li>
+    </ol>
+    <p>Clearly, this argument is no good. Not only is my cat not a dog, but <em>no</em> cats are dogs! So, where did we go wrong? Well, the first thing to notice is that the premises are <em>all true</em>; that is, statements 1 and 2 are true, even though 3 is false. So then what’s the problem? The problem is that the statements 1 and 2 fail to support 3 either together or separately. In other words, even though the statements are true, they do not support the conclusion. Thus, the argument fails the validity test.</p>
+    <p>Finally, an argument might fail both tests. Here’s an example just for fun.</p>
+    <ol>
+      <li>All cupcakes are machines.</li>
+      <li>All robots are cupcakes.</li>
+      <li>Therefore, all robots are machines.</li>
+    </ol>
+    <p>This example is interesting because the conclusion is actually true. But the argument is no good. Both premises are false, and they wouldn’t support the conclusion even if they were true.</p>
+    <p>So, all syllogisms must pass two tests in order to be sound. Let’s take these tests one at a time.</p>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 1</div>
-    <div style="font-size:12px; color:#666;">Argument Basics</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 2</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 1.03a The Two Tests of a Sound Argument</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<p>All this talk about syllogisms. When is a syllogistic argument a&nbsp;<em>good</em> one? To be very brief, when it passes two tests.</p>
-<ul>
-<li style="list-style-type: none;">
-<ul>
-<li>The True Premises Test: A syllogism passes this test if all its premises are true.</li>
-<li>The Validity Test: A syllogism passes this test if it is valid.</li>
-</ul>
-</li>
-</ul>
-<p>Only when a syllogism passes <strong>both</strong> of these tests, can it be called a good one. We have a special word for this in logic. We say that an argument is&nbsp;<strong>sound</strong> when it is valid and all its premises are true or, in other words, when it passes both tests.&nbsp;</p>
-<blockquote>
-<p><strong>Sound</strong>: the quality of a successful argument possesses because it is valid and has all true premises</p>
-</blockquote>
-<p>There are three main ways that a syllogism can fail to be sound.</p>
-<p>First, it can pass the validity test but fail the true premises test. This is probably the most common type of bad argument. Here is one example.&nbsp;</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All birds are reptiles.</li>
-<li>Owls are birds.</li>
-<li>Therefore, owls are reptiles.</li>
-</ol>
-</li>
-</ol>
-<p>This is obviously a bad argument. But why? The first thing to say is that it passes the validity test because the premises support the conclusion in the right way (more on that later). The problem is that the premises are obviously&nbsp;<em>false</em>. It is not the case that all birds are reptiles.&nbsp;</p>
-<p>Second, a syllogism might have all true premises, and yet be invalid. Read the following carefully.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All dogs are animals.</li>
-<li>My cat is an animal.</li>
-<li>Therefore, my cat is a dog.</li>
-</ol>
-</li>
-</ol>
-<p>Clearly, this argument is no good. Not only is my cat not a dog, but&nbsp;<em>no</em> cats are dogs! So, where did we go wrong? Well, the first thing to notice is that the premises are&nbsp;<em>all true</em>; that is, statements 1 and 2 are true, even though 3 is false. So then what's the problem? The problem is that the statements 1 and 2 fail to support 3 either together or separately. In other words, even though the statements are true, the do not support the conclusion. Thus, the argument fails the validity test.</p>
-<p>Finally, an argument might fail both tests. Here's an example just for fun.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All cupcakes are machines.</li>
-<li>All robots are cupcakes.</li>
-<li>Therefore, all robots are machines.</li>
-</ol>
-</li>
-</ol>
-<p>This example is interesting because the conclusion is actually true. But the argument tis no good. Both premises are false, and they wouldn't support the conclusion even if they were true.&nbsp;</p>
-<p>So, all syllogisms must pass two tests in order to be sound. Let's take these tests one at a time.&nbsp;</p>
-<h3>The True Premises Test: Not Logic’s Job</h3>
-<p>Logic is not responsible for determining whether premises are true. That job belongs to the other disciplines you study in school. Here are a couple of examples.</p>
-<ul>
-<li>
-<p>Say that you and your friend have a disagreement over the boiling point of water. You say (correctly) that it depends on elevation, and your friend says that water boils at <span>exactly 100°C. How do you assess the arguments? T</span>he truth of the premises must be evaluated by the field of <strong>chemistry</strong>.</p>
-</li>
-<li>
-<p>If your argument is about the causes of the French Revolution, the premises must be examined using historical evidence.</p>
-</li>
-<li>
-<p>If you argue about a moral issue, you might turn to ethics or philosophy.</p>
-</li>
-</ul>
-<p>See a pattern? In each case, the truth of the premises would have to be evaluated by a particular academic discipline. Obviously, we can't cover all these subjects in one logic class. So while truth matters, logic focuses on a different question—whether the conclusion follows from the premises, assuming they’re true.</p>
-<p><em>In general, the study of logic sets aside the true premises test. It does this not because truth is unimportant, but because logic is particularly interested in another test: validity.</em></p>
-<h3>he Validity Test: Logic’s Job</h3>
-<p>Once you've checked whether an argument’s premises are true (which belongs to the relevant subject matter), you turn to the second test: Is the reasoning valid?</p>
-<blockquote>
-<p>An argument is valid when it is impossible for the premises to be true and the conclusion to be false.</p>
-</blockquote>
-<p>This doesn’t mean the premises <em>are</em> true; it just means that, if they were, the conclusion would have to follow.</p>
-<p>One way to understand validity is to put yourself in a logical "what if" mindset:</p>
-<p style="padding-left: 40px;">"Suppose the premises are true, even if they aren't in real life. Would the conclusion have to be true as well?"</p>
-<p>If yes, the argument is <strong>valid</strong>.<br>If no, the argument is <strong>invalid</strong>.</p>
-<hr>
-<h4>Validity Is About Structure, Not Content</h4>
-<p>Think of validity like the blueprint of a building. If the structure is sound, then any materials (true or false content) placed into it will behave predictably. If the structure is flawed, even good materials can’t save it.</p>
-<p>For example:</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All X are Y.</li>
-<li>Z is an X.</li>
-<li>Therefore, Z is a Y.</li>
-</ol>
-</li>
-</ol>
-<p>That’s a valid <strong>form</strong>—any content you substitute will preserve the structure. Try this out. Replace each letter with literally anything you want—mammals, Ancient Rome, aliens from outer space—and you will find that as long as you replace each letter the same way, the argument is always valid (even if the premises are false). Here is an example. I've put the letters from above in parentheses so that you can see how I replaced them.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All cats (X) are mammals (Y).</li>
-<li>Jane (Z) &nbsp;is a cat (X).</li>
-<li>Therefore, Jane (Z) is a mammal (Y).</li>
-</ol>
-</li>
-</ol>
-<hr>
-<h4>Invalid = "The Conclusion Doesn't Follow"</h4>
-<p>When an argument is invalid, the conclusion <strong>doesn’t logically follow</strong> from the premises—even if the conclusion itself happens to be true.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All cats are mammals.</li>
-<li>My dog is a mammal.</li>
-<li>Therefore, my dog is a cat.</li>
-</ol>
-</li>
-</ol>
-<p>Here, all the statements are true, but the conclusion doesn't follow from the premises. The reasoning is flawed, so the argument is <strong>invalid</strong>. You can easily see this by changing the categories into capital letters: X for cats, Y for mammals, and D for dog.</p>
-<ol>
-<li style="list-style-type: none;">
-<ol style="list-style-type: decimal;">
-<li>All X are Y.</li>
-<li>D is a Y.</li>
-<li>Therefore D is an X.</li>
-</ol>
-</li>
-</ol>
-<p>Even if premises 1 and 2 are true, they don't support the truth of 3. In other words, 3 could still be false. So this argument is invalid.</p>
-<h3>Final Thought: What Validity Really Means</h3>
-<p>In logic, <strong>validity</strong> is the heart of what we study. It’s not about whether the premises are <em>actually</em> true—that’s the work of science, history, ethics, and other disciplines. Validity asks a different question:</p>
-<blockquote>
-<p><strong>If</strong> the premises were true, would the conclusion have to be true too?</p>
-</blockquote>
-<p>If the answer is yes, the argument is <strong>valid</strong>. It means the reasoning is <strong>airtight</strong>—the structure leaves no room for the conclusion to be false if the premises are true.</p>
-<p>This is what makes logic powerful. It doesn’t give us truth by itself—it gives us the <strong>rules for preserving truth</strong>. If we start with truth and reason validly, we can trust our conclusions. But even when premises are uncertain or false, logic still helps us see whether the argument itself is structurally sound.</p>
-<p>So when we study logic, we’re studying the <strong>form of good reasoning</strong>—the blueprint that turns true ideas into conclusions we can rely on.</p>
-
-<div class="optima-widget ow-select">
-  <div class="widget-kicker">&#9889; TRY IT &middot; SOUND, VALID-BUT-UNSOUND, OR INVALID?</div>
-  <div class="widget-question">Apply this lesson's two tests to each syllogism below.</div>
-
-  <div class="widget-row" data-correct="1" data-fb="Right. The form is valid &mdash; if the premises were true, the conclusion would have to follow. But &ldquo;all birds are reptiles&rdquo; is false, so it fails the true premises test." data-hint="Check the structure first: does the conclusion follow from the premises, assuming they're true? Then check whether the premises are actually true.">
-    <div class="widget-row-prompt">1. All birds are reptiles. Owls are birds. Therefore, owls are reptiles.</div>
-    <div class="widget-options">
-      <button data-choice="0">Sound</button>
-      <button data-choice="1">Valid but not sound</button>
-      <button data-choice="2">Invalid</button>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Which test?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · The True Premises Test →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="2" data-fb="Right. Both premises are true, but they don't support the conclusion &mdash; being an animal doesn't make my cat a dog. It fails the validity test." data-hint="Swap in letters: All X are Y; Z is a Y; therefore Z is an X. Does that structure guarantee the conclusion?">
-    <div class="widget-row-prompt">2. All dogs are animals. My cat is an animal. Therefore, my cat is a dog.</div>
-    <div class="widget-options">
-      <button data-choice="0">Sound</button>
-      <button data-choice="1">Valid but not sound</button>
-      <button data-choice="2">Invalid</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="The True Premises Test" data-short="True premises" data-kind="Learn" data-time="6">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>The True Premises Test: not logic’s job</h3>
+    <p>Logic is not responsible for determining whether premises are true. That job belongs to the other disciplines you study in school. Here are a couple of examples.</p>
+    <ul>
+      <li>Say that you and your friend have a disagreement over the boiling point of water. You say (correctly) that it depends on elevation, and your friend says that water boils at exactly 100°C. How do you assess the arguments? The truth of the premises must be evaluated by the field of <strong>chemistry</strong>.</li>
+      <li>If your argument is about the causes of the French Revolution, the premises must be examined using historical evidence.</li>
+      <li>If you argue about a moral issue, you might turn to ethics or philosophy.</li>
+    </ul>
+    <p>See a pattern? In each case, the truth of the premises would have to be evaluated by a particular academic discipline. Obviously, we can’t cover all these subjects in one logic class. So while truth matters, logic focuses on a different question: whether the conclusion follows from the premises, assuming they’re true.</p>
+    <p><em>In general, the study of logic sets aside the true premises test. It does this not because truth is unimportant, but because logic is particularly interested in another test: validity.</em></p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Whose job is the truth?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · The Validity Test →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="2" data-fb="Right. Even though the conclusion happens to be true, the premises are both false and wouldn't support the conclusion even if they were true &mdash; this fails both tests, which makes it invalid." data-hint="A true conclusion doesn't guarantee a good argument. Check the structure, not just the ending.">
-    <div class="widget-row-prompt">3. All cupcakes are machines. All robots are cupcakes. Therefore, all robots are machines.</div>
-    <div class="widget-options">
-      <button data-choice="0">Sound</button>
-      <button data-choice="1">Valid but not sound</button>
-      <button data-choice="2">Invalid</button>
+<!-- SHEET 03 -->
+<section class="sheet" data-label="The Validity Test" data-short="Validity" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>The Validity Test: logic’s job</h3>
+    <p>Once you’ve checked whether an argument’s premises are true (which belongs to the relevant subject matter), you turn to the second test: Is the reasoning valid?</p>
+    <div class="def"><div class="def-h">Definition · Valid</div><div class="def-b"><p>An argument is <strong>valid</strong> when it is impossible for the premises to be true and the conclusion to be false.</p></div></div>
+    <p>This doesn’t mean the premises <em>are</em> true; it just means that, if they were, the conclusion would have to follow.</p>
+    <p>One way to understand validity is to put yourself in a logical “what if” mindset:</p>
+    <p>“Suppose the premises are true, even if they aren’t in real life. Would the conclusion have to be true as well?”</p>
+    <p>If yes, the argument is <strong>valid</strong>.<br>If no, the argument is <strong>invalid</strong>.</p>
+    <hr class="rule">
+    <h3>Validity is about structure, not content</h3>
+    <p>Think of validity like the blueprint of a building. If the structure is sound, then any materials (true or false content) placed into it will behave predictably. If the structure is flawed, even good materials can’t save it.</p>
+    <p>For example:</p>
+    <ol>
+      <li>All X are Y.</li>
+      <li>Z is an X.</li>
+      <li>Therefore, Z is a Y.</li>
+    </ol>
+    <p>That’s a valid <strong>form</strong>: any content you substitute will preserve the structure. Try this out. Replace each letter with literally anything you want (mammals, Ancient Rome, aliens from outer space) and you will find that as long as you replace each letter the same way, the argument is always valid (even if the premises are false). Here is an example. I’ve put the letters from above in parentheses so that you can see how I replaced them.</p>
+    <ol>
+      <li>All cats (X) are mammals (Y).</li>
+      <li>Jane (Z) is a cat (X).</li>
+      <li>Therefore, Jane (Z) is a mammal (Y).</li>
+    </ol>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Form, not content</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Invalid Arguments and Validity →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="0" data-fb="Right. The form is valid, and both premises are actually true &mdash; so this argument passes both tests. That's what makes it sound." data-hint="Are the premises true in real life this time, not just structurally valid?">
-    <div class="widget-row-prompt">4. All cats are mammals. Jane is a cat. Therefore, Jane is a mammal.</div>
-    <div class="widget-options">
-      <button data-choice="0">Sound</button>
-      <button data-choice="1">Valid but not sound</button>
-      <button data-choice="2">Invalid</button>
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Invalid Arguments and Validity" data-short="Invalid" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Invalid: “the conclusion doesn’t follow”</h3>
+    <p>When an argument is invalid, the conclusion <strong>doesn’t logically follow</strong> from the premises, even if the conclusion itself happens to be true.</p>
+    <ol>
+      <li>All cats are mammals.</li>
+      <li>My dog is a mammal.</li>
+      <li>Therefore, my dog is a cat.</li>
+    </ol>
+    <p>Here, all the statements are true, but the conclusion doesn’t follow from the premises. The reasoning is flawed, so the argument is <strong>invalid</strong>. You can easily see this by changing the categories into capital letters: X for cats, Y for mammals, and D for dog.</p>
+    <ol>
+      <li>All X are Y.</li>
+      <li>D is a Y.</li>
+      <li>Therefore D is an X.</li>
+    </ol>
+    <p>Even if premises 1 and 2 are true, they don’t support the truth of 3. In other words, 3 could still be false. So this argument is invalid.</p>
+    <hr class="rule">
+    <h3>Final thought: what validity really means</h3>
+    <p>In logic, <strong>validity</strong> is the heart of what we study. It’s not about whether the premises are <em>actually</em> true; that’s the work of science, history, ethics, and other disciplines. Validity asks a different question:</p>
+    <blockquote><p><strong>If</strong> the premises were true, would the conclusion have to be true too?</p></blockquote>
+    <p>If the answer is yes, the argument is <strong>valid</strong>. It means the reasoning is <strong>airtight</strong>: the structure leaves no room for the conclusion to be false if the premises are true.</p>
+    <p>This is what makes logic powerful. It doesn’t give us truth by itself. It gives us the <strong>rules for preserving truth</strong>. If we start with truth and reason validly, we can trust our conclusions. But even when premises are uncertain or false, logic still helps us see whether the argument itself is structurally sound.</p>
+    <p>So when we study logic, we’re studying the <strong>form of good reasoning</strong>: the blueprint that turns true ideas into conclusions we can rely on.</p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>When the conclusion doesn’t follow</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="d1"></div><div data-q="d2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Apply this lesson’s two tests to each syllogism below.</p>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Sound, valid but not sound, or invalid?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Test four more</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>What can and cannot happen</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The fruit trees</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The graduates</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The dolphins</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>An argument is <strong>sound</strong> when it passes two tests: it is <strong>valid</strong>, and all its premises are <strong>true</strong>. A syllogism can fail by having a false premise, by being invalid, or both.</p>
+    <p>Logic sets aside the true premises test, because the truth of premises belongs to the subject matter (chemistry, history, ethics, and so on). Logic studies <strong>validity</strong>: whether, if the premises were true, the conclusion would have to be true. Validity depends on form, not content, and an invalid argument can still happen to have a true conclusion.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w02-assignment-taking-arguments-apart.html"><b>Week 2 Assignment · Taking Arguments Apart →</b><span>Break down a real argument, name its kind, and test syllogisms of your own. Ends in a PDF you upload.</span></a>
+      <div><b>Week 2 Quiz</b><span>Questions on the parts of arguments, identifying them, three kinds of reasoning, and the two tests.</span></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 1.03a<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16322" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 1.02c-1.03a &rarr;</a></div>
-</div>
-<div style="margin: 16px 0 0 0; text-align:center;">
-  <a href="https://optimaoaoteam.instructure.com/courses/227/quizzes/2650" target="_top" style="display:inline-block; background:#0E1C42; color:#fff; padding:10px 22px; border-radius:6px; text-decoration:none; font-size:15px;">Continue to this week's wrap-up &rarr;</a>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w02-1.03a', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 1.03a · The Two Tests of a Sound Argument',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'A syllogism has all true premises, but its conclusion does not follow from them. Which test does it fail?', opts:[
+      ['The true premises test', 0, 'The premises are true here, so this test is passed.'],
+      ['The validity test', 1, 'Right. The premises are true, so the true premises test is passed. The conclusion does not follow, so validity fails.'],
+      ['Both tests', 0, 'Only one test fails. True premises pass the first test.'],
+      ['Neither test', 0, 'A conclusion that does not follow fails the validity test.'] ] },
+    a2: { type:'mc', n:'2', prompt:'What must an argument have to be sound?', opts:[
+      ['True premises, whether or not the reasoning is valid', 0, 'True premises with invalid reasoning pass only one test.'],
+      ['Valid reasoning, whether or not the premises are true', 0, 'Valid reasoning from a false premise passes only one test. It is valid but not sound.'],
+      ['Valid reasoning and all true premises', 1, 'Yes. Sound means passing both tests.'],
+      ['A true conclusion', 0, 'A true conclusion is not enough. An argument can have a true conclusion and still fail one or both tests.'] ] },
+    b1: { type:'sort', prompt:'Which field would you turn to in order to check whether each premise is true?', cats:['Chemistry','History','Ethics or philosophy'], items:[
+      ['“Table salt dissolves in water.”', 0, 'Right. This is a claim about matter and its properties, which chemistry examines.', 'Is this a claim about substances, past events, or right and wrong?'],
+      ['“The French Revolution began before Napoleon took power.”', 1, 'Right. This is settled with historical evidence.', 'Is this a claim about substances, past events, or right and wrong?'],
+      ['“It is wrong to break a promise just because it is inconvenient.”', 2, 'Right. This is a moral claim, which ethics and philosophy examine.', 'Is this a claim about substances, past events, or right and wrong?'] ] },
+    b2: { type:'mc', n:'2', prompt:'Why does logic set aside the true premises test?', opts:[
+      ['Because true premises are unimportant to a good argument.', 0, 'The lesson says the opposite: logic sets the test aside “not because truth is unimportant.”'],
+      ['The truth of premises belongs to the subject matter, and logic focuses on whether the conclusion follows.', 1, 'Right. Truth matters, but other disciplines assess it.'],
+      ['Because premises can never be false in a syllogism.', 0, 'Premises can be false. Many bad arguments have false premises.'],
+      ['Because logic can already tell which premises are false.', 0, 'Logic cannot tell this alone. Checking premises takes the relevant field.'] ] },
+    c1: { type:'mc', n:'1', prompt:'Use the form “All X are Y. Z is an X. Therefore, Z is a Y.” Let X be planets, Y be cheeses, and Z be Venus. What is true of the resulting argument?', opts:[
+      ['It is invalid, because its premises are false.', 0, 'False premises do not make a valid form invalid. Validity asks what would follow if the premises were true.'],
+      ['It is sound, because the form is correct.', 0, 'Sound requires true premises as well as valid form. These premises are false.'],
+      ['It is neither valid nor invalid, because planets are not cheeses.', 0, 'Any argument is either valid or invalid. The content does not change the form.'],
+      ['It is valid, even though its premises are false.', 1, 'Right. Validity depends on the form, not the content. If the premises were true, the conclusion would have to be.'] ] },
+    c2: { type:'mc', n:'2', prompt:'What does validity guarantee?', opts:[
+      ['That the premises are in fact true.', 0, 'Validity does not say whether the premises are true.'],
+      ['That the conclusion is in fact true.', 0, 'A valid argument with a false premise can have a false conclusion.'],
+      ['That the argument is persuasive.', 0, 'Persuasiveness is a different matter from validity.'],
+      ['If the premises were true, the conclusion would have to be true.', 1, 'Yes. That is what it means for the reasoning to be airtight.'] ] },
+    d1: { type:'mc', n:'1', prompt:'“All poets are writers. Ana is a writer. Therefore, Ana is a poet.” Which statement is correct?', opts:[
+      ['The argument is sound, because it mentions poets and writers.', 0, 'Soundness requires validity, and this form is invalid.'],
+      ['The argument is valid, because both premises are true.', 0, 'True premises do not make an argument valid. Ask whether the conclusion must follow.'],
+      ['The argument is valid, because the conclusion could be true.', 0, 'A conclusion that could be true is not enough. Validity asks whether it has to be.'],
+      ['The argument is invalid, because Ana could be a writer who is not a poet.', 1, 'Right. The form is “All X are Y. Z is a Y. Therefore, Z is an X,” and it does not guarantee the conclusion.'] ] },
+    d2: { type:'mc', n:'2', prompt:'Can an invalid argument have a true conclusion?', opts:[
+      ['Yes, but only if all the premises are false.', 0, 'The premises can be true or false. What makes it invalid is that the conclusion does not follow.'],
+      ['Yes. The conclusion may be true, but it does not follow from the premises.', 1, 'Right. Invalid means the conclusion does not follow, not that it is false.'],
+      ['No. A true conclusion makes any argument valid.', 0, 'Validity is about whether the conclusion follows, not whether it happens to be true.'],
+      ['No. An invalid argument always has a false conclusion.', 0, 'The lesson points out that the conclusion of an invalid argument can happen to be true.'] ] },
+    g1: { type:'sort', prompt:'Apply the two tests to each syllogism.', cats:['Sound','Valid but not sound','Invalid'], items:[
+      ['“All birds are reptiles. Owls are birds. Therefore, owls are reptiles.”', 1, 'Right. The form is valid: if the premises were true, the conclusion would follow. But “all birds are reptiles” is false, so it fails the true premises test.', 'Check the structure first, assuming the premises are true. Then check whether the premises are actually true.'],
+      ['“All dogs are animals. My cat is an animal. Therefore, my cat is a dog.”', 2, 'Right. Both premises are true, but they don’t support the conclusion. Being an animal doesn’t make my cat a dog. It fails the validity test.', 'Swap in letters: All X are Y; Z is a Y; therefore Z is an X. Does that structure guarantee the conclusion?'],
+      ['“All cupcakes are machines. All robots are machines. Therefore, all robots are cupcakes.”', 2, 'Right. The first premise is false, and the conclusion does not follow even if both premises were true: sharing a category does not make robots cupcakes. It fails both tests, which makes it invalid.', 'Letters: All X are Y; all Z are Y; therefore all Z are X. Would the conclusion have to follow?'],
+      ['“All cats are mammals. Jane is a cat. Therefore, Jane is a mammal.”', 0, 'Right. The form is valid, and both premises are actually true, so the argument passes both tests. That is what makes it sound.', 'Are the premises true in real life this time, not just structurally valid?'] ] },
+    g2: { type:'sort', prompt:'Four more. Check the structure, then the truth of the premises.', cats:['Sound','Valid but not sound','Invalid'], items:[
+      ['“All oaks are trees. All trees are plants. Therefore, all oaks are plants.”', 0, 'Right. If the premises were true, the conclusion would have to be, and both premises are in fact true.', 'Does the conclusion have to follow, and are the premises true?'],
+      ['“All squares are circles. All circles are shapes. Therefore, all squares are shapes.”', 1, 'Right. The reasoning is valid, but “all squares are circles” is false. The conclusion happens to be true, but the argument is not sound.', 'Assume the premises are true. Would the conclusion follow? Then check the premises.'],
+      ['“All lions are cats. All tigers are cats. Therefore, all lions are tigers.”', 2, 'Right. Both premises are true and the conclusion is false, so the conclusion cannot follow. Being cats does not make lions tigers.', 'Can the premises be true while the conclusion is false?'],
+      ['“All roses are flowers. Some flowers are red. Therefore, some roses are red.”', 2, 'Right. Everything here happens to be true, but the premises do not guarantee the conclusion. The red flowers could all be other kinds of flower.', 'Could the red flowers all be something other than roses?'] ] },
+    g3: { type:'mc', n:'3', prompt:'Which of these is possible?', opts:[
+      ['A sound argument with a false conclusion', 0, 'A sound argument is valid with true premises, so its conclusion must be true.'],
+      ['A valid argument with all true premises and a false conclusion', 0, 'This is exactly what validity rules out.'],
+      ['A sound argument with a false premise', 0, 'Sound requires all true premises.'],
+      ['A valid argument with a false conclusion', 1, 'Right. If a premise is false, a valid argument can lead to a false conclusion. Validity only rules out true premises with a false conclusion.'] ] },
+    w1: { type:'worked', setup:'“All fruits grow on trees. All apples are fruits. Therefore, all apples grow on trees.”', steps:[
+      { prompt:'Assume both premises are true. Does the conclusion have to follow?', row:1, opts:[
+        ['Yes', 1, 'Right. If every fruit grows on trees and every apple is a fruit, every apple grows on trees.'],
+        ['No', 0, 'The apples are inside the fruits, and the fruits are inside the things that grow on trees. The conclusion must follow.'] ] },
+      { prompt:'Are both premises actually true?', row:1, opts:[
+        ['No', 1, 'Right. “All fruits grow on trees” is false: strawberries and watermelons do not.'],
+        ['Yes', 0, 'Think of a fruit that grows on a vine or close to the ground.'] ] },
+      { prompt:'What is the verdict?', opts:[
+        ['Invalid', 0, 'The conclusion does follow from the premises, so the reasoning is valid.'],
+        ['Sound', 0, 'Sound needs true premises as well as valid reasoning.'],
+        ['Valid but not sound', 1, 'Yes. It passes the validity test and fails the true premises test.'] ] } ],
+      solution:'<ol><li>The form is “All X are Y. All Z are X. Therefore, all Z are Y.” If the premises were true, the conclusion would have to be, so the argument is <strong>valid</strong>.</li><li>“All fruits grow on trees” is <strong>false</strong>. Strawberries do not.</li><li>It passes the validity test and fails the true premises test, so it is <strong>valid but not sound</strong>.</li></ol>' },
+    w2: { type:'worked', setup:'“All doctors are college graduates. Maya is a college graduate. Therefore, Maya is a doctor.”', steps:[
+      { prompt:'Write the form with letters. Which is it?', opts:[
+        ['All X are Y. All Y are Z. Therefore, all X are Z.', 0, 'This form has two “All” premises. Here the second premise is about one person.'],
+        ['All X are Y. Z is a Y. Therefore, Z is an X.', 1, 'Right. Doctors are X, college graduates are Y, and Maya is Z.'],
+        ['All X are Y. Z is an X. Therefore, Z is a Y.', 0, 'This is the valid form. In this argument, Maya is placed in the larger group, not the smaller one.'] ] },
+      { prompt:'Suppose both premises are true. Could Maya fail to be a doctor?', row:1, opts:[
+        ['No', 0, 'Being a college graduate does not make someone a doctor. Think of other graduates.'],
+        ['Yes', 1, 'Right. She could be a college graduate who is a teacher or an engineer.'] ] },
+      { prompt:'What is the verdict?', opts:[
+        ['Sound, because the premises are true', 0, 'True premises are only half of soundness. The argument must also be valid.'],
+        ['Valid but not sound', 0, 'It is not valid, because the premises can be true while the conclusion is false.'],
+        ['Invalid, so it cannot be sound', 1, 'Yes. The conclusion does not follow, so the argument fails the validity test.'] ] } ],
+      solution:'<ol><li>The form is “All X are Y. Z is a Y. Therefore, Z is an X.”</li><li>Even if both premises are true, Maya could be a college graduate who is not a doctor, so the conclusion does not have to follow.</li><li>The argument is <strong>invalid</strong>. An invalid argument cannot be sound, however true its premises are.</li></ol>' },
+    w3: { type:'worked', setup:'“All dolphins are fish. All fish live in water. Therefore, all dolphins live in water.”', steps:[
+      { prompt:'Is the conclusion true?', row:1, opts:[
+        ['No', 0, 'Dolphins live in the sea, so the conclusion is true.'],
+        ['Yes', 1, 'Right. Dolphins do live in water.'] ] },
+      { prompt:'Does a true conclusion make the argument sound?', row:1, opts:[
+        ['Yes. If the conclusion is true, the argument is good.', 0, 'The lesson warns that a true conclusion does not make an argument good.'],
+        ['No. Both tests apply to the premises and the reasoning, not to the conclusion alone.', 1, 'Right. A true conclusion can come from false premises or bad reasoning.'] ] },
+      { prompt:'Check the two tests. What is the verdict?', opts:[
+        ['Sound: the reasoning is valid and the conclusion is true.', 0, 'Soundness needs every premise to be true. Dolphins are not fish.'],
+        ['Invalid: the conclusion does not follow from the premises.', 0, 'If both premises were true, the conclusion would have to follow.'],
+        ['Valid but not sound: the reasoning is valid, but “all dolphins are fish” is false.', 1, 'Yes. Dolphins are mammals, so the first premise is false.'] ] } ],
+      solution:'<ol><li>The conclusion is <strong>true</strong>: dolphins live in water.</li><li>That does not make the argument good. The tests are applied to the premises and the reasoning.</li><li>The reasoning is valid, but “All dolphins are fish” is false (dolphins are mammals). The argument is <strong>valid but not sound</strong>.</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

@@ -1,195 +1,266 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.02a Relevance</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Relevance</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 4</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.02a</b> · Fallacies of Relevance</div>
+    <h1>Relevance</h1>
+    <p class="focus">A premise is relevant if it helps show why the conclusion should be accepted. Fallacies of relevance offer reasons that only sound like support.</p>
+    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">6 sheets</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: a relevant premise connects to the conclusion; an irrelevant premise does not">
+    <svg viewBox="0 0 360 210">
+      <rect x="10" y="14" width="160" height="62" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="90" y="34" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F" letter-spacing="1.5">RELEVANT</text>
+      <text x="90" y="52" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">Verified projections</text>
+      <text x="90" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">of his tax plan</text>
+      <rect x="190" y="14" width="160" height="62" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+      <text x="270" y="34" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A" letter-spacing="1.5">IRRELEVANT</text>
+      <text x="270" y="52" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">All the young people</text>
+      <text x="270" y="68" text-anchor="middle" font-family="EB Garamond, serif" font-size="14" fill="#0E1C42">are voting for him</text>
+      <path d="M90 78 L160 132" stroke="#67308F" stroke-width="2.5" fill="none"/>
+      <path d="M150 124 L162 134 L146 136" stroke="#67308F" stroke-width="2.5" fill="none"/>
+      <path d="M270 78 L228 106" stroke="#B5620A" stroke-width="2.5" stroke-dasharray="6 5" fill="none"/>
+      <path d="M236 92 L252 108 M252 92 L236 108" stroke="#B5620A" stroke-width="2.5" fill="none" transform="translate(-14 4)"/>
+      <rect x="70" y="140" width="220" height="56" fill="#fff" stroke="#0E1C42" stroke-width="2"/>
+      <text x="180" y="162" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#36405A" letter-spacing="1.5">CONCLUSION</text>
+      <text x="180" y="184" text-anchor="middle" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">Vote for Johnson.</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define a relevant premise.</li>
+      <li>Explain how an irrelevant premise can persuade without supporting.</li>
+      <li>Judge how relevant a premise is to a given conclusion.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–02 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 03 · Guided practice</b><span>Weigh relevance and sort premises, with feedback</span></div>
+      <div><b>Sheet 04 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · What Is Relevance? →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="What Is Relevance?" data-short="Relevance" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>There are so many fallacies out there that it would be impossible to list them all. Instead, we will group them under three general headings over the next three lessons. Some arguments are fallacies because their premises are <em>irrelevant</em>. Some are fallacies because their language is <em>ambiguous</em>. Some are fallacies because their premises make an inappropriate <em>presumption</em>.</p>
+    <p>We will start by clarifying the first kind. In order for an argument to be sound, its premises must be <em>relevant</em>. But what is relevance?</p>
+    <h3>What Is Relevance?</h3>
+    <p>In a good argument, the premises should offer genuine support for the conclusion. That means they must be <em>relevant</em>: connected in a meaningful way to what the argument is trying to prove.</p>
+    <p>A premise is relevant if it helps show why the conclusion should be accepted.</p>
+    <p>If a premise fails to do this, if it has no bearing on whether the conclusion is true, then the reasoning has gone off track.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Is it relevant?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Irrelevant Premises →</button></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+</section>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 4</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.02a Relevance</div>
-  </div>
-</div>
-
-<div class="lesson-body">
-
-<p>There are so many fallacies out there that it would be impossible to list them all. Instead, we will group them under three general headings over the next three lessons. Some arguments are fallacies because their premises are&nbsp;<em>irrelevant</em>. Some are fallacies because their language is&nbsp;<em>ambiguous.&nbsp;</em>Some are fallacies because their premises make an inappropriate&nbsp;<em>presumption</em>.</p>
-<p>We will start by clarifying the first kind. In order for an argument to be sound, its premises must be&nbsp;<em>relevant.&nbsp;</em>But what is relevance?</p>
-<h3>What Is Relevance?</h3>
-<p>In a good argument, the premises should offer genuine support for the conclusion. That means they must be <em>relevant</em>—connected in a meaningful way to what the argument is trying to prove.</p>
-<p>A premise is relevant if it helps show why the conclusion should be accepted.</p>
-<p>If a premise fails to do this—if it has no bearing on whether the conclusion is true—then the reasoning has gone off track.</p>
-<hr>
-<h3>Irrelevant Premises: The Heart of Fallacies of Relevance</h3>
-<p>Fallacies of relevance happen when someone gives a reason that <em>sounds like</em> it supports the conclusion but actually doesn’t. It may distract, manipulate, or appeal to emotion—but it doesn’t offer real support.</p>
-<p><em>Example:</em></p>
-<p style="padding-left: 40px;">“You should vote for Johnson—all the young people are.”</p>
-<p>This premise might make the speaker feel better about voting for Johnson or (more likely) feel worse about voting <em>against</em> Johnson, but it doesn’t actually show that voting for Johnson is a good idea. The conclusion might be true, but the reason given is irrelevant.</p>
-<hr>
-<h3>Why Relevance Matters</h3>
-<p>When premises are irrelevant, the argument becomes misleading. It can persuade without providing a reason. This is the very definition of a fallacy.</p>
-<p>In the next few lessons, we’ll look at some of the most common ways arguments fail the relevance test—including personal attacks, appeals to popularity or emotion, and intentional misdirection.</p>
-<p>Learning to spot these patterns helps you stay focused on what really matters: <strong>Do the reasons given actually support the conclusion?</strong></p>
-
-<div class="optima-widget ow-scale">
-  <div class="widget-kicker">&#9889; WEIGH THE RELEVANCE</div>
-  <div class="widget-question">For each pair, how relevant is the premise to the conclusion it's supposed to support?</div>
-
-  <div class="widget-row" data-correct="0" data-fb="Right. What other people are doing tells you nothing about whether Johnson is actually a good choice &mdash; this is not relevant at all." data-hint="Does knowing what young people are doing tell you anything about whether Johnson is a good choice?">
-    <div class="widget-row-prompt">Premise: &ldquo;All the young people are voting for Johnson.&rdquo; Conclusion: &ldquo;You should vote for Johnson.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Not relevant at all</button>
-      <button data-choice="1">Barely relevant</button>
-      <button data-choice="2">Somewhat relevant</button>
-      <button data-choice="3">Mostly relevant</button>
-      <button data-choice="4">Highly relevant</button>
+<!-- SHEET 02 -->
+<section class="sheet" data-label="Irrelevant Premises" data-short="Irrelevant" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Irrelevant Premises: The Heart of Fallacies of Relevance</h3>
+    <p>Fallacies of relevance happen when someone gives a reason that <em>sounds like</em> it supports the conclusion but actually doesn’t. It may distract, manipulate, or appeal to emotion, but it doesn’t offer real support.</p>
+    <p><em>Example:</em></p>
+    <span class="ex">“You should vote for Johnson. All the young people are.”</span>
+    <p>This premise might make the speaker feel better about voting for Johnson or (more likely) feel worse about voting <em>against</em> Johnson, but it doesn’t actually show that voting for Johnson is a good idea. The conclusion might be true, but the reason given is irrelevant.</p>
+    <hr class="rule">
+    <h3>Why Relevance Matters</h3>
+    <p>When premises are irrelevant, the argument becomes misleading. It can persuade without providing a reason. This is the very definition of a fallacy.</p>
+    <p>In the next few lessons, we’ll look at some of the most common ways arguments fail the relevance test, including personal attacks, appeals to popularity or emotion, and intentional misdirection.</p>
+    <p>Learning to spot these patterns helps you stay focused on what really matters: <strong>Do the reasons given actually support the conclusion?</strong></p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Where it goes wrong</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
     </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Guided Practice →</button></div>
   </div>
+</section>
 
-  <div class="widget-row" data-correct="4" data-fb="Right. Independently verified evidence about the actual effect of his policy speaks directly to whether voting for him is a good idea." data-hint="Does this premise speak to the actual outcome of voting for Johnson, or to something else entirely?">
-    <div class="widget-row-prompt">Premise: &ldquo;Johnson's tax plan has independently verified projections showing it would reduce the deficit.&rdquo; Conclusion: &ldquo;You should vote for Johnson.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Not relevant at all</button>
-      <button data-choice="1">Barely relevant</button>
-      <button data-choice="2">Somewhat relevant</button>
-      <button data-choice="3">Mostly relevant</button>
-      <button data-choice="4">Highly relevant</button>
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Weigh the relevance: the vote</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
     </div>
-  </div>
-
-  <div class="widget-row" data-correct="3" data-fb="Right. Years on a city council is real, on-topic evidence of governing experience &mdash; not certain proof he'd govern well, but clearly bearing on the question." data-hint="Council experience isn't proof of anything, but does it at least bear on the question of governing experience?">
-    <div class="widget-row-prompt">Premise: &ldquo;Johnson has served two terms on the city council.&rdquo; Conclusion: &ldquo;Johnson has some relevant governing experience.&rdquo;</div>
-    <div class="widget-options">
-      <button data-choice="0">Not relevant at all</button>
-      <button data-choice="1">Barely relevant</button>
-      <button data-choice="2">Somewhat relevant</button>
-      <button data-choice="3">Mostly relevant</button>
-      <button data-choice="4">Highly relevant</button>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Weigh the relevance: the tax plan</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
     </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Weigh the relevance: the council</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Relevant or irrelevant?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g4"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Worked Problems →</button></div>
   </div>
+</section>
 
-  <button class="widget-reset">Reset</button>
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The bike lane</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The novel</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The winning streak</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>A premise is <strong>relevant</strong> if it helps show why the conclusion should be accepted. A fallacy of relevance gives a reason that sounds like support but has no bearing on whether the conclusion is true.</p>
+    <p>The conclusion of such an argument might still be true, but the reason given is irrelevant, so the argument persuades without providing a reason. The question to keep asking is whether the reasons given actually support the conclusion.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w04-2.02b-the-ad-hominem-fallacy.html"><b>Lesson 2.02b · The Ad Hominem Fallacy →</b><span>When an argument attacks the person instead of the reasons.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.02a<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16332" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.02a-c &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w04-2.02a', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.02a · Relevance',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'Which of these premises is relevant to the conclusion “The library should extend its hours”?', opts:[
+      ['The library’s building is very old.', 0, 'The age of the building does not bear on whether longer hours are a good idea.'],
+      ['Sign-in records show the library is full every evening until closing time.', 1, 'Yes. Heavy use right up to closing bears directly on whether longer hours would be used.'],
+      ['The mayor often says that libraries are wonderful.', 0, 'A general compliment does not help show that these hours should change.'],
+      ['Other towns’ libraries are open late.', 0, 'What other towns do is not a reason about this library’s need.'] ] },
+    a2: { type:'mc', n:'2', prompt:'What does the lesson say a premise must do to count as relevant?', opts:[
+      ['Make the speaker feel more confident.', 0, 'A premise can raise a speaker’s confidence while having no bearing on the conclusion.'],
+      ['Help show why the conclusion should be accepted.', 1, 'Right. Relevance means connection to what the argument is trying to prove.'],
+      ['Be something that most people already believe.', 0, 'Popular belief is not the same as connection to the conclusion.'],
+      ['Be stated in more than one sentence.', 0, 'Length has nothing to do with relevance.'] ] },
+    b1: { type:'mc', n:'1', prompt:'Why does “All the young people are voting for Johnson” fail to support “You should vote for Johnson”?', opts:[
+      ['Because the claim about young people is false.', 0, 'The lesson makes no claim that it is false. The fault is that it has no bearing on whether Johnson is a good choice.'],
+      ['Because it says nothing about whether voting for Johnson is a good idea.', 1, 'Yes. It may make the speaker feel better about the choice, but it gives no reason that bears on the conclusion.'],
+      ['Because young people are too inexperienced to vote well.', 0, 'The lesson does not say this. The issue is relevance, not the voters’ ability.'],
+      ['Because the argument has only one premise.', 0, 'A single premise can support a conclusion. What matters is whether it is relevant.'] ] },
+    b2: { type:'mc', n:'2', prompt:'Which statement about irrelevant premises matches the lesson?', opts:[
+      ['The conclusion must be false if the premise is irrelevant.', 0, 'The lesson says the conclusion might be true, but the reason given is irrelevant.'],
+      ['A conclusion can be true even though the premise offered for it is irrelevant.', 1, 'Right. Irrelevance is a flaw in the support, not proof that the conclusion is false.'],
+      ['An irrelevant premise always has to be an insult.', 0, 'Irrelevant premises take many forms, including appeals to popularity, emotion, and misdirection.'],
+      ['An irrelevant premise makes the argument stronger if it is persuasive.', 0, 'Persuasion without a reason is what makes the argument misleading, not stronger.'] ] },
+    g1: { type:'mc', n:'1', prompt:'Premise: “All the young people are voting for Johnson.” Conclusion: “You should vote for Johnson.” How relevant is the premise?', row:true, opts:[
+      ['Not relevant at all', 1, 'Right. What other people are doing tells you nothing about whether Johnson is actually a good choice.'],
+      ['Barely relevant', 0, 'It is less than that. Does knowing what young people are doing tell you anything about whether Johnson is a good choice?'],
+      ['Somewhat relevant', 0, 'No. The premise says nothing about Johnson’s record or plans, so it does not even partly support the conclusion.'],
+      ['Mostly relevant', 0, 'No. A premise is mostly relevant when it speaks to the merits of the choice, and this one does not.'],
+      ['Highly relevant', 0, 'No. It does not speak to the merits of Johnson at all.'] ] },
+    g2: { type:'mc', n:'2', prompt:'Premise: “Johnson’s tax plan has independently verified projections showing it would reduce the deficit.” Conclusion: “You should vote for Johnson.” How relevant is the premise?', row:true, opts:[
+      ['Not relevant at all', 0, 'No. Verified evidence about the actual effect of his policy speaks directly to whether voting for him is a good idea.'],
+      ['Barely relevant', 0, 'It is more than that. Does this premise speak to the actual outcome of voting for Johnson?'],
+      ['Somewhat relevant', 0, 'It is more than that. Independently verified evidence about a policy is a direct reason to support the person proposing it.'],
+      ['Mostly relevant', 0, 'Close, but it is stronger than that. The evidence speaks directly to the merits of his plan.'],
+      ['Highly relevant', 1, 'Right. Independently verified evidence about the actual effect of his policy speaks directly to whether voting for him is a good idea.'] ] },
+    g3: { type:'mc', n:'3', prompt:'Premise: “Johnson has served two terms on the city council.” Conclusion: “Johnson has some relevant governing experience.” How relevant is the premise?', row:true, opts:[
+      ['Not relevant at all', 0, 'No. Two terms on a city council is exactly the kind of fact that bears on governing experience.'],
+      ['Barely relevant', 0, 'It is more than that. Council experience is not proof of anything, but does it at least bear on the question of governing experience?'],
+      ['Somewhat relevant', 0, 'It is stronger than that. Time on a city council is real, on-topic evidence of governing experience.'],
+      ['Mostly relevant', 1, 'Right. Two terms on a city council is real, on-topic evidence of governing experience. It is not certain proof he would govern well, but it clearly bears on the question.'],
+      ['Highly relevant', 0, 'Not quite that strong on this scale. It shows he has held one local office, which bears directly on the question, but it is a single fact about his record rather than the full picture.'] ] },
+    g4: { type:'sort', prompt:'Conclusion: “Our school should start later in the morning.” Sort each premise.', cats:['Relevant', 'Irrelevant'], items:[
+      ['“Attendance records show first-period absences are the highest of the day.”', 0, 'Right. A pattern in who is missing the earliest class bears on whether the start time is a problem.', 'Does this premise connect to whether the start time should change?'],
+      ['“The principal drives a red car.”', 1, 'Right. The principal’s car has no bearing on the school’s start time.', 'Would knowing this change whether a later start is a good idea?'],
+      ['“Surveys of our students show most get less sleep on school nights than they report needing.”', 0, 'Right. Sleep and the start time are directly connected to the conclusion.', 'Does this premise bear on the effect of an early start?'],
+      ['“The superintendent will be upset if we do not change it.”', 1, 'Right. How someone will feel is pressure, not a reason about the start time.', 'Is this a reason about the start time, or about someone’s reaction?'],
+      ['“Most other schools in the county have not changed their start times.”', 1, 'Right. What others have or have not done does not show what is best for this school.', 'Does what others have done show what is best here?'] ] },
+    w1: { type:'worked', setup:'Conclusion: “The town should build a bike lane on Harbor Street.” Three premises are offered. (1) The mayor rides a bike to work. (2) Crash reports show most cyclist injuries on Harbor Street happen where there is no lane. (3) A bike lane would look nice.', steps:[
+      { prompt:'Which premise is clearly relevant?', opts:[
+        ['The mayor rides a bike to work.', 0, 'The mayor’s habits do not show that this street needs a lane.'],
+        ['Crash reports show most cyclist injuries happen where there is no lane.', 1, 'Yes. It speaks to the safety problem a lane would address.'],
+        ['A bike lane would look nice.', 0, 'Appearance is not a reason about safety or need.'] ] },
+      { prompt:'Which premises are irrelevant to whether the street needs a lane?', row:1, opts:[
+        ['(1) and (3)', 1, 'Right. The mayor’s habit is about the mayor, and appearance is not a reason about need or safety.'],
+        ['(1) only', 0, 'Check (3) as well: does how a lane looks bear on whether the street needs one?'],
+        ['(2) and (3)', 0, '(2) is the crash evidence, which bears directly on the conclusion.'] ] },
+      { prompt:'What follows about the argument?', opts:[
+        ['It has one relevant premise, so it has some support, and two premises that add none.', 1, 'Right. The crash reports support the conclusion. The others do not help show it.'],
+        ['It has no support, since two of the premises are irrelevant.', 0, 'One premise is relevant, so the argument has some support.'],
+        ['It has full support, since a majority of its premises are true.', 0, 'Truth is not relevance, and the irrelevant premises add nothing.'] ] } ],
+      solution:'<ol><li><strong>Relevant:<\/strong> crash reports about cyclist injuries where there is no lane.<\/li><li><strong>Irrelevant:<\/strong> the mayor’s habit (about the mayor, not the street) and that a lane would look nice (appearance, not need or safety).<\/li><li>The argument has some support from one relevant premise. The other two add nothing to it.<\/li><\/ol>' },
+    w2: { type:'worked', setup:'A friend says: “You should read this novel. The author is very handsome.”', steps:[
+      { prompt:'What is the conclusion?', opts:[
+        ['The author is very handsome.', 0, 'This is the reason offered, not the claim the reason is meant to support.'],
+        ['You should read this novel.', 1, 'Right. This is what the friend wants you to accept.'],
+        ['The novel is long.', 0, 'Nothing in the statement says this.'] ] },
+      { prompt:'Is the premise relevant?', row:1, opts:[
+        ['Yes. Attractive people write good books.', 0, 'There is no connection between how an author looks and the quality of a book.'],
+        ['No. The author’s looks have no bearing on whether the novel is worth reading.', 1, 'Right. It might make the novel feel more appealing, but it does not show the book is good.'] ] },
+      { prompt:'Which premise would be relevant?', opts:[
+        ['“The author lives in the same city as you.”', 0, 'Where the author lives has no bearing on whether the book is worth reading.'],
+        ['“The author has written four other novels.”', 0, 'This is about the author’s output, not the quality of this book.'],
+        ['“The plot keeps you guessing, and reviewers praise its characters.”', 1, 'Yes. It speaks to what you would be reading.'] ] } ],
+      solution:'<ol><li><strong>Conclusion:<\/strong> you should read the novel.<\/li><li>The premise (the author’s looks) is <strong>irrelevant<\/strong>. It does not bear on the novel’s quality.<\/li><li>A relevant premise speaks to the book: its plot and what reviewers say about its characters.<\/li><\/ol>' },
+    w3: { type:'worked', setup:'Premise: “The team has won nine games in a row.” Two conclusions are offered, A: “The team is on a winning streak,” and B: “The team’s coach is a good person.”', steps:[
+      { prompt:'Is the premise relevant to conclusion A?', row:1, opts:[
+        ['Yes. Nine wins in a row is a winning streak.', 1, 'Right. The premise speaks directly to the conclusion.'],
+        ['No. It only reports the past.', 0, 'A winning streak is made of past wins. The premise is what the conclusion is about.'] ] },
+      { prompt:'Is the premise relevant to conclusion B?', row:1, opts:[
+        ['Yes. Winning teams have good coaches.', 0, 'Winning might reflect many things, and it says nothing about the coach’s character.'],
+        ['No. Wins say nothing about the coach’s character.', 1, 'Right. The same premise has no bearing on this conclusion.'] ] },
+      { prompt:'What does this show about relevance?', opts:[
+        ['Relevance is a property of a premise by itself.', 0, 'The same premise was relevant to one conclusion and not to the other.'],
+        ['Relevance depends on the relation between a premise and a particular conclusion.', 1, 'Yes. A premise has to be relevant to the conclusion it is offered for.'],
+        ['A true premise is always relevant.', 0, 'The premise is true in both cases, but it is not relevant to B.'] ] } ],
+      solution:'<ol><li>The premise is <strong>relevant<\/strong> to A. Nine wins in a row is a winning streak.<\/li><li>It is <strong>not relevant<\/strong> to B. Wins do not show the coach’s character.<\/li><li>Relevance is a relation between a premise and a particular conclusion, not a property of the premise alone.<\/li><\/ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>

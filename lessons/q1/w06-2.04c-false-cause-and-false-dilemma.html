@@ -1,199 +1,287 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Humanities through Semantics and Logic (Honors) &mdash; Lesson 2.04c The Fallacies of False Cause and False Dilemma</title>
-<style>
-  body { margin:0; padding:0; font-family:"Segoe UI",Roboto,Helvetica,Arial,sans-serif; background:#f4f6fa; }
-  .canvas-frame { max-width:900px; margin:0 auto; background:#ffffff; box-shadow:0 2px 8px rgba(0,0,0,0.08); }
-  .lesson-body { padding:24px 34px; font-size:17px; color:#1a2340; line-height:1.65; }
-  .lesson-body h3, .lesson-body h4 { color:#0e1c42; }
-  .lesson-body blockquote { background:#EEF1F8; border-left:5px solid #0E1C42; border-radius:7px; padding:14px 18px; margin:18px 0; }
-  .lesson-body hr { border:none; border-top:1px solid #D0D9E8; margin:22px 0; }
-  .lesson-body img { max-width:100%; }
-  .lesson-body table { border-collapse:collapse; width:100%; margin:16px 0; }
-  .lesson-body table td, .lesson-body table th { border:1px solid #D0D9E8; padding:8px 12px; text-align:left; }
-  .optima-widget { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 18px 22px; margin: 18px 0; }
-  .widget-kicker { font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px; }
-  .widget-question { font-size: 17px; color: #0E1C42; margin-bottom: 14px; line-height: 1.55; }
-  .widget-row { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 6px; padding: 12px 14px; margin-bottom: 10px; }
-  .widget-row-prompt { font-size: 15px; color: #0E1C42; margin-bottom: 8px; line-height: 1.5; font-style: italic; }
-  .widget-options { display: flex; flex-wrap: wrap; gap: 8px; }
-  .widget-options button { background: #FFFFFF; border: 1.5px solid #D0D9E8; border-radius: 8px; padding: 8px 14px; font-size: 14px; color: #0E1C42; cursor: pointer; transition: all 0.15s; font-family: inherit; }
-  .widget-options button:hover { background: #F4F6FA; border-color: #55C8E8; }
-  .widget-options button.selected { background: #0E1C42; color: #FFFFFF; border-color: #0E1C42; }
-  .widget-options button.correct { background: #D8F0DD; border-color: #2A9D5C; color: #1A6B3D; }
-  .widget-options button.incorrect { background: #FDECEC; border-color: #C0392B; color: #8A1F16; }
-  .widget-feedback { background: #FFFFFF; border-left: 3px solid #C7922C; padding: 10px 14px; font-size: 15px; color: #1a2340; line-height: 1.55; margin: 10px 0; display: none; border-radius: 4px; }
-  .widget-feedback.show { display: block; }
-  .row-feedback { padding: 8px 12px; margin-top: 8px; font-size: 14px; border-radius: 4px; line-height: 1.5; }
-  .row-feedback.correct { background: #D8F0DD; border-left: 3px solid #2A9D5C; color: #1A6B3D; }
-  .row-feedback.incorrect { background: #FDECEC; border-left: 3px solid #C0392B; color: #8A1F16; }
-  .widget-reset { background: transparent; border: 1px solid #C7922C; color: #C7922C; border-radius: 6px; padding: 6px 12px; font-size: 12px; cursor: pointer; font-family: inherit; margin-top: 6px; }
-  .widget-reset:hover { background: #FDF3E3; }
-  .ow-scale .widget-options { justify-content: space-between; }
-  .ow-scale .widget-options button { flex: 1; text-align: center; }
-  .ow-flip { background: #FFFFFF; border: 1px solid #D0D9E8; border-radius: 8px; padding: 18px 20px; cursor: pointer; text-align: center; }
-  .ow-flip .ow-flip-back { display: none; color: #1a2340; }
-  .ow-flip.flipped .ow-flip-front { display: none; }
-  .ow-flip.flipped .ow-flip-back { display: block; }
-</style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>False Cause and False Dilemma</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
 </head>
 <body>
-<div class="canvas-frame">
+<div class="wrap">
 
-<div style="background:#0E1C42; border-bottom:5px solid #55C8E8; padding:22px 34px;">
-  <div style="display:flex; align-items:center; gap:14px; margin-bottom:10px;">
-    <div style="width:52px; height:52px; border-radius:50%; background:#ffffff; display:flex; align-items:center; justify-content:center; flex-shrink:0;">
-      <img src="https://raw.githubusercontent.com/optimaondemand/optima-assets/eeb0b335630058906d52f478028361d352253a93/images/Optima%20Final%20Circle%20-%20Owl%20Only.png" alt="Optima Academy" style="width:50px; height:40px; object-fit:contain;" />
-    </div>
-    <div>
-      <div style="font-size:28px; color:#ffffff; line-height:1.2;">Optima Academy Online</div>
-      <div style="font-size:12px; color:#55c8e8;">An Education Experience Company</div>
-    </div>
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 1 · Module 2 · Week 6</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 2.04c</b> · Fallacies of Presumption</div>
+    <h1>False Cause and False Dilemma</h1>
+    <p class="focus">Two fallacies that oversimplify: one pins an effect on a single earlier event, the other forces a false choice.</p>
+    <div class="chips"><span class="chip">≈ 55 min</span><span class="chip">7 sheets</span></div>
   </div>
-  <div style="font-size:28px; color:#ffffff;">HUMANITIES THROUGH SEMANTICS AND LOGIC (HONORS)</div>
-</div>
+  <figure class="hero-fig" aria-label="Diagram: a false cause based on timing, and a false dilemma that leaves out options">
+    <svg viewBox="0 0 360 210">
+      <g font-family="Source Sans 3, sans-serif" text-anchor="middle">
+        <text x="88" y="20" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.2">FALSE CAUSE</text>
+        <rect x="14" y="30" width="148" height="42" fill="#fff" stroke="#0E1C42" stroke-width="1.8"/>
+        <text x="88" y="56" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Wore the lucky shirt</text>
+        <text x="102" y="101" text-anchor="start" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#36405A">then…</text>
+        <path d="M88 76 V114" stroke="#0E1C42" stroke-width="2"/>
+        <path d="M81 106 L88 116 L95 106" fill="none" stroke="#0E1C42" stroke-width="2"/>
+        <rect x="14" y="120" width="148" height="42" fill="#fff" stroke="#0E1C42" stroke-width="1.8"/>
+        <text x="88" y="146" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Aced the test</text>
+        <text x="88" y="184" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#B5620A">after is not because</text>
+        <line x1="180" y1="14" x2="180" y2="196" stroke="#CFC3A6" stroke-width="1.5" stroke-dasharray="5 5"/>
+        <text x="272" y="20" font-size="10.5" font-weight="700" fill="#67308F" letter-spacing="1.2">FALSE DILEMMA</text>
+        <rect x="198" y="30" width="148" height="34" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="272" y="53" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Option one</text>
+        <rect x="198" y="72" width="148" height="34" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+        <text x="272" y="95" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">Option two</text>
+        <rect x="198" y="114" width="148" height="48" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2" stroke-dasharray="5 4"/>
+        <text x="272" y="133" font-size="10" font-weight="700" fill="#B5620A" letter-spacing="1.2">LEFT OUT</text>
+        <text x="272" y="152" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">other real options</text>
+        <text x="272" y="184" font-family="EB Garamond, serif" font-style="italic" font-size="14" fill="#B5620A">more than two exist</text>
+      </g>
+    </svg>
+  </figure>
+</header>
 
-<div style="background:#ffffff; border-bottom:2px solid #D0D9E8; display:flex; flex-wrap:wrap;">
-  <div style="flex:1; min-width:130px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Quarter / Module</div>
-    <div style="font-size:17px; color:#0e1c42;">Quarter 1 &middot; Module 2</div>
-    <div style="font-size:12px; color:#666;">Informal Fallacies</div>
-  </div>
-  <div style="flex:1; min-width:100px; padding:12px 16px; border-right:1px solid #D0D9E8;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Week</div>
-    <div style="font-size:17px; color:#0e1c42;">Week 6</div>
-  </div>
-  <div style="flex:2; min-width:200px; padding:12px 16px;">
-    <div style="font-size:11px; color:#6b7a99; margin-bottom:4px;">Lesson</div>
-    <div style="font-size:17px; color:#0e1c42; font-style:italic;">Lesson 2.04c The Fallacies of False Cause and False Dilemma</div>
-  </div>
-</div>
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
 
-<div class="lesson-body">
+<main>
 
-<h3>🔗 False Cause</h3>
-<p>The false cause fallacy (also known as <em>post hoc ergo propter hoc</em>) occurs when someone assumes that just because one thing happened after another, the first thing caused the second without enough evidence.</p>
-<p>Sometimes the two events are related<strong> </strong>by coincidence, or they may both be caused by something else entirely. The false cause fallacy inappropriately eliminates other possible causes of the thing caused.&nbsp;</p>
-<hr>
-<h4>❌ Examples of False Cause</h4>
-<p style="padding-left: 40px;">“I wore my lucky shirt and then aced the math test. That shirt must be the reason I did so well.”</p>
-<p>In this example, two things are reported to have happened in a certain order. First, the speaker worse a shirt, then the speaker did well on a test. The speaker thinks that the first is the cause of the second. However, there’s no real evidence that the shirt caused the good grade. The real cause might be studying or prior knowledge.</p>
-<p>Here's another example that is unfortunately common in political discourse.</p>
-<p style="padding-left: 40px;">“After that leader took office, the economy collapsed. Clearly, he caused the collapse.”</p>
-<p>The speaker assumes causation from timing alone. There may have been many other contributing factors, but the fallacy pins the blame on a single event without proof.</p>
-<hr>
-<h3>🔒 False Dilemma</h3>
-<p>The false dilemma (or <em>false dichotomy</em>) fallacy occurs when someone presents a limited set of options, usually only two, and claims you must choose one when more options actually exist. In other words, the false dilemma is a fallacy because it unjustifiably reduces the number of options.</p>
-<hr>
-<h4>❌ Example of False Dilemma</h4>
-<h4 style="padding-left: 40px;"><span style="font-family: inherit; font-size: 1rem;">“Either you'll stay home from the party or you don't care about your grades.”</span></h4>
-<p>This statement implies those are the only two options, ignoring possibilities like studying with friends, balancing time, or working ahead. It oversimplifies a real decision.</p>
-<p style="padding-left: 40px;">“Either we completely ban cars, or the planet is doomed.”</p>
-<p>This argument oversimplifies a complex issue. There are many possible responses to climate change such as technological innovation, regulation, market shifts.&nbsp;</p>
-<hr>
-<h3>🗝️ Key Takeaway</h3>
-<p>These two fallacies pretend to offer clarity but actually introduce confusion:</p>
-<ul>
-<li>
-<p>False cause assumes causation where there is only correlation.</p>
-</li>
-<li>
-<p>False dilemma restricts choice to extremes when real alternatives exist.</p>
-</li>
-</ul>
-<blockquote>
-<p>Good reasoning means looking for the actual causes and the full range of options—not jumping to conclusions or boxing others in.</p>
-
-<div style="margin: 18px 0;">
-  <div style="font-size: 11px; color: #1B6A94; margin-bottom: 10px; letter-spacing: 0.4px;">&#9889; TRY IT &middot; FALSE CAUSE OR FALSE DILEMMA?</div>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; &ldquo;Ever since the new coach arrived, the team has been losing. He must be the reason.&rdquo; Which fallacy, and why?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Decide before you check.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;"><strong>False cause.</strong> The coach's arrival and the losing streak happened in sequence, but timing alone doesn't prove the coach caused it &mdash; injuries, a tougher schedule, or other factors could explain it just as well.</div>
-      </details>
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>Objectives</h3>
+    <ol class="objs">
+      <li>Define false cause and explain why timing alone does not show causation.</li>
+      <li>Define false dilemma and say what it unjustifiably leaves out.</li>
+      <li>Ask the right question to expose each fallacy.</li>
+    </ol>
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Sort examples and test explanations, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
     </div>
-  </details>
-  <details style="background: #FFFFFF; border: 1px solid #D0D9E8; border-left: 4px solid #C7922C; border-radius: 6px; padding: 12px 18px; margin: 10px 0;">
-    <summary style="font-size: 16px; color: #0E1C42; cursor: pointer; list-style: none;">
-      <span style="color: #C7922C;">&#9654;</span>&nbsp; &ldquo;Either you go to college, or you'll never succeed in life.&rdquo; Which fallacy, and why?
-    </summary>
-    <div style="font-size: 17px; color: #1a2340; line-height: 1.6; margin-top: 10px; padding-top: 10px; border-top: 1px solid #EEF1F8;">
-      Decide before you check.
-      <details style="background: #F4F6FA; border: 1px solid #D0D9E8; border-left: 4px solid #55C8E8; border-radius: 6px; padding: 10px 16px; margin: 10px 0 0 16px;">
-        <summary style="font-size: 15px; color: #0E1C42; cursor: pointer; list-style: none;"><span style="color: #55C8E8;">&#9654;</span>&nbsp; Check your thinking</summary>
-        <div style="font-size: 16px; color: #1a2340; line-height: 1.6; margin-top: 8px;"><strong>False dilemma.</strong> This presents only two options &mdash; college or failure &mdash; and ignores trade school, entrepreneurship, apprenticeships, and plenty of other real paths.</div>
-      </details>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · False Cause →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="False Cause" data-short="False cause" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The false cause fallacy (also known as <em>post hoc ergo propter hoc</em>) occurs when someone assumes that just because one thing happened after another, the first thing caused the second without enough evidence.</p>
+    <p>Sometimes the two events are related by coincidence, or they may both be caused by something else entirely. The false cause fallacy inappropriately eliminates other possible causes of the thing caused.</p>
+    <h4>Examples of False Cause</h4>
+    <span class="ex">“I wore my lucky shirt and then aced the math test. That shirt must be the reason I did so well.”</span>
+    <p>In this example, two things are reported to have happened in a certain order. First, the speaker wore a shirt, then the speaker did well on a test. The speaker thinks that the first is the cause of the second. However, there’s no real evidence that the shirt caused the good grade. The real cause might be studying or prior knowledge.</p>
+    <p>Here's another example that is unfortunately common in political discourse.</p>
+    <span class="ex">“After that leader took office, the economy collapsed. Clearly, he caused the collapse.”</span>
+    <p>The speaker assumes causation from timing alone. There may have been many other contributing factors, but the fallacy pins the blame on a single event without proof.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Timing or cause?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="a1"></div><div data-q="a2"></div></div>
     </div>
-  </details>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · False Dilemma →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 -->
+<section class="sheet" data-label="False Dilemma" data-short="False dilemma" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The false dilemma (or <em>false dichotomy</em>) fallacy occurs when someone presents a limited set of options, usually only two, and claims you must choose one when more options actually exist. In other words, the false dilemma is a fallacy because it unjustifiably reduces the number of options.</p>
+    <h4>Examples of False Dilemma</h4>
+    <span class="ex">“Either you'll stay home from the party or you don't care about your grades.”</span>
+    <p>This statement implies those are the only two options, ignoring possibilities like studying with friends, balancing time, or working ahead. It oversimplifies a real decision.</p>
+    <span class="ex">“Either we completely ban cars, or the planet is doomed.”</span>
+    <p>This argument oversimplifies a complex issue. There are many possible responses to climate change such as technological innovation, regulation, market shifts.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Real choice or false choice?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="b1"></div><div data-q="b2"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Key Takeaway →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Key Takeaway" data-short="Takeaway" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>These two fallacies pretend to offer clarity but actually introduce confusion:</p>
+    <div class="vs">
+      <div><h5>False cause</h5><p>assumes causation where there is only correlation.</p></div>
+      <div><h5>False dilemma</h5><p>restricts choice to extremes when real alternatives exist.</p></div>
+    </div>
+    <blockquote><p>Good reasoning means looking for the actual causes and the full range of options, not jumping to conclusions or boxing others in.</p></blockquote>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>The question that exposes each</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="c1"></div><div data-q="c2"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>False cause or false dilemma?</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g1"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Before accepting a cause</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g2"></div></div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>The option that was left out</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="g3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>Allergy season</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w1"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The group project</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w2"></div></div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 3</span><h3>The library hours</h3><span class="score"></span></div>
+      <div class="act-b"><div data-q="w3"></div></div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The <strong>false cause</strong> fallacy (<em>post hoc ergo propter hoc</em>) assumes that because one thing happened after another, the first caused the second, without enough evidence. It inappropriately eliminates other possible causes, such as coincidence or a third factor behind both events.</p>
+    <p>The <strong>false dilemma</strong> (false dichotomy) presents a limited set of options, usually two, and claims you must choose one when more exist. It unjustifiably reduces the number of options.</p>
+    <p>Good reasoning means looking for the actual causes and the full range of options.</p>
+    <div class="summary" id="summary"></div>
+    <h3>Next</h3>
+    <div class="next">
+      <a href="w06-2.04d-appealing-to-an-unreliable-authority.html"><b>Lesson 2.04d · Appealing to an Unreliable Authority →</b><span>When citing an expert helps an argument, and when it only borrows credibility.</span></a>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 2.04c<br>Academic Design and Curriculum (AcDC)</footer>
 </div>
 
-</blockquote>
-
-</div>
-
-
-<div style="margin: 24px 0 0 0; padding: 16px 22px; background:#FDF3E3; border-left:5px solid #C7922C; border-radius:7px;">
-  <div style="font-size:13px; color:#8a6416; margin-bottom:6px;">This week's assessment</div>
-  <div style="margin-bottom:4px;"><a href="https://optimaoaoteam.instructure.com/courses/227/modules/items/16344" target="_top" style="color:#0E1C42; font-size:16px; font-weight:bold; text-decoration:underline;">Assignments 2.04c-d &rarr;</a></div>
-</div>
-
-<div style="background:#0E1C42; border-top:3px solid #55C8E8; padding:18px 34px; text-align:center;">
-  <div style="font-size:16px; color:#ffffff; margin-bottom:6px;"><span style="color:#55c8e8;">Optima Academy Online</span> &middot; Humanities through Semantics and Logic (Honors)</div>
-  <div style="font-size:12px; color:rgba(255,255,255,0.4);">&copy; Optima Academy Online &middot; An Education Experience Company</div>
-</div>
-
-</div>
 <script>
-(function () {
-  document.addEventListener('click', function (e) {
-    var reset = e.target.closest('.widget-reset');
-    if (reset) {
-      var w = reset.closest('.optima-widget');
-      w.querySelectorAll('.widget-options button').forEach(function (b) {
-        b.classList.remove('selected', 'correct', 'incorrect');
-      });
-      w.querySelectorAll('.widget-feedback').forEach(function (f) { f.classList.remove('show'); f.textContent = ''; });
-      w.querySelectorAll('.row-feedback').forEach(function (f) { f.remove(); });
-      w.querySelectorAll('.ow-flip.flipped').forEach(function (c) { c.classList.remove('flipped'); });
-      return;
-    }
-    var rBtn = e.target.closest('.ow-reflect .widget-options button');
-    if (rBtn) {
-      var rw = rBtn.closest('.optima-widget');
-      rw.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected'); });
-      rBtn.classList.add('selected');
-      var fb = rw.querySelector('.widget-feedback');
-      fb.textContent = rBtn.dataset.response || '';
-      fb.classList.add('show');
-      return;
-    }
-    var sBtn = e.target.closest('.ow-select .widget-row .widget-options button, .ow-scale .widget-row .widget-options button');
-    if (sBtn) {
-      var row = sBtn.closest('.widget-row');
-      var correct = row.dataset.correct;
-      row.querySelectorAll('.widget-options button').forEach(function (b) { b.classList.remove('selected', 'correct', 'incorrect'); });
-      var right = sBtn.dataset.choice === correct;
-      sBtn.classList.add(right ? 'correct' : 'incorrect');
-      var text = right
-        ? (sBtn.dataset.fb || row.dataset.fb || 'Right.')
-        : (sBtn.dataset.fb || row.dataset.hint || 'Not quite. Try again.');
-      var rf = row.querySelector('.row-feedback') || row.appendChild(document.createElement('div'));
-      rf.className = 'row-feedback ' + (right ? 'correct' : 'incorrect');
-      rf.textContent = text;
-      return;
-    }
-    var flip = e.target.closest('.ow-flip');
-    if (flip) { flip.classList.toggle('flipped'); return; }
-  });
-})();
+window.LESSON = {
+  key: 'w06-2.04c', course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 2.04c · False Cause and False Dilemma',
+  Q: {
+    a1: { type:'mc', n:'1', prompt:'Which statement assumes causation from timing alone?', opts:[
+      ['“I started using a new hand lotion, and a week later my cold cleared up, so the lotion cured it.”', 1, 'Yes. The only link offered is that one thing came after the other. Colds often clear up on their own.'],
+      ['“The road is icy because the temperature fell below freezing overnight.”', 0, 'This gives a cause of a fact everyone can see, with a known mechanism. It is an explanation, not a timing-only claim.'],
+      ['“Plots treated with the new fertilizer grew more than untreated plots in the same field.”', 0, 'A comparison with untreated plots is evidence about cause. Timing alone is not the basis here.'],
+      ['“The alarm went off right after the door opened, and the door sensor is wired to the alarm.”', 0, 'The wiring supplies a mechanism connecting the two events. It does not rest on timing alone.'] ] },
+    a2: { type:'mc', n:'2', prompt:'What does the false cause fallacy inappropriately eliminate?', opts:[
+      ['Other possible causes of the thing caused', 1, 'Yes. By pinning the effect on one earlier event, it ignores coincidence and other factors.'],
+      ['Other possible effects of the first event', 0, 'The fallacy is about what caused the second event, not what else the first one produced.'],
+      ['The first event', 0, 'The first event really did happen. The fallacy lies in what is claimed about it.'],
+      ['The conclusion', 0, 'The conclusion is the causal claim itself. The fallacy supports it badly rather than removing it.'] ] },
+    b1: { type:'mc', n:'1', prompt:'Which of these is a false dilemma?', opts:[
+      ['“Either you lend me your notes or you’re not really my friend.”', 1, 'Yes. It forces two options and ignores others, such as being a good friend who has a reason to say no.'],
+      ['“The store is either open now or it is closed.”', 0, 'These two options cover every possibility. Nothing is unjustifiably left out, so this is not a fallacy.'],
+      ['“You can pay in cash, by card, or online.”', 0, 'This lists real payment options without pressing you to accept a false choice between extremes.'],
+      ['“The team lost, so we should look at what went wrong.”', 0, 'No set of options is presented at all.'] ] },
+    b2: { type:'mc', n:'2', prompt:'The false dilemma is a fallacy because it:', opts:[
+      ['unjustifiably reduces the number of options.', 1, 'Yes. It claims you must choose from a limited set when more options exist.'],
+      ['offers more than two options.', 0, 'The opposite is true. The fallacy shrinks the options, usually to two.'],
+      ['assumes the first of two events caused the second.', 0, 'That describes false cause, the other fallacy in this lesson.'],
+      ['cites someone who is not an expert.', 0, 'That describes a different fallacy, appeal to unreliable authority, covered next.'] ] },
+    c1: { type:'mc', n:'1', prompt:'Which question would best expose a false cause?', opts:[
+      ['Does the premise restate the conclusion?', 0, 'That question exposes begging the question, not a claimed cause.'],
+      ['Is the speaker a qualified expert?', 0, 'That tests an appeal to authority. A false cause may not cite anyone.'],
+      ['What else could explain why the second event happened?', 1, 'Yes. Looking for other possible causes is how you test whether timing alone is being treated as proof.'],
+      ['Are there only two options?', 0, 'That question exposes a false dilemma.'] ] },
+    c2: { type:'mc', n:'2', prompt:'Which question would best expose a false dilemma?', opts:[
+      ['Did one event really come before the other?', 0, 'That is a question about order, which belongs to false cause.'],
+      ['Is there another option the speaker left out?', 1, 'Yes. Listing real alternatives shows the choice was not limited to those offered.'],
+      ['Does the question contain a hidden assumption?', 0, 'That exposes a complex question.'],
+      ['Is the source famous?', 0, 'Fame is not at issue in a limited set of options.'] ] },
+    g1: { type:'sort', prompt:'Which fallacy does each argument commit?', cats:['False Cause','False Dilemma'], items:[
+      ['“Ever since the new coach arrived, the team has been losing. He must be the reason.”', 0, 'Right. The coach’s arrival and the losing streak happened in sequence, but timing alone doesn’t prove the coach caused it. Injuries, a tougher schedule, or other factors could explain it just as well.', 'Is the argument about what caused something, or about which choices are available?'],
+      ['“Either you go to college, or you’ll never succeed in life.”', 1, 'Right. This presents only two options and ignores trade school, entrepreneurship, apprenticeships, and plenty of other real paths.', 'Does the argument claim you must choose between two options?'],
+      ['“Ever since Marcus switched to a new brand of shoes, his running times have gotten worse. The shoes must be slowing him down.”', 0, 'Right. The only link offered is timing. An injury, a harder route, or a busy week could explain the slower times.', 'What evidence connects the shoes to the slower times, other than the order of events?'],
+      ['“You can either memorize every date in the chapter or fail the test.”', 1, 'Right. It leaves out other ways to prepare, such as understanding the main events and reviewing key dates.', 'Does the sentence force a choice between two extremes?'] ] },
+    g2: { type:'mc', n:'1', prompt:'“Since the bakery changed its sign, sales have risen. The new sign caused it.” What is the best step before accepting this?', opts:[
+      ['Check what else changed around the same time.', 1, 'Yes. A new nearby office, a holiday, or a change in prices could explain the rise as well as the sign.'],
+      ['Change the sign again.', 0, 'That would not tell you whether the first change mattered. It adds another change to the timeline.'],
+      ['Assume the rise is only a coincidence.', 0, 'This swaps one unsupported claim for another. The sign may or may not have helped; the evidence is not yet in.'],
+      ['Ask more people whether they like the sign.', 0, 'Liking the sign is not the same as sales rising because of it.'] ] },
+    g3: { type:'mc', n:'2', prompt:'A parent says, “Either you quit the band or your grades will drop.” Which response names a real option the parent left out?', opts:[
+      ['Quitting the band and letting grades drop anyway', 0, 'This is a combination the parent’s statement already allows for. It is not an extra route.'],
+      ['Staying in the band and setting a fixed homework schedule', 1, 'Yes. This is a real alternative that keeps both the band and the grades.'],
+      ['Quitting the band and raising grades', 0, 'This is the parent’s first option, not a new one.'],
+      ['Neither staying nor quitting', 0, 'This is not a real choice. One is either in the band or not.'] ] },
+    w1: { type:'worked', setup:'“After the city planted new trees on Elm Street, my allergies got worse. The trees are the cause.”', steps:[
+      { prompt:'What links the trees to the allergies in this argument?', opts:[
+        ['Only that the trees were planted first and the allergies got worse afterward', 1, 'Right. The argument rests on the order of events.'],
+        ['A medical test result', 0, 'No test is mentioned. Reread the passage.'],
+        ['A report from an allergist', 0, 'No one is cited. The only link offered is the sequence.'] ] },
+      { prompt:'Which of these could also explain the worse allergies?', opts:[
+        ['The trees were planted in the same season as the local pollen peak.', 1, 'Yes. Seasonal pollen is another possible cause that fits the same timing.'],
+        ['The street is named Elm.', 0, 'A name does not cause allergies.'],
+        ['The city planted the trees on public land.', 0, 'Who owns the land has no bearing on the allergies.'] ] },
+      { prompt:'Which added fact would make the causal claim stronger?', opts:[
+        ['The trees were planted in the spring.', 0, 'This is more timing information. It does not link the trees to the allergies.'],
+        ['The speaker has always disliked the trees.', 0, 'A dislike is not evidence that the trees affect allergies.'],
+        ['Allergy testing shows a reaction to that species of tree.', 1, 'Yes. This ties the trees themselves to the symptoms rather than to the order of events.'] ] } ],
+      solution:'<ol><li>The argument rests on <strong>timing alone</strong>: trees planted, then allergies worse.</li><li>Other causes fit the same timing, such as <strong>seasonal pollen</strong>. That is why this is <strong>false cause</strong>.</li><li>Evidence linking the trees themselves to the symptoms, such as an allergy test for that species, would make the claim stronger.</li></ol>' },
+    w2: { type:'worked', setup:'A teammate says, “Either you do the whole project yourself, or we turn in something terrible.”', steps:[
+      { prompt:'How many options does the teammate present?', row:1, opts:[
+        ['Two', 1, 'Yes. Doing it all yourself, or turning in something terrible.'],
+        ['Three', 0, 'Count the options named after “either” and “or.”'] ] },
+      { prompt:'Which real option is left out?', opts:[
+        ['Dividing the work among the group and checking each part together', 1, 'Yes. Sharing the work is an ordinary alternative the teammate ignored.'],
+        ['Doing the whole project yourself and turning in something terrible', 0, 'This combines the two options already named. It is not new.'],
+        ['Not turning in anything', 0, 'This is not a realistic route to a good result, and it is not what the teammate left out.'] ] },
+      { prompt:'Which fallacy is this?', opts:[
+        ['False dilemma', 1, 'Yes. It unjustifiably reduces the options to two.'],
+        ['False cause', 0, 'No claim about what caused what is made.'],
+        ['Complex question', 0, 'No question with a hidden assumption is asked.'] ] } ],
+      solution:'<ol><li>The teammate offers <strong>two</strong> options: do it all yourself, or turn in something terrible.</li><li>A real alternative is left out: <strong>dividing the work</strong> and reviewing each part together.</li><li>Reducing the options this way without justification is a <strong>false dilemma</strong>.</li></ol>' },
+    w3: { type:'worked', setup:'“Since the library cut its hours, test scores have fallen. Either we restore the hours at once or students will stop learning.”', steps:[
+      { prompt:'What does the first sentence claim, and how does it support the claim?', opts:[
+        ['That the cut hours caused the lower scores, because the scores fell afterward', 1, 'Right. The support is timing, which is the false cause pattern.'],
+        ['That test scores are unimportant', 0, 'The passage does not say this.'],
+        ['That the library should close', 0, 'The speaker wants the hours restored, not the library closed.'] ] },
+      { prompt:'What does the second sentence do?', opts:[
+        ['It presents only two options: restore the hours at once or students stop learning.', 1, 'Yes. It forces a choice between two extremes.'],
+        ['It lists every possible response.', 0, 'It names only two, and the second is extreme.'] ] },
+      { prompt:'What did each sentence skip?', opts:[
+        ['The first skipped other possible causes; the second skipped other possible options.', 1, 'Right. One eliminates other causes, the other eliminates other options.'],
+        ['The first skipped a hidden assumption; the second skipped an expert.', 0, 'Neither sentence involves a hidden assumption in a question or a cited expert.'],
+        ['Both skipped the date the hours were cut.', 0, 'The date is not what makes either sentence a fallacy.'] ] } ],
+      solution:'<ol><li>The first sentence is <strong>false cause</strong>: the scores fell after the hours were cut, but timing alone does not show the cut caused it.</li><li>The second is a <strong>false dilemma</strong>: it offers only “restore the hours at once” or “students stop learning.”</li><li>The first <strong>skipped other causes</strong> (a harder test, a changed schedule); the second <strong>skipped other options</strong> (partial restoration, volunteer-run study hours).</li></ol>' }
+  }
+};
 </script>
+<script src="../../assets/notebook.js"></script>
 </body>
 </html>
