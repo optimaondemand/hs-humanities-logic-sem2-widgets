@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>From Heroic Society to the Polis</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
+<link rel="stylesheet" href="../../assets/elwin.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link rel="stylesheet" href="../../assets/oxford.css">
+</head>
+<body>
+<div class="wrap">
+
+<!-- oxford -->
+<div class="ox-mast">
+<div class="ox-room" data-ox-room>
+<div class="ox-layer"><img src="../../assets/oxford/room.jpg" alt="A painted old college library with a lectern by the fire, tall bookshelves, a long seminar table, a writing desk under a window, and an open door." width="1280" height="720"><button type="button" class="ox-spot" data-ox-place="lectern" style="left:11.5%;top:44%" aria-label="Go to The Lectern"><i></i><span>The Lectern</span></button><button type="button" class="ox-spot" data-ox-place="stacks" style="left:33%;top:30%" aria-label="Go to The Stacks"><i></i><span>The Stacks</span></button><button type="button" class="ox-spot" data-ox-place="table" style="left:50%;top:60%" aria-label="Go to The Seminar Table"><i></i><span>The Seminar Table</span></button><button type="button" class="ox-spot" data-ox-place="desk" style="left:70.5%;top:50%" aria-label="Go to The Writing Desk"><i></i><span>The Writing Desk</span></button><button type="button" class="ox-spot" data-ox-place="door" style="left:92.5%;top:40%" aria-label="Go to The Door to the Quad"><i></i><span>The Door to the Quad</span></button></div>
+<div class="ox-plaque"><div class="ox-course"><img src="../../assets/optima-owl.png" alt="">Optima Academy Online &middot; Semantics and Logic Honors</div><div class="ox-h" aria-hidden="true">From Heroic Society to the Polis</div><div class="ox-sub" aria-hidden="true">Lesson 6.01d · The Greek Polis</div></div>
+</div>
+<div class="ox-bar"><div class="ox-where" data-ox-where aria-live="polite"></div><span class="ox-credit">Illustration made with AI</span><button type="button" data-ox-whole>See the whole room</button></div>
+</div>
+<!-- /oxford -->
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 2 · Module 6 · Week 10</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 6.01d</b> · The Greek Polis</div>
+    <h1>From Heroic Society to the Polis</h1>
+    <p class="focus">What the polis inherited from the heroes of Homer, what it changed, and who competed to define the virtues in Athens.</p>
+    <div class="chips"><span class="chip">≈ 55 min</span><span class="chip">8 sheets</span><span class="chip">10 pts</span><span class="chip">Submit a PDF</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Two-column contrast between heroic society and the polis: first loyalty, the road to wealth and fame, and who matters in battle">
+    <svg viewBox="0 0 360 216">
+      <rect x="12" y="8" width="166" height="30" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <rect x="182" y="8" width="166" height="30" fill="#FEF1DF" stroke="#B5620A" stroke-width="2"/>
+      <text x="95" y="28" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#67308F" font-weight="700" letter-spacing="1">HEROIC SOCIETY</text>
+      <text x="265" y="28" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#B5620A" font-weight="700" letter-spacing="1">THE POLIS</text>
+      <text x="180" y="58" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#36405A" font-weight="700" letter-spacing="1">FIRST LOYALTY</text>
+      <rect x="12" y="64" width="166" height="32" fill="#FFFFFF" stroke="#67308F" stroke-width="2"/>
+      <rect x="182" y="64" width="166" height="32" fill="#FFFFFF" stroke="#B5620A" stroke-width="2"/>
+      <text x="95" y="85" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">The family</text>
+      <text x="265" y="85" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">Family and polis</text>
+      <text x="180" y="114" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#36405A" font-weight="700" letter-spacing="1">WEALTH AND FAME</text>
+      <rect x="12" y="120" width="166" height="32" fill="#FFFFFF" stroke="#67308F" stroke-width="2"/>
+      <rect x="182" y="120" width="166" height="32" fill="#FFFFFF" stroke="#B5620A" stroke-width="2"/>
+      <text x="95" y="141" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">Raids and war</text>
+      <text x="265" y="141" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">Other ways too</text>
+      <text x="180" y="170" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#36405A" font-weight="700" letter-spacing="1">IN BATTLE</text>
+      <rect x="12" y="176" width="166" height="32" fill="#FFFFFF" stroke="#67308F" stroke-width="2"/>
+      <rect x="182" y="176" width="166" height="32" fill="#FFFFFF" stroke="#B5620A" stroke-width="2"/>
+      <text x="95" y="197" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">The lone hero</text>
+      <text x="265" y="197" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">The phalanx</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="inrow" style="margin-bottom:18px"><label for="stName"><b>Your name</b></label><input id="stName" type="text" data-keep="name" autocomplete="name" style="min-width:260px"></div>
+    <h3>Objectives</h3>
+    <p><b>I will be able to:</b></p>
+    <ol class="objs">
+      <li>Describe a heroic society and its place for glory.</li>
+      <li>Compare loyalty, warfare, and fame in heroic society and in the polis.</li>
+      <li>Name the three competitors that emerged to define the virtues in Athens.</li>
+      <li>Find the assumption or weakness in an argument about excellence.</li>
+    </ol>
+    <!-- elwin -->
+    <div class="pe" data-pe>
+      <div class="pe-head"><img class="pe-face" src="../../assets/elwin/professor-elwin.jpg" alt="Professor Elwin"><div><div class="pe-name">Professor Elwin<span class="pe-badge">AI tutor</span></div><div class="pe-label">Glory in a changed world</div></div></div>
+      <ol class="pe-beats">
+      <li class="pe-beat" data-t="0"><div class="pe-show">Heroic society</div><p class="pe-say">A people can inherit a love of glory from an earlier age and then find that the world around it has changed. What becomes of the old longing?</p></li>
+      <li class="pe-beat" data-t="10.48"><div class="pe-show">Homer</div><p class="pe-say">Homer&#x27;s poems give you a window onto the older world. Look at what it honored, and at where its people felt they owed their loyalty.</p></li>
+      <li class="pe-beat" data-t="19.12"><div class="pe-show">The polis</div><p class="pe-say">Then set the polis beside it. Compare warfare and fame in each, and do not assume that an old word keeps its old meaning.</p></li>
+      <li class="pe-beat" data-t="28.64"><div class="pe-show">Arete as virtue</div><p class="pe-say">One idea deserves patience. The Greek word arete can be translated today as virtue.</p></li>
+      <li class="pe-beat" data-t="35.76"><div class="pe-show">Where is the arena?</div><p class="pe-say">So ask what a good person in a city must be able to do. In what struggles would that excellence show itself?</p></li>
+      </ol>
+      <audio preload="none" src="../../assets/elwin/audio/w10-6.01d-from-heroic-society-to-the-polis.mp3"></audio>
+      <div class="pe-ctl"><button type="button" class="btn pri pe-play">Play</button><button type="button" class="btn pe-back">Back</button><button type="button" class="btn pe-next">Next</button><span class="pe-count"></span></div>
+      <p class="pe-note">Professor Elwin is an AI tutor. His picture and voice were made with AI, and his words were written ahead of time for this lesson.</p>
+    </div>
+    <!-- /elwin -->
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01 to 03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Compare the two societies, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
+      <div><b>Sheet 06 · Written response</b><span>From the Bronze Age to the polis, and the place of glory</span></div>
+      <div><b>Sheet 07 · Summary</b><span>Download your PDF and turn it in</span></div>
+    </div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · The Heroic Inheritance →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="The Heroic Inheritance" data-short="Inheritance" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The Greeks of the Archaic and Classical period inherited their love of contests, excellence, and glory from the Greek Culture of the Dark Ages. During the Greek Dark Ages, the outstanding warrior was valued above all else and so Greek society at this time was what we call a <em>heroic society</em>. Other famous heroic societies include the Vikings and the ancient Celts. <em>The Iliad</em> and <em>The Odyssey</em> by Homer are epic poems that tell the story of heroes living during the heroic age. The values found in Homer’s poems reflect the values of Greeks living in the Dark Ages and how they prized strength and courage in battle above all else.</p>
+    <p>Look at the events of the ancient Olympic Games and you can see the Homeric inheritance. The games were in many ways testing abilities related to combat. There was direct fighting in boxing, wrestling, and pankration. Sprinting and long distance running also have application to the type of fighting at the time. More obviously, the javelin throw was a martial skill as was the chariot race. (There was also another race featuring runners in full hoplite armor.) Athletes were showing off the martial skill of their cities and competitions might function in some ways as proxies for war. War establishes who is stronger and the games are a measure of strength. While we have no evidence of wars being prevented by an outstanding performance in the games, the games served as a warning: there are strong and capable men in that city.</p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check what you read</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · The World of the Polis →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 -->
+<section class="sheet" data-label="The World of the Polis" data-short="The polis" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>The world of the polis was very different from the heroic society of the Greek Dark Ages. In heroic society, the family is the primary social group to which one owes duties. In the world of the polis, family and the polis make competing claims to the loyalty of citizens. Whereas raids and warfare were the primary ways by which wealth was acquired and fame achieved in the Dark Ages, the polis offers other ways to become wealthy and demonstrate excellence. Warfare remains important, but the individual hero is no longer the center. Now it is the well-ordered formation of the hoplite phalanx that provides the key to victory. Within the phalanx, no single hoplite ever stands out among others.</p>
+    <p>It was very easy to understand how to achieve glory in the Homeric world, but how does one achieve glory in the context of the polis? What are the excellences of the good man in the polis and what does the good life look like in the polis? Today, we translate <em>arete</em> as virtue and so the question can be put this way: what are the virtues that fit life in the polis? As virtues were seen as powers for achievement in agon, the answer requires identifying the defining contests and struggles of life in the polis. What contests are these and where is the arena in which they are held?</p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>A new question</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Contests in Classical Athens →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Contests in Classical Athens" data-short="Athens" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>In Classical Athens, almost every domain of life could be a contest: war, athletics, speech, and even playwriting. The Dionysia Festival awarded prizes to the best plays. Look at two plays that were entered into this contest. The tragedy <em>Antigone</em> by Sophocles which won first prize at the City Dionysia competition in 441 BC. <em>Clouds</em> by Aristophanes did not win the first prize when entered in 423 BC. However, the depiction of Socrates in <em>Clouds</em> was so influential and negative that it likely helped Socrates’ accusers win their case against Socrates in court in 399 BC.</p>
+    <p>In classical Athens, we see three major competitors emerge to define the life of the virtues: the Sophists, Philosophers, and Tragedians. Each group draws in some way from the Homeric background and each embraces the new life of the Polis, but each group combines the two in different ways leading to different visions of the good life and different excellences.</p>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>The arena of drama</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="7">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Two societies</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Three competitors</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Where the contests were</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The javelin champion</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w1"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>Finding the virtues</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Written Response →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Written Response" data-short="Response" data-kind="Written response" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act">
+      <div class="act-h"><span class="tag">Written response</span><h3>In your own words</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="t1"></div>
+        <div data-q="t2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <ul>
+      <li>The Dark Ages were a heroic society that prized the outstanding warrior, as Homer’s poems show.</li>
+      <li>In the polis, family and city make competing claims, and the phalanx replaces the lone hero.</li>
+      <li>To find the virtues of the polis, one must find its defining contests.</li>
+      <li>Sophists, Philosophers, and Tragedians competed to define the life of the virtues in classical Athens.</li>
+    </ul>
+    <div class="summary" id="summary"></div>
+    <h3>Turn it in</h3>
+    <div class="pdfbar"><button class="btn pri" id="pdfBtn" type="button">⬇ Download my PDF</button><span id="pdfNote"></span></div>
+    <ol>
+      <li>Download the PDF. It shows the parts you finished and your written responses.</li>
+      <li>Upload it to this lesson’s assignment in Canvas and submit.</li>
+    </ol>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 6.01d<br>Academic Design and Curriculum (AcDC)</footer>
+</div>
+
+<script>
+window.LESSON = {
+  key: 'w10-6.01d', lesson: true, course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 6.01d · From Heroic Society to the Polis',
+  Q: {
+    a1: {"type": "mc", "n": "1", "prompt": "What makes Greek society in the Dark Ages a heroic society?", "opts": [["The outstanding warrior was valued above all else.", 1, "Right. Homer’s poems reflect this, prizing strength and courage in battle."], ["Every free man took part in the Olympic games.", 0, "The page does not define a heroic society by the games."], ["Its people were the common owners of a city.", 0, "The page says nothing about common ownership in the Dark Ages. Look for what that society valued above all else."], ["Its poets were honored above its warriors.", 0, "The poems celebrate heroes. It is the warrior who was valued above all."]]},
+    a2: {"type": "mc", "n": "2", "prompt": "How could the games serve as a warning to other cities?", "opts": [["A strong performance showed that a city had strong and capable men.", 1, "Right. The events drew on martial skill, so a victory displayed strength."], ["The losing city had to give up land to the winning city.", 0, "No such penalty is described. The games only showed strength."], ["The games are known to have prevented several wars outright.", 0, "The page says there is no evidence of wars being prevented this way."]]},
+    b1: {"type": "mc", "n": "1", "prompt": "Why was it harder to say how to win glory in the polis than in the Homeric world?", "opts": [["The individual warrior was no longer the center, so the excellences and contests of the polis had to be identified.", 1, "Right. In the phalanx no single hoplite stands out, and the polis offered other ways to show excellence."], ["The Greeks of the polis had given up war and no longer cared about strength.", 0, "Warfare remained important. What changed was the place of the single hero."], ["The polis forbade its citizens to seek glory, since all of them were equal.", 0, "No ban is described. The question is how glory is achieved, not whether it may be."]]},
+    b2: {"type": "mc", "n": "2", "prompt": "Today arete is translated as virtue. What did the Greeks see virtues as?", "opts": [["Powers for achievement in an agon", 1, "Right. That is why identifying the virtues means identifying the contests."], ["Rules handed down by a king", 0, "The page treats virtues as powers a person has, not commands."], ["Prizes awarded to the winners", 0, "Prizes recognize excellence. They are not the excellence."], ["Feelings of pride after a victory", 0, "The page does not treat virtue as a feeling."]]},
+    c1: {"type": "mc", "n": "1", "prompt": "Why does the page say that Aristophanes’ <em>Clouds<\/em> mattered even though it did not win first prize?", "opts": [["Its negative picture of Socrates likely helped his accusers win their case.", 1, "Right. The page says the depiction was influential and likely helped the case against him in 399 BC."], ["It was the first comedy ever entered into a dramatic contest in Athens.", 0, "The page makes no such claim."], ["It was later given the first prize in place of Sophocles’ tragedy.", 0, "Nothing of the kind is said. The two plays were entered in different years."]]},
+    g1: {"type": "sort", "prompt": "Does each statement belong to heroic society or to the world of the polis?", "cats": ["Heroic society", "World of the polis"], "items": [["The family is the primary group to which one owes duties.", 0, "Right. No larger community competes with the family for that loyalty.", "In which society does nothing rival the family’s claim?"], ["Family and city make competing claims on a person’s loyalty.", 1, "Right. There are now two claims to weigh.", "Where is there a city that can rival the family?"], ["Raids and warfare are the primary road to wealth and fame.", 0, "Right. The polis offers other ways as well.", "Which society offers few other roads?"], ["Victory comes from a well-ordered formation in which no one man stands out.", 1, "Right. This is the hoplite phalanx.", "Which society fights in the phalanx?"]]},
+    g2: {"type": "mc", "n": "1", "prompt": "Which three competitors emerged in classical Athens to define the life of the virtues?", "opts": [["Sophists, Philosophers, and Tragedians", 1, "Right. Each draws on the Homeric background and embraces the new life of the polis in its own way."], ["Heroes, Bards, and Hoplites", 0, "These belong to the poems and to warfare. The page names three later groups."], ["Spartans, Corinthians, and Athenians", 0, "These are peoples of different cities. The competitors named here all emerge in Athens."]]},
+    g3: {"type": "mc", "n": "2", "prompt": "Which of these does the page give as a contest in Classical Athens besides war and athletics?", "opts": [["Speech and playwriting", 1, "Right. Almost every domain of life could be a contest, and the Dionysia awarded prizes to plays."], ["Farming and seed planning", 0, "Planting is not named as a contest."], ["Writing down the <em>Iliad<\/em>", 0, "No such contest is mentioned."]]},
+    w1: {"type": "worked", "setup": "A citizen argues: “One of our men won the javelin throw at Olympia. The javelin is a skill of war. So our city will surely win its next war.”", "steps": [{"prompt": "What is the conclusion?", "opts": [["Our city will surely win its next war.", 1, "Right. The other two statements are offered to support it."], ["The javelin is a skill of war.", 0, "This is a premise. The page calls the javelin throw a martial skill."], ["One of our men won the javelin throw.", 0, "This is the other premise."]]}, {"prompt": "What is the main weakness?", "opts": [["It moves from one man’s skill to the strength of a whole army.", 1, "Right. In a phalanx no single hoplite stands out, and one champion does not show how the formation will fight."], ["It attacks the men of the other city instead of their argument.", 0, "The other city’s men are not mentioned."], ["It offers only two choices, winning the games or losing the war.", 0, "No pair of choices is set out."]]}, {"prompt": "Which weaker conclusion do the premises support?", "opts": [["Our city has at least one man with real skill in a martial art.", 1, "Right. That follows from the victory, and it claims no more than the evidence shows."], ["Our city has the finest army among all the Greeks.", 0, "This is even broader than the first conclusion."], ["No city will ever dare to go to war with us.", 0, "The page says there is no evidence that performances in the games prevented wars."]]}], "solution": "<ol><li>Conclusion: <strong>our city will surely win its next war<\/strong>.<\/li><li>It is a <strong>hasty generalization<\/strong> from one athlete to a whole army, and war in the polis depended on the formation.<\/li><li>The evidence supports only that the city has <strong>a man skilled in a martial art<\/strong>, a warning of strength and no guarantee.<\/li><\/ol>"},
+    w2: {"type": "worked", "setup": "Put as an argument: “Virtues are powers for achievement in agon. So to know the virtues that fit life in the polis, we must identify the defining contests of life in the polis.”", "steps": [{"prompt": "Which statement is the premise?", "opts": [["Virtues are powers for achievement in agon.", 1, "Right. It is the reason from which the rest is drawn."], ["We must identify the defining contests of the polis.", 0, "This follows “so,” which marks the conclusion."]]}, {"prompt": "What must also be assumed for the conclusion to follow?", "opts": [["A power for achievement can be known only by knowing the contests it is for.", 1, "Right. Without this, one might find the virtues some other way."], ["Every contest in the polis is a contest of physical strength.", 0, "The page names speech and playwriting as contests too, and the argument does not need this."], ["The virtues of the polis are the same as those of the heroes.", 0, "If that were assumed, there would be no need to study the polis’s own contests."]]}, {"prompt": "Someone answers, “Kindness is a virtue even when no one is competing.” What is this reply aimed at?", "opts": [["The premise: it questions whether every virtue is a power for winning contests.", 1, "Right. It offers a counterexample to the definition on which the argument rests."], ["The person: it attacks whoever made the argument.", 0, "The reply is about virtue, not about the speaker."], ["The form: it shows the conclusion would not follow from true premises.", 0, "The reply does not accept the premise and dispute the step. It disputes the premise."]]}], "solution": "<ol><li>Premise: <strong>virtues are powers for achievement in agon<\/strong>. Conclusion: we must identify the contests of the polis.<\/li><li>Assumption: <strong>such powers can be known only through the contests they serve<\/strong>.<\/li><li>The reply about kindness is a <strong>counterexample to the premise<\/strong>. To answer it, one must show that kindness meets a struggle of its own, deny that it is a virtue, or give up the definition.<\/li><\/ol>"},
+    t1: {"type": "text", "n": "1", "prompt": "<b>Bronze Age.<\/b> How did Greek culture change from the Bronze Age to Heroic Society?", "min": 40},
+    t2: {"type": "text", "n": "2", "prompt": "<b>Glory.<\/b> What was the role of glory in Heroic society and how is it achieved in the Polis?", "min": 40}
+  }
+};
+</script>
+<script src="../../assets/notebook.js"></script>
+<script src="../../assets/elwin.js"></script>
+<script type="application/json" id="obl-config">{"subject": "other", "lesson": "1004300-lessons-q2-w10-6-01d-from-heroic-society-to-the-polis", "title": "Lesson 6.01d · From Heroic Society to the Polis", "grading": {"points": 10}, "pad": {"paper": "lined", "required": false}, "tracker": false}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="../../obl/obl.css">
+<script src="../../obl/obl.js"></script>
+<script src="../../obl/obl-pad.js"></script>
+<!-- OBL:end -->
+<script src="../../assets/oxford.js"></script>
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1004300","tagged":"2026-12-31","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"}],"item":[],"blocks":{}}</script>
+</body>
+</html>

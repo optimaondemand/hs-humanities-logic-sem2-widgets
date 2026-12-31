@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Tragic Ethos in Context</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
+<link rel="stylesheet" href="../../assets/elwin.css">
+<link rel="stylesheet" href="../../assets/im-room.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link rel="stylesheet" href="../../assets/oxford.css">
+</head>
+<body>
+<div class="wrap">
+
+<!-- oxford -->
+<div class="ox-mast">
+<div class="ox-room" data-ox-room>
+<div class="ox-layer"><img src="../../assets/oxford/room.jpg" alt="A painted old college library with a lectern by the fire, tall bookshelves, a long seminar table, a writing desk under a window, and an open door." width="1280" height="720"><button type="button" class="ox-spot" data-ox-place="lectern" style="left:11.5%;top:44%" aria-label="Go to The Lectern"><i></i><span>The Lectern</span></button><button type="button" class="ox-spot" data-ox-place="stacks" style="left:33%;top:30%" aria-label="Go to The Stacks"><i></i><span>The Stacks</span></button><button type="button" class="ox-spot" data-ox-place="table" style="left:50%;top:60%" aria-label="Go to The Seminar Table"><i></i><span>The Seminar Table</span></button><button type="button" class="ox-spot" data-ox-place="desk" style="left:70.5%;top:50%" aria-label="Go to The Writing Desk"><i></i><span>The Writing Desk</span></button><button type="button" class="ox-spot" data-ox-place="door" style="left:92.5%;top:40%" aria-label="Go to The Door to the Quad"><i></i><span>The Door to the Quad</span></button></div>
+<div class="ox-plaque"><div class="ox-course"><img src="../../assets/optima-owl.png" alt="">Optima Academy Online &middot; Semantics and Logic Honors</div><div class="ox-h" aria-hidden="true">The Tragic Ethos in Context</div><div class="ox-sub" aria-hidden="true">Lesson 6.07c · Antigone</div></div>
+</div>
+<div class="ox-bar"><div class="ox-where" data-ox-where aria-live="polite"></div><span class="ox-credit">Illustration made with AI</span><button type="button" data-ox-whole>See the whole room</button></div>
+</div>
+<!-- /oxford -->
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 2 · Module 6 · Week 16</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 6.07c</b> · Antigone</div>
+    <h1>The Tragic Ethos in Context</h1>
+    <p class="focus">How the Tragedians’ treatment of family and polis differs from that of the Sophists and the Philosophers.</p>
+    <div class="chips"><span class="chip">≈ 55 min</span><span class="chip">7 sheets</span><span class="chip">10 pts</span><span class="chip">Submit a PDF</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Three positions on family and polis, set from the family side to the polis side, with Greek Tragedy between the two extremes">
+    <svg viewBox="0 0 360 196" role="img" aria-hidden="true">
+      <path d="M30 62 H330" fill="none" stroke="#0E1C42" stroke-width="1.6"/>
+      <path d="M22 62 l8 -4.5 v9 z" fill="#0E1C42"/>
+      <path d="M338 62 l-8 -4.5 v9 z" fill="#0E1C42"/>
+      <text x="20" y="40" font-size="12" fill="#B5620A" text-anchor="start" font-weight="700" font-family="Source Sans 3, sans-serif">family first</text>
+      <text x="340" y="40" font-size="12" fill="#67308F" text-anchor="end" font-weight="700" font-family="Source Sans 3, sans-serif">polis first</text>
+      <circle cx="62" cy="62" r="7" fill="#F78F1E"/>
+      <circle cx="180" cy="62" r="7" fill="#0E1C42"/>
+      <circle cx="298" cy="62" r="7" fill="#67308F"/>
+      <rect x="8" y="88" width="108" height="54" fill="#FEF1DF" stroke="#B5620A" stroke-width="1.5"/>
+      <text x="62" y="111" font-size="13" fill="#0E1C42" text-anchor="middle" font-weight="700" font-family="Source Sans 3, sans-serif">Sophists</text>
+      <text x="62" y="130" font-size="11.5" fill="#0E1C42" text-anchor="middle" font-family="Source Sans 3, sans-serif">compete</text>
+      <rect x="126" y="88" width="108" height="54" fill="#F1E9F6" stroke="#0E1C42" stroke-width="1.5"/>
+      <text x="180" y="111" font-size="13" fill="#0E1C42" text-anchor="middle" font-weight="700" font-family="Source Sans 3, sans-serif">Tragedians</text>
+      <text x="180" y="130" font-size="11.5" fill="#0E1C42" text-anchor="middle" font-family="Source Sans 3, sans-serif">hold both</text>
+      <rect x="244" y="88" width="108" height="54" fill="#F1E9F6" stroke="#67308F" stroke-width="1.5"/>
+      <text x="298" y="111" font-size="13" fill="#0E1C42" text-anchor="middle" font-weight="700" font-family="Source Sans 3, sans-serif">Philosophers</text>
+      <text x="298" y="130" font-size="11.5" fill="#0E1C42" text-anchor="middle" font-family="Source Sans 3, sans-serif">cooperate</text>
+      <text x="180" y="170" font-size="12" fill="#0E1C42" text-anchor="middle" font-family="Source Sans 3, sans-serif">Tragedy is the middle ground:</text>
+      <text x="180" y="186" font-size="12" fill="#0E1C42" text-anchor="middle" font-family="Source Sans 3, sans-serif">neither family nor polis is supreme</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="inrow" style="margin-bottom:18px"><label for="stName"><b>Your name</b></label><input id="stName" type="text" data-keep="name" autocomplete="name" style="min-width:260px"></div>
+    <h3>Objectives</h3>
+    <p><b>I will be able to:</b></p>
+    <ol class="objs">
+      <li>Contrast what the Sophists, the Philosophers, and the Tragedians say a person owes to family and to polis.</li>
+      <li>Explain why holding two duties in tension differs from ranking one above the other.</li>
+      <li>Judge arguments that offer only two sides in the conflict of family and polis.</li>
+    </ol>
+    <!-- elwin -->
+    <div class="pe" data-pe>
+      <div class="pe-head"><img class="pe-face" src="../../assets/elwin/professor-elwin.jpg" alt="Professor Elwin"><div><div class="pe-name">Professor Elwin<span class="pe-badge">AI tutor</span></div><div class="pe-label">Three answers about duty</div></div></div>
+      <ol class="pe-beats">
+      <li class="pe-beat" data-t="0"><div class="pe-show">Family and the polis</div><p class="pe-say">What does a person owe to family, and what to the polis? When the two pull apart, the answer is far from obvious.</p></li>
+      <li class="pe-beat" data-t="8.88"><div class="pe-show">Sophists, Philosophers, Tragedians</div><p class="pe-say">The Sophists, philosophers like Plato, and the tragedian Sophocles do not answer alike. Keep clear who holds what.</p></li>
+      <li class="pe-beat" data-t="18.48"><div class="pe-show">Ranking duties</div><p class="pe-say">Notice that ranking one duty above the other is one move. Holding both in tension is a different one, and it asks something else of you.</p></li>
+      <li class="pe-beat" data-t="27.6"><div class="pe-show">Only two sides?</div><p class="pe-say">Be alert when a speaker offers only two sides. Judge the argument before you accept either one.</p></li>
+      <li class="pe-beat" data-t="34.64"><div class="pe-show">Can both claims bind?</div><p class="pe-say">So ask yourself as you go. Can two duties both bind a person, even when they collide?</p></li>
+      </ol>
+      <audio preload="none" src="../../assets/elwin/audio/w16-6.07c-the-tragic-ethos-in-context.mp3"></audio>
+      <div class="pe-ctl"><button type="button" class="btn pri pe-play">Play</button><button type="button" class="btn pe-back">Back</button><button type="button" class="btn pe-next">Next</button><span class="pe-count"></span></div>
+      <p class="pe-note">Professor Elwin is an AI tutor. His picture and voice were made with AI, and his words were written ahead of time for this lesson.</p>
+    </div>
+    <!-- /elwin -->
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01 to 03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>A room of three positions and a check-in</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
+      <div><b>Sheet 06 · Summary</b><span>Download your PDF and turn it in</span></div>
+    </div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · The Sophists →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="The Sophists" data-short="Sophists" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <h3>The Tragic Ethos In Context</h3>
+    <p>We can see that Greek Tragedy handles the conflict between traditional values and those of the polis very differently from other contemporaries like the Sophists and Philosophers. The tragic perspective represents a middle ground between two extremes. The Sophists bring the traditional emphasis on the family into the polis and side with the family; a man’s overall duty is to his own. A man owes no allegiance to the polis as such; the polis is merely the arena where a man acquires goods for his own through the use of clever speech. Political life is fundamentally competitive, each man seeking to benefit his own by extracting from the polis. Antigone had the right idea, just not the skill to succeed.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check what you read</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · The Philosophers →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 -->
+<section class="sheet" data-label="The Philosophers" data-short="Philosophers" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Philosophers like Plato will go the opposite direction, emphasizing the polis deserves our ultimate allegiance. The polis is fundamentally cooperative not competitive, and family ties really just get in the way. In Plato’s <em>Republic</em>, he abolishes the family among the guardian class precisely so no conflicting loyalties can arise. Antigone shows what happens when outdated social institutions are allowed to persist in the age of the polis. On this account, some modern philosophers described Plato as the first totalitarian.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check what you read</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Both Claims at Once →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Both Claims at Once" data-short="Tragedy" data-kind="Learn" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Sophocles does not pick the side of the family or the polis, refusing to recognize either as supreme. Instead, he accepts the moral claims of both and holds both sets of duties together in tension, admitting they can come into conflict. However, this conflict is not absolute; ultimately there is a consistent moral order where the family and state are reconciled, but humans cannot always see it on their own. Through the intervention of the prophet Tiresias, <em>Antigone</em> shows that precisely because of our human limitations, we often need the moral order to be divinely revealed to us.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check what you read</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp" data-obl-immersive="room of three positions">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Walk each position to its holders</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Quick check-in</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>The case for abolishing the family</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w1"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>Only two sides?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <ul>
+      <li>The Sophists side with the family: the polis is an arena where a man wins goods for his own.</li>
+      <li>Philosophers like Plato give the polis ultimate allegiance and treat family ties as an obstacle.</li>
+      <li>Sophocles recognizes neither as supreme and holds both sets of duties together.</li>
+      <li>In <em>Antigone</em>, the moral order that reconciles them has to be revealed, through the prophet Tiresias.</li>
+    </ul>
+    <div class="summary" id="summary"></div>
+    <h3>Turn it in</h3>
+    <div class="pdfbar"><button class="btn pri" id="pdfBtn" type="button">⬇ Download my PDF</button><span id="pdfNote"></span></div>
+    <ol>
+      <li>Download the PDF. It shows the parts you finished and your written responses.</li>
+      <li>Upload it to this lesson’s assignment in Canvas and submit.</li>
+    </ol>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 6.07c<br>Academic Design and Curriculum (AcDC)</footer>
+</div>
+
+<script>
+window.LESSON = {
+  key: 'w16-6.07c', lesson: true, course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 6.07c · The Tragic Ethos in Context',
+  Q: {
+    a1: {"type": "mc", "n": "1", "prompt": "On the Sophists’ view as the lesson describes it, what is the polis?", "opts": [["A partnership in which each citizen works for the good of all", 0, "That picture of cooperation belongs to the other extreme."], ["An arena where a man wins goods for his own through clever speech", 1, "Right. The polis has no claim of its own. It is where one competes."], ["A family on a large scale whose members owe one another everything", 0, "The Sophists, as described, deny that a man owes the polis allegiance."], ["A sacred order given by the gods that no citizen may question", 0, "Nothing about the gods appears in the account of the Sophists."]]},
+    a2: {"type": "mc", "n": "2", "prompt": "“Antigone had the right idea, just not the skill to succeed.” Whose judgment does this sentence express?", "opts": [["The Sophists’: siding with one’s own is right, but one must argue well", 1, "Yes. On their view her loyalty was sound and her speech was not clever enough to win."], ["The Philosophers’: loyalty to family is right but poorly carried out", 0, "The Philosophers say family ties get in the way, so they would not call her idea right."], ["Sophocles’: the family should win whenever its champion speaks well", 0, "Sophocles refuses to make either side supreme."], ["Creon’s: she was right about burial but should have asked him politely", 0, "The sentence is part of the account of the Sophists, not of Creon."]]},
+    b1: {"type": "mc", "n": "1", "prompt": "Why does Plato’s <em>Republic<\/em> abolish the family among the guardian class?", "opts": [["So that guardians can spend more time winning goods for their own", 0, "That is competition for one’s own, which this view opposes."], ["So that no loyalty to family can conflict with loyalty to the city", 1, "Right. Removing the family removes the rival claim."], ["So that the city will need fewer citizens to defend it", 0, "The number of citizens is not the reason given."], ["So that the gods alone can decide who belongs to whom", 0, "The reason given concerns loyalties within the city, not the gods."]]},
+    b2: {"type": "mc", "n": "2", "prompt": "On the Philosophers’ account, what does Antigone’s story show?", "opts": [["That an old institution like the family causes trouble if left to persist", 1, "Yes. The lesson says she shows what happens when outdated social institutions are allowed to persist."], ["That a citizen who is loyal to family makes the best kind of ruler", 0, "The Philosophers treat family loyalty as a problem for the city."], ["That cities should compete with families for the loyalty of citizens", 0, "They hold that the polis is cooperative and deserves ultimate allegiance, with no contest."], ["That no one can ever know what a city is owed", 0, "They are confident about the answer: ultimate allegiance."]]},
+    c1: {"type": "mc", "n": "1", "prompt": "What does it mean that the conflict between family and state is not absolute?", "opts": [["The two can never come into conflict in the first place.", 0, "The lesson says Sophocles admits that they can conflict."], ["There is a consistent moral order in which both are reconciled.", 1, "Right. The conflict is real for people who cannot see that order on their own."], ["Each person may decide which of the two duties is real.", 0, "The lesson speaks of an order that is revealed, not one that each person chooses."], ["The state wins in the end, but only after a long struggle.", 0, "Sophocles recognizes neither side as supreme."]]},
+    c2: {"type": "mc", "n": "2", "prompt": "Why, on this account, is the intervention of Tiresias needed?", "opts": [["Human limitations mean the moral order often has to be revealed to us.", 1, "Yes. People cannot always see on their own how the duties fit together."], ["Only a prophet has the legal power to overturn a king’s edict.", 0, "The lesson gives no legal power to prophets."], ["The Sophists and Philosophers ask Tiresias to settle their quarrel.", 0, "Tiresias is a figure in the play, not a judge between schools of thought."], ["Antigone lacks clever speech and needs someone to speak for her.", 0, "Clever speech is the Sophists’ concern. The point here is about what humans can see."]]},
+    g1: {"type": "room", "scene": "alcoves", "noun": "position", "prompt": "Each line is a position. Walk it to the group that holds it.", "cats": ["Sophists", "Philosophers", "Tragedians"], "items": [["A man’s overall duty is to his own.", 0, "Right. This is siding with the family and carrying that loyalty into the polis.", "Does this position give the polis any claim of its own? Look for who sides with the family."], ["The polis deserves our ultimate allegiance.", 1, "Right. This is the opposite extreme from siding with the family.", "Which group places one of the two sides above everything, and it is not the family?"], ["Neither the family nor the polis is supreme.", 2, "Right. This is the middle ground between the two extremes.", "Which group refuses to choose a winner?"], ["Political life is a contest in which each man takes what he can for his own.", 0, "Right. The polis is the arena, and clever speech is the means.", "Ask who describes political life as competitive."], ["Family ties only get in the way of a cooperative city.", 1, "Right. This is the view behind abolishing the family among the guardians.", "Ask who calls the polis cooperative."], ["Both sets of duties are binding, even when they pull against each other.", 2, "Right. The claims are held together in tension.", "Which group accepts the moral claims of both sides?"]]},
+    g2: {"type": "reflect", "prompt": "If a law directly forbade something you believed was an inviolable duty to your own family, what would you lean on to decide what to do? (No wrong answer, just check in with yourself.)", "opts": [["Family comes first, no matter what the law says", "That’s Antigone’s own instinct, and the lesson argues her version of that instinct gets pushed to an extreme that starts to resemble the very polis-level abstraction she’s rejecting. Worth watching for that same pull in your own answer."], ["The law represents everyone, so it has to come first", "That’s closer to Creon’s position, and to the philosophers’ position the lesson contrasts with tragedy: the state’s claim as ultimate. Notice how the lesson argues even Creon can’t fully justify that without appealing back to family language."], ["Both claims are real, and I’d feel the conflict rather than resolve it easily", "This is exactly the tragic middle ground Sophocles is arguing for: that both claims are real, both can conflict, and neither one gets to simply win by definition. That tension is the whole point of the play."]]},
+    w1: {"type": "worked", "setup": "On the Philosophers’ side: the polis deserves our ultimate allegiance. Family ties create loyalties that can conflict with that allegiance. So the family should be abolished among the guardians.", "steps": [{"prompt": "Which statement is the conclusion?", "opts": [["The polis deserves our ultimate allegiance.", 0, "This is a premise the argument starts from."], ["The family should be abolished among the guardians.", 1, "Right. The word “So” marks it."], ["Family ties create loyalties that can conflict with the city.", 0, "This gives a reason for the proposal."]]}, {"prompt": "Which unstated assumption does the argument need?", "opts": [["Whatever can rival the highest allegiance should be removed.", 1, "Right. Without it, one might keep the family and simply rank it second."], ["Whatever is very old should be kept unless it does harm.", 0, "This would favor keeping the family, not abolishing it."], ["Whatever most citizens enjoy should be protected by law.", 0, "This has nothing to do with the step from the premises to abolition."]]}, {"prompt": "Which premise would someone holding the tragic view reject?", "opts": [["That family ties can sometimes conflict with the claims of the city", 0, "The tragic view admits that the two can conflict."], ["That the polis has a supreme claim over the family", 1, "Right. Sophocles refuses to recognize either side as supreme."], ["That the polis has any moral claim on people at all", 0, "The tragic view accepts the moral claims of both."]]}], "solution": "<ol><li><strong>Conclusion:<\/strong> the family should be abolished among the guardians.<\/li><li><strong>Unstated assumption:<\/strong> whatever can rival the highest allegiance should be removed.<\/li><li>A defender of the tragic view can grant that conflict happens and still reject the premise that <strong>the polis is supreme<\/strong>.<\/li><\/ol>"},
+    w2: {"type": "worked", "setup": "A speaker argues: “Either the family is supreme or the polis is supreme. The family is not supreme. So the polis is supreme.”", "steps": [{"prompt": "Is the form of the argument valid?", "row": 1, "opts": [["Yes. If both premises were true, the conclusion would have to be true.", 1, "Right. Ruling out one of two options that cover every case leaves the other."], ["No. Ruling out one option never tells us anything about the other.", 0, "If the first premise is true and one side is ruled out, the other must hold."]]}, {"prompt": "Which premise would Sophocles, as the lesson reads him, challenge?", "opts": [["The second, because the family is supreme after all", 0, "He recognizes neither side as supreme, so he would not insist on this."], ["Neither, because the conclusion matches his own view", 0, "His view is that neither is supreme, so the conclusion does not match it."], ["The first, because it leaves out that neither may be supreme", 1, "Right. There is a third possibility that the premise hides."]]}, {"prompt": "What is the name of this fault?", "opts": [["False dilemma", 1, "Right. Two options are presented as if they were the only ones."], ["Ad hominem", 0, "No person is attacked in place of an argument."], ["Straw man", 0, "No opposing view is restated in a distorted form."], ["Appeal to popularity", 0, "Nothing is said about how many people hold a view."]]}], "solution": "<ol><li>The form is <strong>valid<\/strong>.<\/li><li>The weak point is the <strong>first premise<\/strong>: it leaves out the tragic position that neither family nor polis is supreme.<\/li><li>The fault is a <strong>false dilemma<\/strong>, so the argument is not sound.<\/li><\/ol>"}
+  }
+};
+</script>
+<script src="../../assets/im-room.js"></script>
+<script src="../../assets/notebook.js"></script>
+<script src="../../assets/elwin.js"></script>
+<script type="application/json" id="obl-config">{"subject": "other", "lesson": "1004300-lessons-q2-w16-6-07c-the-tragic-ethos-in-context", "title": "Lesson 6.07c · The Tragic Ethos in Context", "grading": {"points": 10}, "pad": {"paper": "lined", "required": false}, "tracker": false}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="../../obl/obl.css">
+<script src="../../obl/obl.js"></script>
+<script src="../../obl/obl-pad.js"></script>
+<!-- OBL:end -->
+<script src="../../assets/oxford.js"></script>
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1004300","tagged":"2026-12-31","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"}],"item":[],"blocks":{}}</script>
+</body>
+</html>

@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>From Ritual to Drama</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
+<link rel="stylesheet" href="../../assets/elwin.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link rel="stylesheet" href="../../assets/oxford.css">
+</head>
+<body>
+<div class="wrap">
+
+<!-- oxford -->
+<div class="ox-mast">
+<div class="ox-room" data-ox-room>
+<div class="ox-layer"><img src="../../assets/oxford/room.jpg" alt="A painted old college library with a lectern by the fire, tall bookshelves, a long seminar table, a writing desk under a window, and an open door." width="1280" height="720"><button type="button" class="ox-spot" data-ox-place="lectern" style="left:11.5%;top:44%" aria-label="Go to The Lectern"><i></i><span>The Lectern</span></button><button type="button" class="ox-spot" data-ox-place="stacks" style="left:33%;top:30%" aria-label="Go to The Stacks"><i></i><span>The Stacks</span></button><button type="button" class="ox-spot" data-ox-place="table" style="left:50%;top:60%" aria-label="Go to The Seminar Table"><i></i><span>The Seminar Table</span></button><button type="button" class="ox-spot" data-ox-place="desk" style="left:70.5%;top:50%" aria-label="Go to The Writing Desk"><i></i><span>The Writing Desk</span></button><button type="button" class="ox-spot" data-ox-place="door" style="left:92.5%;top:40%" aria-label="Go to The Door to the Quad"><i></i><span>The Door to the Quad</span></button></div>
+<div class="ox-plaque"><div class="ox-course"><img src="../../assets/optima-owl.png" alt="">Optima Academy Online &middot; Semantics and Logic Honors</div><div class="ox-h" aria-hidden="true">From Ritual to Drama</div><div class="ox-sub" aria-hidden="true">Lesson 6.02c · Religious Origins of Greek Drama</div></div>
+</div>
+<div class="ox-bar"><div class="ox-where" data-ox-where aria-live="polite"></div><span class="ox-credit">Illustration made with AI</span><button type="button" data-ox-whole>See the whole room</button></div>
+</div>
+<!-- /oxford -->
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 2 · Module 6 · Week 11</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 6.02c</b> · Religious Origins of Greek Drama</div>
+    <h1>From Ritual to Drama</h1>
+    <p class="focus">How the chorus and the acts of priests led toward the stage, and what tragedy asked about virtue.</p>
+    <div class="chips"><span class="chip">≈ 40 min</span><span class="chip">7 sheets</span><span class="chip">10 pts</span><span class="chip">Submit a PDF</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: the ritual chorus and priests reenacting myth both lead to Greek drama">
+    <svg viewBox="0 0 360 210">
+      <rect x="8" y="10" width="164" height="82" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="90" y="32" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F">CHORUS</text>
+      <text x="90" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">ritual song</text>
+      <text x="90" y="74" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">and dance</text>
+      <rect x="188" y="10" width="164" height="82" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="270" y="32" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#67308F">PRIESTS</text>
+      <text x="270" y="54" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">reenacting myth</text>
+      <text x="270" y="74" text-anchor="middle" font-family="EB Garamond, serif" font-size="16" fill="#0E1C42">before witnesses</text>
+      <path d="M90 92 L150 134 M270 92 L210 134" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <path d="M140 134 L150 134 L148 124 M220 134 L210 134 L212 124" stroke="#0E1C42" stroke-width="2" fill="none"/>
+      <rect x="50" y="136" width="260" height="66" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2.5"/>
+      <text x="180" y="160" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#B5620A">GREEK DRAMA</text>
+      <text x="180" y="186" text-anchor="middle" font-family="EB Garamond, serif" font-size="17" fill="#0E1C42">chorus and actors on stage</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="inrow" style="margin-bottom:18px"><label for="stName"><b>Your name</b></label><input id="stName" type="text" data-keep="name" autocomplete="name" style="min-width:260px"></div>
+    <h3>Objectives</h3>
+    <p><b>I will be able to:</b></p>
+    <ol class="objs">
+      <li>Explain what the chorus and the names tragedy and comedy show about the origin of drama.</li>
+      <li>Compare the priests of Greek ritual with the actors of Greek tragedy.</li>
+      <li>Describe the tension between the values of the polis and those of Homer’s heroes.</li>
+      <li>Judge an argument from likeness and spot a conclusion that outruns its premises.</li>
+    </ol>
+    <!-- elwin -->
+    <div class="pe" data-pe>
+      <div class="pe-head"><img class="pe-face" src="../../assets/elwin/professor-elwin.jpg" alt="Professor Elwin"><div><div class="pe-name">Professor Elwin<span class="pe-badge">AI tutor</span></div><div class="pe-label">How far from rite to stage?</div></div></div>
+      <ol class="pe-beats">
+      <li class="pe-beat" data-t="0"><div class="pe-show">Ritual and drama</div><p class="pe-say">A sacred rite and a play can look surprisingly alike. The question is what that likeness is able to prove.</p></li>
+      <li class="pe-beat" data-t="8.72"><div class="pe-show">Priests and actors</div><p class="pe-say">Set the priests of Greek ritual beside the actors of Greek tragedy. Look closely at what each one does, and in whose presence.</p></li>
+      <li class="pe-beat" data-t="18"><div class="pe-show">The polis and Homer&#x27;s heroes</div><p class="pe-say">There is a second strain to follow. The values of the polis did not sit easily with the moral world of Homer&#x27;s heroes.</p></li>
+      <li class="pe-beat" data-t="26.08"><div class="pe-show">Virtue</div><p class="pe-say">That quarrel reaches a question you can still ask. What makes a person excellent, and who gets to say so?</p></li>
+      <li class="pe-beat" data-t="33.76"><div class="pe-show">How far do premises carry?</div><p class="pe-say">Above all, watch the size of each conclusion. When an argument moves from resemblance to origin, how far will its premises really carry you?</p></li>
+      </ol>
+      <audio preload="none" src="../../assets/elwin/audio/w11-6.02c-from-ritual-to-drama.mp3"></audio>
+      <div class="pe-ctl"><button type="button" class="btn pri pe-play">Play</button><button type="button" class="btn pe-back">Back</button><button type="button" class="btn pe-next">Next</button><span class="pe-count"></span></div>
+      <p class="pe-note">Professor Elwin is an AI tutor. His picture and voice were made with AI, and his words were written ahead of time for this lesson.</p>
+    </div>
+    <!-- /elwin -->
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01 to 03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Mark an argument and test the ideas, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
+      <div><b>Sheet 06 · Summary</b><span>Download your PDF and turn it in</span></div>
+    </div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · The Chorus on Stage →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="The Chorus on Stage" data-short="Chorus" data-kind="Learn" data-time="4">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Greek drama not only emerges from religious choral performance but the presence of the chorus in Greek drama gives a voice to the religious perspective. We know that many if not most choral dances performed in drama imitated choral performances from outside the stage: wedding and funeral choral dances for example. Even the names tragedy and ‘comedy’ of the two types of drama come from the names of types of chorus: <em>tragoidoi</em> and <em>komoidoi</em>. So clearly the choral element has religious origin, but so does that of the actor.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check what you read</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Priests as Actors →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 -->
+<section class="sheet" data-label="Priests as Actors" data-short="Priests" data-kind="Learn" data-time="6">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Greek religious rituals involved priests and priestesses playing specific roles and performing prescribed acts, especially sacrifices, that reenacted key mythical events or invited the god’s presence in the community in ways informed by myth. So in a very weak sense, the priests were already ‘actors’. The priests performed these scripted acts in sacred spaces and precincts, accompanied by choruses, and in view of the audience who served an important function as the <em>witnesses</em> to the acts meant to invoke and honor the gods. Sometimes priests even symbolically impersonated the gods. In the Eleusinian Mysteries, priests and priestesses reenacted the abduction of Persephone by Hades and Demeter’s subsequent search for her lost daughter. We do not have to travel very far to move from sacred rites with priests reenacting myth by impersonating gods and heroes according to a script and assisted by a chorus dancing around an altar to the full-blown dramatic performances we see in Greek tragedy. The heroes and gods of myth comprised the primary subject matter for these plays.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Actor or audience?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Gods, Heroes and the Polis →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Gods, Heroes and the Polis" data-short="Polis" data-kind="Learn" data-time="7">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Whereas movies and television today are typically seen as mere entertainment and need not point to anything beyond themselves, much less provide religious or moral instruction, Greek drama always called forth a moral and religious vision of the world. As performed in ancient Greece, Greek drama (and tragedy especially) always pointed to the relationship between human affairs and the divine. Tragedy always harkened back to the Heroic age and recalled the myths that the Greeks used to interpret and understand their world.</p>
+    <p>As the emerging Polis brought with it new values and aspirations, its ethos increasingly clashed with the moral world of Homer. The heroes of the Homeric world demonstrated their excellence in the <em>agon</em> or competitive activity, primarily warfare. The virtues are the capacities that empower the hero to win contests and achieve glory. The polis stresses civic friendship and cooperation and emphasizes the glory of the Polis as a whole rather than that of the outstanding individual. This can be seen especially in democratic Athens which tended to distrust any elite who thought himself above the common man. The tension between the world of the Polis and that of heroes and the related question about the nature of virtue becomes one of the major topics of tragedies. Interestingly, the practice of drama in Athens embodies both agonistic and democratic elements.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Two moral worlds</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="7">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>From ritual to drama</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+        <div data-q="g2"></div>
+        <div data-q="g3"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>A short step</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w1"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>All of it, or part?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <ul>
+      <li>The chorus carried the religious perspective into drama, and tragedy and comedy take their names from types of chorus.</li>
+      <li>Priests who reenacted myth according to a script, before witnesses, were in a weak sense already actors.</li>
+      <li>Greek drama always called forth a moral and religious vision of the world.</li>
+      <li>Tragedy often turned on the clash between the values of the polis and those of Homer’s heroes.</li>
+    </ul>
+    <div class="summary" id="summary"></div>
+    <h3>Turn it in</h3>
+    <div class="pdfbar"><button class="btn pri" id="pdfBtn" type="button">⬇ Download my PDF</button><span id="pdfNote"></span></div>
+    <ol>
+      <li>Download the PDF. It shows the parts you finished.</li>
+      <li>Upload it to this lesson’s assignment in Canvas and submit.</li>
+    </ol>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 6.02c<br>Academic Design and Curriculum (AcDC)</footer>
+</div>
+
+<script>
+window.LESSON = {
+  key: 'w11-6.02c', lesson: true, course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 6.02c · From Ritual to Drama',
+  Q: {
+    a1: {"type": "mc", "n": "1", "prompt": "Where do the names of tragedy and comedy come from?", "opts": [["From the names of types of chorus", 1, "Yes. The words go back to tragoidoi and komoidoi."], ["From the names of the first two poets", 0, "No poets are named. The words point to a group of performers."], ["From the names of two Athenian gods", 0, "The names come from performers, not from gods."], ["From the names of the two festival sites", 0, "No places are involved. Think about tragoidoi and komoidoi."]]},
+    a2: {"type": "mc", "n": "2", "prompt": "What does the presence of the chorus give to a Greek drama?", "opts": [["A voice for the religious perspective", 1, "Right. The chorus brings the outlook of ritual into the play itself."], ["A narrator who reads the story aloud", 0, "In drama the story is performed, and the chorus sings and dances within it."], ["A break with all performance outside the stage", 0, "Many dances in drama imitated wedding and funeral dances from outside the stage."], ["A way to replace the need for any actors", 0, "Actors have their own religious roots, and both elements are present."]]},
+    b1: {"type": "sort", "prompt": "In the comparison between ritual and drama, what was already present in the ritual?", "cats": ["The actor", "The audience"], "items": [["A priest performs scripted acts that reenact a myth.", 0, "Right. Performing a script that reenacts a story is the weak sense in which priests were already actors.", "Is this person performing, or watching the performance?"], ["People watch the rite as witnesses to acts that honor the gods.", 1, "Right. Their part is to witness.", "Are these people performing the acts, or seeing them done?"], ["A priest symbolically impersonates a god.", 0, "Right. Taking on the role of another is what an actor does.", "Who is taking on a role here?"], ["The acts are done in view of a gathered crowd that sees them.", 1, "Right. The crowd that sees the rite stands where a theater audience later stands.", "Focus on who is doing the seeing."]]},
+    b2: {"type": "mc", "n": "2", "prompt": "What was reenacted in the Eleusinian Mysteries, according to this lesson?", "opts": [["Hades' abduction of Persephone and Demeter's search for her", 1, "Yes. Priests and priestesses reenacted both events."], ["Zeus leading the gods in a dance to uphold cosmic justice", 0, "Zeus is not named in this rite. Look again at which gods' story the priests reenacted."], ["Dionysus being carried from the countryside into Athens", 0, "Dionysus is not named in this rite. The story reenacted is about a loss and a search."], ["The victories of the heroes of Homer in battle and contest", 0, "Homer's heroes are not the subject of this rite."]]},
+    c1: {"type": "mc", "n": "1", "prompt": "What did tragedy in ancient Greece always point to?", "opts": [["The relationship between human affairs and the divine", 1, "Right. Tragedy called forth a moral and religious vision of the world."], ["The daily news of the assembly and its latest votes", 0, "Tragedy harkened back to the Heroic age and its myths."], ["The pleasure of a story that asks nothing further", 0, "That is how movies and television are typically seen today."], ["The private feelings of the poet who wrote it", 0, "The vision is of the world, gods and humans, not of the poet's inner life."]]},
+    c2: {"type": "sort", "prompt": "Which world does each value belong to?", "cats": ["The world of Homer", "The world of the polis"], "items": [["An outstanding hero wins glory by winning contests, above all in war.", 0, "Right. Excellence is shown in the agon.", "Is the glory going to one person or to the whole city?"], ["Civic friendship and cooperation come first.", 1, "Right. These are what the polis stresses.", "Does this value set one person apart or bind citizens together?"], ["The glory of the whole city counts for more than any one person.", 1, "Right. The polis emphasizes its own glory.", "Who receives the glory here?"], ["Virtues are the capacities that let a man prevail and be honored.", 0, "Right. In the heroic world the virtues serve winning and glory.", "Which world centers on the competitor?"]]},
+    g1: {"type": "mark", "prompt": "Mark each sentence of this argument as a premise or the conclusion.", "segs": [["Priests performed scripted acts that reenacted key mythical events.", "premise", "Does this sentence give a reason, or is it what the reasons lead to?", "Right. It reports a likeness between the rites and a play, offered as a reason."], " ", ["Choruses accompanied these acts, and an audience witnessed them.", "premise", "This reports a feature of the rites. What is it used to show?", "Right. A chorus and an audience are two more shared features, so this is a second reason."], " ", ["So it is not very far from these sacred rites to Greek tragedy.", "conclusion", "Look at the word that begins this sentence.", "Right. “So” marks the claim that the other sentences support."], " ", ["The heroes and gods of myth were also the main subject of the tragedies.", "premise", "Where it stands does not decide its role. Does it support the claim about tragedy, or follow from it?", "Right. It comes after the conclusion but still supports it: the rites and the plays share their subject matter."]]},
+    g2: {"type": "mc", "n": "2", "prompt": "Why might a citizen of democratic Athens be uneasy with a hero like those of Homer?", "opts": [["The city tended to distrust any elite who thought himself above the common man.", 1, "Yes. A hero seeking outstanding personal glory sits awkwardly with that distrust."], ["The city had given up every kind of competition, including drama.", 0, "Drama in Athens is said to embody agonistic, that is competitive, elements."], ["The city no longer told any stories about the Heroic age.", 0, "Tragedy always recalled the myths of the Heroic age."], ["The city held that heroes had nothing to do with questions of virtue.", 0, "The nature of virtue is one of the questions tragedy raises through this very tension."]]},
+    g3: {"type": "mc", "n": "3", "prompt": "What became one of the major topics of tragedy?", "opts": [["The tension between the polis and the heroes, and what virtue is", 1, "Right. The older heroic ideal and the newer civic one pull against each other on stage."], ["The agreement between the polis and the heroes on every virtue", 0, "The two are said to clash, not to agree."], ["The rise of entertainment as an art form free of religion", 0, "Greek tragedy always pointed to the relationship between human affairs and the divine."], ["The rules for choosing which priests would act on stage", 0, "Priests are compared with actors, but their selection is not a topic of the plays."]]},
+    w1: {"type": "worked", "setup": "An argument from this lesson: In religious rituals, priests played specific roles and reenacted mythical events according to a script, with choruses, before an audience. So it is a short step from these rites to Greek tragedy.", "steps": [{"prompt": "What kind of reasoning is this?", "opts": [["Reasoning from likeness: the rites and the plays share several features.", 1, "Right. Role, script, chorus and audience appear in both."], ["Reasoning from a definition: a rite is defined as a play.", 0, "No definition is given that makes a rite the same thing as a play."], ["Reasoning from a count: most Greeks said rites were plays.", 0, "No one's opinion is counted."]]}, {"prompt": "What makes this likeness strong support?", "opts": [["The shared features are ones that are central to a dramatic performance.", 1, "Right. Role, script, chorus and audience are close to the heart of what a play is."], ["The argument is stated with great confidence.", 0, "Confidence is not evidence."], ["Rites and plays are both things that happened long ago.", 0, "Many unrelated things happened long ago. The likeness has to bear on the conclusion."]]}, {"prompt": "What does the argument leave open?", "opts": [["Exactly when and how the step from rite to play was taken", 1, "Right. Likeness makes a connection probable. It does not record the step itself."], ["Whether priests played roles in the rituals", 0, "That is stated as a premise."], ["Whether tragedy used myth as subject matter", 0, "The lesson states that it did, and this supports the connection."]]}], "solution": "<ol><li>It reasons <strong>from likeness<\/strong>: rites and tragedies share roles, scripts, choruses and an audience.<\/li><li>The likeness is strong because these are <strong>central features of a performance<\/strong>, and myth supplied the subject matter too.<\/li><li>It is inductive. It makes the connection probable but does <strong>not record how or when the step was taken<\/strong>.<\/li><\/ol>"},
+    w2: {"type": "worked", "setup": "A classmate argues: “The names tragedy and comedy come from types of chorus, and choruses were religious. So every single part of a Greek play must have been religious in origin.”", "steps": [{"prompt": "What is the conclusion?", "opts": [["Every part of a Greek play was religious in origin.", 1, "Right. The claim about names and the claim about choruses are offered for this."], ["The names come from types of chorus.", 0, "This is a premise."], ["Choruses were religious.", 0, "This is a premise too."]]}, {"prompt": "What is wrong with the reasoning?", "opts": [["It moves from one part, the chorus, to every part of the play.", 1, "Right. This is a hasty generalization from a single element to all of them."], ["It uses the word chorus in two unrelated meanings.", 0, "The word keeps the same meaning in both places."], ["It assumes its conclusion in its own premises.", 0, "The premises speak only of names and choruses, not of every part."]]}, {"prompt": "What would strengthen the case for another part, such as the actor?", "opts": [["A separate reason about that part, such as priests playing roles in rites", 1, "Right. Each element needs its own support, and the actor gets one in the comparison with priests."], ["A firmer restatement that all parts were religious", 0, "Saying it again adds no evidence."], ["A count of how many people today agree", 0, "This would be an appeal to popularity."]]}], "solution": "<ol><li>Conclusion: <strong>every part of a Greek play was religious in origin<\/strong>.<\/li><li>The premises concern only the chorus and the names, so the leap to every part is a <strong>hasty generalization<\/strong>.<\/li><li>Another element needs <strong>its own evidence<\/strong>, such as the likeness between priests and actors.<\/li><\/ol>"}
+  }
+};
+</script>
+<script src="../../assets/notebook.js"></script>
+<script src="../../assets/elwin.js"></script>
+<script type="application/json" id="obl-config">{"subject": "other", "lesson": "1004300-lessons-q2-w11-6-02c-from-ritual-to-drama", "title": "Lesson 6.02c · From Ritual to Drama", "grading": {"points": 10}, "pad": {"paper": "lined", "required": false}, "tracker": false}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="../../obl/obl.css">
+<script src="../../obl/obl.js"></script>
+<script src="../../obl/obl-pad.js"></script>
+<!-- OBL:end -->
+<script src="../../assets/oxford.js"></script>
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1004300","tagged":"2026-12-31","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"}],"item":[],"blocks":{}}</script>
+</body>
+</html>

@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>The Apology, First Part</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
+<link rel="stylesheet" href="../../assets/elwin.css">
+<link rel="stylesheet" href="../../assets/reading.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link rel="stylesheet" href="../../assets/oxford.css">
+</head>
+<body>
+<div class="wrap">
+
+<!-- oxford -->
+<div class="ox-mast">
+<div class="ox-room" data-ox-room>
+<div class="ox-layer"><img src="../../assets/oxford/room.jpg" alt="A painted old college library with a lectern by the fire, tall bookshelves, a long seminar table, a writing desk under a window, and an open door." width="1280" height="720"><button type="button" class="ox-spot" data-ox-place="lectern" style="left:11.5%;top:44%" aria-label="Go to The Lectern"><i></i><span>The Lectern</span></button><button type="button" class="ox-spot" data-ox-place="stacks" style="left:33%;top:30%" aria-label="Go to The Stacks"><i></i><span>The Stacks</span></button><button type="button" class="ox-spot" data-ox-place="table" style="left:50%;top:60%" aria-label="Go to The Seminar Table"><i></i><span>The Seminar Table</span></button><button type="button" class="ox-spot" data-ox-place="desk" style="left:70.5%;top:50%" aria-label="Go to The Writing Desk"><i></i><span>The Writing Desk</span></button><button type="button" class="ox-spot" data-ox-place="door" style="left:92.5%;top:40%" aria-label="Go to The Door to the Quad"><i></i><span>The Door to the Quad</span></button></div>
+<div class="ox-plaque"><div class="ox-course"><img src="../../assets/optima-owl.png" alt="">Optima Academy Online &middot; Semantics and Logic Honors</div><div class="ox-h" aria-hidden="true">The Apology, First Part</div><div class="ox-sub" aria-hidden="true">Lesson 6.08d · Plato’s Apology of Socrates</div></div>
+</div>
+<div class="ox-bar"><div class="ox-where" data-ox-where aria-live="polite"></div><span class="ox-credit">Illustration made with AI</span><button type="button" data-ox-whole>See the whole room</button></div>
+</div>
+<!-- /oxford -->
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 2 · Module 6 · Week 17</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 6.08d</b> · Plato’s Apology of Socrates</div>
+    <h1>The Apology, First Part</h1>
+    <p class="focus">Socrates opens his defense, answers his older accusers and questions Meletus, in Benjamin Jowett’s translation of Plato.</p>
+    <div class="chips"><span class="chip">≈ 73 min</span><span class="chip">6 sheets</span><span class="chip">10 pts</span><span class="chip">Submit a PDF</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="The order of the first part of the speech">
+    <svg viewBox="0 0 360 210" role="img" aria-label="Six stages: the plea for plain speech, the older charges, the oracle, politicians poets and artisans, Meletus on the young, Meletus on the gods" style="width:100%;height:auto"><path d="M24 18L24 193" stroke="#36405A" stroke-width="1.6" fill="none"/><circle cx="24" cy="18" r="11" fill="#67308F"/><text x="24" y="22" font-size="11.5" fill="#FEF1DF" font-weight="700" text-anchor="middle" font-family="Source Sans 3, sans-serif">1</text><rect x="44" y="4" width="310" height="28" rx="6" fill="#F1E9F6" stroke="#67308F" stroke-width="1.4"/><text x="56" y="22" font-size="13" fill="#0E1C42" font-weight="400" text-anchor="start" font-family="Source Sans 3, sans-serif">The plea for plain speech</text><circle cx="24" cy="53" r="11" fill="#67308F"/><text x="24" y="57" font-size="11.5" fill="#FEF1DF" font-weight="700" text-anchor="middle" font-family="Source Sans 3, sans-serif">2</text><rect x="44" y="39" width="310" height="28" rx="6" fill="#F1E9F6" stroke="#67308F" stroke-width="1.4"/><text x="56" y="57" font-size="13" fill="#0E1C42" font-weight="400" text-anchor="start" font-family="Source Sans 3, sans-serif">The older charges and the <tspan font-style="italic">Clouds</tspan></text><circle cx="24" cy="88" r="11" fill="#67308F"/><text x="24" y="92" font-size="11.5" fill="#FEF1DF" font-weight="700" text-anchor="middle" font-family="Source Sans 3, sans-serif">3</text><rect x="44" y="74" width="310" height="28" rx="6" fill="#F1E9F6" stroke="#67308F" stroke-width="1.4"/><text x="56" y="92" font-size="13" fill="#0E1C42" font-weight="400" text-anchor="start" font-family="Source Sans 3, sans-serif">The oracle at Delphi</text><circle cx="24" cy="123" r="11" fill="#67308F"/><text x="24" y="127" font-size="11.5" fill="#FEF1DF" font-weight="700" text-anchor="middle" font-family="Source Sans 3, sans-serif">4</text><rect x="44" y="109" width="310" height="28" rx="6" fill="#F1E9F6" stroke="#67308F" stroke-width="1.4"/><text x="56" y="127" font-size="13" fill="#0E1C42" font-weight="400" text-anchor="start" font-family="Source Sans 3, sans-serif">Politicians, poets, artisans</text><circle cx="24" cy="158" r="11" fill="#B5620A"/><text x="24" y="162" font-size="11.5" fill="#FEF1DF" font-weight="700" text-anchor="middle" font-family="Source Sans 3, sans-serif">5</text><rect x="44" y="144" width="310" height="28" rx="6" fill="#FEF1DF" stroke="#B5620A" stroke-width="1.4"/><text x="56" y="162" font-size="13" fill="#0E1C42" font-weight="400" text-anchor="start" font-family="Source Sans 3, sans-serif">Questioning Meletus: the young</text><circle cx="24" cy="193" r="11" fill="#B5620A"/><text x="24" y="197" font-size="11.5" fill="#FEF1DF" font-weight="700" text-anchor="middle" font-family="Source Sans 3, sans-serif">6</text><rect x="44" y="179" width="310" height="28" rx="6" fill="#FEF1DF" stroke="#B5620A" stroke-width="1.4"/><text x="56" y="197" font-size="13" fill="#0E1C42" font-weight="400" text-anchor="start" font-family="Source Sans 3, sans-serif">Questioning Meletus: the gods</text></svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="inrow" style="margin-bottom:18px"><label for="stName"><b>Your name</b></label><input id="stName" type="text" data-keep="name" autocomplete="name" style="min-width:260px"></div>
+    <h3>Objectives</h3>
+    <p><b>I will be able to:</b></p>
+    <ol class="objs">
+      <li>Follow Socrates’ answer to the older charges and to Meletus in order.</li>
+      <li>Analyze the arguments Socrates builds from Meletus’ own answers.</li>
+      <li>Explain how poetry, philosophy and the education of citizens are at stake in the charges.</li>
+    </ol>
+    <!-- elwin -->
+    <div class="pe" data-pe>
+      <div class="pe-head"><img class="pe-face" src="../../assets/elwin/professor-elwin.jpg" alt="Professor Elwin"><div><div class="pe-name">Professor Elwin<span class="pe-badge">AI tutor</span></div><div class="pe-label">Hearing the defense in order</div></div></div>
+      <ol class="pe-beats">
+      <li class="pe-beat" data-t="0"><div class="pe-show">Plato&#x27;s Apology</div><p class="pe-say">Now you read the first part of the defense of Socrates, as Plato gives it, in the translation by Benjamin Jowett.</p></li>
+      <li class="pe-beat" data-t="7.6"><div class="pe-show">Older charges, then Meletus</div><p class="pe-say">Socrates has older charges to answer, and he has Meletus. Follow the order of his answer, and notice why the order might matter.</p></li>
+      <li class="pe-beat" data-t="16.88"><div class="pe-show">Question and answer</div><p class="pe-say">When he questions Meletus, slow down. Mark what Meletus agrees to, one step at a time, and see what Socrates builds from it.</p></li>
+      <li class="pe-beat" data-t="26.24"><div class="pe-show">Poetry, philosophy, education</div><p class="pe-say">Keep poetry, philosophy and the education of citizens in view. More than one man&#x27;s conduct may be under examination here.</p></li>
+      <li class="pe-beat" data-t="34.48"><div class="pe-show">Does the conclusion follow?</div><p class="pe-say">At each turn, ask what the conclusion is, what supports it, and whether you would grant every premise.</p></li>
+      </ol>
+      <audio preload="none" src="../../assets/elwin/audio/w17-6.08d-the-apology-first-part.mp3"></audio>
+      <div class="pe-ctl"><button type="button" class="btn pri pe-play">Play</button><button type="button" class="btn pe-back">Back</button><button type="button" class="btn pe-next">Next</button><span class="pe-count"></span></div>
+      <p class="pe-note">Professor Elwin is an AI tutor. His picture and voice were made with AI, and his words were written ahead of time for this lesson.</p>
+    </div>
+    <!-- /elwin -->
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheet 01 · The Reading</b><span>The first part of Socrates’ defense</span></div>
+      <div><b>Sheet 02 · After You Read</b><span>Questions on what happens and who argues what</span></div>
+      <div><b>Sheet 03 · Arguments in the Text</b><span>Step-by-step problems with a full solution</span></div>
+      <div><b>Sheet 04 · Written response</b><span>Three questions on the speech</span></div>
+      <div><b>Sheet 05 · Summary</b><span>Download your PDF and turn it in</span></div>
+    </div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · The Reading, Part 1 →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="The Reading, Part 1" data-short="Reading" data-kind="Reading" data-time="26">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Read the first part of Socrates’ defense in Benjamin Jowett’s translation, from his opening words to the end of his questioning of Meletus. Allow about 26 minutes. The reader has tools for size, focus and notes.</p>
+<!-- reading:apology-1 -->
+<section class="rd" data-obl-reader="apology-part-1" data-obl-book="Apology" data-obl-sub="Plato. Translated by Benjamin Jowett" data-obl-cover>
+  <section data-obl-chapter="Section 1">
+    <p>How you, O Athenians, have been affected by my accusers, I cannot tell; but I know that they almost made me forget who I was—so persuasively did they speak; and yet they have hardly uttered a word of truth. But of the many falsehoods told by them, there was one which quite amazed me;—I mean when they said that you should be upon your guard and not allow yourselves to be deceived by the force of my eloquence. To say this, when they were certain to be detected as soon as I opened my lips and proved myself to be anything but a great speaker, did indeed appear to me most shameless—unless by the force of eloquence they mean the force of truth; for if such is their meaning, I admit that I am eloquent. But in how different a way from theirs! Well, as I was saying, they have scarcely spoken the truth at all; but from me you shall hear the whole truth: not, however, delivered after their manner in a set oration duly ornamented with words and phrases. No, by heaven! but I shall use the words and arguments which occur to me at the moment; for I am confident in the justice of my cause (Or, I am certain that I am right in taking this course.): at my time of life I ought not to be appearing before you, O men of Athens, in the character of a juvenile orator—let no one expect it of me. And I must beg of you to grant me a favour:—If I defend myself in my accustomed manner, and you hear me using the words which I have been in the habit of using in the agora, at the tables of the money-changers, or anywhere else, I would ask you not to be surprised, and not to interrupt me on this account. For I am more than seventy years of age, and appearing now for the first time in a court of law, I am quite a stranger to the language of the place; and therefore I would have you regard me as if I were really a stranger, whom you would excuse if he spoke in his native tongue, and after the fashion of his country:—Am I making an unfair request of you? Never mind the manner, which may or may not be good; but think only of the truth of my words, and give heed to that: let the speaker speak truly and the judge decide justly.</p>
+    <p>And first, I have to reply to the older charges and to my first accusers, and then I will go on to the later ones. For of old I have had many accusers, who have accused me falsely to you during many years; and I am more afraid of them than of Anytus and his associates, who are dangerous, too, in their own way. But far more dangerous are the others, who began when you were children, and took possession of your minds with their falsehoods, telling of one Socrates, a wise man, who speculated about the heaven above, and searched into the earth beneath, and made the worse appear the better cause. The disseminators of this tale are the accusers whom I dread; for their hearers are apt to fancy that such enquirers do not believe in the existence of the gods. And they are many, and their charges against me are of ancient date, and they were made by them in the days when you were more impressible than you are now—in childhood, or it may have been in youth—and the cause when heard went by default, for there was none to answer. And hardest of all, I do not know and cannot tell the names of my accusers; unless in the chance case of a Comic poet. All who from envy and malice have persuaded you—some of them having first convinced themselves—all this class of men are most difficult to deal with; for I cannot have them up here, and cross-examine them, and therefore I must simply fight with shadows in my own defence, and argue when there is no one who answers. I will ask you then to assume with me, as I was saying, that my opponents are of two kinds; one recent, the other ancient: and I hope that you will see the propriety of my answering the latter first, for these accusations you heard long before the others, and much oftener.</p>
+    <p>Well, then, I must make my defence, and endeavour to clear away in a short time, a slander which has lasted a long time. May I succeed, if to succeed be for my good and yours, or likely to avail me in my cause! The task is not an easy one; I quite understand the nature of it. And so leaving the event with God, in obedience to the law I will now make my defence.</p>
+    <p>I will begin at the beginning, and ask what is the accusation which has given rise to the slander of me, and in fact has encouraged Meletus to proof this charge against me. Well, what do the slanderers say? They shall be my prosecutors, and I will sum up their words in an affidavit: “Socrates is an evil-doer, and a curious person, who searches into things under the earth and in heaven, and he makes the worse appear the better cause; and he teaches the aforesaid doctrines to others.” Such is the nature of the accusation: it is just what you have yourselves seen in the comedy of Aristophanes (Aristoph., Clouds.), who has introduced a man whom he calls Socrates, going about and saying that he walks in air, and talking a deal of nonsense concerning matters of which I do not pretend to know either much or little—not that I mean to speak disparagingly of any one who is a student of natural philosophy. I should be very sorry if Meletus could bring so grave a charge against me. But the simple truth is, O Athenians, that I have nothing to do with physical speculations. Very many of those here present are witnesses to the truth of this, and to them I appeal. Speak then, you who have heard me, and tell your neighbours whether any of you have ever known me hold forth in few words or in many upon such matters...You hear their answer. And from what they say of this part of the charge you will be able to judge of the truth of the rest.</p>
+    <p>As little foundation is there for the report that I am a teacher, and take money; this accusation has no more truth in it than the other. Although, if a man were really able to instruct mankind, to receive money for giving instruction would, in my opinion, be an honour to him. There is Gorgias of Leontium, and Prodicus of Ceos, and Hippias of Elis, who go the round of the cities, and are able to persuade the young men to leave their own citizens by whom they might be taught for nothing, and come to them whom they not only pay, but are thankful if they may be allowed to pay them. There is at this time a Parian philosopher residing in Athens, of whom I have heard; and I came to hear of him in this way:—I came across a man who has spent a world of money on the Sophists, Callias, the son of Hipponicus, and knowing that he had sons, I asked him: “Callias,” I said, “if your two sons were foals or calves, there would be no difficulty in finding some one to put over them; we should hire a trainer of horses, or a farmer probably, who would improve and perfect them in their own proper virtue and excellence; but as they are human beings, whom are you thinking of placing over them? Is there any one who understands human and political virtue? You must have thought about the matter, for you have sons; is there any one?” “There is,” he said. “Who is he?” said I; “and of what country? and what does he charge?” “Evenus the Parian,” he replied; “he is the man, and his charge is five minæ.” Happy is Evenus, I said to myself, if he really has this wisdom, and teaches at such a moderate charge. Had I the same, I should have been very proud and conceited; but the truth is that I have no knowledge of the kind.</p>
+  </section>
+  <section data-obl-chapter="Section 2">
+    <p>I dare say, Athenians, that some one among you will reply, “Yes, Socrates, but what is the origin of these accusations which are brought against you; there must have been something strange which you have been doing? All these rumours and this talk about you would never have arisen if you had been like other men: tell us, then, what is the cause of them, for we should be sorry to judge hastily of you.” Now I regard this as a fair challenge, and I will endeavour to explain to you the reason why I am called wise and have such an evil fame. Please to attend then. And although some of you may think that I am joking, I declare that I will tell you the entire truth. Men of Athens, this reputation of mine has come of a certain sort of wisdom which I possess. If you ask me what kind of wisdom, I reply, wisdom such as may perhaps be attained by man, for to that extent I am inclined to believe that I am wise; whereas the persons of whom I was speaking have a superhuman wisdom which I may fail to describe, because I have it not myself; and he who says that I have, speaks falsely, and is taking away my character. And here, O men of Athens, I must beg you not to interrupt me, even if I seem to say something extravagant. For the word which I will speak is not mine. I will refer you to a witness who is worthy of credit; that witness shall be the God of Delphi—he will tell you about my wisdom, if I have any, and of what sort it is. You must have known Chaerephon; he was early a friend of mine, and also a friend of yours, for he shared in the recent exile of the people, and returned with you. Well, Chaerephon, as you know, was very impetuous in all his doings, and he went to Delphi and boldly asked the oracle to tell him whether—as I was saying, I must beg you not to interrupt—he asked the oracle to tell him whether anyone was wiser than I was, and the Pythian prophetess answered, that there was no man wiser. Chaerephon is dead himself; but his brother, who is in court, will confirm the truth of what I am saying.</p>
+    <p>Why do I mention this? Because I am going to explain to you why I have such an evil name. When I heard the answer, I said to myself, What can the god mean? and what is the interpretation of his riddle? for I know that I have no wisdom, small or great. What then can he mean when he says that I am the wisest of men? And yet he is a god, and cannot lie; that would be against his nature. After long consideration, I thought of a method of trying the question. I reflected that if I could only find a man wiser than myself, then I might go to the god with a refutation in my hand. I should say to him, “Here is a man who is wiser than I am; but you said that I was the wisest.” Accordingly I went to one who had the reputation of wisdom, and observed him—his name I need not mention; he was a politician whom I selected for examination—and the result was as follows: When I began to talk with him, I could not help thinking that he was not really wise, although he was thought wise by many, and still wiser by himself; and thereupon I tried to explain to him that he thought himself wise, but was not really wise; and the consequence was that he hated me, and his enmity was shared by several who were present and heard me. So I left him, saying to myself, as I went away: Well, although I do not suppose that either of us knows anything really beautiful and good, I am better off than he is,—for he knows nothing, and thinks that he knows; I neither know nor think that I know. In this latter particular, then, I seem to have slightly the advantage of him. Then I went to another who had still higher pretensions to wisdom, and my conclusion was exactly the same. Whereupon I made another enemy of him, and of many others besides him.</p>
+    <p>Then I went to one man after another, being not unconscious of the enmity which I provoked, and I lamented and feared this: but necessity was laid upon me,—the word of God, I thought, ought to be considered first. And I said to myself, Go I must to all who appear to know, and find out the meaning of the oracle. And I swear to you, Athenians, by the dog I swear!—for I must tell you the truth—the result of my mission was just this: I found that the men most in repute were all but the most foolish; and that others less esteemed were really wiser and better. I will tell you the tale of my wanderings and of the “Herculean” labours, as I may call them, which I endured only to find at last the oracle irrefutable. After the politicians, I went to the poets; tragic, dithyrambic, and all sorts. And there, I said to myself, you will be instantly detected; now you will find out that you are more ignorant than they are. Accordingly, I took them some of the most elaborate passages in their own writings, and asked what was the meaning of them—thinking that they would teach me something. Will you believe me? I am almost ashamed to confess the truth, but I must say that there is hardly a person present who would not have talked better about their poetry than they did themselves. Then I knew that not by wisdom do poets write poetry, but by a sort of genius and inspiration; they are like diviners or soothsayers who also say many fine things, but do not understand the meaning of them. The poets appeared to me to be much in the same case; and I further observed that upon the strength of their poetry they believed themselves to be the wisest of men in other things in which they were not wise. So I departed, conceiving myself to be superior to them for the same reason that I was superior to the politicians.</p>
+    <p>At last I went to the artisans. I was conscious that I knew nothing at all, as I may say, and I was sure that they knew many fine things; and here I was not mistaken, for they did know many things of which I was ignorant, and in this they certainly were wiser than I was. But I observed that even the good artisans fell into the same error as the poets;—because they were good workmen they thought that they also knew all sorts of high matters, and this defect in them overshadowed their wisdom; and therefore I asked myself on behalf of the oracle, whether I would like to be as I was, neither having their knowledge nor their ignorance, or like them in both; and I made answer to myself and to the oracle that I was better off as I was.</p>
+    <p>This inquisition has led to my having many enemies of the worst and most dangerous kind, and has given occasion also to many calumnies. And I am called wise, for my hearers always imagine that I myself possess the wisdom which I find wanting in others: but the truth is, O men of Athens, that God only is wise; and by his answer he intends to show that the wisdom of men is worth little or nothing; he is not speaking of Socrates, he is only using my name by way of illustration, as if he said, He, O men, is the wisest, who, like Socrates, knows that his wisdom is in truth worth nothing. And so I go about the world, obedient to the god, and search and make enquiry into the wisdom of any one, whether citizen or stranger, who appears to be wise; and if he is not wise, then in vindication of the oracle I show him that he is not wise; and my occupation quite absorbs me, and I have no time to give either to any public matter of interest or to any concern of my own, but I am in utter poverty by reason of my devotion to the god.</p>
+    <p>There is another thing:—young men of the richer classes, who have not much to do, come about me of their own accord; they like to hear the pretenders examined, and they often imitate me, and proceed to examine others; there are plenty of persons, as they quickly discover, who think that they know something, but really know little or nothing; and then those who are examined by them instead of being angry with themselves are angry with me: This confounded Socrates, they say; this villainous misleader of youth!—and then if somebody asks them, Why, what evil does he practise or teach? they do not know, and cannot tell; but in order that they may not appear to be at a loss, they repeat the ready-made charges which are used against all philosophers about teaching things up in the clouds and under the earth, and having no gods, and making the worse appear the better cause; for they do not like to confess that their pretence of knowledge has been detected—which is the truth; and as they are numerous and ambitious and energetic, and are drawn up in battle array and have persuasive tongues, they have filled your ears with their loud and inveterate calumnies. And this is the reason why my three accusers, Meletus and Anytus and Lycon, have set upon me; Meletus, who has a quarrel with me on behalf of the poets; Anytus, on behalf of the craftsmen and politicians; Lycon, on behalf of the rhetoricians: and as I said at the beginning, I cannot expect to get rid of such a mass of calumny all in a moment. And this, O men of Athens, is the truth and the whole truth; I have concealed nothing, I have dissembled nothing. And yet, I know that my plainness of speech makes them hate me, and what is their hatred but a proof that I am speaking the truth?—Hence has arisen the prejudice against me; and this is the reason of it, as you will find out either in this or in any future enquiry.</p>
+  </section>
+  <section data-obl-chapter="Section 3">
+    <p>I have said enough in my defence against the first class of my accusers; I turn to the second class. They are headed by Meletus, that good man and true lover of his country, as he calls himself. Against these, too, I must try to make a defence:—Let their affidavit be read: it contains something of this kind: It says that Socrates is a doer of evil, who corrupts the youth; and who does not believe in the gods of the state, but has other new divinities of his own. Such is the charge; and now let us examine the particular counts. He says that I am a doer of evil, and corrupt the youth; but I say, O men of Athens, that Meletus is a doer of evil, in that he pretends to be in earnest when he is only in jest, and is so eager to bring men to trial from a pretended zeal and interest about matters in which he really never had the smallest interest. And the truth of this I will endeavour to prove to you.</p>
+    <p>Come hither, Meletus, and let me ask a question of you. You think a great deal about the improvement of youth?</p>
+    <p>Yes, I do.</p>
+    <p>Tell the judges, then, who is their improver; for you must know, as you have taken the pains to discover their corrupter, and are citing and accusing me before them. Speak, then, and tell the judges who their improver is.—Observe, Meletus, that you are silent, and have nothing to say. But is not this rather disgraceful, and a very considerable proof of what I was saying, that you have no interest in the matter? Speak up, friend, and tell us who their improver is.</p>
+    <p>The laws.</p>
+    <p>But that, my good sir, is not my meaning. I want to know who the person is, who, in the first place, knows the laws.</p>
+    <p>The judges, Socrates, who are present in court.</p>
+    <p>What, do you mean to say, Meletus, that they are able to instruct and improve youth?</p>
+    <p>Certainly they are.</p>
+    <p>What, all of them, or some only and not others?</p>
+    <p>All of them.</p>
+    <p>By the goddess Here, that is good news! There are plenty of improvers, then. And what do you say of the audience,—do they improve them?</p>
+    <p>Yes, they do.</p>
+    <p>And the senators?</p>
+    <p>Yes, the senators improve them.</p>
+    <p>But perhaps the members of the assembly corrupt them?—or do they too improve them?</p>
+    <p>They improve them.</p>
+    <p>Then every Athenian improves and elevates them; all with the exception of myself; and I alone am their corrupter? Is that what you affirm?</p>
+    <p>That is what I stoutly affirm.</p>
+    <p>I am very unfortunate if you are right. But suppose I ask you a question: How about horses? Does one man do them harm and all the world good? Is not the exact opposite the truth? One man is able to do them good, or at least not many;—the trainer of horses, that is to say, does them good, and others who have to do with them rather injure them? Is not that true, Meletus, of horses, or of any other animals? Most assuredly it is; whether you and Anytus say yes or no. Happy indeed would be the condition of youth if they had one corrupter only, and all the rest of the world were their improvers. But you, Meletus, have sufficiently shown that you never had a thought about the young: your carelessness is seen in your not caring about the very things which you bring against me.</p>
+    <p>And now, Meletus, I will ask you another question—by Zeus I will: Which is better, to live among bad citizens, or among good ones? Answer, friend, I say; the question is one which may be easily answered. Do not the good do their neighbours good, and the bad do them evil?</p>
+    <p>Certainly.</p>
+    <p>And is there anyone who would rather be injured than benefited by those who live with him? Answer, my good friend, the law requires you to answer—does any one like to be injured?</p>
+    <p>Certainly not.</p>
+    <p>And when you accuse me of corrupting and deteriorating the youth, do you allege that I corrupt them intentionally or unintentionally?</p>
+    <p>Intentionally, I say.</p>
+    <p>But you have just admitted that the good do their neighbours good, and the evil do them evil. Now, is that a truth which your superior wisdom has recognized thus early in life, and am I, at my age, in such darkness and ignorance as not to know that if a man with whom I have to live is corrupted by me, I am very likely to be harmed by him; and yet I corrupt him, and intentionally, too—so you say, although neither I nor any other human being is ever likely to be convinced by you. But either I do not corrupt them, or I corrupt them unintentionally; and on either view of the case you lie. If my offence is unintentional, the law has no cognizance of unintentional offences: you ought to have taken me privately, and warned and admonished me; for if I had been better advised, I should have left off doing what I only did unintentionally—no doubt I should; but you would have nothing to say to me and refused to teach me. And now you bring me up in this court, which is a place not of instruction, but of punishment.</p>
+    <p>It will be very clear to you, Athenians, as I was saying, that Meletus has no care at all, great or small, about the matter. But still I should like to know, Meletus, in what I am affirmed to corrupt the young. I suppose you mean, as I infer from your indictment, that I teach them not to acknowledge the gods which the state acknowledges, but some other new divinities or spiritual agencies in their stead. These are the lessons by which I corrupt the youth, as you say.</p>
+    <p>Yes, that I say emphatically.</p>
+    <p>Then, by the gods, Meletus, of whom we are speaking, tell me and the court, in somewhat plainer terms, what you mean! for I do not as yet understand whether you affirm that I teach other men to acknowledge some gods, and therefore that I do believe in gods, and am not an entire atheist—this you do not lay to my charge,—but only you say that they are not the same gods which the city recognizes—the charge is that they are different gods. Or, do you mean that I am an atheist simply, and a teacher of atheism?</p>
+    <p>I mean the latter—that you are a complete atheist.</p>
+    <p>What an extraordinary statement! Why do you think so, Meletus? Do you mean that I do not believe in the godhead of the sun or moon, like other men?</p>
+    <p>I assure you, judges, that he does not: for he says that the sun is stone, and the moon earth.</p>
+    <p>Friend Meletus, you think that you are accusing Anaxagoras: and you have but a bad opinion of the judges, if you fancy them illiterate to such a degree as not to know that these doctrines are found in the books of Anaxagoras the Clazomenian, which are full of them. And so, forsooth, the youth are said to be taught them by Socrates, when there are not unfrequently exhibitions of them at the theatre (Probably in allusion to Aristophanes who caricatured, and to Euripides who borrowed the notions of Anaxagoras, as well as to other dramatic poets.) (price of admission one drachma at the most); and they might pay their money, and laugh at Socrates if he pretends to father these extraordinary views. And so, Meletus, you really think that I do not believe in any god?</p>
+    <p>I swear by Zeus that you believe absolutely in none at all.</p>
+    <p>Nobody will believe you, Meletus, and I am pretty sure that you do not believe yourself. I cannot help thinking, men of Athens, that Meletus is reckless and impudent, and that he has written this indictment in a spirit of mere wantonness and youthful bravado. Has he not compounded a riddle, thinking to try me? He said to himself:—I shall see whether the wise Socrates will discover my facetious contradiction, or whether I shall be able to deceive him and the rest of them. For he certainly does appear to me to contradict himself in the indictment as much as if he said that Socrates is guilty of not believing in the gods, and yet of believing in them—but this is not like a person who is in earnest.</p>
+    <p>I should like you, O men of Athens, to join me in examining what I conceive to be his inconsistency; and do you, Meletus, answer. And I must remind the audience of my request that they would not make a disturbance if I speak in my accustomed manner:</p>
+    <p>Did ever man, Meletus, believe in the existence of human things, and not of human beings?...I wish, men of Athens, that he would answer, and not be always trying to get up an interruption. Did ever any man believe in horsemanship, and not in horses? or in flute-playing, and not in flute-players? No, my friend; I will answer to you and to the court, as you refuse to answer for yourself. There is no man who ever did. But now please to answer the next question: Can a man believe in spiritual and divine agencies, and not in spirits or demigods?</p>
+    <p>He cannot.</p>
+    <p>How lucky I am to have extracted that answer, by the assistance of the court! But then you swear in the indictment that I teach and believe in divine or spiritual agencies (new or old, no matter for that); at any rate, I believe in spiritual agencies,—so you say and swear in the affidavit; and yet if I believe in divine beings, how can I help believing in spirits or demigods;—must I not? To be sure I must; and therefore I may assume that your silence gives consent. Now what are spirits or demigods? Are they not either gods or the sons of gods?</p>
+    <p>Certainly they are.</p>
+    <p>But this is what I call the facetious riddle invented by you: the demigods or spirits are gods, and you say first that I do not believe in gods, and then again that I do believe in gods; that is, if I believe in demigods. For if the demigods are the illegitimate sons of gods, whether by the nymphs or by any other mothers, of whom they are said to be the sons—what human being will ever believe that there are no gods if they are the sons of gods? You might as well affirm the existence of mules, and deny that of horses and asses. Such nonsense, Meletus, could only have been intended by you to make trial of me. You have put this into the indictment because you had nothing real of which to accuse me. But no one who has a particle of understanding will ever be convinced by you that the same men can believe in divine and superhuman things, and yet not believe that there are gods and demigods and heroes.</p>
+  </section>
+</section>
+<p class="rd-src">Plato, <em>Apology</em>, translated by Benjamin Jowett. Text from Project Gutenberg, eBook no. 1656.</p>
+<!-- /reading -->
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · After You Read →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 -->
+<section class="sheet" data-label="After You Read" data-short="After" data-kind="Guided practice" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+<div class="act gp">
+<div class="act-h"><span class="tag">Guided practice</span><h3>What happens and who argues what</h3><span class="score"></span></div>
+<div class="act-b">
+<div data-q="r1"></div>
+<div data-q="r2"></div>
+<div data-q="r3"></div>
+<div data-q="r4"></div>
+<div data-q="r5"></div>
+<div data-q="r6"></div>
+</div>
+</div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Arguments in the Text →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Arguments in the Text" data-short="Arguments" data-kind="Worked problems" data-time="12">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+<div class="act wp">
+<div class="act-h"><span class="tag">Problem 1</span><h3>Corrupting on purpose</h3><span class="score"></span></div>
+<div class="act-b">
+<div data-q="w1"></div>
+</div>
+</div>
+<div class="act wp">
+<div class="act-h"><span class="tag">Problem 2</span><h3>The riddle about the gods</h3><span class="score"></span></div>
+<div class="act-b">
+<div data-q="w2"></div>
+</div>
+</div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Written Response →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Written Response" data-short="Written" data-kind="Written response" data-time="20">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+<div class="act">
+<div class="act-h"><span class="tag">Written response</span><h3>Questions on the speech</h3><span class="score"></span></div>
+<div class="act-b">
+<div data-q="t1"></div>
+<div data-q="t2"></div>
+<div data-q="t3"></div>
+</div>
+</div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <ul>
+      <li>Socrates separates older, unnamed accusers from Meletus and his associates, and answers the older ones first.</li>
+      <li>He traces his reputation to the oracle at Delphi and to questioning politicians, poets and artisans.</li>
+      <li>His wisdom, as he tells it, is that he does not think he knows what he does not know.</li>
+      <li>Questioning Meletus, he argues that he would not corrupt the young on purpose and that the charge about the gods contradicts itself.</li>
+    </ul>
+    <div class="summary" id="summary"></div>
+    <h3>Turn it in</h3>
+    <div class="pdfbar"><button class="btn pri" id="pdfBtn" type="button">⬇ Download my PDF</button><span id="pdfNote"></span></div>
+    <ol>
+      <li>Download the PDF. It shows the parts you finished and your written responses.</li>
+      <li>Upload it to this lesson’s assignment in Canvas and submit.</li>
+    </ol>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 6.08d<br>Academic Design and Curriculum (AcDC)</footer>
+</div>
+
+<script>
+window.LESSON = {
+  key: 'w17-6.08d', lesson: true, course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 6.08d · The Apology, First Part',
+  Q: {
+    r1: {"type": "mc", "n": "1", "prompt": "At the start, what does Socrates ask the jury to do about his way of speaking?", "opts": [["To judge him by how well his words are ornamented", 0, "He says his words will not be delivered in a set oration duly ornamented."], ["To excuse his everyday manner and attend to whether what he says is true", 1, "Yes. He is a stranger to the language of the court and asks them to think only of the truth of his words."], ["To let a skilled speaker present the defense in his place", 0, "He makes the defense himself."], ["To forgive him for using eloquence, since his accusers used it first", 0, "He denies being a great speaker, unless eloquence means the force of truth."]]},
+    r2: {"type": "mc", "n": "2", "prompt": "Why does Socrates fear his older accusers more than Anytus and his associates?", "opts": [["They are richer and hold higher offices than Anytus", 0, "Nothing is said about their wealth or offices."], ["They have already brought him to court on several earlier occasions", 0, "He says he is appearing in a court of law for the first time."], ["They shaped the jurors’ minds long ago, and he cannot cross-examine them", 1, "Right. He says he must fight with shadows and argue when there is no one who answers."], ["They are all comic poets, whom no jury is allowed to question", 0, "He can name none of them, unless in the chance case of a comic poet."]]},
+    r3: {"type": "mc", "n": "3", "prompt": "After examining the politician, in what way does Socrates think he is better off?", "opts": [["He does not suppose that he knows what he does not know", 1, "Yes. Neither knows anything really beautiful and good, but Socrates does not think he does."], ["He knows what is beautiful and good, and the politician does not", 0, "He says he does not suppose either of them knows this."], ["He is thought wise by more of the people who were listening", 0, "His questioning made those listening his enemies."], ["He can speak more persuasively than the politician can", 0, "The difference he names concerns knowledge, not speech."]]},
+    r4: {"type": "mc", "n": "4", "prompt": "What does Socrates find when he goes to the poets and then to the artisans?", "opts": [["The poets explain their work well, but the artisans know nothing", 0, "It is nearly the reverse for explaining and knowing."], ["Both groups freely admit that they are ignorant of high matters", 0, "Both believed they knew things that they did not."], ["Each takes a real gift or skill as proof of wisdom about other things", 1, "Right. The poets write by inspiration and the artisans know their crafts, yet both overreach."], ["The artisans’ knowledge of their crafts proves the oracle was mistaken", 0, "They knew things he did not, but he concluded that he was better off as he was, and he calls the oracle irrefutable."]]},
+    r5: {"type": "mc", "n": "5", "prompt": "When Meletus says that every Athenian improves the young and Socrates alone corrupts them, what comparison does Socrates use in reply?", "opts": [["A ship, where many sailors steer better than one captain", 0, "No ship appears in this part of the speech."], ["Horses, which few trainers can improve while most who handle them do harm", 1, "Yes. If the young are like horses, the reverse of what Meletus says would be expected."], ["Money-changers, who cheat whenever no one is watching them", 0, "He mentions their tables only as a place where he has talked."], ["Doctors, whom the sick obey although the crowd knows more", 0, "No doctors appear in this exchange."]]},
+    r6: {"type": "mc", "n": "6", "prompt": "Meletus says that Socrates is a complete atheist. What does the indictment he swore to also say?", "opts": [["That Socrates takes money to teach that the sun is stone", 0, "Socrates denies taking money, and the indictment speaks of new divinities."], ["That Socrates honors the city’s gods only in public", 0, "The indictment says nothing of public and private worship."], ["That Socrates believes in other new divinities of his own", 1, "Right. This is what lets Socrates argue that the charge contradicts itself."], ["That Socrates has no beliefs about divine things of any kind", 0, "The indictment speaks of new divinities, so it does credit him with a belief."]]},
+    w1: {"type": "worked", "setup": "Socrates questions Meletus about whether he corrupts the young on purpose. He reaches this: “But either I do not corrupt them, or I corrupt them unintentionally; and on either view of the case you lie.”", "steps": [{"prompt": "What is Socrates arguing against at this point?", "opts": [["The claim that he corrupts the young intentionally", 1, "Right. Meletus had just answered, “Intentionally, I say.”"], ["The claim that the laws improve the young", 0, "That came earlier, when Meletus was naming the improvers."], ["The claim that he takes money for teaching", 0, "That denial belongs to the answer to the older charges."]]}, {"prompt": "Which premise, not stated in this exchange, does the argument most need?", "opts": [["No one knowingly does what he understands will bring harm on himself", 1, "Yes. Meletus grants that bad neighbors do harm and that no one likes to be injured. The step from there to his not corrupting anyone on purpose needs this."], ["Everyone who lives in Athens is a good neighbor to Socrates", 0, "The argument depends on the harm a corrupted neighbor could do, not on everyone being good."], ["Meletus has never spent any time with the young", 0, "Socrates charges Meletus with not caring, but the argument about intention does not need this."]]}, {"prompt": "Grant that premise. What follows?", "opts": [["That Meletus’ charge is true but the punishment too severe", 0, "Socrates says the charge is false on either view."], ["That any corrupting was unintended, which calls for private warning and not punishment", 1, "Right. A court, he says, is a place not of instruction but of punishment."], ["That no one could ever corrupt anyone, whether on purpose or not", 0, "He allows for unintentional offenses and says how they should be handled."]]}], "solution": "<ol><li>The target is the claim that Socrates <b>corrupts the young intentionally<\/b>.<\/li><li>The argument needs the premise that <b>no one knowingly brings harm on himself<\/b>. Stated in full: a corrupted man is likely to harm those who live with him; Socrates lives with those he is said to corrupt; no one wishes to be harmed; so he would not corrupt them on purpose.<\/li><li>Then either he does not corrupt them, or he does so unintentionally. Neither matches Meletus’ charge. The argument is valid in form. Whether the unstated premise is always true is open to question, since people sometimes harm themselves knowingly.<\/li><\/ol>"},
+    w2: {"type": "worked", "setup": "Socrates gets Meletus to grant that no one believes in spiritual agencies without believing in spirits or demigods, and that spirits or demigods are “either gods or the sons of gods”. Meletus has sworn that Socrates teaches spiritual agencies, and also says he believes in no gods at all.", "steps": [{"prompt": "What conclusion is Socrates driving at?", "opts": [["That the gods of the city do not exist", 0, "He never argues this. He ends by showing what a believer in spiritual agencies must believe."], ["That the charge contradicts itself: it says he believes in no gods and yet in gods", 1, "Right. He calls it a facetious riddle."], ["That spirits and demigods are mules rather than gods", 0, "Mules are a comparison: no one could affirm mules and deny horses and asses."]]}, {"prompt": "What kind of reasoning leads there?", "opts": [["Deductive: if each premise is granted, the conclusion must follow", 1, "Yes. Agencies imply spirits, spirits are gods or children of gods, and children of gods imply gods."], ["Inductive: it generalizes from many observed atheists", 0, "He does not survey cases. Each step follows from the one before."], ["An appeal to the jury’s feelings in place of premises", 0, "The steps are premises that Meletus or the court must accept or reject."]]}, {"prompt": "How could Meletus escape the conclusion without abandoning logic?", "opts": [["By repeating more firmly that Socrates is an atheist", 0, "Repeating a claim does not remove a contradiction."], ["By saying that Socrates is a poor speaker", 0, "That does not touch any premise."], ["By rejecting a premise, such as the sworn statement that Socrates teaches spiritual agencies", 1, "Right. A valid argument can be resisted only by denying a premise, and that one is Meletus’ own."]]}], "solution": "<ol><li>Conclusion: <b>the indictment contradicts itself<\/b>.<\/li><li>The reasoning is <b>deductive<\/b>: spiritual agencies imply spirits or demigods; these are gods or sons of gods; so whoever believes in spiritual agencies believes there are gods.<\/li><li>Meletus would have to <b>give up one of the premises<\/b>. The one about spiritual agencies is in his own sworn charge, so giving it up would mean taking back part of the accusation.<\/li><\/ol>"},
+    t1: {"type": "text", "n": "1", "prompt": "Meletus the poet accuses Socrates of atheism. What is it about poetry and Socratic dialogue that would make Socrates’s practice of philosophy appear to be inherently impious to the poets?", "min": 40},
+    t2: {"type": "text", "n": "2", "prompt": "In what way are Meletus and Socrates competing to be the one who educates the citizens of the Polis?", "min": 40},
+    t3: {"type": "text", "n": "3", "prompt": "To what extent does Socrates’ practice of interrogating people on virtues resemble his portrayal in <i>The Clouds<\/i>. In what ways is this Socrates different from Aristophanes’ depiction?", "min": 40}
+  }
+};
+</script>
+<script src="../../assets/notebook.js"></script>
+<script src="../../assets/elwin.js"></script>
+<script type="application/json" id="obl-config">{"subject": "other", "lesson": "1004300-lessons-q2-w17-6-08d-the-apology-first-part", "title": "Lesson 6.08d · The Apology, First Part", "grading": {"points": 10}, "pad": {"paper": "lined", "required": false}, "tracker": false}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="../../obl/obl.css">
+<script src="../../obl/obl.js"></script>
+<script src="../../obl/obl-pad.js"></script>
+<script src="../../obl/obl-reader.js"></script>
+<!-- OBL:end -->
+<script src="../../assets/oxford.js"></script>
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1004300","tagged":"2026-12-31","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"}],"item":[{"fw":"fl","code":"ELA.K12.EE.2.1","role":"practice"},{"fw":"fl","code":"ELA.11.R.2.2","role":"practice"}],"blocks":{}}</script>
+</body>
+</html>

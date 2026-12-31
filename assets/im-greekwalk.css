@@ -1,0 +1,98 @@
+/* greekwalk: first-person walk through ancient Greece */
+.im-greekwalk-root [hidden]{display:none !important}
+.im-greekwalk-how{margin:0 0 10px; max-width:72ch}
+.im-greekwalk-where{margin:0 0 4px; font-family:var(--serif); font-size:20px; font-weight:600}
+.im-greekwalk-line{list-style:none; display:flex; flex-wrap:wrap; gap:4px; margin:0 0 10px; padding:0}
+.im-greekwalk-line li{flex:1 1 64px; max-width:120px; margin:0; border:1.5px solid var(--rule2); background:var(--sheet); padding:3px 6px; font-size:13px; line-height:1.3; color:var(--mute)}
+.im-greekwalk-line li::before{content:none}
+.im-greekwalk-line b, .im-greekwalk-line span{display:block}
+.im-greekwalk-line li.im-greekwalk-isdone{border-color:var(--ok); background:var(--ok-w); color:var(--ok)}
+.im-greekwalk-line li.im-greekwalk-ishere{border:3px solid var(--ink); padding:1.5px 4.5px; color:var(--ink)}
+
+.im-greekwalk-scene{position:relative; overflow:hidden; border:1.5px solid var(--ink); background:var(--sheet); padding:0 10px; display:flex; flex-direction:column; align-items:center}
+.im-greekwalk-scene:focus-visible{outline:3px solid var(--org); outline-offset:2px}
+.im-greekwalk-svg{position:absolute; left:0; top:0; width:100%; height:100%; display:block}
+.im-greekwalk-vista{width:100%; height:clamp(200px, 27vw, 250px); flex:none}
+.im-greekwalk-ground{width:100%; height:92px; flex:none}
+
+/* the stone marker */
+.im-greekwalk-stele{position:relative; z-index:1; box-sizing:border-box; width:100%; max-width:390px; min-height:118px; background:var(--paper); border:2px solid var(--ink); border-radius:50% 50% 0 0 / 30px 30px 0 0; padding:14px 18px 16px; text-align:center; transition:opacity .25s}
+.im-greekwalk-head{font-family:var(--serif); font-size:15px; font-weight:600; letter-spacing:.09em; text-transform:uppercase; color:var(--ink); border-bottom:1.5px solid var(--rule2); padding-bottom:5px; margin-bottom:7px; overflow-wrap:anywhere}
+.im-greekwalk-stele .im-greekwalk-copy{margin:0; font-family:var(--serif); font-size:clamp(17px, 2.3vw, 21px); line-height:1.35; color:var(--ink)}
+.im-greekwalk-walking .im-greekwalk-stele{visibility:hidden; opacity:0}
+@media (max-width:560px){
+  .im-greekwalk-scene{padding:0 14px}
+  .im-greekwalk-stele{padding:12px 10px 14px}
+}
+
+/* scenery */
+.im-greekwalk-svg *{vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round}
+.im-greekwalk-s{display:none}
+.im-greekwalk-sky{fill:var(--sheet)}
+.im-greekwalk-sun{fill:var(--org-s); stroke:var(--org); stroke-width:1.5}
+.im-greekwalk-farhill{fill:var(--pur-s); stroke:var(--mute); stroke-width:1}
+.im-greekwalk-nearhill{fill:var(--ok-w); stroke:var(--ok); stroke-width:1}
+.im-greekwalk-rock{fill:var(--rule2); stroke:var(--ink); stroke-width:1.5}
+.im-greekwalk-earth{fill:var(--rule)}
+.im-greekwalk-track{fill:var(--org-s); opacity:.75; stroke:var(--org-d); stroke-width:1}
+.im-greekwalk-pebble{fill:var(--mute); opacity:.45}
+.im-greekwalk-grass{fill:var(--ok); opacity:.22}
+.im-greekwalk-bank{fill:var(--ok); fill-opacity:.4; stroke:var(--ok); stroke-width:1.5}
+.im-greekwalk-edge{fill:none; stroke:var(--ok); stroke-width:2}
+.im-greekwalk-tuft{fill:none; stroke:var(--ok); stroke-width:1.5}
+.im-greekwalk-leaf{fill:var(--ok); stroke:var(--ink); stroke-width:1}
+.im-greekwalk-trunk{fill:var(--mute); stroke:var(--ink); stroke-width:1}
+.im-greekwalk-sill, .im-greekwalk-paving{fill:var(--paper); stroke:var(--ink2); stroke-width:1.2}
+.im-greekwalk-groove{fill:none; stroke:var(--ink2); stroke-width:1.5}
+.im-greekwalk-socket{fill:var(--ink2)}
+.im-greekwalk-stone{fill:var(--paper); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-flute{fill:none; stroke:var(--rule2); stroke-width:1}
+.im-greekwalk-shade{fill:var(--rule2); stroke:var(--ink); stroke-width:1}
+.im-greekwalk-band{fill:var(--org-d)}
+.im-greekwalk-accent{fill:var(--pur)}
+.im-greekwalk-pediment{fill:var(--pur-s); stroke:var(--ink); stroke-width:1}
+.im-greekwalk-roof{fill:var(--org-d); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-tile{fill:none; stroke:var(--org-s); stroke-width:1.2}
+.im-greekwalk-wall, .im-greekwalk-rampart{fill:var(--rule2); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-brick{fill:var(--org-s); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-brickshade{fill:var(--org-w); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-plaster{fill:var(--paper); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-door{fill:var(--ink2); stroke:var(--ink); stroke-width:1}
+.im-greekwalk-seam{fill:none; stroke:var(--ink2); stroke-width:1; opacity:.6}
+.im-greekwalk-wood{fill:var(--org-d); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-plank{fill:var(--org); stroke:var(--ink); stroke-width:1}
+.im-greekwalk-post{fill:none; stroke:var(--org-d); stroke-width:3}
+.im-greekwalk-hillside{fill:var(--rule); stroke:var(--mute); stroke-width:1.2}
+.im-greekwalk-aisle{fill:none; stroke:var(--sheet); stroke-width:2.5}
+.im-greekwalk-tunic0{fill:var(--sheet); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-tunic1{fill:var(--pur); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-tunic2{fill:var(--org); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-fold{fill:none; stroke:var(--mute); stroke-width:1}
+.im-greekwalk-skin{fill:var(--mute); stroke:var(--ink); stroke-width:1}
+.im-greekwalk-arm{fill:none; stroke:var(--mute); stroke-width:4}
+.im-greekwalk-clay{fill:var(--org-d); stroke:var(--ink); stroke-width:1.2}
+.im-greekwalk-open{fill:none; stroke:var(--org-s); stroke-width:1.5}
+.im-greekwalk-bronze{fill:var(--org); stroke:var(--ink); stroke-width:1.5}
+.im-greekwalk-dark{fill:var(--ink)}
+.im-greekwalk-handle, .im-greekwalk-spout{fill:none; stroke:var(--ink); stroke-width:2}
+.im-greekwalk-drip{fill:none; stroke:var(--pur); stroke-width:2.5; stroke-dasharray:3 5}
+.im-greekwalk-cloth{fill:var(--pur); stroke:var(--ink); stroke-width:1}
+.im-greekwalk-fire{fill:var(--org); stroke:var(--org-d); stroke-width:1.5}
+.im-greekwalk-smoke{fill:none; stroke:var(--mute); stroke-width:2.5; opacity:.7}
+.im-greekwalk-shadow{fill:var(--ink); opacity:.18}
+.im-greekwalk-slab{fill:var(--paper); stroke:var(--ink); stroke-width:1.5}
+.im-greekwalk-letters{fill:var(--mute)}
+.im-greekwalk-plinth{fill:var(--rule2); stroke:var(--ink); stroke-width:1.5}
+
+.im-greekwalk-ans{margin-top:12px}
+.im-greekwalk-ans .opt{font-weight:600}
+.im-greekwalk-nav{display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 4px}
+.im-greekwalk-end{margin:12px 0 0; font-family:var(--serif); font-size:21px; font-weight:600}
+@media (max-width:560px){
+  .im-greekwalk-ans .opts.row{display:grid}
+  .im-greekwalk-walk{order:-1; width:100%}
+  .im-greekwalk-back, .im-greekwalk-ahead{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  .im-greekwalk-stele{transition:none}
+}

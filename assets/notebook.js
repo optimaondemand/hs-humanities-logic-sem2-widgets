@@ -232,7 +232,7 @@ if (pdfBtn) pdfBtn.addEventListener('click', function(){
   txt(name + '   ·   ' + new Date().toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' }), 11, 'normal', [103, 48, 143]);
   y += 4; doc.setDrawColor(14, 28, 66); doc.setLineWidth(1); doc.line(M, y, W - M, y); y += 20;
   var allIds = $$('[data-qid]').map(function(e){ return e.getAttribute('data-qid'); });
-  var isLesson = !allIds.some(function(id){ return Q[id] && Q[id].type === 'text'; });
+  var isLesson = !!L.lesson || !allIds.some(function(id){ return Q[id] && Q[id].type === 'text'; });   /* L.lesson: a lesson that also holds written responses prints both */
   if (isLesson) {
     var P = L.points || 10, okN = allIds.filter(function(id){ return ST.ans[id] && ST.ans[id].ok; }).length;
     var grade = allIds.length ? Math.round(P * okN / allIds.length) : P;
@@ -257,6 +257,19 @@ if (pdfBtn) pdfBtn.addEventListener('click', function(){
     });
     y += 6;
   });
+  /* a book reader on the page (obl-reader.js): every sticker, highlight and note the student made, as text */
+  if (window.OBL && OBL.reader && OBL.reader.count && OBL.reader.count() && OBL.pdf && OBL.pdf.sections) {
+    var mk = document.createElement('div'); mk.innerHTML = OBL.pdf.sections({ parts:['marks'] });
+    $$('h2, .q, .mk', mk).forEach(function(e){
+      if (e.tagName === 'H2') { need(40); txt(plain(e.innerHTML), 13, 'bold', [181, 98, 10]); y += 2; return; }
+      if (e.className === 'q') { txt(plain(e.innerHTML), 10, 'bold'); return; }
+      var k = $('.k', e), t = $('.t', e), n = $('.n', e);
+      txt((k ? plain(k.innerHTML) + ': ' : '') + (t ? plain(t.innerHTML) : ''), 10, 'normal', null, 12);
+      if (n) txt('Note: ' + (plain(n.innerHTML) || '(handwritten)'), 10, 'italic', null, 24);
+      y += 4;
+    });
+    y += 6;
+  }
   need(20); txt('Optima Academy Online · Academic Design and Curriculum (AcDC)', 8, 'normal', [107, 102, 86]);
   doc.save((L.file || L.key) + '_' + name.replace(/[^A-Za-z0-9]+/g, '_') + '.pdf');
   note.textContent = isLesson ? (missing ? 'Saved. ' + missing + ' part' + (missing > 1 ? 's are' : ' is') + ' not finished yet. Finish them and download again for full credit.' : 'Saved to your downloads.')

@@ -1,0 +1,1802 @@
+{
+ "module": "Humanities through Semantics and Logic",
+ "unit": "Card",
+ "look": {
+  "accent": "#67308F",
+  "paper": "#FBF8EF",
+  "ink": "#0E1C42",
+  "muted": "#5A5F73",
+  "font": "'EB Garamond', Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "w10-6.01a-the-polis-origins.html",
+   "week": 10,
+   "lesson": 1,
+   "title": "Lesson 6.01a · The Polis: Origins",
+   "folder": "Week 10/Lesson 1 - Lesson 6.01a The Polis",
+   "heading": "Week 10 · Lesson 1",
+   "activities": [
+    {
+     "name": "Three periods",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Bronze Age",
+       "short": "Bronze Age"
+      },
+      {
+       "type": "sign",
+       "label": "Greek Dark Ages",
+       "short": "Greek Dark Ages"
+      },
+      {
+       "type": "sign",
+       "label": "Archaic Period",
+       "short": "Archaic Period"
+      },
+      {
+       "type": "moment",
+       "text": "Greece is covered with cities that later suffer a disaster.",
+       "short": "Greece is"
+      },
+      {
+       "type": "moment",
+       "text": "There are no cities and no writing.",
+       "short": "There are"
+      },
+      {
+       "type": "moment",
+       "text": "City life returns to Greece and new cities are founded.",
+       "short": "City life"
+      }
+     ],
+     "folder": "Three periods"
+    }
+   ]
+  },
+  {
+   "page": "w10-6.01b-from-palace-economy-to-commonwealth.html",
+   "week": 10,
+   "lesson": 2,
+   "title": "Lesson 6.01b · From Palace Economy to Commonwealth",
+   "folder": "Week 10/Lesson 2 - Lesson 6.01b From",
+   "heading": "Week 10 · Lesson 2",
+   "activities": [
+    {
+     "name": "Questions and answers",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sparta",
+       "short": "Sparta"
+      },
+      {
+       "type": "sign",
+       "label": "Corinth",
+       "short": "Corinth"
+      },
+      {
+       "type": "sign",
+       "label": "Athens",
+       "short": "Athens"
+      },
+      {
+       "type": "moment",
+       "text": "The life of a citizen-soldier devoted to military success",
+       "short": "The life"
+      },
+      {
+       "type": "moment",
+       "text": "Material prosperity, comfort, and commerce",
+       "short": "Material"
+      },
+      {
+       "type": "moment",
+       "text": "Almost every option considered",
+       "short": "Almost"
+      }
+     ],
+     "folder": "Questions and"
+    },
+    {
+     "name": "Two kinds of city",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Palace economy",
+       "short": "Palace economy"
+      },
+      {
+       "type": "sign",
+       "label": "Greek polis",
+       "short": "Greek polis"
+      },
+      {
+       "type": "moment",
+       "text": "Temples hand out seed and tell farmers when to plant.",
+       "short": "Temples"
+      },
+      {
+       "type": "moment",
+       "text": "A farmer chooses a crop and sells the extra in a market.",
+       "short": "A farmer"
+      },
+      {
+       "type": "moment",
+       "text": "All the land is in some sense the king’s realm.",
+       "short": "All the"
+      },
+      {
+       "type": "moment",
+       "text": "Farmers band together for self-defense and religious observation.",
+       "short": "Farmers"
+      }
+     ],
+     "folder": "Two kinds of city"
+    }
+   ]
+  },
+  {
+   "page": "w10-6.01c-agon-arete-kudos-kleos.html",
+   "week": 10,
+   "lesson": 3,
+   "title": "Lesson 6.01c · Agon, Arete, Kudos, Kleos",
+   "folder": "Week 10/Lesson 3 - Lesson 6.01c Agon",
+   "heading": "Week 10 · Lesson 3",
+   "activities": [
+    {
+     "name": "A walk down the stadium",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Agon",
+       "short": "Agon"
+      },
+      {
+       "type": "sign",
+       "label": "Arete",
+       "short": "Arete"
+      },
+      {
+       "type": "sign",
+       "label": "Kudos",
+       "short": "Kudos"
+      },
+      {
+       "type": "sign",
+       "label": "Kleos",
+       "short": "Kleos"
+      },
+      {
+       "type": "moment",
+       "text": "The runners line up. A race is about to be run, and each of them will have to overcome resistance to win it.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "One wrestler has in him the power to overcome all the resistance his opponent can offer.",
+       "short": "One"
+      },
+      {
+       "type": "moment",
+       "text": "He crosses the line first, and in that instant the spectators see how excellent he is.",
+       "short": "He"
+      },
+      {
+       "type": "moment",
+       "text": "A wreath of olive branches is set on the victor’s head to stand for what his victory has shown.",
+       "short": "A wreath"
+      },
+      {
+       "type": "moment",
+       "text": "Long after the games are over, people still speak of him as a great champion.",
+       "short": "Long"
+      }
+     ],
+     "folder": "A walk down the"
+    },
+    {
+     "name": "A new contest",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Agon",
+       "short": "Agon"
+      },
+      {
+       "type": "sign",
+       "label": "Arete",
+       "short": "Arete"
+      },
+      {
+       "type": "sign",
+       "label": "Kudos",
+       "short": "Kudos"
+      },
+      {
+       "type": "sign",
+       "label": "Kleos",
+       "short": "Kleos"
+      },
+      {
+       "type": "moment",
+       "text": "The debate, where she must answer a strong opponent",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "Her skill at reasoning, which lets her answer him",
+       "short": "Her skill"
+      },
+      {
+       "type": "moment",
+       "text": "The moment the judges see that she has reasoned best",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "Her name as a great debater, remembered for years",
+       "short": "Her name"
+      }
+     ],
+     "folder": "A new contest"
+    }
+   ]
+  },
+  {
+   "page": "w10-6.01d-from-heroic-society-to-the-polis.html",
+   "week": 10,
+   "lesson": 4,
+   "title": "Lesson 6.01d · From Heroic Society to the Polis",
+   "folder": "Week 10/Lesson 4 - Lesson 6.01d From",
+   "heading": "Week 10 · Lesson 4",
+   "activities": [
+    {
+     "name": "Two societies",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Heroic society",
+       "short": "Heroic society"
+      },
+      {
+       "type": "sign",
+       "label": "World of the polis",
+       "short": "World of the"
+      },
+      {
+       "type": "moment",
+       "text": "The family is the primary group to which one owes duties.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "Family and city make competing claims on a person’s loyalty.",
+       "short": "Family"
+      },
+      {
+       "type": "moment",
+       "text": "Raids and warfare are the primary road to wealth and fame.",
+       "short": "Raids and"
+      },
+      {
+       "type": "moment",
+       "text": "Victory comes from a well-ordered formation in which no one man stands out.",
+       "short": "Victory"
+      }
+     ],
+     "folder": "Two societies"
+    }
+   ]
+  },
+  {
+   "page": "w11-6.02a-drama-as-a-religious-rite.html",
+   "week": 11,
+   "lesson": 1,
+   "title": "Lesson 6.02a · Drama as a Religious Rite",
+   "folder": "Week 11/Lesson 1 - Lesson 6.02a Drama as a",
+   "heading": "Week 11 · Lesson 1",
+   "activities": [
+    {
+     "name": "Then and now",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Drama today",
+       "short": "Drama today"
+      },
+      {
+       "type": "sign",
+       "label": "Greek drama",
+       "short": "Greek drama"
+      },
+      {
+       "type": "moment",
+       "text": "It is a freestanding art form, separate from everything else.",
+       "short": "It is a"
+      },
+      {
+       "type": "moment",
+       "text": "It followed a sacrificial feast.",
+       "short": "It"
+      },
+      {
+       "type": "moment",
+       "text": "The center of the stage could hold an altar for libations.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "We think of it mainly as entertainment.",
+       "short": "We think"
+      }
+     ],
+     "folder": "Then and now"
+    },
+    {
+     "name": "The festival road",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Procession and sacrifice",
+       "short": "Procession and"
+      },
+      {
+       "type": "sign",
+       "label": "Dithyrambs",
+       "short": "Dithyrambs"
+      },
+      {
+       "type": "sign",
+       "label": "Tragedies",
+       "short": "Tragedies"
+      },
+      {
+       "type": "sign",
+       "label": "Comedies",
+       "short": "Comedies"
+      },
+      {
+       "type": "moment",
+       "text": "The image of the god was brought in from the countryside to a sanctuary.",
+       "short": "The image"
+      },
+      {
+       "type": "moment",
+       "text": "Choruses of 50 in elaborate costumes competed after months of practice.",
+       "short": "Choruses"
+      },
+      {
+       "type": "moment",
+       "text": "Three poets, chosen the previous year, each had a day for a trilogy.",
+       "short": "Three"
+      },
+      {
+       "type": "moment",
+       "text": "Five plays were performed, each with a chorus of 24.",
+       "short": "Five"
+      },
+      {
+       "type": "moment",
+       "text": "Meat was shared among the celebrants for a feast.",
+       "short": "Meat was"
+      },
+      {
+       "type": "moment",
+       "text": "The plays had 3 speaking actors and a chorus of 15.",
+       "short": "The plays"
+      }
+     ],
+     "folder": "The festival road"
+    }
+   ]
+  },
+  {
+   "page": "w11-6.02b-chorus-and-greek-religion.html",
+   "week": 11,
+   "lesson": 2,
+   "title": "Lesson 6.02b · The Chorus and Greek Religion",
+   "folder": "Week 11/Lesson 2 - Lesson 6.02b The Chorus",
+   "heading": "Week 11 · Lesson 2",
+   "activities": [
+    {
+     "name": "Match the occasion",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Entering a new stage of life",
+       "short": "Entering a new"
+      },
+      {
+       "type": "sign",
+       "label": "Winning a contest or a war",
+       "short": "Winning a"
+      },
+      {
+       "type": "moment",
+       "text": "Fifty young women sing and dance in rings around a bride.",
+       "short": "Fifty"
+      },
+      {
+       "type": "moment",
+       "text": "Young men old enough for military service dance for the city in full armor.",
+       "short": "Young men"
+      },
+      {
+       "type": "moment",
+       "text": "A city greets the winner of an athletic contest with song and dance.",
+       "short": "A city"
+      },
+      {
+       "type": "moment",
+       "text": "Choruses celebrate the success of the city in war.",
+       "short": "Choruses"
+      }
+     ],
+     "folder": "Match the occasion"
+    },
+    {
+     "name": "Two kinds of dance",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Dance as we tend to see it",
+       "short": "Dance as we"
+      },
+      {
+       "type": "sign",
+       "label": "Greek choral dance",
+       "short": "Greek choral"
+      },
+      {
+       "type": "moment",
+       "text": "It is a practice of its own, not pointing to anything beyond itself.",
+       "short": "It is a"
+      },
+      {
+       "type": "moment",
+       "text": "It confirms the identity and strong ties of the group.",
+       "short": "It"
+      },
+      {
+       "type": "moment",
+       "text": "It is done more for fun or excitement.",
+       "short": "It is"
+      },
+      {
+       "type": "moment",
+       "text": "It brings the group into order with the cosmic order.",
+       "short": "It brings"
+      }
+     ],
+     "folder": "Two kinds of dance"
+    }
+   ]
+  },
+  {
+   "page": "w11-6.02c-from-ritual-to-drama.html",
+   "week": 11,
+   "lesson": 3,
+   "title": "Lesson 6.02c · From Ritual to Drama",
+   "folder": "Week 11/Lesson 3 - Lesson 6.02c From",
+   "heading": "Week 11 · Lesson 3",
+   "activities": [
+    {
+     "name": "Actor or audience?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The actor",
+       "short": "The actor"
+      },
+      {
+       "type": "sign",
+       "label": "The audience",
+       "short": "The audience"
+      },
+      {
+       "type": "moment",
+       "text": "A priest performs scripted acts that reenact a myth.",
+       "short": "A priest"
+      },
+      {
+       "type": "moment",
+       "text": "People watch the rite as witnesses to acts that honor the gods.",
+       "short": "People"
+      },
+      {
+       "type": "moment",
+       "text": "A priest symbolically impersonates a god.",
+       "short": "A priest"
+      },
+      {
+       "type": "moment",
+       "text": "The acts are done in view of a gathered crowd that sees them.",
+       "short": "The acts"
+      }
+     ],
+     "folder": "Actor or audience"
+    },
+    {
+     "name": "Two moral worlds",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The world of Homer",
+       "short": "The world of"
+      },
+      {
+       "type": "sign",
+       "label": "The world of the polis",
+       "short": "The world of"
+      },
+      {
+       "type": "moment",
+       "text": "An outstanding hero wins glory by winning contests, above all in war.",
+       "short": "An"
+      },
+      {
+       "type": "moment",
+       "text": "Civic friendship and cooperation come first.",
+       "short": "Civic"
+      },
+      {
+       "type": "moment",
+       "text": "The glory of the whole city counts for more than any one person.",
+       "short": "The glory"
+      },
+      {
+       "type": "moment",
+       "text": "Virtues are the capacities that let a man prevail and be honored.",
+       "short": "Virtues"
+      }
+     ],
+     "folder": "Two moral worlds"
+    },
+    {
+     "name": "From ritual to drama",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Priests performed scripted acts that reenacted key mythical events.",
+       "short": "Priests"
+      },
+      {
+       "type": "moment",
+       "text": "Choruses accompanied these acts, and an audience witnessed them.",
+       "short": "Choruses"
+      },
+      {
+       "type": "moment",
+       "text": "So it is not very far from these sacred rites to Greek tragedy.",
+       "short": "So it is"
+      },
+      {
+       "type": "moment",
+       "text": "The heroes and gods of myth were also the main subject of the tragedies.",
+       "short": "The"
+      }
+     ],
+     "folder": "From ritual to drama"
+    }
+   ]
+  },
+  {
+   "page": "w12-6.03a-inside-the-theater-of-dionysus.html",
+   "week": 12,
+   "lesson": 1,
+   "title": "Lesson 6.03a · Inside the Theater of Dionysus",
+   "folder": "Week 12/Lesson 1 - Lesson 6.03a Inside the",
+   "heading": "Week 12 · Lesson 1",
+   "activities": [
+    {
+     "name": "Sort the effects",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Ekkuklema",
+       "short": "Ekkuklema"
+      },
+      {
+       "type": "sign",
+       "label": "Mechane",
+       "short": "Mechane"
+      },
+      {
+       "type": "sign",
+       "label": "Offstage sound effects",
+       "short": "Offstage sound"
+      },
+      {
+       "type": "moment",
+       "text": "A rolling platform that could simulate a chariot or boat moving.",
+       "short": "A rolling"
+      },
+      {
+       "type": "moment",
+       "text": "A crane that could lift actors into the air as if they were flying.",
+       "short": "A crane"
+      },
+      {
+       "type": "moment",
+       "text": "Various objects used to imitate thunder, rain, and battle.",
+       "short": "Various"
+      }
+     ],
+     "folder": "Sort the effects"
+    },
+    {
+     "name": "A walk through the theater",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Skene",
+       "short": "Skene"
+      },
+      {
+       "type": "sign",
+       "label": "Orchestra",
+       "short": "Orchestra"
+      },
+      {
+       "type": "sign",
+       "label": "Rising seats",
+       "short": "Rising seats"
+      },
+      {
+       "type": "sign",
+       "label": "Mechane",
+       "short": "Mechane"
+      },
+      {
+       "type": "moment",
+       "text": "A backdrop behind the performers, carrying art to create a setting. Its name means ‘tent’.",
+       "short": "A"
+      },
+      {
+       "type": "moment",
+       "text": "The chorus stays here for the whole show, often dancing in a ring around its edge.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "Its geometry reflects sound upward, so people in the farthest places can still hear.",
+       "short": "Its"
+      },
+      {
+       "type": "moment",
+       "text": "An actor playing a god is brought on as though coming down from the heavens.",
+       "short": "An actor"
+      },
+      {
+       "type": "moment",
+       "text": "It is circular, about twenty yards across, and keeps the chorus front and center.",
+       "short": "It is"
+      },
+      {
+       "type": "moment",
+       "text": "Because of how this is built, most of the audience looks down at the performance.",
+       "short": "Because"
+      }
+     ],
+     "folder": "A walk through the"
+    }
+   ]
+  },
+  {
+   "page": "w12-6.03b-three-actors-masks-and-the-chorus.html",
+   "week": 12,
+   "lesson": 2,
+   "title": "Lesson 6.03b · Three Actors, Masks and the Chorus",
+   "folder": "Week 12/Lesson 2 - Lesson 6.03b Three",
+   "heading": "Week 12 · Lesson 2",
+   "activities": [
+    {
+     "name": "Chorus or actors",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Chorus",
+       "short": "Chorus"
+      },
+      {
+       "type": "sign",
+       "label": "Actors",
+       "short": "Actors"
+      },
+      {
+       "type": "sign",
+       "label": "Both",
+       "short": "Both"
+      },
+      {
+       "type": "moment",
+       "text": "Sang and danced in numerous performances during the play.",
+       "short": "Sang and"
+      },
+      {
+       "type": "moment",
+       "text": "Numbered only three, so each took several parts.",
+       "short": "Numbered"
+      },
+      {
+       "type": "moment",
+       "text": "Wore masks.",
+       "short": "Wore masks"
+      },
+      {
+       "type": "moment",
+       "text": "Gave some dramas their titles, such as Trojan Women.",
+       "short": "Gave some"
+      }
+     ],
+     "folder": "Chorus or actors"
+    },
+    {
+     "name": "What each feature did",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Carrying the voice",
+       "short": "Carrying the"
+      },
+      {
+       "type": "sign",
+       "label": "Showing emotion",
+       "short": "Showing emotion"
+      },
+      {
+       "type": "sign",
+       "label": "Covering changes",
+       "short": "Covering changes"
+      },
+      {
+       "type": "moment",
+       "text": "The small funnel in the open mouth of the mask.",
+       "short": "The small"
+      },
+      {
+       "type": "moment",
+       "text": "The schemata, an iconic language of gesture.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The singing and dancing of the chorus.",
+       "short": "The"
+      }
+     ],
+     "folder": "What each feature"
+    }
+   ]
+  },
+  {
+   "page": "w12-6.03c-who-paid-public-service-and-producers.html",
+   "week": 12,
+   "lesson": 3,
+   "title": "Lesson 6.03c · Who Paid: Public Service and the Producers",
+   "folder": "Week 12/Lesson 3 - Lesson 6.03c Who Paid",
+   "heading": "Week 12 · Lesson 3",
+   "activities": [
+    {
+     "name": "Which day",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "First day",
+       "short": "First day"
+      },
+      {
+       "type": "sign",
+       "label": "Second day",
+       "short": "Second day"
+      },
+      {
+       "type": "sign",
+       "label": "Third to fifth",
+       "short": "Third to fifth"
+      },
+      {
+       "type": "moment",
+       "text": "The idol of Dionysus was escorted from the countryside into the city.",
+       "short": "The idol"
+      },
+      {
+       "type": "moment",
+       "text": "Choruses of 50 from the ten tribes competed with hymn and dance.",
+       "short": "Choruses"
+      },
+      {
+       "type": "moment",
+       "text": "Each day was given to the trilogy of one poet and a Satyr show.",
+       "short": "Each day"
+      }
+     ],
+     "folder": "Which day"
+    },
+    {
+     "name": "Count the chorus",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Tragic chorus",
+       "short": "Tragic chorus"
+      },
+      {
+       "type": "sign",
+       "label": "Comic chorus",
+       "short": "Comic chorus"
+      },
+      {
+       "type": "sign",
+       "label": "Dithyramb chorus",
+       "short": "Dithyramb chorus"
+      },
+      {
+       "type": "moment",
+       "text": "15 members",
+       "short": "15 members"
+      },
+      {
+       "type": "moment",
+       "text": "24 members",
+       "short": "24 members"
+      },
+      {
+       "type": "moment",
+       "text": "50 members",
+       "short": "50 members"
+      }
+     ],
+     "folder": "Count the chorus"
+    }
+   ]
+  },
+  {
+   "page": "w12-6.03d-two-kinds-of-glory.html",
+   "week": 12,
+   "lesson": 4,
+   "title": "Lesson 6.03d · Two Kinds of Glory",
+   "folder": "Week 12/Lesson 4 - Lesson 6.03d Two Kinds",
+   "heading": "Week 12 · Lesson 4",
+   "activities": [
+    {
+     "name": "Aristocratic or democratic glory?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Purely Aristocratic",
+       "short": "Purely"
+      },
+      {
+       "type": "sign",
+       "label": "Leans Aristocratic",
+       "short": "Leans"
+      },
+      {
+       "type": "sign",
+       "label": "Balanced",
+       "short": "Balanced"
+      },
+      {
+       "type": "sign",
+       "label": "Leans Civic",
+       "short": "Leans Civic"
+      },
+      {
+       "type": "sign",
+       "label": "Purely Civic",
+       "short": "Purely Civic"
+      },
+      {
+       "type": "moment",
+       "text": "The playwright's permanent monument outside the theater, naming him alone.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The parade of war orphans raised and armored at state expense.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "A choregos, selected by lottery from a register of wealthy citizens, funding a production.",
+       "short": "A"
+      },
+      {
+       "type": "moment",
+       "text": "The dithyramb competition between Athens's ten tribes.",
+       "short": "The"
+      }
+     ],
+     "folder": "Aristocratic or"
+    }
+   ]
+  },
+  {
+   "page": "w13-6.04a-the-roots-of-comedy.html",
+   "week": 13,
+   "lesson": 1,
+   "title": "Lesson 6.04a · The Roots of Comedy",
+   "folder": "Week 13/Lesson 1 - Lesson 6.04a The Roots",
+   "heading": "Week 13 · Lesson 1",
+   "activities": [
+    {
+     "name": "New Comedy and Old Comedy",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Old Comedy",
+       "short": "Old Comedy"
+      },
+      {
+       "type": "sign",
+       "label": "New Comedy",
+       "short": "New Comedy"
+      },
+      {
+       "type": "moment",
+       "text": "Typically combines satire with social and political commentary.",
+       "short": "Typically"
+      },
+      {
+       "type": "moment",
+       "text": "Focuses on domestic issues and family disputes.",
+       "short": "Focuses"
+      },
+      {
+       "type": "moment",
+       "text": "Emerged after the death of Alexander the Great.",
+       "short": "Emerged"
+      }
+     ],
+     "folder": "New Comedy and Old"
+    },
+    {
+     "name": "Old Comedy or New Comedy?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Old Comedy: Political/Social Satire",
+       "short": "Old Comedy"
+      },
+      {
+       "type": "sign",
+       "label": "New Comedy: Domestic Sitcom",
+       "short": "New Comedy"
+      },
+      {
+       "type": "moment",
+       "text": "1. Office Space and Idiocracy (Mike Judge's satirical films)",
+       "short": "1. Office"
+      },
+      {
+       "type": "moment",
+       "text": "2. Everybody Loves Raymond",
+       "short": "2"
+      },
+      {
+       "type": "moment",
+       "text": "3. Saturday Night Live",
+       "short": "3"
+      },
+      {
+       "type": "moment",
+       "text": "4. The Office",
+       "short": "4. The"
+      }
+     ],
+     "folder": "Old Comedy or New"
+    }
+   ]
+  },
+  {
+   "page": "w13-6.04b-athenian-democracy-and-its-discontents.html",
+   "week": 13,
+   "lesson": 2,
+   "title": "Lesson 6.04b · Athenian Democracy and Its Discontents",
+   "folder": "Week 13/Lesson 2 - Lesson 6.04b Athenian",
+   "heading": "Week 13 · Lesson 2",
+   "activities": [
+    {
+     "name": "Walk each reform to its author",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solon",
+       "short": "Solon"
+      },
+      {
+       "type": "sign",
+       "label": "Cleisthenes",
+       "short": "Cleisthenes"
+      },
+      {
+       "type": "sign",
+       "label": "Ephialtes",
+       "short": "Ephialtes"
+      },
+      {
+       "type": "moment",
+       "text": "Athenians were recognized as four classes, ranked by wealth.",
+       "short": "Athenians"
+      },
+      {
+       "type": "moment",
+       "text": "Thetes were given the freedom of speech to address the Assembly.",
+       "short": "Thetes"
+      },
+      {
+       "type": "moment",
+       "text": "Ultimate power in Athens went to the assembly of all citizens.",
+       "short": "Ultimate"
+      },
+      {
+       "type": "moment",
+       "text": "Offices were opened to the zeugitai, who also gained freedom of speech.",
+       "short": "Offices"
+      },
+      {
+       "type": "moment",
+       "text": "A new court system gave many cases to juries of common people, thetes included.",
+       "short": "A new"
+      },
+      {
+       "type": "moment",
+       "text": "The thetes were finally brought up to the level of the hoplite middle class.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "Aristocratic rule was eliminated, and the middle class came into political power.",
+       "short": "Aristocrat"
+      }
+     ],
+     "folder": "Walk each reform to"
+    },
+    {
+     "name": "Classes, terms, and courts",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Nobility",
+       "short": "Nobility"
+      },
+      {
+       "type": "sign",
+       "label": "Zeugitai",
+       "short": "Zeugitai"
+      },
+      {
+       "type": "sign",
+       "label": "Thetes",
+       "short": "Thetes"
+      },
+      {
+       "type": "moment",
+       "text": "The judges, priests, and leaders in warfare by tradition",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The yoked men, the class Solon opened offices to",
+       "short": "The yoked"
+      },
+      {
+       "type": "moment",
+       "text": "The laborers, the largest class of Athenians",
+       "short": "The"
+      }
+     ],
+     "folder": "Classes, terms, and"
+    }
+   ]
+  },
+  {
+   "page": "w13-6.04c-the-power-and-danger-of-speech.html",
+   "week": 13,
+   "lesson": 3,
+   "title": "Lesson 6.04c · The Power and Danger of Speech",
+   "folder": "Week 13/Lesson 3 - Lesson 6.04c The Power",
+   "heading": "Week 13 · Lesson 3",
+   "activities": [
+    {
+     "name": "Crowds, critics, and Sophists",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Conservative critic",
+       "short": "Conservative"
+      },
+      {
+       "type": "sign",
+       "label": "Sophist",
+       "short": "Sophist"
+      },
+      {
+       "type": "moment",
+       "text": "“We have traded the wise for demagogues who can win over the mob.”",
+       "short": "We have"
+      },
+      {
+       "type": "moment",
+       "text": "“Justice is a human invention, so it is whatever people say it is.”",
+       "short": "Justice"
+      },
+      {
+       "type": "moment",
+       "text": "“Pay my fee and I will teach you to carry a jury with you.”",
+       "short": "Pay my"
+      },
+      {
+       "type": "moment",
+       "text": "“A good judge has learned our sacred rites and fears Zeus.”",
+       "short": "A good"
+      }
+     ],
+     "folder": "Crowds, critics"
+    }
+   ]
+  },
+  {
+   "page": "w14-6.05a-heroic-and-political-virtue.html",
+   "week": 14,
+   "lesson": 1,
+   "title": "Lesson 6.05a · Heroic and Political Virtue",
+   "folder": "Week 14/Lesson 1 - Lesson 6.05a Heroic and",
+   "heading": "Week 14 · Lesson 1",
+   "activities": [
+    {
+     "name": "Contest, excellence, glory",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Agon",
+       "short": "Agon"
+      },
+      {
+       "type": "sign",
+       "label": "Arete",
+       "short": "Arete"
+      },
+      {
+       "type": "sign",
+       "label": "Kudos",
+       "short": "Kudos"
+      },
+      {
+       "type": "moment",
+       "text": "A contest in which one strives to overcome obstacles and opponents",
+       "short": "A contest"
+      },
+      {
+       "type": "moment",
+       "text": "The excellence a person must show in order to succeed",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The glory won by succeeding",
+       "short": "The glory"
+      }
+     ],
+     "folder": "Contest"
+    },
+    {
+     "name": "Two visions",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Heroic ethos (Homer)",
+       "short": "Heroic ethos"
+      },
+      {
+       "type": "sign",
+       "label": "Ethos of the polis (Hesiod)",
+       "short": "Ethos of the"
+      },
+      {
+       "type": "moment",
+       "text": "My first duty is to my household and kin.",
+       "short": "My first"
+      },
+      {
+       "type": "moment",
+       "text": "The good life is won by beating opponents in contests.",
+       "short": "The good"
+      },
+      {
+       "type": "moment",
+       "text": "Security and prosperity grow from the common practice of justice.",
+       "short": "Security"
+      },
+      {
+       "type": "moment",
+       "text": "The city has a higher claim on me than my own family does.",
+       "short": "The city"
+      },
+      {
+       "type": "moment",
+       "text": "Wealth and glory taken in war show how excellent a man is.",
+       "short": "Wealth"
+      }
+     ],
+     "folder": "Two visions"
+    }
+   ]
+  },
+  {
+   "page": "w14-6.05b-the-sophists-and-socrates.html",
+   "week": 14,
+   "lesson": 2,
+   "title": "Lesson 6.05b · The Sophists and Socrates",
+   "folder": "Week 14/Lesson 2 - Lesson 6.05b The",
+   "heading": "Week 14 · Lesson 2",
+   "activities": [
+    {
+     "name": "Who holds it?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Homer",
+       "short": "Homer"
+      },
+      {
+       "type": "sign",
+       "label": "Hesiod",
+       "short": "Hesiod"
+      },
+      {
+       "type": "sign",
+       "label": "The Sophists",
+       "short": "The Sophists"
+      },
+      {
+       "type": "sign",
+       "label": "Socrates",
+       "short": "Socrates"
+      },
+      {
+       "type": "moment",
+       "text": "The Sophists agreed with me that our highest loyalty belongs to the household.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "My poems carry the heroic tradition, whose greatest contests were waged on the literal battlefield.",
+       "short": "My poems"
+      },
+      {
+       "type": "moment",
+       "text": "The Sophists granted that I was right: the good things in life come from the polis.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The greatest goods in life are won in the assembly and the courts.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "What is lawful in a city is simply what its people agree to recognize.",
+       "short": "What is"
+      },
+      {
+       "type": "moment",
+       "text": "Persuasive speech cannot pervert justice, because it is how justice is shaped.",
+       "short": "Persuasive"
+      },
+      {
+       "type": "moment",
+       "text": "I ask you to define courage, then lead you to contradict yourself, seeking only wisdom.",
+       "short": "I ask you"
+      }
+     ],
+     "folder": "Who holds it"
+    },
+    {
+     "name": "Map an argument",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The assembly and the juries decide by voting after they have heard speeches.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The speaker who can steer the crowd controls how that vote goes.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "So the man who can steer the crowd is the one who creates law and justice.",
+       "short": "So the"
+      }
+     ],
+     "folder": "Map an argument"
+    }
+   ]
+  },
+  {
+   "page": "w14-6.05c-sophistry-in-the-clouds.html",
+   "week": 14,
+   "lesson": 3,
+   "title": "Lesson 6.05c · Sophistry in the Clouds",
+   "folder": "Week 14/Lesson 3 - Lesson 6.05c Sophistry",
+   "heading": "Week 14 · Lesson 3",
+   "activities": [
+    {
+     "name": "Check what you read",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Socrates",
+       "short": "Socrates"
+      },
+      {
+       "type": "sign",
+       "label": "The Sophists",
+       "short": "The Sophists"
+      },
+      {
+       "type": "moment",
+       "text": "Justice and the other virtues are real and rooted in human nature.",
+       "short": "Justice"
+      },
+      {
+       "type": "moment",
+       "text": "Justice is relative to the city.",
+       "short": "Justice"
+      }
+     ],
+     "folder": "Check what you read"
+    }
+   ]
+  },
+  {
+   "page": "w15-6.06a-what-is-a-tragedy.html",
+   "week": 15,
+   "lesson": 1,
+   "title": "Lesson 6.06a · What Is a Tragedy?",
+   "folder": "Week 15/Lesson 1 - Lesson 6.06a What Is a",
+   "heading": "Week 15 · Lesson 1",
+   "activities": [
+    {
+     "name": "Tragedy, horror, or tear-jerker?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Horror",
+       "short": "Horror"
+      },
+      {
+       "type": "sign",
+       "label": "Tear-Jerker / Romance",
+       "short": "Tear-Jerker"
+      },
+      {
+       "type": "sign",
+       "label": "Tragedy",
+       "short": "Tragedy"
+      },
+      {
+       "type": "moment",
+       "text": "A young couple falls in love, but one of them dies of an illness they never brought on themselves.",
+       "short": "A young"
+      },
+      {
+       "type": "moment",
+       "text": "A masked killer stalks a group of teenagers for no reason connected to their own choices.",
+       "short": "A masked"
+      },
+      {
+       "type": "moment",
+       "text": "A CEO cheats and lies his way to the top, only to lose everything he cared about the moment he gets there.",
+       "short": "A CEO"
+      }
+     ],
+     "folder": "Tragedy, horror, or"
+    }
+   ]
+  },
+  {
+   "page": "w15-6.06b-the-moral-dilemma.html",
+   "week": 15,
+   "lesson": 2,
+   "title": "Lesson 6.06b · The Moral Dilemma",
+   "folder": "Week 15/Lesson 2 - Lesson 6.06b The Moral",
+   "heading": "Week 15 · Lesson 2",
+   "activities": [
+    {
+     "name": "Walk to the city gate",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Duty to family and the gods",
+       "short": "Duty to family"
+      },
+      {
+       "type": "sign",
+       "label": "Duty to the city",
+       "short": "Duty to the city"
+      },
+      {
+       "type": "moment",
+       "text": "Whatever he did, Polyneices must be seen properly buried by his own.",
+       "short": "Whatever"
+      },
+      {
+       "type": "moment",
+       "text": "The edict is a law of the state, so it must be obeyed.",
+       "short": "The edict"
+      },
+      {
+       "type": "moment",
+       "text": "One’s highest loyalty should be to the public good, not the private.",
+       "short": "Ones"
+      },
+      {
+       "type": "moment",
+       "text": "The dead are at issue, so divine law is challenged by this edict.",
+       "short": "The dead"
+      },
+      {
+       "type": "moment",
+       "text": "The women of the house are the ones primarily responsible for the burial.",
+       "short": "The women"
+      },
+      {
+       "type": "moment",
+       "text": "A man declared a traitor is to be punished as the king has pronounced.",
+       "short": "A man"
+      }
+     ],
+     "folder": "Walk to the city"
+    }
+   ]
+  },
+  {
+   "page": "w16-6.07a-creon-and-the-claims-of-state.html",
+   "week": 16,
+   "lesson": 1,
+   "title": "Lesson 6.07a · Creon and the Claims of the State",
+   "folder": "Week 16/Lesson 1 - Lesson 6.07a Creon and",
+   "heading": "Week 16 · Lesson 1",
+   "activities": [
+    {
+     "name": "State or family?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Places the state above the family",
+       "short": "Places the"
+      },
+      {
+       "type": "sign",
+       "label": "Falls back on the family",
+       "short": "Falls back on"
+      },
+      {
+       "type": "moment",
+       "text": "Eteocles is a hero and Polyneices a traitor, whatever their kinship.",
+       "short": "Eteocles"
+      },
+      {
+       "type": "moment",
+       "text": "Haemon should obey because he is Creon’s son.",
+       "short": "Haemon"
+      },
+      {
+       "type": "moment",
+       "text": "Polyneices may not be buried, because he fought against Thebes.",
+       "short": "Polyneices"
+      },
+      {
+       "type": "moment",
+       "text": "Creon wears the crown as nearest male heir of the dead kings.",
+       "short": "Creon"
+      },
+      {
+       "type": "moment",
+       "text": "The city is the “fatherland” on which Polyneices made war.",
+       "short": "The city"
+      }
+     ],
+     "folder": "State or family"
+    },
+    {
+     "name": "The shape of the challenge",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "A state that puts itself above the family must be able to stand without the family.",
+       "short": "A state"
+      },
+      {
+       "type": "moment",
+       "text": "no state can make new citizens or outlast death without families.",
+       "short": "no state"
+      },
+      {
+       "type": "moment",
+       "text": "the state cannot rightly put itself above the family.",
+       "short": "the state"
+      }
+     ],
+     "folder": "The shape of the"
+    }
+   ]
+  },
+  {
+   "page": "w16-6.07b-antigone-and-love-of-ones-own.html",
+   "week": 16,
+   "lesson": 2,
+   "title": "Lesson 6.07b · Antigone and the Love of One’s Own",
+   "folder": "Week 16/Lesson 2 - Lesson 6.07b Antigone",
+   "heading": "Week 16 · Lesson 2",
+   "activities": [
+    {
+     "name": "Person or principle?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Love of a particular person",
+       "short": "Love of a"
+      },
+      {
+       "type": "sign",
+       "label": "Duty to a principle",
+       "short": "Duty to a"
+      },
+      {
+       "type": "moment",
+       "text": "A man cares for his father because of the years of habits, jokes, and help they have shared.",
+       "short": "A man"
+      },
+      {
+       "type": "moment",
+       "text": "A woman says she must defend any brother of hers, whoever he may turn out to be.",
+       "short": "A woman"
+      },
+      {
+       "type": "moment",
+       "text": "A mother weeps at the sentencing of the son she raised, knowing he is guilty.",
+       "short": "A mother"
+      },
+      {
+       "type": "moment",
+       "text": "A stranger announces that he owes a newly found relative loyalty because kin must be loyal to kin.",
+       "short": "A"
+      }
+     ],
+     "folder": "Person or principle"
+    }
+   ]
+  },
+  {
+   "page": "w16-6.07c-the-tragic-ethos-in-context.html",
+   "week": 16,
+   "lesson": 3,
+   "title": "Lesson 6.07c · The Tragic Ethos in Context",
+   "folder": "Week 16/Lesson 3 - Lesson 6.07c The Tragic",
+   "heading": "Week 16 · Lesson 3",
+   "activities": [
+    {
+     "name": "Walk each position to its holders",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sophists",
+       "short": "Sophists"
+      },
+      {
+       "type": "sign",
+       "label": "Philosophers",
+       "short": "Philosophers"
+      },
+      {
+       "type": "sign",
+       "label": "Tragedians",
+       "short": "Tragedians"
+      },
+      {
+       "type": "moment",
+       "text": "A man’s overall duty is to his own.",
+       "short": "A mans"
+      },
+      {
+       "type": "moment",
+       "text": "The polis deserves our ultimate allegiance.",
+       "short": "The polis"
+      },
+      {
+       "type": "moment",
+       "text": "Neither the family nor the polis is supreme.",
+       "short": "Neither"
+      },
+      {
+       "type": "moment",
+       "text": "Political life is a contest in which each man takes what he can for his own.",
+       "short": "Political"
+      },
+      {
+       "type": "moment",
+       "text": "Family ties only get in the way of a cooperative city.",
+       "short": "Family"
+      },
+      {
+       "type": "moment",
+       "text": "Both sets of duties are binding, even when they pull against each other.",
+       "short": "Both sets"
+      }
+     ],
+     "folder": "Walk each position"
+    }
+   ]
+  },
+  {
+   "page": "w17-6.08a-who-the-accusers.html",
+   "week": 17,
+   "lesson": 1,
+   "title": "Lesson 6.08a · Who: The Accusers",
+   "folder": "Week 17/Lesson 1 - Lesson 6.08a Who The",
+   "heading": "Week 17 · Lesson 1",
+   "activities": [
+    {
+     "name": "Who was who at the trial?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Meletus",
+       "short": "Meletus"
+      },
+      {
+       "type": "sign",
+       "label": "Anytus",
+       "short": "Anytus"
+      },
+      {
+       "type": "sign",
+       "label": "Lycon",
+       "short": "Lycon"
+      },
+      {
+       "type": "moment",
+       "text": "Which accuser had led the rebellion that overthrew the Thirty Tyrants and restored democracy?",
+       "short": "Which"
+      },
+      {
+       "type": "moment",
+       "text": "Which accuser was a demagogue known for rallying the people through rhetoric?",
+       "short": "Which"
+      },
+      {
+       "type": "moment",
+       "text": "Which accuser was a tragedian whose profession directly rivaled philosophy's claim to wisdom?",
+       "short": "Which"
+      }
+     ],
+     "folder": "Who was who at the"
+    }
+   ]
+  },
+  {
+   "page": "w17-6.08b-when-and-where-democracy-on-trial.html",
+   "week": 17,
+   "lesson": 2,
+   "title": "Lesson 6.08b · When and Where: Democracy on Trial",
+   "folder": "Week 17/Lesson 2 - Lesson 6.08b When and",
+   "heading": "Week 17 · Lesson 2",
+   "activities": [
+    {
+     "name": "Who changed what?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Solon",
+       "short": "Solon"
+      },
+      {
+       "type": "sign",
+       "label": "Cleisthenes",
+       "short": "Cleisthenes"
+      },
+      {
+       "type": "sign",
+       "label": "Ephialtes",
+       "short": "Ephialtes"
+      },
+      {
+       "type": "moment",
+       "text": "The aristocracy is overthrown and the hoplite farmers come to power.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "Thetes gain full participation in the Assembly, including freedom of speech there.",
+       "short": "Thetes"
+      },
+      {
+       "type": "moment",
+       "text": "Ordinary Athenians are placed on juries.",
+       "short": "Ordinary"
+      },
+      {
+       "type": "moment",
+       "text": "The jury courts become the final authority in all judicial cases.",
+       "short": "The jury"
+      },
+      {
+       "type": "moment",
+       "text": "The Assembly becomes the final authority on all matters of state.",
+       "short": "The"
+      }
+     ],
+     "folder": "Who changed what"
+    }
+   ]
+  },
+  {
+   "page": "w17-6.08c-what-and-why-trial-as-contest.html",
+   "week": 17,
+   "lesson": 3,
+   "title": "Lesson 6.08c · What and Why: The Trial as a Contest",
+   "folder": "Week 17/Lesson 3 - Lesson 6.08c What and",
+   "heading": "Week 17 · Lesson 3",
+   "activities": [
+    {
+     "name": "In the jury court",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "How the court worked",
+       "short": "How the court"
+      },
+      {
+       "type": "sign",
+       "label": "The usual contest",
+       "short": "The usual"
+      },
+      {
+       "type": "sign",
+       "label": "What Socrates did",
+       "short": "What Socrates"
+      },
+      {
+       "type": "moment",
+       "text": "Ordinary citizens sit as jurors, and no learned judge decides the case.",
+       "short": "Ordinary"
+      },
+      {
+       "type": "moment",
+       "text": "A criminal charge is filed and argued by a private citizen.",
+       "short": "A"
+      },
+      {
+       "type": "moment",
+       "text": "Each side gives a speech, and the more persuasive one typically wins.",
+       "short": "Each side"
+      },
+      {
+       "type": "moment",
+       "text": "The contest typically reveals who is more skilled in rhetoric, the excellence the Sophists championed.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The main accuser is cross-examined in the same dialectical style used on leading citizens about virtue.",
+       "short": "The main"
+      },
+      {
+       "type": "moment",
+       "text": "A convicted man says he should be rewarded for his activity.",
+       "short": "A"
+      }
+     ],
+     "folder": "In the jury court"
+    }
+   ]
+  }
+ ]
+}

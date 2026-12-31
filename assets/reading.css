@@ -1,0 +1,16 @@
+/* Quarter 2 primary-source readings inside the book reader (obl-reader.js). Typography only: no word of a text is styled away. */
+[data-obl-reader] p{margin:0 0 .95em}
+[data-obl-reader] .rd-who{font-weight:700; letter-spacing:.04em}
+[data-obl-reader] .rd-sc{font-variant:small-caps; letter-spacing:.03em}
+[data-obl-reader] .rd-c{text-align:center}
+[data-obl-reader] .rd-r{text-align:right}
+[data-obl-reader] .rd-ln{float:right; margin:0 0 0 12px; font:600 12px/1.9 "Source Sans 3", Arial, sans-serif; opacity:.6; user-select:none}
+[data-obl-reader] .rd-lyr{margin-right:.2em}
+[data-obl-reader] .rd-fn{font-size:.68em; opacity:.75}
+[data-obl-reader] .rd-notes{margin-top:1.6em; padding-top:.7em; border-top:1px solid currentColor; font-size:.86em}
+[data-obl-reader] .rd-notes h4{margin:0 0 .6em; font-size:1em; letter-spacing:.08em; text-transform:uppercase}
+[data-obl-reader] .rd-pers{margin:0 0 .35em; text-align:center}
+[data-obl-reader] .rd-brace{display:inline-block; text-align:right; vertical-align:middle; padding-right:9px; margin-right:7px; border-right:2px solid currentColor; border-radius:0 7px 7px 0}
+.rd-src{font-size:13.5px; color:var(--mute); margin:6px 0 18px}
+/* the lesson's sheet strip is pinned to the top of the page, so the reader's tool bar pins just under it */
+.obl-reader:not(.focus) .obl-rbar{top:50px}

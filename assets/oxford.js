@@ -7,7 +7,8 @@
   var PL = { lectern:['The Lectern', .11, .52, 1.75], stacks:['The Stacks', .31, .38, 1.7], table:['The Seminar Table', .47, .62, 1.6],
              desk:['The Writing Desk', .71, .52, 1.75], door:['The Door to the Quad', .92, .50, 1.6] };
   var KIND = { 'Start':'lectern', 'Learn':'stacks', 'Guided practice':'table', 'Worked problems':'desk', 'Wrap-up':'door',
-               'Task 1':'stacks', 'Task 2':'table', 'Task 3':'desk', 'Submit':'door' };
+               'Task 1':'stacks', 'Task 2':'table', 'Task 3':'desk', 'Submit':'door',
+               'Reading':'stacks', 'Written response':'desk' };
   var sheets = $$('section.sheet'), layer = room.querySelector('.ox-layer'), where = D.querySelector('[data-ox-where]'),
       toggle = D.querySelector('[data-ox-whole]'), spots = $$('.ox-spot', room), cur = -1, whole = true, seen = {};
   function placeOf(i){ return KIND[sheets[i] && sheets[i].getAttribute('data-kind')] || 'stacks'; }

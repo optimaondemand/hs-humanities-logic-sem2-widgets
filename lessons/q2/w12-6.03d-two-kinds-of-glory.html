@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Phyllis">
+<title>Two Kinds of Glory</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/notebook.css">
+<link rel="stylesheet" href="../../assets/elwin.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<link rel="stylesheet" href="../../assets/oxford.css">
+</head>
+<body>
+<div class="wrap">
+
+<!-- oxford -->
+<div class="ox-mast">
+<div class="ox-room" data-ox-room>
+<div class="ox-layer"><img src="../../assets/oxford/room.jpg" alt="A painted old college library with a lectern by the fire, tall bookshelves, a long seminar table, a writing desk under a window, and an open door." width="1280" height="720"><button type="button" class="ox-spot" data-ox-place="lectern" style="left:11.5%;top:44%" aria-label="Go to The Lectern"><i></i><span>The Lectern</span></button><button type="button" class="ox-spot" data-ox-place="stacks" style="left:33%;top:30%" aria-label="Go to The Stacks"><i></i><span>The Stacks</span></button><button type="button" class="ox-spot" data-ox-place="table" style="left:50%;top:60%" aria-label="Go to The Seminar Table"><i></i><span>The Seminar Table</span></button><button type="button" class="ox-spot" data-ox-place="desk" style="left:70.5%;top:50%" aria-label="Go to The Writing Desk"><i></i><span>The Writing Desk</span></button><button type="button" class="ox-spot" data-ox-place="door" style="left:92.5%;top:40%" aria-label="Go to The Door to the Quad"><i></i><span>The Door to the Quad</span></button></div>
+<div class="ox-plaque"><div class="ox-course"><img src="../../assets/optima-owl.png" alt="">Optima Academy Online &middot; Semantics and Logic Honors</div><div class="ox-h" aria-hidden="true">Two Kinds of Glory</div><div class="ox-sub" aria-hidden="true">Lesson 6.03d · Drama in Democratic Athens</div></div>
+</div>
+<div class="ox-bar"><div class="ox-where" data-ox-where aria-live="polite"></div><span class="ox-credit">Illustration made with AI</span><button type="button" data-ox-whole>See the whole room</button></div>
+</div>
+<!-- /oxford -->
+<div class="brandbar"><img id="wordmark" src="../../assets/optima-wordmark.png" alt="Optima Academy Online"><span class="lbl">Humanities through Semantics and Logic (Honors)<br>Quarter 2 · Module 6 · Week 12</span></div>
+
+<header class="hero">
+  <div>
+    <div class="kicker"><b>Lesson 6.03d</b> · Drama in Democratic Athens</div>
+    <h1>Two Kinds of Glory</h1>
+    <p class="focus">Excellence, magnificence, and the contest for glory, and how Athens balanced aristocratic glory (the outstanding individual) with democratic glory (the whole city).</p>
+    <div class="chips"><span class="chip">≈ 54 min</span><span class="chip">8 sheets</span><span class="chip">10 pts</span><span class="chip">Submit a PDF</span></div>
+  </div>
+  <figure class="hero-fig" aria-label="Diagram: arete, an ability, is shown in a deed and becomes glory; aristocratic glory belongs to one who stands out, civic glory to the whole polis">
+    <svg viewBox="0 0 360 210">
+      <rect x="8" y="14" width="100" height="56" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="58" y="36" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#67308F" font-weight="700" letter-spacing="1">ARETE</text>
+      <text x="58" y="58" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">ability</text>
+      <rect x="130" y="14" width="100" height="56" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="180" y="36" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#67308F" font-weight="700" letter-spacing="1">DEED</text>
+      <text x="180" y="58" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">action</text>
+      <rect x="252" y="14" width="100" height="56" fill="#FEF1DF" stroke="#F78F1E" stroke-width="2"/>
+      <text x="302" y="36" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#B5620A" font-weight="700" letter-spacing="1">GLORY</text>
+      <text x="302" y="58" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">display</text>
+      <path d="M110 42 L127 42 M121 36 L128 42 L121 48 M232 42 L249 42 M243 36 L250 42 L243 48" fill="none" stroke="#0E1C42" stroke-width="2"/>
+      <text x="180" y="98" text-anchor="middle" font-family="EB Garamond, serif" font-size="17" fill="#36405A">Whose glory is it?</text>
+      <path d="M180 108 L95 134 M180 108 L265 134" fill="none" stroke="#0E1C42" stroke-width="2"/>
+      <rect x="14" y="138" width="158" height="58" fill="#FEF1DF" stroke="#B5620A" stroke-width="2"/>
+      <text x="93" y="160" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#B5620A" font-weight="700" letter-spacing="1">ARISTOCRATIC</text>
+      <text x="93" y="184" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">one who stands out</text>
+      <rect x="188" y="138" width="158" height="58" fill="#F1E9F6" stroke="#67308F" stroke-width="2"/>
+      <text x="267" y="160" text-anchor="middle" font-family="Source Sans 3, sans-serif" font-size="11" fill="#67308F" font-weight="700" letter-spacing="1">CIVIC</text>
+      <text x="267" y="184" text-anchor="middle" font-family="EB Garamond, serif" font-size="15" fill="#0E1C42">the whole polis</text>
+    </svg>
+  </figure>
+</header>
+
+<nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
+
+<main>
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
+
+<!-- SHEET 00 -->
+<section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="inrow" style="margin-bottom:18px"><label for="stName"><b>Your name</b></label><input id="stName" type="text" data-keep="name" autocomplete="name" style="min-width:260px"></div>
+    <h3>Objectives</h3>
+    <p><b>I will be able to:</b></p>
+    <ol class="objs">
+      <li>Define arete, glory, philotimon, and magnificence.</li>
+      <li>Explain why the Greeks turned drama into a contest.</li>
+      <li>Place parts of the festival between aristocratic glory and civic glory.</li>
+      <li>Test arguments for valid form and for errors that move from a whole to its parts.</li>
+    </ol>
+    <!-- elwin -->
+    <div class="pe" data-pe>
+      <div class="pe-head"><img class="pe-face" src="../../assets/elwin/professor-elwin.jpg" alt="Professor Elwin"><div><div class="pe-name">Professor Elwin<span class="pe-badge">AI tutor</span></div><div class="pe-label">Whose glory is it?</div></div></div>
+      <ol class="pe-beats">
+      <li class="pe-beat" data-t="0"><div class="pe-show">Contest</div><p class="pe-say">The Greeks turned a remarkable number of things into contests, and drama was one of them. It is worth asking why a play should have winners at all.</p></li>
+      <li class="pe-beat" data-t="10.32"><div class="pe-show">Arete and glory</div><p class="pe-say">Two words will carry much of the weight, arete and glory. They are closely related, but do not treat them as the same thing.</p></li>
+      <li class="pe-beat" data-t="19.92"><div class="pe-show">Aristocratic and civic</div><p class="pe-say">There is also a tension here. One idea of glory belongs to outstanding individuals, and another belongs to the city as a whole.</p></li>
+      <li class="pe-beat" data-t="28.8"><div class="pe-show">Whole and parts</div><p class="pe-say">Be careful when an argument moves from a whole to its parts. Ask whether the reasons really permit that step.</p></li>
+      <li class="pe-beat" data-t="36.24"><div class="pe-show">Individual and civic glory</div><p class="pe-say">Hold on to this question. Can a festival let one person shine and still belong to everyone?</p></li>
+      </ol>
+      <audio preload="none" src="../../assets/elwin/audio/w12-6.03d-two-kinds-of-glory.mp3"></audio>
+      <div class="pe-ctl"><button type="button" class="btn pri pe-play">Play</button><button type="button" class="btn pe-back">Back</button><button type="button" class="btn pe-next">Next</button><span class="pe-count"></span></div>
+      <p class="pe-note">Professor Elwin is an AI tutor. His picture and voice were made with AI, and his words were written ahead of time for this lesson.</p>
+    </div>
+    <!-- /elwin -->
+    <h3>This lesson</h3>
+    <div class="path">
+      <div><b>Sheets 01 to 03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 04 · Guided practice</b><span>Parts of the festival on a spectrum, with feedback on each answer</span></div>
+      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
+      <div><b>Sheet 06 · Written response</b><span>One question in your own words</span></div>
+      <div><b>Sheet 07 · Summary</b><span>Download your PDF and turn it in</span></div>
+    </div>
+    <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Excellence and Contest →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 01 -->
+<section class="sheet" data-label="Excellence and Contest" data-short="Excellence" data-kind="Learn" data-time="7">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>Remember that, traditionally, Greek culture is incredibly competitive! Greeks <i>loved</i> contests and turned almost everything into a competition. Contests brought forth excellence and Greeks loved seeing excellence in every human endeavor whether athletics, sculpture, poetry, architecture, debate, drama, singing, or warfare. The logic of excellence was the same across all these practices: excellence is glorious and beautiful to behold and excellence requires overcoming some kind of resistance. Hence, competition brings out the most excellence.</p>
+    <p>The Greek word for excellence is <i>arete</i> which is often translated as ‘virtue’. Today, ‘virtue’ conveys a narrowly moral meaning whereas for the ancient Greeks, <i>arete</i> meant excellence in any practice, from sailing to horseback riding to sprinting. What is <i>arete</i>? Arete is the capacity or ability to excel in the given activity. Thus, the <i>arete</i> of sprinting is speed. As the Greeks saw it, having excellence as a trait or ability is not enough; excellence in ability remains only potential until it is manifested in action. The revelation or display of excellence in deed is what the Greeks called <i>glory</i>. Achieving glory, whether on the battlefield, in the Olympic games, or at the City Dionysia was thought to be among the greatest goods of life.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Check what you read</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="a1"></div>
+        <div data-q="a2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="0">← Sheet 00</button><button class="btn pri" data-go="2">Sheet 02 · Honor and Magnificence →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 02 -->
+<section class="sheet" data-label="Honor and Magnificence" data-short="Honor" data-kind="Learn" data-time="7">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>We can understand the Greeks better if we keep in mind that glory was generally prized above wealth. Thus, it would have been hard for the Greeks to put on any performance admitting of degrees of excellence <i>without</i> making it a contest. If an activity can be performed better or worse based on the ability of the person, then it creates an opportunity for competitors to win glory. The practice of seeking glory in agonistic competition is called <i>philotimon</i>. This should help us see why the <i>choregoi</i> parted with their money willingly to sponsor these productions.</p>
+    <p>The ancient Greeks recognized a special virtue for large-scale generosity aimed at the common good: the virtue of <i>magnificence</i>. Hence, while the <i>choregoi</i> made no financial profit, there was an opportunity here to display virtue and achieve glory. Prizes were awarded to the best actor in a tragedy and the best actor in a comedy. Then the overall best tragedy and comedy were selected. The playwrights who wrote and directed these winning plays received high honors and a monument which was placed outside the theater, permanently displaying their glory for all to see. The highest honors were reserved for the producers of these winning plays and the producers of the winning dithyrambs.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Why compete, why give</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="b1"></div>
+        <div data-q="b2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="1">← Sheet 01</button><button class="btn pri" data-go="3">Sheet 03 · Glory for the City →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 03 -->
+<section class="sheet" data-label="Glory for the City" data-short="City" data-kind="Learn" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p>And yet, the glory of a great performance would not solely belong to the outstanding individuals but ultimately accrued to Athens itself. A dramatic production was a cooperative endeavor requiring excellence from every member of the team, from the playwright and producer, the actors, and right on down to the anonymous members of the chorus and musicians and stagehands who all made it possible by contributing their own excellence to the activity of the group. The dithyramb competition was a major source of pride for the winning tribe as a whole whose chorus won and hence an avenue for <i>civic glory</i>.</p>
+    <p>The city of Athens as a whole shared in the glory as the entire dramatic festival was the work of Athens, publicly organized and funded through the contribution of both public and private wealth. Only the professional actors might be from outside of Athens; producers and playwrights were wealthy citizens while the chorus was made up of ordinary Athenian citizens. This was a city-wide performance: every year, 28 <i>choregoi</i> recruited, employed, and trained approximately 1,200 citizens in these choruses from a city that never had more than 60,000 male citizens total. Tens of thousands of Greeks from other cities came to join in the festivities and witness the spectacle. Admission was charged mostly to control demand.</p>
+    <p>While the agonistic nature of the competition highlighted the talent of outstanding individuals, the city made sure to place the competition in a context that emphasized the collective identity of the city and reinforced the common ties that bound citizens together. Prior to the performances on stage, the audience witnessed a parade of tribute from client states, a ceremony to publicly mark the manumission or freeing of slaves, the ten elected generals poured out libations to honor Dionysus, and there was a parade of war orphans. When a man died in battle, his children were raised and educated at state expense and presented with a suit of hoplite armor upon turning 18. Wearing their new armor, they paraded in front of the audience and were accorded special seats of honor in the theater (along with 67 priests and priestesses).</p>
+    <p>Thus, the City Dionysia provided a framework that allowed individual excellence to be displayed in agonistic competition, but within a system that overall was cooperative, harmonious, and testified to the greatness of the city as a whole.</p>
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>The whole city</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="c1"></div>
+        <div data-q="c2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 04 -->
+<section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="9">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>Aristocratic or democratic glory?</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g1"></div>
+      </div>
+    </div>
+    <div class="act gp">
+      <div class="act-h"><span class="tag">Guided practice</span><h3>The framework</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="g2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
+<section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 1</span><h3>A contest for singing</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w1"></div>
+      </div>
+    </div>
+    <div class="act wp">
+      <div class="act-h"><span class="tag">Problem 2</span><h3>The winning chorus</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="w2"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Written Response →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 06 -->
+<section class="sheet" data-label="Written Response" data-short="Response" data-kind="Written response" data-time="8">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <div class="act">
+      <div class="act-h"><span class="tag">Written response</span><h3>In your own words</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="t1"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 07 -->
+<section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="2">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <ul>
+      <li><em>Arete</em> is the ability to excel, and glory is that excellence shown in action.</li>
+      <li>Love of glory turned performances into contests and moved producers to give on a grand scale.</li>
+      <li>Individuals won honors, while the glory of the whole festival accrued to Athens.</li>
+      <li>Contests among individuals were framed by ceremonies that stressed the common life of the city.</li>
+    </ul>
+    <div class="summary" id="summary"></div>
+    <h3>Turn it in</h3>
+    <div class="pdfbar"><button class="btn pri" id="pdfBtn" type="button">⬇ Download my PDF</button><span id="pdfNote"></span></div>
+    <ol>
+      <li>Download the PDF. It shows the parts you finished and your written responses.</li>
+      <li>Upload it to this lesson’s assignment in Canvas and submit.</li>
+    </ol>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+  </div>
+</section>
+
+</main>
+
+<footer><img src="../../assets/optima-owl.png" alt="">Optima Academy Online · Humanities through Semantics and Logic (Honors) · Lesson 6.03d<br>Academic Design and Curriculum (AcDC)</footer>
+</div>
+
+<script>
+window.LESSON = {
+  key: 'w12-6.03d', lesson: true, course: 'Humanities through Semantics and Logic (Honors)', title: 'Lesson 6.03d · Two Kinds of Glory',
+  Q: {
+    a1: {"type": "mc", "n": "1", "prompt": "How does the Greek <em>arete<\/em> differ from what “virtue” usually conveys today?", "opts": [["It meant excellence in any practice, not only moral goodness.", 1, "Yes. It covered sailing, horseback riding, and sprinting as much as anything else."], ["It meant moral goodness only, in a stricter sense than ours.", 0, "The narrowly moral meaning is the one the word ‘virtue’ has today."], ["It meant the prize that a winner received after a contest.", 0, "Arete is the capacity to excel. The prize is something else."], ["It meant wealth that a citizen could spend for the public.", 0, "Glory was prized above wealth, and arete names an ability."]]},
+    a2: {"type": "mc", "n": "2", "prompt": "A runner has great speed but never races. In the terms of this lesson, what is true of the runner?", "opts": [["The runner’s excellence is still only potential, without glory.", 1, "Right. Glory is excellence revealed or displayed in deed."], ["The runner has glory, because glory is just another word for speed.", 0, "Speed is the arete of sprinting. Glory is its display in action."], ["The runner has no arete, because arete exists only during a race.", 0, "Arete is the capacity to excel. What waits for action is its display."], ["The runner has civic glory, because the city owns the ability.", 0, "Civic glory is won through what is done for and by the city, not through an unused ability."]]},
+    b1: {"type": "mc", "n": "1", "prompt": "What was the virtue of <em>magnificence<\/em>?", "opts": [["Large-scale generosity aimed at the common good.", 1, "Yes. This is why the <em>choregoi<\/em>, the wealthy producers, could display virtue while making no profit."], ["Skill at acting a part before a very large audience.", 0, "Acting had its own prizes. Magnificence concerns giving."], ["The love of seeking glory by competing against rivals.", 0, "That is what the lesson calls philotimon."], ["The revelation of excellence through an action.", 0, "That is what the Greeks called glory."]]},
+    b2: {"type": "mc", "n": "2", "prompt": "Why would the Greeks turn a performance with degrees of excellence into a contest?", "opts": [["A contest gave competitors a chance to win glory.", 1, "Right. If something can be done better or worse, competing creates an opening for glory."], ["A contest let the city sell prizes to raise more money.", 0, "Glory was generally prized above wealth, and no sale of prizes is mentioned."], ["A contest made sure that every performer was rewarded.", 0, "Competitors win glory by excelling over others, not all equally."], ["A contest kept wealthy citizens from taking any part.", 0, "Wealthy citizens did take part: they sponsored the productions as producers."]]},
+    c1: {"type": "mc", "n": "1", "prompt": "What did the ceremonies before the performances emphasize?", "opts": [["The shared identity of the city and the ties among citizens.", 1, "Yes. Tribute, freed slaves, libations, and war orphans all placed the contests within the life of the whole city."], ["The private wealth of the producers who were competing.", 0, "The parades and ceremonies listed concern the city, not the fortunes of producers."], ["The superiority of the actors over members of the chorus.", 0, "Nothing in the ceremonies ranks actors above the chorus."], ["The independence of each tribe from the rest of the city.", 0, "The aim was to reinforce common ties that bound citizens together."]]},
+    c2: {"type": "mc", "n": "2", "prompt": "Who made up the choruses?", "opts": [["Ordinary Athenian citizens, about 1,200 of them each year.", 1, "Right. This is one way the whole city took part."], ["Professional performers hired from cities outside of Athens.", 0, "Only the professional actors might be from outside of Athens."], ["The wealthy producers themselves, 28 of them each year.", 0, "The 28 choregoi recruited and trained the choruses."], ["The tens of thousands of visitors who came from other cities.", 0, "Visitors came to watch."]]},
+    g1: {"type": "sort", "prompt": "The City Dionysia balanced individual glory against the glory of the whole city. Where does each element of the festival fall?", "cats": ["Purely Aristocratic", "Leans Aristocratic", "Balanced", "Leans Civic", "Purely Civic"], "items": [["The playwright's permanent monument outside the theater, naming him alone.", 1, "Right. A permanent monument naming one playwright is the clearest carry-over from the old Heroic ethos of the outstanding individual, even though it happens inside a civic festival.", "Does this single out one person by name, or spread credit across the whole city?"], ["The parade of war orphans raised and armored at state expense.", 4, "Right. No individual is honored here: the whole city publicly takes responsibility for its fallen soldiers' children. It's collective glory with no aristocratic element at all.", "Is any single person being singled out here, or is the whole city the subject?"], ["A choregos, selected by lottery from a register of wealthy citizens, funding a production.", 2, "Right. Private wealth is being conscripted into public service by lottery, like jury duty: an individual's fortune serving the whole city, with credit shared both ways.", "Is this private money serving a public purpose, with credit and cost split between individual and city?"], ["The dithyramb competition between Athens's ten tribes.", 3, "Right. The chorus competes as a tribe, not as individual singers: the glory belongs to the tribe's collective performance, even though a producer led it.", "Does the win belong to any one performer, or to the tribe as a group?"]]},
+    g2: {"type": "mc", "prompt": "Which statement best sums up the framework the City Dionysia provided?", "opts": [["Individuals competed to excel inside a cooperative civic whole.", 1, "Yes. Individual excellence was displayed in contests, within a system that testified to the greatness of the city."], ["Individuals competed to excel and the city took no share in it.", 0, "The glory of a great performance ultimately accrued to Athens itself."], ["The city honored its groups and gave no honor to any person.", 0, "Playwrights, actors, and producers received honors of their own."], ["The city replaced competition with cooperation at the festival.", 0, "The contests remained. Cooperation framed them and did not remove them."]]},
+    w1: {"type": "worked", "setup": "Read this argument: “If an activity can be performed better or worse based on the ability of the person, then it creates an opportunity for competitors to win glory. Singing can be performed better or worse based on ability. So singing creates an opportunity to win glory.”", "steps": [{"prompt": "Which sentence is the conclusion?", "opts": [["Singing creates an opportunity to win glory.", 1, "Right. “So” marks what the two premises are meant to establish."], ["Singing can be performed better or worse based on ability.", 0, "This is the premise that applies the general rule to singing."], ["An activity done better or worse creates an opening for glory.", 0, "This is the general if-then premise."]]}, {"prompt": "How do the premises support the conclusion?", "opts": [["Deductively and validly: if both are true, it has to be true.", 1, "Right. The first says “if P, then Q”, the second says “P”, and the conclusion is “Q”."], ["Inductively: they only make the conclusion somewhat likely.", 0, "Nothing is left to chance. Accepting both premises and denying the conclusion would be a contradiction."], ["Not at all: the conclusion brings in something brand new.", 0, "The opportunity for glory is already stated in the first premise."]]}, {"prompt": "Keep the same if-then premise. Would it be just as valid to argue: “Breathing does not create an opportunity to win glory, so it cannot be done better or worse based on ability”?", "row": 1, "opts": [["Yes. Denying the result of an if-then claim lets us deny its condition.", 1, "Right. “If P then Q; not Q; so not P” is valid. Whether the premises are true is a separate question."], ["No. An if-then claim can only ever be used to reason in one direction.", 0, "From “if P then Q” and “not Q” we may validly infer “not P”. The faulty move would be to infer P from Q."]]}], "solution": "<ol><li><strong>Conclusion:<\/strong> singing creates an opportunity to win glory.<\/li><li>The argument is <strong>deductive and valid<\/strong>: if P then Q; P; so Q.<\/li><li>“If P then Q; not Q; so not P” is <strong>also valid<\/strong>. A valid form does not by itself make the premises true.<\/li><\/ol>"},
+    w2: {"type": "worked", "setup": "A speaker says: “The winning tribe’s chorus danced superbly as a group. So every single member of that chorus was a superb dancer.”", "steps": [{"prompt": "What does the premise describe?", "opts": [["What the chorus did together, as a group.", 1, "Right. The premise is about the performance of the whole."], ["What each dancer could do when dancing alone.", 0, "No dancer is described alone. That is what the conclusion claims."], ["What the judges thought of the producer.", 0, "The premise mentions neither judges nor producer."]]}, {"prompt": "What is the error?", "opts": [["It moves from a trait of the whole to a trait of every part.", 1, "Yes. This is the fallacy of division. A group can perform well while some members are only average."], ["It moves from the traits of a few dancers to the whole group.", 0, "The argument runs the other way, from the group to each member."], ["It attacks the dancers instead of judging their dancing.", 0, "No one is attacked. Every dancer is praised."]]}, {"prompt": "Which conclusion would the premise support better?", "opts": [["The tribe had good reason to take pride in its chorus.", 1, "Right. This stays at the level of the group, where the evidence is. The lesson calls such pride an avenue for civic glory."], ["The tribe’s producer was the best dancer in all of Athens.", 0, "The premise says nothing about the producer’s own dancing."], ["Every other tribe’s chorus danced badly at the festival.", 0, "One chorus dancing superbly does not show that the others danced badly."]]}], "solution": "<ol><li>The premise is about the chorus <strong>as a group<\/strong>.<\/li><li>Carrying that trait down to every member is the <strong>fallacy of division<\/strong>.<\/li><li>A safer conclusion stays with the group: <strong>the tribe had reason to be proud of its chorus<\/strong>.<\/li><\/ol>"},
+    t1: {"type": "text", "n": "1", "prompt": "Democracy & Aristocracy. How did the City Dionysia reflect both aristocratic and democratic values?", "min": 40}
+  }
+};
+</script>
+<script src="../../assets/notebook.js"></script>
+<script src="../../assets/elwin.js"></script>
+<script type="application/json" id="obl-config">{"subject": "other", "lesson": "1004300-lessons-q2-w12-6-03d-two-kinds-of-glory", "title": "Lesson 6.03d · Two Kinds of Glory", "grading": {"points": 10}, "pad": {"paper": "lined", "required": false}, "tracker": false}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="../../obl/obl.css">
+<script src="../../obl/obl.js"></script>
+<script src="../../obl/obl-pad.js"></script>
+<!-- OBL:end -->
+<script src="../../assets/oxford.js"></script>
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1004300","tagged":"2026-12-31","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"}],"item":[],"blocks":{}}</script>
+</body>
+</html>
