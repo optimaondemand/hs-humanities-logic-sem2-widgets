@@ -1,0 +1,49 @@
+/* walk-in Venn diagram */
+.im-venn-how{margin:0 0 10px}
+.im-venn-strip{display:grid; grid-template-columns:repeat(6,1fr); gap:6px; margin:0 0 12px; scroll-margin-top:70px}
+.im-venn-item{border:1.5px solid var(--rule2); background:var(--sheet); border-radius:3px; padding:4px 2px; line-height:1.25; min-height:46px}
+.im-venn-item b{display:block; font-family:var(--serif); font-size:19px}
+.im-venn-item span{display:block; font-size:12.5px; color:var(--mute)}
+.im-venn-item.im-venn-done{background:var(--pur-w); border-color:var(--pur)}
+.im-venn-item.im-venn-done span{color:var(--pur); font-weight:700}
+.im-venn-item.im-venn-cur{border-color:var(--ink); box-shadow:inset 0 0 0 1.5px var(--ink)}
+.im-venn-item:focus-visible, .im-venn-scene:focus-visible, .im-venn-go:focus-visible, .im-venn-do:focus-visible{outline:3px solid var(--org); outline-offset:2px}
+.im-venn-given{margin:0; font-size:15px; color:var(--mute)}
+.im-venn-statement{margin:0 0 10px; font-family:var(--serif); font-size:22px; line-height:1.35}
+.im-venn-play{display:grid; grid-template-columns:minmax(0,1fr) 250px; gap:16px; align-items:start}
+.im-venn-scene{position:relative; border:1.5px solid var(--ink); background:var(--paper); cursor:pointer; line-height:0; -webkit-tap-highlight-color:transparent; touch-action:manipulation}
+.im-venn-scene.im-venn-locked{cursor:default}
+.im-venn-svg{display:block; width:100%; height:auto; aspect-ratio:360/234}
+.im-venn-wall{fill:var(--paper)}
+.im-venn-floor{fill:var(--sheet)}
+.im-venn-tile{stroke:var(--rule); stroke-width:1; fill:none}
+.im-venn-base{stroke:var(--ink); stroke-width:1.5}
+.im-venn-ring{fill:none; stroke:var(--ink); stroke-width:2.4}
+.im-venn-shade{fill:var(--pur); fill-opacity:.5; stroke:none}
+.im-venn-lead{stroke:var(--ink); stroke-width:1.5; fill:none}
+.im-venn-dot{fill:var(--ink)}
+.im-venn-shadow{fill:var(--ink); fill-opacity:.25}
+.im-venn-body{fill:var(--org-d); stroke:var(--ink); stroke-width:1.5; vector-effect:non-scaling-stroke}
+.im-venn-sign{position:absolute; top:4%; width:46%; text-align:center; line-height:1.2; pointer-events:none}
+.im-venn-sign{font-weight:700; font-size:clamp(13px,2.6vw,17px); color:var(--ink)}
+.im-venn-sign-a{left:2%}
+.im-venn-sign-b{right:2%}
+.im-venn-key{margin:6px 0 0; font-size:13.5px; color:var(--mute)}
+.im-venn-key i{display:inline-block; width:12px; height:12px; margin-right:7px; vertical-align:-1px; background:var(--pur); opacity:.5; border:1.5px solid var(--ink)}
+.im-venn-place{margin:0 0 12px; padding:8px 10px; background:var(--paper); border:1.5px solid var(--rule2); font-weight:600; font-size:15.5px; line-height:1.35; min-height:4.6em}
+.im-venn-pad{display:grid; grid-template-columns:repeat(3,1fr); gap:8px}
+.im-venn-go{padding:9px 2px; font-size:15px; min-height:44px}
+.im-venn-go[data-d="f"]{grid-column:2; grid-row:1}
+.im-venn-go[data-d="l"]{grid-column:1; grid-row:2}
+.im-venn-go[data-d="b"]{grid-column:2; grid-row:2}
+.im-venn-go[data-d="r"]{grid-column:3; grid-row:2}
+.im-venn-do{display:block; width:100%; margin-top:14px; min-height:44px}
+.im-venn-next{margin-top:12px}
+.im-venn-next[hidden]{display:none}
+@media (max-width:760px){
+  .im-venn-strip{grid-template-columns:repeat(3,1fr)}
+  .im-venn-play{grid-template-columns:minmax(0,1fr); gap:10px}
+  .im-venn-statement{font-size:20px}
+  .im-venn-place{min-height:4.4em; margin-bottom:10px}
+}
+@media print{ .im-venn-pad, .im-venn-do, .im-venn-next{display:none} }

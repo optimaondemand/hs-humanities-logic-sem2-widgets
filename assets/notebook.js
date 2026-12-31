@@ -8,7 +8,9 @@
      mark   { type:'mark', prompt, segs:[ 'plain text', [text, 'premise'|'conclusion'|'neither', hintWrong], ... ], fb }
      text   { type:'text', n, prompt, min }                       written response, saved, never scored
      reflect{ type:'reflect', n, prompt, opts:[[text, response], ...] }   check-in: no right answer; any choice completes it
-     worked { type:'worked', setup, steps:[{ prompt, opts:[[text,1|0,fb],...] }], solution }   steps unlock in order */
+     worked { type:'worked', setup, steps:[{ prompt, opts:[[text,1|0,fb],...] }], solution }   steps unlock in order
+   Other types come from files loaded before this one: window.NB_TYPES[type] = function(holder, id, q, api).
+   Each part the student must finish is an element marked api.part(el, qid); api.record(qid, ok, value) scores it. */
 (function(){
 var L = window.LESSON, Q = L.Q || {};
 function $(s, r){ return (r || document).querySelector(s); }
@@ -56,11 +58,17 @@ function mcBlock(host, id, prompt, opts, row, n, onRight, mix){
   });
   if (a && a.ok) $$('.opt', box).forEach(function(x){ x.disabled = true; });
 }
+var API = { key: L.key, esc: esc, say: say, shuffled: shuffled, record: record,
+  ans: function(qid){ return ST.ans[qid]; },
+  part: function(el, qid){ el.setAttribute('data-qid', qid); return el; },
+  get: function(k){ return ST.misc[k]; }, set: function(k, v){ ST.misc[k] = v; save(); } };
 var ROLE = { premise:'Premise', conclusion:'Conclusion', neither:'Neither' };
 function render(holder){
   var id = holder.dataset.q, q = Q[id];
   if (!q) { holder.innerHTML = '<p class="fb no" style="display:block">Missing question: ' + esc(id) + '</p>'; return; }
   holder.classList.add('q');
+  var ext = (window.NB_TYPES || {})[q.type];
+  if (ext) return ext(holder, id, q, API);
   if (q.type === 'mc') return mcBlock(holder, id, q.prompt, q.opts, q.row, q.n, null, !q.keep);
   if (q.type === 'reflect') { holder.classList.add('reflect'); return mcBlock(holder, id, q.prompt, q.opts.map(function(o){ return [o[0], 1, o[1]]; }), q.row, q.n); }
   if (q.type === 'sort') {
@@ -177,13 +185,18 @@ function drawSummary(sm, n){
   SHEETS.forEach(function(s){ reqOf(s).forEach(function(id){ if (Q[id] && /^(text|reflect)$/.test(Q[id].type)) return; tot++; var a = ST.ans[id]; if (a && a.first) first++; if (a && a.ok) ok++; }); });
   sm.innerHTML = '<div><small>Checks answered correctly</small><b>' + ok + ' / ' + tot + '</b></div><div><small>Right on the first try</small><b>' + first + ' / ' + tot + '</b></div><div><small>Sheets complete</small><b>' + n + ' / ' + SHEETS.length + '</b></div>';
 }
-function show(i){
+function show(i, init){
   cur = Math.max(0, Math.min(SHEETS.length - 1, i));
   SHEETS.forEach(function(s, k){ s.classList.toggle('on', k === cur); });
   ST.misc.seen = ST.misc.seen || {}; ST.misc.seen[cur] = 1; ST.misc.cur = cur; save(); refresh();
   var top = SHEETS[cur].getBoundingClientRect().top + window.scrollY - ($('.strip') ? $('.strip').offsetHeight : 0) - 10;
-  if (window.scrollY > top) window.scrollTo({ top: top });
-  var b = stops && stops.children[cur]; if (b && b.scrollIntoView) b.scrollIntoView({ block:'nearest', inline:'nearest' });
+  /* Framed in Canvas the lesson does not scroll itself, so window.scrollTo cannot lift the student to the new sheet.
+     scrollIntoView moves the Canvas page too: every sheet opens at its top. Skipped on first load so the page does not jump. */
+  if (!init) { SHEETS[cur].style.scrollMarginTop = (($('.strip') ? $('.strip').offsetHeight : 0) + 10) + 'px';
+    if (SHEETS[cur].scrollIntoView) SHEETS[cur].scrollIntoView({ block:'start' }); else if (window.scrollY > top) window.scrollTo({ top: top }); }
+  var b = stops && stops.children[cur];
+  if (b && init) stops.scrollLeft = Math.max(0, b.offsetLeft - stops.offsetLeft - 40);   /* no scrollIntoView on first load: it would pull the Canvas page down to the strip */
+  else if (b && b.scrollIntoView) b.scrollIntoView({ block:'nearest', inline:'nearest' });
 }
 if (stops) SHEETS.forEach(function(s, i){
   var b = document.createElement('button'); b.type = 'button'; b.className = 'stop';
@@ -191,9 +204,10 @@ if (stops) SHEETS.forEach(function(s, i){
   b.addEventListener('click', function(){ show(i); }); stops.appendChild(b);
 });
 document.addEventListener('click', function(e){ var g = e.target.closest('[data-go]'); if (g) show(+g.dataset.go); });
-show(ST.misc.cur || 0);
+show(ST.misc.cur || 0, true);
 
-/* PDF (assignment pages): gathers every written response under its prompt */
+/* PDF. Assignment pages: every written response under its prompt.
+   Lesson pages (no written-response questions): a completion record with the grade at the top. */
 var pdfBtn = $('#pdfBtn'), LOGO = null;
 if (pdfBtn && window.fetch && /^http/.test(location.protocol) && $('#wordmark')) fetch($('#wordmark').src).then(function(r){ return r.blob(); }).then(function(b){
   var fr = new FileReader(); fr.onload = function(){ LOGO = fr.result; }; fr.readAsDataURL(b);
@@ -217,6 +231,21 @@ if (pdfBtn) pdfBtn.addEventListener('click', function(){
   txt(L.title, 18, 'bold'); y += 2;
   txt(name + '   ·   ' + new Date().toLocaleDateString('en-US', { year:'numeric', month:'long', day:'numeric' }), 11, 'normal', [103, 48, 143]);
   y += 4; doc.setDrawColor(14, 28, 66); doc.setLineWidth(1); doc.line(M, y, W - M, y); y += 20;
+  var allIds = $$('[data-qid]').map(function(e){ return e.getAttribute('data-qid'); });
+  var isLesson = !allIds.some(function(id){ return Q[id] && Q[id].type === 'text'; });
+  if (isLesson) {
+    var P = L.points || 10, okN = allIds.filter(function(id){ return ST.ans[id] && ST.ans[id].ok; }).length;
+    var grade = allIds.length ? Math.round(P * okN / allIds.length) : P;
+    txt('Grade to enter: ' + grade + ' / ' + P, 16, 'bold', [181, 98, 10]); y += 2;
+    txt('Completion grade: ' + okN + ' of ' + allIds.length + ' parts finished.', 10.5); y += 12;
+    SHEETS.forEach(function(s, i){
+      var r = reqOf(s); if (!r.length) return;
+      var o = r.filter(function(id){ return ST.ans[id] && ST.ans[id].ok; }).length, f = r.filter(function(id){ return ST.ans[id] && ST.ans[id].ok && ST.ans[id].first; }).length;
+      need(34); txt('Sheet ' + String(i).padStart(2, '0') + ' · ' + s.dataset.label, 11.5, 'bold');
+      txt(o + ' of ' + r.length + ' parts finished   ·   ' + f + ' right on the first try', 10, 'normal', o === r.length ? null : [176, 58, 46], 12); y += 6;
+    });
+    y += 6; missing = allIds.length - okN;
+  }
   SHEETS.forEach(function(s){
     var ids = reqOf(s).filter(function(id){ return Q[id] && Q[id].type === 'text'; });
     if (!ids.length) return;
@@ -230,6 +259,7 @@ if (pdfBtn) pdfBtn.addEventListener('click', function(){
   });
   need(20); txt('Optima Academy Online · Academic Design and Curriculum (AcDC)', 8, 'normal', [107, 102, 86]);
   doc.save((L.file || L.key) + '_' + name.replace(/[^A-Za-z0-9]+/g, '_') + '.pdf');
-  note.textContent = missing ? 'Saved. ' + missing + ' response' + (missing > 1 ? 's are' : ' is') + ' still blank in the PDF.' : 'Saved to your downloads.';
+  note.textContent = isLesson ? (missing ? 'Saved. ' + missing + ' part' + (missing > 1 ? 's are' : ' is') + ' not finished yet. Finish them and download again for full credit.' : 'Saved to your downloads.')
+    : missing ? 'Saved. ' + missing + ' response' + (missing > 1 ? 's are' : ' is') + ' still blank in the PDF.' : 'Saved to your downloads.';
 });
 })();

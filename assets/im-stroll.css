@@ -1,0 +1,91 @@
+/* stroll: first-person walk (hall or street) */
+.im-stroll-root [hidden]{display:none !important}
+.im-stroll-how{margin:0 0 10px; max-width:72ch}
+.im-stroll-where{margin:0 0 4px; font-family:var(--serif); font-size:20px; font-weight:600}
+.im-stroll-line{list-style:none; display:flex; flex-wrap:wrap; gap:4px; margin:0 0 10px; padding:0}
+.im-stroll-line li{flex:1 1 70px; max-width:120px; margin:0; border:1.5px solid var(--rule2); background:var(--sheet); padding:3px 6px; font-size:13px; line-height:1.3; color:var(--mute)}
+.im-stroll-line b, .im-stroll-line span{display:block}
+.im-stroll-line li.im-stroll-isdone{border-color:var(--ok); background:var(--ok-w); color:var(--ok)}
+.im-stroll-line li.im-stroll-ishere{border:3px solid var(--ink); padding:1.5px 4.5px; color:var(--ink)}
+
+.im-stroll-scene{position:relative; overflow:hidden; border:1.5px solid var(--ink); background:var(--sheet); padding:14px 10px 0; display:flex; flex-direction:column; align-items:center}
+.im-stroll-scene:focus-visible{outline:3px solid var(--org); outline-offset:2px}
+.im-stroll-svg{position:absolute; left:0; top:0; width:100%; height:100%; display:block}
+.im-stroll-ground{height:clamp(180px, 28vw, 260px); width:100%; flex:none}
+.im-stroll-street .im-stroll-ground{height:clamp(200px, 28vw, 260px)}
+.im-stroll-walking .im-stroll-speech, .im-stroll-walking .im-stroll-board{visibility:hidden; opacity:0}
+
+/* speech panel */
+.im-stroll-speech{position:relative; z-index:1; width:100%; max-width:520px; background:#fff; border:2px solid var(--ink); border-radius:8px; padding:10px 14px 12px; box-shadow:4px 4px 0 rgba(14,28,66,.18); transition:opacity .25s}
+.im-stroll-speech::after{content:""; position:absolute; bottom:-9px; width:14px; height:14px; background:#fff; border-right:2px solid var(--ink); border-bottom:2px solid var(--ink); transform:rotate(45deg)}
+.im-stroll-left::after{left:22%}
+.im-stroll-right::after{right:22%}
+.im-stroll-name{font-size:12px; letter-spacing:.1em; text-transform:uppercase; font-weight:700; color:var(--org-d)}
+.im-stroll-speech .im-stroll-copy{margin:2px 0 0; font-family:var(--serif); font-size:clamp(17px, 2.4vw, 22px); line-height:1.35}
+
+/* billboard */
+.im-stroll-board{position:relative; z-index:1; width:94%; max-width:520px; border:4px solid var(--ink); background:#fff; transition:opacity .25s}
+.im-stroll-brand{font-family:var(--serif); font-weight:600; font-size:clamp(21px, 3.4vw, 30px); line-height:1.15; text-align:center; padding:6px 10px; border-bottom:3px solid var(--ink)}
+.im-stroll-adbody{display:flex; align-items:center; gap:14px; padding:14px; min-height:120px}
+.im-stroll-art{flex:none; width:clamp(64px, 14vw, 112px); height:auto}
+.im-stroll-board .im-stroll-copy{margin:0; flex:1; font-weight:700; font-size:clamp(16px, 2.5vw, 23px); line-height:1.3}
+.im-stroll-ad0{background:var(--pur-w)} .im-stroll-ad0 .im-stroll-brand{background:var(--pur); color:#fff}
+.im-stroll-ad1{background:var(--org-w)} .im-stroll-ad1 .im-stroll-brand{background:var(--org); color:var(--ink)}
+.im-stroll-ad2{background:var(--org-w)} .im-stroll-ad2 .im-stroll-brand{background:var(--org-d); color:#fff}
+.im-stroll-ad3{background:var(--pur-w)} .im-stroll-ad3 .im-stroll-brand{background:var(--ink); color:#fff}
+.im-stroll-art .a1{fill:var(--pur)} .im-stroll-art .a2{fill:var(--org)} .im-stroll-art .a3{fill:#fff}
+.im-stroll-art .a4{stroke:#fff; stroke-width:3; fill:none}
+@media (max-width:560px){
+  .im-stroll-scene{padding-left:4px; padding-right:4px}
+  .im-stroll-board{width:100%}
+  .im-stroll-adbody{flex-direction:column; gap:6px; padding:10px; text-align:center}
+}
+
+/* scenery */
+.im-stroll-svg .s-sky{fill:var(--sheet)}
+.im-stroll-svg polygon{stroke-linejoin:round}
+.im-stroll-svg .s-floor{fill:var(--rule)}
+.im-stroll-svg .s-ceil{fill:var(--paper)}
+.im-stroll-svg .s-wall{fill:var(--paper); stroke:var(--rule2); stroke-width:1.5}
+.im-stroll-svg .s-dado{fill:var(--org-s); stroke:var(--org-d); stroke-width:1}
+.im-stroll-svg .s-window{fill:var(--pur-s); stroke:var(--ink); stroke-width:1.5}
+.im-stroll-svg .s-door{fill:var(--org-d); stroke:var(--ink); stroke-width:1.5}
+.im-stroll-svg .s-beam{stroke:var(--rule2); stroke-width:3}
+.im-stroll-svg .s-rule{stroke:var(--rule2); stroke-width:1.5}
+.im-stroll-svg .s-aisle{fill:var(--pur-s)}
+.im-stroll-svg .s-bench{fill:var(--org-s); stroke:var(--org-d); stroke-width:1.5}
+.im-stroll-svg .s-seat{fill:var(--org-d)}
+.im-stroll-svg .s-leg{stroke:var(--org-d); stroke-width:3}
+.im-stroll-svg .s-shadow{fill:var(--ink); opacity:.18}
+.im-stroll-svg .s-coat1{fill:var(--pur)}
+.im-stroll-svg .s-coat2{fill:var(--ink2)}
+.im-stroll-svg .s-head{fill:var(--mute)}
+.im-stroll-svg .s-lectern{fill:var(--org-d); stroke:var(--ink); stroke-width:3}
+.im-stroll-svg .s-lectop{fill:var(--org); stroke:var(--ink); stroke-width:3}
+.im-stroll-svg .s-plate{fill:var(--org-w)}
+.im-stroll-svg .s-walk{fill:var(--rule)}
+.im-stroll-svg .s-road{fill:var(--ink2)}
+.im-stroll-svg .s-dash{fill:var(--sheet)}
+.im-stroll-svg .s-gable{fill:var(--rule2); stroke:var(--ink); stroke-width:1}
+.im-stroll-svg .s-house0{fill:var(--org-s); stroke:var(--ink); stroke-width:1}
+.im-stroll-svg .s-house1{fill:var(--pur-s); stroke:var(--ink); stroke-width:1}
+.im-stroll-svg .s-house2{fill:var(--paper); stroke:var(--ink); stroke-width:1}
+.im-stroll-street .im-stroll-svg .s-window{fill:#fff}
+.im-stroll-svg .s-post{fill:var(--ink)}
+.im-stroll-svg .s-face0, .im-stroll-svg .s-face3{fill:var(--pur-w); stroke:var(--ink); stroke-width:8}
+.im-stroll-svg .s-face1, .im-stroll-svg .s-face2{fill:var(--org-w); stroke:var(--ink); stroke-width:8}
+.im-stroll-svg .s-bar{fill:var(--ink2)}
+.im-stroll-svg .s-dot{fill:var(--org)}
+
+.im-stroll-ans{margin-top:12px}
+.im-stroll-ans .opt{font-weight:600}
+.im-stroll-nav{display:flex; flex-wrap:wrap; gap:10px; margin:16px 0 4px}
+.im-stroll-end{margin:12px 0 0; font-family:var(--serif); font-size:21px; font-weight:600}
+@media (max-width:560px){
+  .im-stroll-ans .opts.row{display:grid}
+  .im-stroll-walk{order:-1; width:100%}
+  .im-stroll-back, .im-stroll-ahead{flex:1}
+}
+@media (prefers-reduced-motion:reduce){
+  .im-stroll-speech, .im-stroll-board{transition:none}
+}

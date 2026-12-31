@@ -9,6 +9,9 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,500;0,600;1,400;1,500&family=Source+Sans+3:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../assets/notebook.css">
+<link rel="stylesheet" href="../../assets/elwin.css">
+<link rel="stylesheet" href="../../assets/im-stroll.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
 </head>
 <body>
 <div class="wrap">
@@ -20,7 +23,7 @@
     <div class="kicker"><b>Lesson 2.05a</b> · Informal Fallacies</div>
     <h1>Fallacies in Advertising and Political Speech</h1>
     <p class="focus">How advertising and political speech use pressure in place of evidence, and four fallacies that show up in both.</p>
-    <div class="chips"><span class="chip">≈ 45 min</span><span class="chip">7 sheets</span></div>
+    <div class="chips"><span class="chip">≈ 55 min</span><span class="chip">8 sheets</span><span class="chip">10 pts</span><span class="chip">Submit a PDF</span></div>
   </div>
   <figure class="hero-fig" aria-label="Diagram: ads and speeches both lead to the question of evidence or pressure">
     <svg viewBox="0 0 360 210">
@@ -43,22 +46,240 @@
 <nav class="strip" aria-label="Lesson sheets"><div class="strip-in"><div class="stops" id="stops"></div><div class="pct">complete<b id="pct">0%</b></div></div></nav>
 
 <main>
+<div id="optima-read-aloud">
+<style>
+    #optima-read-aloud { background: linear-gradient(135deg, #E8F6FB 0%, #F4F9FC 100%); border: 1px solid #C5DCE5; border-left: 5px solid #2196D0; border-radius: 8px; padding: 14px 18px; margin: 0 0 20px 0; }
+    #optima-read-aloud .ora-kicker { font-size: 11px; color: #1B6A94; letter-spacing: 0.4px; margin-bottom: 10px; }
+    #optima-read-aloud .ora-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+    #optima-read-aloud .ora-controls button { border-radius: 8px; padding: 8px 16px; font-size: 14px; cursor: pointer; font-family: inherit; transition: all 0.15s; }
+    #ora-play { background: #0E1C42; color: #FFFFFF; border: 1.5px solid #0E1C42; }
+    #ora-play:hover:enabled { background: #1B2D5E; }
+    #ora-play:disabled { background: #D0D9E8; border-color: #D0D9E8; color: #6b7a99; cursor: default; }
+    #ora-stop { background: #FFFFFF; color: #0E1C42; border: 1.5px solid #D0D9E8; }
+    #ora-stop:hover:enabled { background: #F4F6FA; border-color: #55C8E8; }
+    #ora-stop:disabled { color: #999; border-color: #E4E9F2; cursor: default; }
+    #optima-read-aloud .ora-speed { font-size: 12px; color: #6b7a99; display: flex; align-items: center; gap: 6px; }
+    #ora-rate { font-family: inherit; font-size: 13px; color: #0E1C42; border: 1.5px solid #D0D9E8; border-radius: 6px; padding: 5px 8px; background: #FFFFFF; }
+    #ora-status { font-size: 12px; color: #666; }
+    .ora-highlight { background: #FDF3E3 !important; box-shadow: inset 4px 0 0 #C7922C; border-radius: 4px; transition: background 0.2s; }
+</style>
+    <div class="ora-kicker">&#128266; READ ALOUD &mdash; LISTEN TO THIS PAGE</div>
+    <div class="ora-controls">
+        <button id="ora-play" type="button" aria-label="Listen to this page">&#9654;&#65039; Listen</button>
+        <button id="ora-stop" type="button" aria-label="Stop reading" disabled>&#9632; Stop</button>
+        <label class="ora-speed">Speed
+            <select id="ora-rate" aria-label="Reading speed">
+                <option value="0.8">Slower</option>
+                <option value="1" selected>Normal</option>
+                <option value="1.25">Faster</option>
+            </select>
+        </label>
+        <span id="ora-status" role="status" aria-live="polite"></span>
+    </div>
+<script>
+(function () {
+    "use strict";
+    var playBtn  = document.getElementById("ora-play");
+    var stopBtn  = document.getElementById("ora-stop");
+    var rateSel  = document.getElementById("ora-rate");
+    var statusEl = document.getElementById("ora-status");
+
+    if (!("speechSynthesis" in window) || !("SpeechSynthesisUtterance" in window)) {
+        playBtn.disabled = true;
+        rateSel.disabled = true;
+        statusEl.textContent = "Read-aloud is not supported in this browser.";
+        return;
+    }
+
+    var LABEL_PLAY   = "▶️ Listen";
+    var LABEL_PAUSE  = "⏸️ Pause";
+    var LABEL_RESUME = "▶️ Resume";
+    var BLOCK_SEL = "p, li, h1, h2, h3, h4, h5, h6, blockquote, td, th, dt, dd, figcaption, div";
+    var SKIP_SEL  = "#optima-read-aloud, [data-ra-skip], button, script, style, select, noscript, iframe";
+
+    var queue = [];        // [{ el, text }] — one entry per sentence
+    var idx = 0;
+    var playing = false, paused = false, stopping = false;
+    var currentBlock = null;
+    var currentUtterance = null;  // held to dodge a Chrome garbage-collection bug
+
+    var voices = [];
+    function loadVoices() { voices = window.speechSynthesis.getVoices(); }
+    loadVoices();
+    if ("onvoiceschanged" in window.speechSynthesis) {
+        window.speechSynthesis.onvoiceschanged = loadVoices;
+    }
+    function pickVoice() {
+        if (!voices.length) loadVoices();
+        var en = voices.filter(function (v) { return /^en/i.test(v.lang); });
+        return en.filter(function (v) { return /natural/i.test(v.name); })[0]
+            || en.filter(function (v) { return /google us english/i.test(v.name); })[0]
+            || en.filter(function (v) { return v.default; })[0]
+            || en[0] || null;
+    }
+
+    function isVisible(el) {
+        return !!(el.offsetWidth || el.offsetHeight || el.getClientRects().length);
+    }
+
+    // Walk text nodes, attach each to its nearest block ancestor, split into sentences.
+    function collectQueue() {
+        var root = document.querySelector("[data-readaloud-root]")
+                || document.querySelector(".canvas-frame")
+                || document.body;
+        var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, null, false);
+        var items = [];   // [{ el, text }] — one entry per block, in reading order
+        var node;
+        while ((node = walker.nextNode())) {
+            if (!/\S/.test(node.textContent)) continue;
+            var el = node.parentElement;
+            if (!el || el.closest(SKIP_SEL)) continue;
+            if (!isVisible(el)) continue;
+            var block = el.closest(BLOCK_SEL) || root;
+            var last = items[items.length - 1];
+            if (last && last.el === block) last.text += " " + node.textContent;
+            else items.push({ el: block, text: node.textContent });
+        }
+        var q = [];
+        items.forEach(function (item) {
+            var clean = item.text.replace(/\s+/g, " ").trim();
+            if (!clean) return;
+            var sentences = clean.match(/[^.!?]+[.!?]+[”"')\]]*\s*|[^.!?]+$/g) || [clean];
+            sentences.forEach(function (s) {
+                s = s.trim();
+                if (s) q.push({ el: item.el, text: s });
+            });
+        });
+        return q;
+    }
+
+    function highlight(el) {
+        if (el === currentBlock) return;
+        clearHighlight();
+        currentBlock = el;
+        if (el && el !== document.body) {
+            el.classList.add("ora-highlight");
+            try { el.scrollIntoView({ behavior: "smooth", block: "nearest" }); } catch (e) {}
+        }
+    }
+    function clearHighlight() {
+        if (currentBlock) currentBlock.classList.remove("ora-highlight");
+        currentBlock = null;
+    }
+
+    function speakNext() {
+        if (idx >= queue.length) { finish("Finished reading this page."); return; }
+        var item = queue[idx];
+        highlight(item.el);
+        var u = new SpeechSynthesisUtterance(item.text);
+        u.rate = parseFloat(rateSel.value) || 1;
+        var v = pickVoice();
+        if (v) u.voice = v;
+        u.onend = function () {
+            if (stopping) return;
+            idx++;
+            speakNext();
+        };
+        u.onerror = function (e) {
+            if (stopping || e.error === "canceled" || e.error === "interrupted") return;
+            idx++;
+            speakNext();
+        };
+        currentUtterance = u;
+        window.speechSynthesis.speak(u);
+        statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+    }
+
+    function finish(message) {
+        playing = false;
+        paused = false;
+        clearHighlight();
+        playBtn.textContent = LABEL_PLAY;
+        stopBtn.disabled = true;
+        statusEl.textContent = message || "";
+        currentUtterance = null;
+    }
+
+    playBtn.addEventListener("click", function () {
+        if (playing && !paused) {
+            window.speechSynthesis.pause();
+            paused = true;
+            playBtn.textContent = LABEL_RESUME;
+            statusEl.textContent = "Paused";
+            return;
+        }
+        if (playing && paused) {
+            window.speechSynthesis.resume();
+            paused = false;
+            playBtn.textContent = LABEL_PAUSE;
+            statusEl.textContent = "Reading… " + (idx + 1) + " / " + queue.length;
+            return;
+        }
+        queue = collectQueue();
+        if (!queue.length) { statusEl.textContent = "Nothing to read on this page."; return; }
+        idx = 0;
+        stopping = false;
+        playing = true;
+        paused = false;
+        window.speechSynthesis.cancel();
+        playBtn.textContent = LABEL_PAUSE;
+        stopBtn.disabled = false;
+        speakNext();
+    });
+
+    stopBtn.addEventListener("click", function () {
+        stopping = true;
+        window.speechSynthesis.cancel();
+        finish("");
+    });
+
+    // Changing speed mid-read restarts the current sentence at the new rate.
+    rateSel.addEventListener("change", function () {
+        if (!playing || paused) return;
+        stopping = true;
+        window.speechSynthesis.cancel();
+        setTimeout(function () { stopping = false; speakNext(); }, 60);
+    });
+
+    window.addEventListener("pagehide", function () { window.speechSynthesis.cancel(); });
+})();
+</script>
+</div>
+<!-- ═══ END OPTIMA READ-ALOUD PLAYER ═══ -->
+
 
 <!-- SHEET 00 -->
 <section class="sheet" data-label="Start Here" data-short="Start" data-kind="Start" data-time="3">
   <div class="tb"></div><div class="meander"></div>
   <div class="sb">
+    <div class="inrow" style="margin-bottom:18px"><label for="stName"><b>Your name</b></label><input id="stName" type="text" data-keep="name" autocomplete="name" style="min-width:260px"></div>
     <h3>Objectives</h3>
     <ol class="objs">
       <li>Explain why advertising and political speech are rich ground for fallacies.</li>
       <li>Recognize false dilemma and appeal to popularity in advertising.</li>
       <li>Recognize ad hominem and straw man in political speech.</li>
+      <li>Evaluate a speaker’s appeals: ethos, pathos, logos, and kairos.</li>
     </ol>
+    <!-- elwin -->
+    <div class="pe" data-pe>
+      <div class="pe-head"><img class="pe-face" src="../../assets/elwin/professor-elwin.jpg" alt="Professor Elwin"><div><div class="pe-name">Professor Elwin<span class="pe-badge">AI tutor</span></div><div class="pe-label">When persuasion asks for belief</div></div></div>
+      <ol class="pe-beats">
+      <li class="pe-beat"><div class="pe-show">Advertising and political speech</div><p class="pe-say">Advertising and political speech work hard on us. They help shape how people think, vote, buy, and behave, so it pays to listen with care.</p></li>
+      <li class="pe-beat"><div class="pe-show">Four classic appeals</div><p class="pe-say">Rhetoric names four ways a speaker may move an audience, from the speaker&#x27;s own character to the urgency of the moment.</p></li>
+      <li class="pe-beat"><div class="pe-show">Not a fallacy in itself</div><p class="pe-say">I want you to resist a tempting shortcut. An appeal is not faulty merely because it stirs something in you.</p></li>
+      <li class="pe-beat"><div class="pe-show">In place of reasons?</div><p class="pe-say">It is appropriate when it fits the claim and comes with reasons. It goes wrong when it stands where those reasons should be.</p></li>
+      <li class="pe-beat"><div class="pe-show">Evidence, or pressure?</div><p class="pe-say">So first name the claim an appeal is meant to support. Then ask what it has actually given you for accepting that claim.</p></li>
+      </ol>
+      <div class="pe-ctl"><button type="button" class="btn pri pe-play">Play</button><button type="button" class="btn pe-back">Back</button><button type="button" class="btn pe-next">Next</button><span class="pe-count"></span></div>
+      <p class="pe-note">Professor Elwin is an AI tutor. His picture was made with AI, and his words were written ahead of time for this lesson.</p>
+    </div>
+    <!-- /elwin -->
     <h3>This lesson</h3>
     <div class="path">
-      <div><b>Sheets 01–03 · Learn</b><span>Reading with a short activity on each sheet</span></div>
-      <div><b>Sheet 04 · Guided practice</b><span>Name the fallacy, with feedback on each answer</span></div>
-      <div><b>Sheet 05 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
+      <div><b>Sheets 01–04 · Learn</b><span>Reading with a short activity on each sheet</span></div>
+      <div><b>Sheet 05 · Guided practice</b><span>Name the fallacy, with feedback on each answer</span></div>
+      <div><b>Sheet 06 · Worked problems</b><span>Step-by-step problems with a full solution</span></div>
+      <div><b>Sheet 07 · Summary</b><span>Download your PDF and turn it in</span></div>
     </div>
     <div class="navrow"><span></span><button class="btn pri" data-go="1">Sheet 01 · Persuasion Everywhere →</button></div>
   </div>
@@ -97,7 +318,7 @@
     <span class="ex">“The #1 most recommended toothpaste by influencers!”</span>
     <p><strong>What’s wrong?</strong> Popularity (or influencer approval) isn’t proof of quality or effectiveness. It bypasses real evidence.</p>
 
-    <div class="act">
+    <div class="act" data-obl-immersive="first-person walk, billboard street">
       <div class="act-h"><span class="tag">Activity</span><h3>Name the advertising fallacy</h3><span class="score"></span></div>
       <div class="act-b">
         <div data-q="b1"></div>
@@ -126,11 +347,52 @@
         <div data-q="c1"></div>
       </div>
     </div>
-    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · Guided Practice →</button></div>
+    <div class="navrow"><button class="btn" data-go="2">← Sheet 02</button><button class="btn pri" data-go="4">Sheet 04 · The Four Appeals →</button></div>
   </div>
 </section>
 
 <!-- SHEET 04 -->
+<section class="sheet" data-label="The Four Appeals" data-short="Appeals" data-kind="Learn" data-time="10">
+  <div class="tb"></div><div class="meander"></div>
+  <div class="sb">
+    <p><strong>Rhetoric</strong> is the way a speaker or writer tries to move an audience. Four classic appeals name where that movement comes from.</p>
+    <div class="cards">
+      <div class="card"><small>Ethos</small><b>Character</b><p>The speaker’s character and credibility: why this person should be heard.</p></div>
+      <div class="card"><small>Pathos</small><b>Emotion</b><p>The audience’s emotions: what listeners fear, hope, love, or resent.</p></div>
+      <div class="card"><small>Logos</small><b>Reasons</b><p>Reasons and evidence offered to support a claim.</p></div>
+      <div class="card"><small>Kairos</small><b>Timing</b><p>The moment: why this must be heard or done now.</p></div>
+    </div>
+    <p>For logic, the key point is that <strong>an appeal is not a fallacy in itself</strong>. It is appropriate when it fits the claim and comes with reasons. It goes wrong when it stands in place of them.</p>
+    <p>Pointing to the crowd goes wrong when popularity stands in for evidence that a product works. Talking about a person’s character goes wrong when attacking the person takes the place of answering what that person argued.</p>
+    <p>Speakers also use <strong>devices</strong>, such as the <strong>rhetorical question</strong>: a question asked for effect, not for an answer. It is effective when the audience can only answer it one way, and weak when a fair listener could answer it differently.</p>
+    <p>To evaluate an appeal, first name the claim it is meant to support. Then ask what reason it gives a listener to accept that claim.</p>
+    <h4>Patrick Henry at the Virginia Convention</h4>
+    <p>In March 1775, Patrick Henry spoke to delegates meeting in Virginia. Some of them still hoped for reconciliation with Britain. Henry urged that Virginia prepare to defend itself.</p>
+    <p><strong>Passage A</strong></p>
+    <blockquote><p>“No man thinks more highly than I do of the patriotism, as well as abilities, of the very worthy gentlemen who have just addressed the House. But different men often see the same subject in different lights; and, therefore, I hope it will not be thought disrespectful to those gentlemen if, entertaining as I do opinions of a character very opposite to theirs, I shall speak forth my sentiments freely and without reserve.”<br><small>Patrick Henry, speech to the Virginia Convention, March 23, 1775.</small></p></blockquote>
+    <p><strong>Passage B</strong></p>
+    <blockquote><p>“I have but one lamp by which my feet are guided, and that is the lamp of experience. I know of no way of judging of the future but by the past.”<br><small>Patrick Henry, speech to the Virginia Convention, March 23, 1775.</small></p></blockquote>
+    <p><strong>Passage C</strong></p>
+    <blockquote><p>“Our petitions have been slighted; our remonstrances have produced additional violence and insult; our supplications have been disregarded; and we have been spurned, with contempt, from the foot of the throne!”<br><small>Patrick Henry, speech to the Virginia Convention, March 23, 1775.</small></p></blockquote>
+    <p><strong>Passage D</strong></p>
+    <blockquote><p>“Our chains are forged! Their clanking may be heard on the plains of Boston!”<br><small>Patrick Henry, speech to the Virginia Convention, March 23, 1775.</small></p></blockquote>
+    <p><strong>Passage E</strong></p>
+    <blockquote><p>“The war is actually begun! The next gale that sweeps from the north will bring to our ears the clash of resounding arms! Our brethren are already in the field! Why stand we here idle?”<br><small>Patrick Henry, speech to the Virginia Convention, March 23, 1775.</small></p></blockquote>
+
+    <div class="act">
+      <div class="act-h"><span class="tag">Activity</span><h3>Evaluate the appeals</h3><span class="score"></span></div>
+      <div class="act-b">
+        <div data-q="d1"></div>
+        <div data-q="d2"></div>
+        <div data-q="d3"></div>
+        <div data-q="d4"></div>
+      </div>
+    </div>
+    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Guided Practice →</button></div>
+  </div>
+</section>
+
+<!-- SHEET 05 -->
 <section class="sheet" data-label="Guided Practice" data-short="Practice" data-kind="Guided practice" data-time="10">
   <div class="tb"></div><div class="meander"></div>
   <div class="sb">
@@ -152,11 +414,11 @@
         <div data-q="g3"></div>
       </div>
     </div>
-    <div class="navrow"><button class="btn" data-go="3">← Sheet 03</button><button class="btn pri" data-go="5">Sheet 05 · Worked Problems →</button></div>
+    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Worked Problems →</button></div>
   </div>
 </section>
 
-<!-- SHEET 05 -->
+<!-- SHEET 06 -->
 <section class="sheet" data-label="Worked Problems" data-short="Problems" data-kind="Worked problems" data-time="12">
   <div class="tb"></div><div class="meander"></div>
   <div class="sb">
@@ -178,11 +440,11 @@
         <div data-q="w3"></div>
       </div>
     </div>
-    <div class="navrow"><button class="btn" data-go="4">← Sheet 04</button><button class="btn pri" data-go="6">Sheet 06 · Summary →</button></div>
+    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn pri" data-go="7">Sheet 07 · Summary →</button></div>
   </div>
 </section>
 
-<!-- SHEET 06 -->
+<!-- SHEET 07 -->
 <section class="sheet" data-label="Summary" data-short="Summary" data-kind="Wrap-up" data-time="3">
   <div class="tb"></div><div class="meander"></div>
   <div class="sb">
@@ -192,11 +454,13 @@
       <li>Becoming aware of these fallacies helps you make more independent decisions, as a voter, consumer, and thinker.</li>
     </ul>
     <div class="summary" id="summary"></div>
-    <h3>Next</h3>
-    <div class="next">
-      <a href="w07-2.05b-fallacies-in-online-and-social-media-contexts.html"><b>Lesson 2.05b · Fallacies in Online and Social Media Contexts →</b><span>How platforms reward speed and emotion, and the fallacies that spread there.</span></a>
-    </div>
-    <div class="navrow"><button class="btn" data-go="5">← Sheet 05</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
+    <h3>Turn it in</h3>
+    <div class="pdfbar"><button class="btn pri" id="pdfBtn" type="button">⬇ Download my PDF</button><span id="pdfNote"></span></div>
+    <ol>
+      <li>Download the PDF. It shows the parts you finished.</li>
+      <li>Upload it to this lesson’s assignment in Canvas and submit.</li>
+    </ol>
+    <div class="navrow"><button class="btn" data-go="6">← Sheet 06</button><button class="btn" data-go="0">Back to Sheet 00</button></div>
   </div>
 </section>
 
@@ -211,9 +475,13 @@ window.LESSON = {
   Q: {
     a1: {"type": "mc", "n": "1", "prompt": "According to this lesson, which statement about fallacies is true?", "opts": [["They show up only in politics and advertising.", 0, "The lesson lists many areas: finance, diet, sports, art, and more. It says nothing is safe, so they are not limited to two fields."], ["Once you can spot them in other people, you are protected from them yourself.", 0, "The lesson says the opposite: watch for them in your own thinking too, beginning with who you listen to."], ["They are committed mostly by people who have never studied logic.", 0, "The lesson names intelligent people as liable too. Studying logic helps, but it does not make anyone immune."], ["Everyone is liable to them, even very intelligent people.", 1, "Yes. The lesson says anything we think about, we can think fallaciously about, and even the most intelligent people commit fallacies from time to time."]]},
     a2: {"type": "mc", "n": "2", "prompt": "Advertising and political speech are rarely built on strong, careful reasoning. What do they often rely on instead?", "opts": [["Premises that are too technical for most people to check", 0, "The lesson does not describe them as technical. It names the tools these messages lean on, and difficulty is not one of them."], ["Emotional appeal, manipulation, or false assumptions", 1, "Right. These are the three things the lesson says take the place of careful reasoning."], ["Evidence that is accurate but incomplete", 0, "Incomplete evidence can be a problem, but this lesson’s point is that many of these messages offer pressure in place of evidence."], ["Arguments that are valid but have false premises", 0, "The lesson’s concern is not valid arguments with a false premise. It is messages that never build a real argument at all."]]},
-    b1: {"type": "sort", "prompt": "Each line is an advertisement. Which fallacy does it use?", "cats": ["False dilemma", "Appeal to popularity"], "items": [["“Either you get the Maple Bank card, or you’ll be stuck paying fees forever.”", 0, "Right. It offers two outcomes and leaves out every other way to avoid fees.", "Does the ad name only two options? What else could a person do?"], ["“Over ten million downloads. Join the crowd.”", 1, "Right. The number of people who downloaded it says nothing about how well it works.", "Is a count of users the same as evidence of quality?"], ["“Bring home Orchard Juice, or watch your kids drink sugary water.”", 0, "Right. Only two choices are offered, and the second is made to sound terrible.", "How many outcomes does the ad allow?"], ["“Everyone at school is wearing Stridewell. Why aren’t you?”", 1, "Right. What everyone else wears is offered in place of any reason to choose these shoes.", "What is the ad using in place of a reason?"]]},
+    b1: {"type": "stroll", "scene": "street", "ads": [["Maple Bank", "card"], ["", "phone"], ["Orchard Juice", "bottle"], ["Stridewell", "shoe"]], "prompt": "Each line is an advertisement. Which fallacy does it use?", "cats": ["False dilemma", "Appeal to popularity"], "items": [["“Either you get the Maple Bank card, or you’ll be stuck paying fees forever.”", 0, "Right. It offers two outcomes and leaves out every other way to avoid fees.", "Does the ad name only two options? What else could a person do?"], ["“Over ten million downloads. Join the crowd.”", 1, "Right. The number of people who downloaded it says nothing about how well it works.", "Is a count of users the same as evidence of quality?"], ["“Bring home Orchard Juice, or watch your kids drink sugary water.”", 0, "Right. Only two choices are offered, and the second is made to sound terrible.", "How many outcomes does the ad allow?"], ["“Everyone at school is wearing Stridewell. Why aren’t you?”", 1, "Right. What everyone else wears is offered in place of any reason to choose these shoes.", "What is the ad using in place of a reason?"]]},
     b2: {"type": "mc", "n": "2", "prompt": "“The #1 most recommended toothpaste by influencers!” Why is this weak evidence that the toothpaste is good?", "opts": [["Only dentists are allowed to recommend toothpaste.", 0, "No such rule exists. The point is that a recommendation, from anyone, is not the same as evidence."], ["Influencer approval measures attention, not whether the toothpaste works.", 1, "Yes. The claim bypasses real evidence such as tests of cavity prevention."], ["Influencers are paid, and anything paid for must be false.", 0, "Being paid does not make a claim false. The problem is that approval is not evidence of effectiveness either way."], ["Toothpaste cannot be compared with other toothpaste.", 0, "Toothpastes can be compared with real tests. The ad simply does not offer one."]]},
     c1: {"type": "sort", "prompt": "Each line is political speech. Which fallacy does it use?", "cats": ["Ad hominem", "Straw man"], "items": [["“Why take Mayor Pruitt’s zoning plan seriously? He once lost a lawsuit over a fence.”", 0, "Right. A fence lawsuit says nothing about whether the zoning plan is a good one. The person is attacked instead of the plan.", "Is the speaker answering the plan, or going after the person who made it?"], ["“She wants to add a crosswalk near the school? So she thinks every driver is reckless.”", 1, "Right. A crosswalk proposal is turned into an insult to all drivers, which is easier to reject than the actual proposal.", "Did the proposal say anything about drivers being reckless?"], ["“You want longer library hours? So you think nothing else in this town needs money.”", 1, "Right. A request for library hours is stretched into a claim nobody made.", "Did the person say nothing else deserves funding?"], ["“Candidate Vale can’t speak for farmers. He can’t even keep his own garden alive.”", 0, "Right. A struggling garden is aimed at the person, not at anything Vale proposes.", "Is the speaker responding to what Vale argued, or to Vale?"]]},
+    d1: {"type": "mc", "n": "1", "prompt": "Which appeal does Passage A rely on most?", "opts": [["Pathos: it stirs the delegates’ fear of what Britain may do", 0, "Passage A says nothing about danger or loss. It speaks of Henry’s respect for the earlier speakers and of his own wish to speak openly."], ["Ethos: it presents Henry as respectful of opponents and speaking in good faith", 1, "Right. He honors the patriotism and abilities of those he disagrees with before disagreeing, which asks listeners to see him as fair and sincere."], ["Logos: it gives evidence that the other delegates are mistaken", 0, "The word “therefore” leads only to why he hopes he may speak freely. No evidence about Britain or about the other view is given yet."], ["Kairos: it argues that the moment for action is about to pass", 0, "Passage A says that he will speak, not that time is running out."]]},
+    d2: {"type": "mc", "n": "2", "prompt": "Henry claims that petitioning has failed. How good is Passage C as support for that claim?", "opts": [["Weak: words such as “spurned” stir feeling, and any appeal to feeling is a fallacy", 0, "An appeal to emotion is not a fallacy in itself. Here the feeling comes with a list of what happened to the petitions."], ["Complete: it also proves by itself that fighting is the only choice left", 0, "That is a larger claim. Showing that petitions failed does not by itself rule out every other course."], ["Weak: it attacks the throne instead of answering anyone’s argument", 0, "The treatment of the petitions is the very thing in question, so describing it is not an attack on a person in place of an argument."], ["Appropriate: it lists responses to the petitions, which is evidence that fits the claim", 1, "Right. Each item reports what petitions and pleas received, so it bears directly on whether petitioning has worked. The emotion rises along with the evidence."]]},
+    d3: {"type": "mc", "n": "3", "prompt": "Suppose a delegate heard only Passage D as the case for preparing to fight. What is the fairest evaluation?", "opts": [["The image of chains moves feeling, but by itself it gives no reason to accept the claim", 1, "Right. A listener still needs to know what is happening in Boston and why it threatens Virginia. In the full speech, Henry does not rest on this image alone."], ["It is strong evidence, since the sound of chains can be heard from Boston", 0, "The chains and their clanking are a figure of speech. They picture a loss of freedom and report no sound anyone heard."], ["It uses emotion, so it shows that Henry’s claim is false", 0, "An appeal that gives too little support leaves a claim unproven. It does not show that the claim is false."], ["It settles the claim, since naming Boston shows that Henry is well informed", 0, "Naming a place may make a speaker sound informed, but it does not show what is happening there or what Virginia should do."]]},
+    d4: {"type": "mc", "n": "4", "prompt": "In Passage E, when is the rhetorical question “Why stand we here idle?” most effective?", "opts": [["Whenever it is asked, because a question makes no claim that could be disputed", 0, "A rhetorical question pushes listeners toward an answer, so it carries a claim: there is no good reason to wait. That claim can be disputed."], ["Only if the delegates answer aloud with their reasons for waiting", 0, "A rhetorical question is asked for effect, not to collect answers."], ["When the listener already accepts that the war has begun", 1, "Right. Then waiting is hard to defend. A delegate who doubts that the war has begun could fairly answer that it has not."], ["When the listener is still undecided about whether there is any war at all", 0, "An undecided listener can answer that it is not yet clear a war has started, so the question does not force one answer."]]},
     g1: {"type": "sort", "prompt": "Which fallacy does each message use?", "cats": ["False dilemma", "Appeal to popularity", "Ad hominem", "Straw man"], "items": [["“Studies of this laundry soap are mixed, but five million households can’t be wrong.”", 1, "Right. The number of households is offered as proof of quality, even though the studies are set aside.", "What is being offered in place of the studies?"], ["“Either you elect Ms. Okafor to the school board, or our schools will fall apart.”", 0, "Right. Only two futures are allowed, and the second is made frightening.", "How many outcomes does the speaker allow?"], ["“Why believe Treasurer Boyd’s budget numbers? He can’t even keep his tie straight.”", 2, "Right. A tie has nothing to do with whether the numbers are correct. The person is attacked, not the figures.", "Is the speaker checking the numbers or criticizing the person?"], ["“Senator Marsh says we should audit road spending. He obviously wants to stop all road repairs.”", 3, "Right. A call for an audit is turned into a claim about stopping repairs, which is easier to attack.", "Did Marsh say anything about stopping repairs?"], ["“Our customers voted us number one, so ours is the best vacuum on the market.”", 1, "Right. A popularity vote among customers is treated as proof of quality.", "Does “customers chose it” show the vacuum is best?"], ["“Switch to SolarNest panels now, or keep paying a fortune to the power company forever.”", 0, "Right. It presents two options and ignores every other way to lower an energy bill.", "What other options does the ad leave out?"]]},
     g2: {"type": "mc", "prompt": "An ad reads: “Real dads drive trucks. Be a man. Drive the new Titan XL.” Which fallacy is at work?", "opts": [["Straw man", 0, "No opposing position is being distorted. The ad is selling a truck, not answering an argument."], ["Appeal to popularity", 0, "The ad never says how many people own the truck. It talks about what kind of person drives one."], ["Appeal to stereotype", 1, "Yes. Nothing about the truck’s engine, price, or safety record is mentioned. The ad swaps an appeal to identity (“be a man”) for any actual reason to buy it."], ["Ad hominem", 0, "No one’s argument is being attacked here. The ad flatters a picture of who the buyer should be."]]},
     g3: {"type": "mc", "prompt": "A speaker says: “If you vote for my opponent, you’re voting to destroy the country.” Which fallacies are at work?", "opts": [["False dilemma and appeal to popularity", 0, "The first half fits, since only two outcomes are offered. But nothing here says what other people are doing, so popularity is not at work."], ["Ad hominem and straw man", 0, "The line does not criticize the opponent’s character or restate their position. It predicts a disaster to frighten the listener."], ["Begging the question and equivocation", 0, "The line does not assume its own conclusion, and no word shifts meaning. It warns of a catastrophe to pressure the listener."], ["False dilemma and appeal to fear", 1, "Yes. It presents only two outcomes, vote for me or the country is destroyed, and leans on fear of catastrophe instead of any comparison of policies."]]},
@@ -223,6 +491,15 @@ window.LESSON = {
   }
 };
 </script>
+<script src="../../assets/im-stroll.js"></script>
 <script src="../../assets/notebook.js"></script>
+<script src="../../assets/elwin.js"></script>
+<script type="application/json" id="obl-config">{"subject": "other", "lesson": "1004300-lessons-q1-w07-2-05a-fallacies-in-advertising-and-political-speech", "title": "Fallacies in Advertising and Political Speech", "grading": {"points": 10}, "pad": {"paper": "lined", "required": false}, "tracker": false}</script>
+<!-- OBL:start -->
+<link rel="stylesheet" href="../../obl/obl.css">
+<script src="../../obl/obl.js"></script>
+<script src="../../obl/obl-pad.js"></script>
+<!-- OBL:end -->
+<script type="application/json" id="optima-standards">{"schema":"optima-standards-inpage/1","course":"1004300","tagged":"2026-12-31","frameworks":[{"id":"fl","state":"FL","label":"Florida Course Standards (B.E.S.T. / NGSSS via CPALMS)"}],"item":[{"fw":"fl","code":"ELA.11.R.3.4","role":"teach"}],"blocks":{"name-the-political-fallacy":{"hash":"765eb357b5a2","tags":[{"fw":"fl","code":"ELA.11.R.3.4","role":"teach"}]}}}</script>
 </body>
 </html>

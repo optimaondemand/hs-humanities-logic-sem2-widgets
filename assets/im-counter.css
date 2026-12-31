@@ -1,0 +1,77 @@
+/* "counter" activity: the counterexample machine */
+.im-counter-dir{margin:0 0 12px; max-width:72ch}
+.im-counter-list{display:grid; grid-template-columns:repeat(4,1fr); gap:8px}
+.im-counter-tab{border:1.5px solid var(--rule2); background:var(--sheet); padding:6px 4px; border-radius:3px; line-height:1.3; text-align:center}
+.im-counter-tab b{display:block; font-size:14px}
+.im-counter-tab small{display:block; font-size:12.5px; color:var(--mute)}
+.im-counter-tab[aria-pressed="true"]{border:2.5px solid var(--ink); background:#fff; box-shadow:0 4px 0 var(--org)}
+.im-counter-tab.im-counter-done small{color:var(--ok); font-weight:700}
+.im-counter-live{position:absolute; width:1px; height:1px; overflow:hidden; clip:rect(0 0 0 0); margin:-1px}
+.im-counter-panel{margin-top:16px}
+.im-counter-arg{font-family:var(--serif); font-size:20px; font-style:italic; line-height:1.4; margin:0 0 10px; max-width:66ch}
+.im-counter-step2{margin-top:16px}
+
+.im-counter-machine{border:3px solid var(--ink); border-radius:16px 16px 6px 6px; background:var(--ink); padding:0 8px 8px; box-shadow:6px 6px 0 rgba(14,28,66,.18)}
+.im-counter-plate{display:flex; flex-wrap:wrap; justify-content:space-between; gap:2px 12px; color:#fff; padding:8px 26px; font-weight:700; font-size:13px; letter-spacing:.08em; text-transform:uppercase;
+  background:radial-gradient(circle at 10px 50%, var(--rule2) 0 4px, transparent 5px), radial-gradient(circle at calc(100% - 10px) 50%, var(--rule2) 0 4px, transparent 5px)}
+.im-counter-formname{color:var(--org-s)}
+.im-counter-body{background:var(--paper); border-radius:8px 8px 3px 3px; padding:12px}
+.im-counter-world{display:flex; gap:12px; align-items:center; background:#fff; border:1.5px solid var(--ink); border-radius:6px; padding:8px 12px}
+.im-counter-cat-art{flex:none; width:52px; height:52px}
+.im-counter-world p{margin:0; font-size:14.5px; line-height:1.4}
+.im-counter-world .im-counter-fact{font-family:var(--serif); font-size:21px; font-weight:600}
+
+.im-counter-rows{margin:12px 0; display:grid; gap:6px}
+.im-counter-row{display:grid; grid-template-columns:minmax(0,1fr) 84px; gap:10px; align-items:center; background:#fff; border:1.5px solid var(--ink); border-radius:6px; padding:8px 10px 8px 12px}
+.im-counter-concl{border-top-width:5px; border-top-style:double}
+.im-counter-role{display:inline-block; font-size:12px; letter-spacing:.1em; text-transform:uppercase; color:var(--org-d); font-weight:700; margin-right:10px}
+.im-counter-form{font-size:14px; color:var(--mute)}
+.im-counter-sent{display:block; font-family:var(--serif); font-size:19.5px; line-height:1.4}
+.im-counter-blank{display:inline-block; min-width:34px; text-align:center; border:1.5px dashed var(--pur); color:var(--pur); border-radius:3px; font:700 14px/1.5 var(--sans); padding:0 6px}
+
+.im-counter-lamp{display:grid; justify-items:center; gap:3px}
+.im-counter-lamp i{width:30px; height:30px; border-radius:50%; border:3px solid var(--ink); background:var(--rule); transition:background .3s, box-shadow .3s}
+.im-counter-lamp b{font-size:12px; color:var(--mute); white-space:nowrap}
+.im-counter-t i{background:var(--ok); box-shadow:0 0 0 5px var(--ok-w)}
+.im-counter-f i{background:repeating-linear-gradient(45deg, var(--no) 0 4px, var(--no-w) 4px 7px); box-shadow:0 0 0 5px var(--no-w)}
+.im-counter-t b{color:var(--ok); font-size:15px}
+.im-counter-f b{color:var(--no); font-size:15px}
+
+.im-counter-slots{display:grid; grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:8px}
+.im-counter-slot{display:flex; align-items:center; gap:10px; min-height:46px; text-align:left; background:#fff; border:2px dashed var(--ink); border-radius:6px; padding:5px 10px}
+.im-counter-slot b{flex:none; width:28px; height:28px; display:grid; place-items:center; background:var(--ink); color:#fff; border-radius:4px}
+.im-counter-slot span{color:var(--mute)}
+.im-counter-slot.im-counter-filled{border-style:solid}
+.im-counter-slot.im-counter-filled span{color:var(--ink); font-weight:600}
+.im-counter-slot[aria-pressed="true"]{border-color:var(--org-d); background:var(--org-w); box-shadow:0 0 0 3px var(--org)}
+.im-counter-slot:disabled{cursor:default}
+.im-counter-bank{display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; padding:10px; border:1.5px solid var(--rule2); border-radius:6px; background:var(--sheet)}
+.im-counter-bank[hidden], .im-counter-testbar[hidden], .im-counter-next[hidden], .im-counter-panel[hidden], .im-counter-step2[hidden]{display:none}
+.im-counter-word{border:1.5px solid var(--pur); background:var(--pur-w); border-radius:20px; padding:6px 14px; min-height:40px; font-weight:600}
+.im-counter-word:hover{background:var(--pur-s)}
+
+.im-counter-testbar{display:flex; justify-content:center; margin-top:12px}
+.im-counter-test{display:flex; align-items:center; gap:14px; min-height:54px; padding:6px 30px 6px 18px; background:var(--org); border:3px solid var(--ink); border-radius:8px; font-weight:700; font-size:19px; box-shadow:0 5px 0 var(--ink)}
+.im-counter-test:active{transform:translateY(3px); box-shadow:0 2px 0 var(--ink)}
+.im-counter-lever{position:relative; width:30px; height:38px}
+.im-counter-lever::after{content:""; position:absolute; left:4px; right:4px; bottom:0; height:9px; background:var(--ink); border-radius:5px 5px 0 0}
+.im-counter-lever i{position:absolute; left:13px; bottom:4px; width:4px; height:28px; background:var(--ink); transform-origin:50% 100%; transform:rotate(-30deg)}
+.im-counter-lever i::before{content:""; position:absolute; left:-5px; top:-7px; width:14px; height:14px; border-radius:50%; background:#fff; border:3px solid var(--ink)}
+.im-counter-pull .im-counter-lever i{animation:im-counter-pull .6s ease}
+@keyframes im-counter-pull{45%{transform:rotate(38deg)}}
+.im-counter-machine button:focus-visible, .im-counter-tab:focus-visible, .im-counter-name .opt:focus-visible{outline:3px solid var(--pur); outline-offset:3px}
+.im-counter-next{margin-top:10px}
+
+@media (max-width:560px){
+  .im-counter-list{grid-template-columns:repeat(2,1fr)}
+  .im-counter-machine{padding:0 4px 4px}
+  .im-counter-body{padding:8px}
+  .im-counter-row{grid-template-columns:minmax(0,1fr) 62px; gap:6px; padding:7px 6px 7px 8px}
+  .im-counter-sent{font-size:18px}
+  .im-counter-role{display:block}
+  .im-counter-slots{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  .im-counter-pull .im-counter-lever i{animation:none}
+  .im-counter-lamp i, .im-counter-test{transition:none}
+}

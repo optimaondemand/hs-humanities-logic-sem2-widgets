@@ -1,0 +1,3449 @@
+{
+ "version": 1,
+ "module": "Humanities through Semantics and Logic",
+ "made": "2026-12-31",
+ "lessons": [
+  {
+   "page": "w01-1.01a-what-is-an-argument.html",
+   "heading": "Week 1 · Lesson 1",
+   "title": "What Is an Argument?",
+   "folder": "Week 1/Lesson 1 - What Is an Argument",
+   "combined": {
+    "path": "Week 1/Lesson 1 - What Is an Argument/Week 1 Lesson 1 - all cards.pdf",
+    "bytes": 38218
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Find the parts/01 - Card 1 - The.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Find the parts/01 - Card 1 - The.jpg",
+     "activity": "Find the parts",
+     "label": "The library closes in twenty minutes",
+     "bytes": 19843
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Find the parts/02 - Card 2 - the walk.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Find the parts/02 - Card 2 - the walk.jpg",
+     "activity": "Find the parts",
+     "label": "the walk there takes fifteen",
+     "bytes": 19330
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Find the parts/03 - Card 3 - we should.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Find the parts/03 - Card 3 - we should.jpg",
+     "activity": "Find the parts",
+     "label": "we should leave now",
+     "bytes": 19093
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/01 - Sign - Argument.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/01 - Sign - Argument.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "Argument",
+     "bytes": 20335
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/02 - Sign - Assertion.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/02 - Sign - Assertion.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "Assertion",
+     "bytes": 20335
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/03 - Sign - Opinion.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/03 - Sign - Opinion.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "Opinion",
+     "bytes": 20746
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/04 - Sign - Explanation.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/04 - Sign - Explanation.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "Explanation",
+     "bytes": 21384
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/05 - Card 1 - The.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/05 - Card 1 - The.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "“The window is broken because a rock hit it.”",
+     "bytes": 19677
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/06 - Card 2 - This is.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/06 - Card 2 - This is.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "“This is the best movie of the year, because it never once loses the audience’s attention.”",
+     "bytes": 20906
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/07 - Card 3 - Chocolate.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/07 - Card 3 - Chocolate.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "“Chocolate is the best ice cream flavor.”",
+     "bytes": 20074
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/08 - Card 4 - That.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/08 - Card 4 - That.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "“That clock is five minutes slow.”",
+     "bytes": 20338
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/09 - Card 5 - The.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/09 - Card 5 - The.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "“The store’s lights are off and the door is locked, so it must be closed.”",
+     "bytes": 20342
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Argument/10 - Card 6 - The game.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Argument/10 - Card 6 - The game.jpg",
+     "activity": "Argument, assertion, opinion, or explanation?",
+     "label": "“The game was canceled because the field flooded.”",
+     "bytes": 20117
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Mark the premises/01 - Card 1 - Since the.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Mark the premises/01 - Card 1 - Since the.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "Since the recipe calls for two eggs",
+     "bytes": 19480
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Mark the premises/02 - Card 2 - we have.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Mark the premises/02 - Card 2 - we have.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "we have only one",
+     "bytes": 19744
+    },
+    {
+     "path": "Week 1/Lesson 1 - What Is an Argument/Mark the premises/03 - Card 3 - we will.pdf",
+     "thumb": "thumbs/Week 1/Lesson 1 - What Is an Argument/Mark the premises/03 - Card 3 - we will.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "we will have to go to the store",
+     "bytes": 19099
+    }
+   ]
+  },
+  {
+   "page": "w01-1.01b-the-purpose-of-arguments.html",
+   "heading": "Week 1 · Lesson 2",
+   "title": "The Purpose of Arguments",
+   "folder": "Week 1/Lesson 2 - The Purpose of Arguments",
+   "combined": {
+    "path": "Week 1/Lesson 2 - The Purpose of Arguments/Week 1 Lesson 2 - all cards.pdf",
+    "bytes": 31031
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/01 - Sign - Held for a.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/01 - Sign - Held for a.jpg",
+     "activity": "Held for a reason?",
+     "label": "Held for a reason",
+     "bytes": 19090
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/02 - Sign - Held without a.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/02 - Sign - Held without a.jpg",
+     "activity": "Held for a reason?",
+     "label": "Held without a reason",
+     "bytes": 19295
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/03 - Card 1 - Leo.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/03 - Card 1 - Leo.jpg",
+     "activity": "Held for a reason?",
+     "label": "Leo trusts the bridge is safe because it passed its inspection last month.",
+     "bytes": 19650
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/04 - Card 2 - Mia is.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/04 - Card 2 - Mia is.jpg",
+     "activity": "Held for a reason?",
+     "label": "Mia is sure the new phone is the best one, though she has never used it and cannot say why.",
+     "bytes": 20970
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/05 - Card 3 - Sam.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/05 - Card 3 - Sam.jpg",
+     "activity": "Held for a reason?",
+     "label": "Sam thinks the essay is due soon because the syllabus lists the date.",
+     "bytes": 19810
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/06 - Card 4 - Ava.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/06 - Card 4 - Ava.jpg",
+     "activity": "Held for a reason?",
+     "label": "Ava thinks her team will win because she is wearing her lucky socks.",
+     "bytes": 20415
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/07 - Card 5 - Noor.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Held for a reason/07 - Card 5 - Noor.jpg",
+     "activity": "Held for a reason?",
+     "label": "Noor believes the store is closed because the sign on the door says “Closed.”",
+     "bytes": 20473
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Mark the premises/01 - Card 1 - Ill take.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Mark the premises/01 - Card 1 - Ill take.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "I’ll take the later bus",
+     "bytes": 19317
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Mark the premises/02 - Card 2 - the early.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Mark the premises/02 - Card 2 - the early.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "the early one is always packed",
+     "bytes": 19885
+    },
+    {
+     "path": "Week 1/Lesson 2 - The Purpose of Arguments/Mark the premises/03 - Card 3 - the later.pdf",
+     "thumb": "thumbs/Week 1/Lesson 2 - The Purpose of Arguments/Mark the premises/03 - Card 3 - the later.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "the later one still gets me there before first period",
+     "bytes": 19583
+    }
+   ]
+  },
+  {
+   "page": "w01-1.01c-arguments-vs-persuasion.html",
+   "heading": "Week 1 · Lesson 3",
+   "title": "Arguments vs. Persuasion",
+   "folder": "Week 1/Lesson 3 - Arguments vs. Persuasion",
+   "combined": {
+    "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Week 1 Lesson 3 - all cards.pdf",
+    "bytes": 41431
+   },
+   "files": [
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/01 - Sign - Emotional appeal.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/01 - Sign - Emotional appeal.jpg",
+     "activity": "Name the pressure",
+     "label": "Emotional appeal",
+     "bytes": 19441
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/02 - Sign - Popularity.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/02 - Sign - Popularity.jpg",
+     "activity": "Name the pressure",
+     "label": "Popularity",
+     "bytes": 19858
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/03 - Sign - Authority.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/03 - Sign - Authority.jpg",
+     "activity": "Name the pressure",
+     "label": "Authority",
+     "bytes": 19292
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/04 - Sign - Repetition.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/04 - Sign - Repetition.jpg",
+     "activity": "Name the pressure",
+     "label": "Repetition",
+     "bytes": 19270
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/05 - Sign - Fear.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/05 - Sign - Fear.jpg",
+     "activity": "Name the pressure",
+     "label": "Fear",
+     "bytes": 19167
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/06 - Card 1 - A star.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/06 - Card 1 - A star.jpg",
+     "activity": "Name the pressure",
+     "label": "“A star quarterback uses this protein bar, so it must be the healthiest one.”",
+     "bytes": 20507
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/07 - Card 2 - Buy our.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/07 - Card 2 - Buy our.jpg",
+     "activity": "Name the pressure",
+     "label": "“Buy our home alarm today. Without it, your family could be next.”",
+     "bytes": 21603
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/08 - Card 3 - Four.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/08 - Card 3 - Four.jpg",
+     "activity": "Name the pressure",
+     "label": "“Four million people downloaded this app last month. You should too.”",
+     "bytes": 20580
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/09 - Card 4 - How could.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/09 - Card 4 - How could.jpg",
+     "activity": "Name the pressure",
+     "label": "“How could you even think about skipping your grandmother’s birthday dinner?”",
+     "bytes": 21811
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/10 - Card 5 - Our.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Name the pressure/10 - Card 5 - Our.jpg",
+     "activity": "Name the pressure",
+     "label": "“Our burgers are the best in town. The best in town. The best in town.”",
+     "bytes": 20192
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/01 - Sign - Rational.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/01 - Sign - Rational.jpg",
+     "activity": "Rational persuasion or mere persuasion?",
+     "label": "Rational persuasion",
+     "bytes": 20302
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/02 - Sign - Mere persuasion.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/02 - Sign - Mere persuasion.jpg",
+     "activity": "Rational persuasion or mere persuasion?",
+     "label": "Mere persuasion",
+     "bytes": 20115
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/03 - Card 1 - A famous.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/03 - Card 1 - A famous.jpg",
+     "activity": "Rational persuasion or mere persuasion?",
+     "label": "“A famous doctor said so, so it must be true.”",
+     "bytes": 19828
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/04 - Card 2 - The.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/04 - Card 2 - The.jpg",
+     "activity": "Rational persuasion or mere persuasion?",
+     "label": "“The sidewalks are wet, and there are fresh puddles everywhere. So it probably rained last night.”",
+     "bytes": 22180
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/05 - Card 3 - Everyones.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/05 - Card 3 - Everyones.jpg",
+     "activity": "Rational persuasion or mere persuasion?",
+     "label": "“Everyone’s doing it. Don’t be left out.”",
+     "bytes": 20997
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/06 - Card 4 - You.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/06 - Card 4 - You.jpg",
+     "activity": "Rational persuasion or mere persuasion?",
+     "label": "“You should vote for him because he has a strong record of improving schools and lowering crime in his district.”",
+     "bytes": 21757
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/07 - Card 5 - Dont you.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Rational persuasion/07 - Card 5 - Dont you.jpg",
+     "activity": "Rational persuasion or mere persuasion?",
+     "label": "“Don’t you care about your children’s future?”",
+     "bytes": 20659
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Mark the premises/01 - Card 1 - The.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Mark the premises/01 - Card 1 - The.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "The museum is free on the first of the month",
+     "bytes": 18723
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Mark the premises/02 - Card 2 - tomorrow.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Mark the premises/02 - Card 2 - tomorrow.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "tomorrow is the first",
+     "bytes": 19160
+    },
+    {
+     "path": "Week 1/Lesson 3 - Arguments vs. Persuasion/Mark the premises/03 - Card 3 - we should.pdf",
+     "thumb": "thumbs/Week 1/Lesson 3 - Arguments vs. Persuasion/Mark the premises/03 - Card 3 - we should.jpg",
+     "activity": "Mark the premises and the conclusion",
+     "label": "we should go tomorrow",
+     "bytes": 18791
+    }
+   ]
+  },
+  {
+   "page": "w02-1.02a-the-parts-of-arguments.html",
+   "heading": "Week 2 · Lesson 1",
+   "title": "The Parts of Arguments",
+   "folder": "Week 2/Lesson 1 - The Parts of Arguments",
+   "combined": {
+    "path": "Week 2/Lesson 1 - The Parts of Arguments/Week 2 Lesson 1 - all cards.pdf",
+    "bytes": 38839
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Statement or not/01 - Sign - Statement.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Statement or not/01 - Sign - Statement.jpg",
+     "activity": "Statement or not?",
+     "label": "Statement",
+     "bytes": 18663
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Statement or not/02 - Sign - Not a statement.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Statement or not/02 - Sign - Not a statement.jpg",
+     "activity": "Statement or not?",
+     "label": "Not a statement",
+     "bytes": 18676
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Statement or not/03 - Card 1 - Whales.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Statement or not/03 - Card 1 - Whales.jpg",
+     "activity": "Statement or not?",
+     "label": "“Whales are mammals.”",
+     "bytes": 18973
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Statement or not/04 - Card 2 - Is the.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Statement or not/04 - Card 2 - Is the.jpg",
+     "activity": "Statement or not?",
+     "label": "“Is the library open?”",
+     "bytes": 20645
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Statement or not/05 - Card 3 - Turn in.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Statement or not/05 - Card 3 - Turn in.jpg",
+     "activity": "Statement or not?",
+     "label": "“Turn in your homework.”",
+     "bytes": 20444
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Statement or not/06 - Card 4 - What a.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Statement or not/06 - Card 4 - What a.jpg",
+     "activity": "Statement or not?",
+     "label": "“What a beautiful sunset!”",
+     "bytes": 19951
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Statement or not/07 - Card 5 - Two plus.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Statement or not/07 - Card 5 - Two plus.jpg",
+     "activity": "Statement or not?",
+     "label": "“Two plus two is five.”",
+     "bytes": 21158
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Statement or not/08 - Card 6 - Some.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Statement or not/08 - Card 6 - Some.jpg",
+     "activity": "Statement or not?",
+     "label": "“Some birds cannot fly.”",
+     "bytes": 20015
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Find the parts/01 - Card 1 - Every.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Find the parts/01 - Card 1 - Every.jpg",
+     "activity": "Find the parts",
+     "label": "Every planet orbits a star",
+     "bytes": 20324
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Find the parts/02 - Card 2 - Earth is.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Find the parts/02 - Card 2 - Earth is.jpg",
+     "activity": "Find the parts",
+     "label": "Earth is a planet",
+     "bytes": 19279
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Find the parts/03 - Card 3 - Earth.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Find the parts/03 - Card 3 - Earth.jpg",
+     "activity": "Find the parts",
+     "label": "Earth orbits a star",
+     "bytes": 19049
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or/01 - Card 1 - All men.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or/01 - Card 1 - All men.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "All men are mortal",
+     "bytes": 18555
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or/02 - Card 2 - Socrates.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or/02 - Card 2 - Socrates.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "Socrates is a man",
+     "bytes": 18396
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or/03 - Card 3 - Socrates.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or/03 - Card 3 - Socrates.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "Socrates is mortal",
+     "bytes": 18560
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or 2/01 - Card 1 - No cats.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or 2/01 - Card 1 - No cats.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "No cats are reptiles",
+     "bytes": 19263
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or 2/02 - Card 2 - All.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or 2/02 - Card 2 - All.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "All tigers are cats",
+     "bytes": 18562
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or 2/03 - Card 3 - no tigers.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or 2/03 - Card 3 - no tigers.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "no tigers are reptiles",
+     "bytes": 18948
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or 3/01 - Card 1 - Some.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or 3/01 - Card 1 - Some.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "Some students are musicians",
+     "bytes": 18406
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or 3/02 - Card 2 - All.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or 3/02 - Card 2 - All.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "All musicians are creative",
+     "bytes": 18879
+    },
+    {
+     "path": "Week 2/Lesson 1 - The Parts of Arguments/Premise or 3/03 - Card 3 - some.pdf",
+     "thumb": "thumbs/Week 2/Lesson 1 - The Parts of Arguments/Premise or 3/03 - Card 3 - some.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "some students are creative",
+     "bytes": 18720
+    }
+   ]
+  },
+  {
+   "page": "w02-1.02b-identifying-arguments.html",
+   "heading": "Week 2 · Lesson 2",
+   "title": "Identifying Arguments",
+   "folder": "Week 2/Lesson 2 - Identifying Arguments",
+   "combined": {
+    "path": "Week 2/Lesson 2 - Identifying Arguments/Week 2 Lesson 2 - all cards.pdf",
+    "bytes": 48120
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Apply the two/01 - Card 1 - The lake.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Apply the two/01 - Card 1 - The lake.jpg",
+     "activity": "Apply the two questions",
+     "label": "The lake is frozen solid",
+     "bytes": 19003
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Apply the two/02 - Card 2 - we can.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Apply the two/02 - Card 2 - we can.jpg",
+     "activity": "Apply the two questions",
+     "label": "we can skate on it today",
+     "bytes": 18694
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/01 - Sign - Conclusion.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/01 - Sign - Conclusion.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "Conclusion indicator",
+     "bytes": 19564
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/02 - Sign - Premise.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/02 - Sign - Premise.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "Premise indicator",
+     "bytes": 19651
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/03 - Card 1 - it.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/03 - Card 1 - it.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "“it follows that”",
+     "bytes": 19723
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/04 - Card 2 - given that.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/04 - Card 2 - given that.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "“given that”",
+     "bytes": 18883
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/05 - Card 3 - consequent.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/05 - Card 3 - consequent.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "“consequently”",
+     "bytes": 19982
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/06 - Card 4 - in view.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/06 - Card 4 - in view.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "“in view of the fact that”",
+     "bytes": 19909
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/07 - Card 5 - hence.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/07 - Card 5 - hence.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "“hence”",
+     "bytes": 18988
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/08 - Card 6 - seeing.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue/08 - Card 6 - seeing.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "“seeing that”",
+     "bytes": 18582
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue 2/01 - Card 1 - We should.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue 2/01 - Card 1 - We should.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "We should stay home",
+     "bytes": 18569
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Which kind of clue 2/02 - Card 2 - the roads.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Which kind of clue 2/02 - Card 2 - the roads.jpg",
+     "activity": "Which kind of clue word?",
+     "label": "the roads are icy",
+     "bytes": 18203
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/What is it, if not/01 - Sign - Explanation.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/What is it, if not/01 - Sign - Explanation.jpg",
+     "activity": "What is it, if not an argument?",
+     "label": "Explanation",
+     "bytes": 20989
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/What is it, if not/02 - Sign - Assertion.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/What is it, if not/02 - Sign - Assertion.jpg",
+     "activity": "What is it, if not an argument?",
+     "label": "Assertion",
+     "bytes": 19891
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/What is it, if not/03 - Sign - Description.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/What is it, if not/03 - Sign - Description.jpg",
+     "activity": "What is it, if not an argument?",
+     "label": "Description",
+     "bytes": 20641
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/What is it, if not/04 - Card 1 - The.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/What is it, if not/04 - Card 1 - The.jpg",
+     "activity": "What is it, if not an argument?",
+     "label": "“The bridge closed because a truck hit its support.”",
+     "bytes": 20066
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/What is it, if not/05 - Card 2 - Dragons.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/What is it, if not/05 - Card 2 - Dragons.jpg",
+     "activity": "What is it, if not an argument?",
+     "label": "“Dragons once lived in Wales.”",
+     "bytes": 19175
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/What is it, if not/06 - Card 3 - Gray.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/What is it, if not/06 - Card 3 - Gray.jpg",
+     "activity": "What is it, if not an argument?",
+     "label": "“Gray clouds hung low over the empty harbor.”",
+     "bytes": 21161
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/01 - Sign - Conclusion.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/01 - Sign - Conclusion.jpg",
+     "activity": "Clue word, or no argument at all?",
+     "label": "Conclusion indicator",
+     "bytes": 20176
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/02 - Sign - Premise.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/02 - Sign - Premise.jpg",
+     "activity": "Clue word, or no argument at all?",
+     "label": "Premise indicator",
+     "bytes": 20274
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/03 - Sign - Not an argument.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/03 - Sign - Not an argument.jpg",
+     "activity": "Clue word, or no argument at all?",
+     "label": "Not an argument",
+     "bytes": 20006
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/04 - Card 1 - Ghosts.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/04 - Card 1 - Ghosts.jpg",
+     "activity": "Clue word, or no argument at all?",
+     "label": "“Ghosts are real.”",
+     "bytes": 19233
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/05 - Card 2 - He broke.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/05 - Card 2 - He broke.jpg",
+     "activity": "Clue word, or no argument at all?",
+     "label": "“He broke the rule, therefore he should be punished.”",
+     "bytes": 19867
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/06 - Card 3 - The fire.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/06 - Card 3 - The fire.jpg",
+     "activity": "Clue word, or no argument at all?",
+     "label": "“The fire alarm went off because someone burned toast.”",
+     "bytes": 20536
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/07 - Card 4 - Since its.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Clue word, or no/07 - Card 4 - Since its.jpg",
+     "activity": "Clue word, or no argument at all?",
+     "label": "“Since it’s raining, we should reschedule the picnic.”",
+     "bytes": 19850
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Mark the premise/01 - Card 1 - Every.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Mark the premise/01 - Card 1 - Every.jpg",
+     "activity": "Mark the premise and the conclusion",
+     "label": "Every hero in the poem faces a trial",
+     "bytes": 20294
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Mark the premise/02 - Card 2 - Odysseus.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Mark the premise/02 - Card 2 - Odysseus.jpg",
+     "activity": "Mark the premise and the conclusion",
+     "label": "Odysseus is a hero in the poem",
+     "bytes": 19026
+    },
+    {
+     "path": "Week 2/Lesson 2 - Identifying Arguments/Mark the premise/03 - Card 3 - Odysseus.pdf",
+     "thumb": "thumbs/Week 2/Lesson 2 - Identifying Arguments/Mark the premise/03 - Card 3 - Odysseus.jpg",
+     "activity": "Mark the premise and the conclusion",
+     "label": "Odysseus faces a trial",
+     "bytes": 19068
+    }
+   ]
+  },
+  {
+   "page": "w02-1.02c-deductive-inductive-and-abductive-arguments.html",
+   "heading": "Week 2 · Lesson 3",
+   "title": "Deductive, Inductive, and Abductive Arguments",
+   "folder": "Week 2/Lesson 3 - Deductive, Inductive",
+   "combined": {
+    "path": "Week 2/Lesson 3 - Deductive, Inductive/Week 2 Lesson 3 - all cards.pdf",
+    "bytes": 37375
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/01 - Sign - Deductive.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/01 - Sign - Deductive.jpg",
+     "activity": "Certain or likely?",
+     "label": "Deductive",
+     "bytes": 20462
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/02 - Sign - Inductive.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/02 - Sign - Inductive.jpg",
+     "activity": "Certain or likely?",
+     "label": "Inductive",
+     "bytes": 20140
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/03 - Card 1 - Every.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/03 - Card 1 - Every.jpg",
+     "activity": "Certain or likely?",
+     "label": "“Every card in this box is a spade. This card is from this box. So this card is a spade.”",
+     "bytes": 21741
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/04 - Card 2 - The last.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/04 - Card 2 - The last.jpg",
+     "activity": "Certain or likely?",
+     "label": "“The last twenty trains on this line left on time, so the next one probably will too.”",
+     "bytes": 21724
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/05 - Card 3 - All.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Certain or likely/05 - Card 3 - All.jpg",
+     "activity": "Certain or likely?",
+     "label": "“All planets orbit stars. Mars is a planet. Therefore, Mars orbits a star.”",
+     "bytes": 20735
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/01 - Sign - Deductive.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/01 - Sign - Deductive.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "Deductive",
+     "bytes": 20940
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/02 - Sign - Inductive.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/02 - Sign - Inductive.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "Inductive",
+     "bytes": 20938
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/03 - Sign - Abductive.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/03 - Sign - Abductive.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "Abductive",
+     "bytes": 21268
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/04 - Card 1 - All.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/04 - Card 1 - All.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "“All squares have four sides. This shape is a square. So this shape has four sides.”",
+     "bytes": 21091
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/05 - Card 2 - The grass.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/05 - Card 2 - The grass.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "“The grass is soaked and the sprinklers are off, so the best explanation is a rainstorm overnight.”",
+     "bytes": 21513
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/06 - Card 3 - Each time.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/06 - Card 3 - Each time.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "“Each time I added salt, the soup tasted better. So adding salt will probably improve it again.”",
+     "bytes": 21909
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/07 - Card 4 - No.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/07 - Card 4 - No.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "“No reptiles are mammals. All snakes are reptiles. So no snakes are mammals.”",
+     "bytes": 20178
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/08 - Card 5 - The.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/08 - Card 5 - The.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "“The window is open and papers are scattered, so a gust of wind most likely blew them.”",
+     "bytes": 22020
+    },
+    {
+     "path": "Week 2/Lesson 3 - Deductive, Inductive/Deductive/09 - Card 6 - Every.pdf",
+     "thumb": "thumbs/Week 2/Lesson 3 - Deductive, Inductive/Deductive/09 - Card 6 - Every.jpg",
+     "activity": "Deductive, inductive, or abductive?",
+     "label": "“Every apple from this tree has been sweet, so the next one will probably be sweet.”",
+     "bytes": 22378
+    }
+   ]
+  },
+  {
+   "page": "w02-1.03a-the-two-tests-of-a-sound-argument.html",
+   "heading": "Week 2 · Lesson 4",
+   "title": "The Two Tests of a Sound Argument",
+   "folder": "Week 2/Lesson 4 - The Two Tests of a",
+   "combined": {
+    "path": "Week 2/Lesson 4 - The Two Tests of a/Week 2 Lesson 4 - all cards.pdf",
+    "bytes": 40701
+   },
+   "files": [
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Whose job is the/01 - Sign - Chemistry.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Whose job is the/01 - Sign - Chemistry.jpg",
+     "activity": "Whose job is the truth?",
+     "label": "Chemistry",
+     "bytes": 19713
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Whose job is the/02 - Sign - History.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Whose job is the/02 - Sign - History.jpg",
+     "activity": "Whose job is the truth?",
+     "label": "History",
+     "bytes": 19394
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Whose job is the/03 - Sign - Ethics or.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Whose job is the/03 - Sign - Ethics or.jpg",
+     "activity": "Whose job is the truth?",
+     "label": "Ethics or philosophy",
+     "bytes": 19957
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Whose job is the/04 - Card 1 - Table.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Whose job is the/04 - Card 1 - Table.jpg",
+     "activity": "Whose job is the truth?",
+     "label": "“Table salt dissolves in water.”",
+     "bytes": 20738
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Whose job is the/05 - Card 2 - The.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Whose job is the/05 - Card 2 - The.jpg",
+     "activity": "Whose job is the truth?",
+     "label": "“The French Revolution began before Napoleon took power.”",
+     "bytes": 21545
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Whose job is the/06 - Card 3 - It is.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Whose job is the/06 - Card 3 - It is.jpg",
+     "activity": "Whose job is the truth?",
+     "label": "“It is wrong to break a promise just because it is inconvenient.”",
+     "bytes": 21008
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/01 - Sign - Sound.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/01 - Sign - Sound.jpg",
+     "activity": "Sound, valid but not sound, or invalid?",
+     "label": "Sound",
+     "bytes": 19775
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/02 - Sign - Valid but not.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/02 - Sign - Valid but not.jpg",
+     "activity": "Sound, valid but not sound, or invalid?",
+     "label": "Valid but not sound",
+     "bytes": 20298
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/03 - Sign - Invalid.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/03 - Sign - Invalid.jpg",
+     "activity": "Sound, valid but not sound, or invalid?",
+     "label": "Invalid",
+     "bytes": 20278
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/04 - Card 1 - All birds.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/04 - Card 1 - All birds.jpg",
+     "activity": "Sound, valid but not sound, or invalid?",
+     "label": "“All birds are reptiles. Owls are birds. Therefore, owls are reptiles.”",
+     "bytes": 20873
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/05 - Card 2 - All dogs.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/05 - Card 2 - All dogs.jpg",
+     "activity": "Sound, valid but not sound, or invalid?",
+     "label": "“All dogs are animals. My cat is an animal. Therefore, my cat is a dog.”",
+     "bytes": 20252
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/06 - Card 3 - All.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/06 - Card 3 - All.jpg",
+     "activity": "Sound, valid but not sound, or invalid?",
+     "label": "“All cupcakes are machines. All robots are machines. Therefore, all robots are cupcakes.”",
+     "bytes": 20581
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/07 - Card 4 - All cats.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Sound, valid but/07 - Card 4 - All cats.jpg",
+     "activity": "Sound, valid but not sound, or invalid?",
+     "label": "“All cats are mammals. Jane is a cat. Therefore, Jane is a mammal.”",
+     "bytes": 19717
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Test four more/01 - Sign - Sound.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Test four more/01 - Sign - Sound.jpg",
+     "activity": "Test four more",
+     "label": "Sound",
+     "bytes": 18435
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Test four more/02 - Sign - Valid but not.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Test four more/02 - Sign - Valid but not.jpg",
+     "activity": "Test four more",
+     "label": "Valid but not sound",
+     "bytes": 19222
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Test four more/03 - Sign - Invalid.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Test four more/03 - Sign - Invalid.jpg",
+     "activity": "Test four more",
+     "label": "Invalid",
+     "bytes": 19134
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Test four more/04 - Card 1 - All oaks.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Test four more/04 - Card 1 - All oaks.jpg",
+     "activity": "Test four more",
+     "label": "“All oaks are trees. All trees are plants. Therefore, all oaks are plants.”",
+     "bytes": 20020
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Test four more/05 - Card 2 - All.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Test four more/05 - Card 2 - All.jpg",
+     "activity": "Test four more",
+     "label": "“All squares are circles. All circles are shapes. Therefore, all squares are shapes.”",
+     "bytes": 20183
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Test four more/06 - Card 3 - All lions.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Test four more/06 - Card 3 - All lions.jpg",
+     "activity": "Test four more",
+     "label": "“All lions are cats. All tigers are cats. Therefore, all lions are tigers.”",
+     "bytes": 19834
+    },
+    {
+     "path": "Week 2/Lesson 4 - The Two Tests of a/Test four more/07 - Card 4 - All roses.pdf",
+     "thumb": "thumbs/Week 2/Lesson 4 - The Two Tests of a/Test four more/07 - Card 4 - All roses.jpg",
+     "activity": "Test four more",
+     "label": "“All roses are flowers. Some flowers are red. Therefore, some roses are red.”",
+     "bytes": 19915
+    }
+   ]
+  },
+  {
+   "page": "w03-1.03b-venn-diagrams.html",
+   "heading": "Week 3 · Lesson 1",
+   "title": "Venn Diagrams",
+   "folder": "Week 3/Lesson 1 - Venn Diagrams",
+   "combined": {
+    "path": "Week 3/Lesson 1 - Venn Diagrams/Week 3 Lesson 1 - all cards.pdf",
+    "bytes": 980440
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Circles and/01 - Venn-1.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Circles and/01 - Venn-1.jpg",
+     "activity": "Circles and Categories",
+     "label": "A single circle labeled A.",
+     "bytes": 150299
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Circles and/02 - Venn-2.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Circles and/02 - Venn-2.jpg",
+     "activity": "Circles and Categories",
+     "label": "A single circle labeled B.",
+     "bytes": 153672
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Circles and/03 - Venn-3.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Circles and/03 - Venn-3.jpg",
+     "activity": "Circles and Categories",
+     "label": "Two overlapping circles labeled A and B, with nothing shaded.",
+     "bytes": 250822
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Shading Means Empty/01 - Venn-4.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Shading Means Empty/01 - Venn-4.jpg",
+     "activity": "Shading Means Empty",
+     "label": "Two overlapping circles labeled A and B. The part of A that does not overlap B is shaded black.",
+     "bytes": 251093
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Three Categories/01 - Venn-5.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Three Categories/01 - Venn-5.jpg",
+     "activity": "Three Categories",
+     "label": "Three overlapping circles labeled A, B, and C, with nothing shaded.",
+     "bytes": 244740
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/01 - Sign - The part of A.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/01 - Sign - The part of A.jpg",
+     "activity": "Which region is shaded?",
+     "label": "The part of A outside B",
+     "bytes": 20802
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/02 - Sign - The part of B.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/02 - Sign - The part of B.jpg",
+     "activity": "Which region is shaded?",
+     "label": "The part of B outside A",
+     "bytes": 20802
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/03 - Sign - The overlap of.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/03 - Sign - The overlap of.jpg",
+     "activity": "Which region is shaded?",
+     "label": "The overlap of A and B",
+     "bytes": 21267
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/04 - Card 1 - A =.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/04 - Card 1 - A =.jpg",
+     "activity": "Which region is shaded?",
+     "label": "A = squares, B = rectangles. “All squares are rectangles.”",
+     "bytes": 20272
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/05 - Card 2 - A =.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/05 - Card 2 - A =.jpg",
+     "activity": "Which region is shaded?",
+     "label": "A = rectangles, B = squares. “All squares are rectangles.”",
+     "bytes": 20540
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/06 - Card 3 - A = fish.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/06 - Card 3 - A = fish.jpg",
+     "activity": "Which region is shaded?",
+     "label": "A = fish, B = mammals. “No fish are mammals.”",
+     "bytes": 20482
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/07 - Card 4 - A =.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/07 - Card 4 - A =.jpg",
+     "activity": "Which region is shaded?",
+     "label": "A = plants, B = tulips. “All tulips are plants.”",
+     "bytes": 20522
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/08 - Card 5 - A = odd.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/08 - Card 5 - A = odd.jpg",
+     "activity": "Which region is shaded?",
+     "label": "A = odd numbers, B = even numbers. “No odd number is even.”",
+     "bytes": 21123
+    },
+    {
+     "path": "Week 3/Lesson 1 - Venn Diagrams/Which region is/09 - Card 6 - A =.pdf",
+     "thumb": "thumbs/Week 3/Lesson 1 - Venn Diagrams/Which region is/09 - Card 6 - A =.jpg",
+     "activity": "Which region is shaded?",
+     "label": "A = tulips, B = plants. “All tulips are plants.”",
+     "bytes": 20269
+    }
+   ]
+  },
+  {
+   "page": "w03-1.03c-a-few-arguments-in-history.html",
+   "heading": "Week 3 · Lesson 2",
+   "title": "A Few Arguments in History",
+   "folder": "Week 3/Lesson 2 - A Few Arguments in",
+   "combined": {
+    "path": "Week 3/Lesson 2 - A Few Arguments in/Week 3 Lesson 2 - all cards.pdf",
+    "bytes": 43167
+   },
+   "files": [
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Parts of the/01 - Card 1 - If the.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Parts of the/01 - Card 1 - If the.jpg",
+     "activity": "Parts of the argument",
+     "label": "If the universe has existed forever, that would mean an infinite number of days have already happened.",
+     "bytes": 21947
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Parts of the/02 - Card 2 - But if an.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Parts of the/02 - Card 2 - But if an.jpg",
+     "activity": "Parts of the argument",
+     "label": "But if an infinite number of days has already happened, then you could count down to 1 from infinity, by assigning today the number 1 and starting from infinity.",
+     "bytes": 21452
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Parts of the/03 - Card 3 - But you.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Parts of the/03 - Card 3 - But you.jpg",
+     "activity": "Parts of the argument",
+     "label": "But you can’t count down to 1 starting from infinity.",
+     "bytes": 20503
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Parts of the/04 - Card 4 - So the.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Parts of the/04 - Card 4 - So the.jpg",
+     "activity": "Parts of the argument",
+     "label": "So the universe has not existed forever.",
+     "bytes": 19563
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Premise or/01 - Sign - Premise.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Premise or/01 - Sign - Premise.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "Premise",
+     "bytes": 19463
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Premise or/02 - Sign - Conclusion.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Premise or/02 - Sign - Conclusion.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "Conclusion",
+     "bytes": 19621
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Premise or/03 - Card 1 - You cant.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Premise or/03 - Card 1 - You cant.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "“You can’t count down to 1 starting from infinity.”",
+     "bytes": 20963
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Premise or/04 - Card 2 - Earth is.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Premise or/04 - Card 2 - Earth is.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "“Earth is not the center of all celestial motion.”",
+     "bytes": 19837
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Premise or/05 - Card 3 - Enslaved.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Premise or/05 - Card 3 - Enslaved.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "“Enslaved people are men.”",
+     "bytes": 20242
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Premise or/06 - Card 4 - So the.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Premise or/06 - Card 4 - So the.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "“So the universe has not existed forever.”",
+     "bytes": 20357
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Premise or/07 - Card 5 - Jupiter.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Premise or/07 - Card 5 - Jupiter.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "“Jupiter has moons that orbit it, not Earth.”",
+     "bytes": 20971
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Premise or/08 - Card 6 - Enslaved.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Premise or/08 - Card 6 - Enslaved.jpg",
+     "activity": "Premise or conclusion?",
+     "label": "“Enslaved people are equal and deserve liberty.”",
+     "bytes": 21364
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/01 - Sign - Philoponus.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/01 - Sign - Philoponus.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Philoponus",
+     "bytes": 20724
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/02 - Sign - Lincoln.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/02 - Sign - Lincoln.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Lincoln",
+     "bytes": 20032
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/03 - Sign - Galileo.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/03 - Sign - Galileo.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Galileo",
+     "bytes": 20027
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/04 - Card 1 - Starts.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/04 - Card 1 - Starts.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Starts from what a founding document claims",
+     "bytes": 19699
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/05 - Card 2 - Reasons.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/05 - Card 2 - Reasons.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Reasons from observations of the moons of a planet",
+     "bytes": 20031
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/06 - Card 3 - Shows.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/06 - Card 3 - Shows.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Shows that counting down from infinity would be required",
+     "bytes": 20693
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/07 - Card 4 - Challenged.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/07 - Card 4 - Challenged.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Challenged the view held by Aristotle and his followers",
+     "bytes": 20825
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/08 - Card 5 - Was.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/08 - Card 5 - Was.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Was followed by house arrest for its author",
+     "bytes": 20691
+    },
+    {
+     "path": "Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/09 - Card 6 - Argues.pdf",
+     "thumb": "thumbs/Week 3/Lesson 2 - A Few Arguments in/Whose argument is it/09 - Card 6 - Argues.jpg",
+     "activity": "Whose argument is it?",
+     "label": "Argues that slavery contradicts a nation’s founding idea",
+     "bytes": 19925
+    }
+   ]
+  },
+  {
+   "page": "w04-2.01a-introducing-fallacies.html",
+   "heading": "Week 4 · Lesson 1",
+   "title": "Introducing Fallacies",
+   "folder": "Week 4/Lesson 1 - Introducing Fallacies",
+   "combined": {
+    "path": "Week 4/Lesson 1 - Introducing Fallacies/Week 4 Lesson 1 - all cards.pdf",
+    "bytes": 28503
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/01 - Sign - Formal fallacy.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/01 - Sign - Formal fallacy.jpg",
+     "activity": "Formal fallacy, informal fallacy, or not a fallacy?",
+     "label": "Formal fallacy",
+     "bytes": 20614
+    },
+    {
+     "path": "Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/02 - Sign - Informal fallacy.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/02 - Sign - Informal fallacy.jpg",
+     "activity": "Formal fallacy, informal fallacy, or not a fallacy?",
+     "label": "Informal fallacy",
+     "bytes": 20616
+    },
+    {
+     "path": "Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/03 - Sign - Not a fallacy.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/03 - Sign - Not a fallacy.jpg",
+     "activity": "Formal fallacy, informal fallacy, or not a fallacy?",
+     "label": "Not a fallacy",
+     "bytes": 20615
+    },
+    {
+     "path": "Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/04 - Card 1 - If its.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/04 - Card 1 - If its.jpg",
+     "activity": "Formal fallacy, informal fallacy, or not a fallacy?",
+     "label": "“If it’s sunny, the park is crowded. The park is crowded. Therefore, it’s sunny.”",
+     "bytes": 20853
+    },
+    {
+     "path": "Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/05 - Card 2 - Dont.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/05 - Card 2 - Dont.jpg",
+     "activity": "Formal fallacy, informal fallacy, or not a fallacy?",
+     "label": "“Don’t trust her restaurant review. She’s not even a professional chef.”",
+     "bytes": 20544
+    },
+    {
+     "path": "Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/06 - Card 3 - If it.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/06 - Card 3 - If it.jpg",
+     "activity": "Formal fallacy, informal fallacy, or not a fallacy?",
+     "label": "“If it rains, the ground gets wet. It rained. Therefore, the ground is wet.”",
+     "bytes": 20338
+    },
+    {
+     "path": "Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/07 - Card 4 - Everyone.pdf",
+     "thumb": "thumbs/Week 4/Lesson 1 - Introducing Fallacies/Formal fallacy/07 - Card 4 - Everyone.jpg",
+     "activity": "Formal fallacy, informal fallacy, or not a fallacy?",
+     "label": "“Everyone knows vaccines are safe, so why are you even asking?”",
+     "bytes": 20781
+    }
+   ]
+  },
+  {
+   "page": "w04-2.01b-formal-vs-informal-fallacies.html",
+   "heading": "Week 4 · Lesson 2",
+   "title": "Formal vs. Informal Fallacies",
+   "folder": "Week 4/Lesson 2 - Formal vs. Informal",
+   "combined": {
+    "path": "Week 4/Lesson 2 - Formal vs. Informal/Week 4 Lesson 2 - all cards.pdf",
+    "bytes": 30194
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 2 - Formal vs. Informal/Real support or/01 - Sign - Real support.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - Formal vs. Informal/Real support or/01 - Sign - Real support.jpg",
+     "activity": "Real support or only the feeling of it?",
+     "label": "Real support",
+     "bytes": 20878
+    },
+    {
+     "path": "Week 4/Lesson 2 - Formal vs. Informal/Real support or/02 - Sign - Only feels like.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - Formal vs. Informal/Real support or/02 - Sign - Only feels like.jpg",
+     "activity": "Real support or only the feeling of it?",
+     "label": "Only feels like support",
+     "bytes": 21573
+    },
+    {
+     "path": "Week 4/Lesson 2 - Formal vs. Informal/Real support or/03 - Card 1 - You.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - Formal vs. Informal/Real support or/03 - Card 1 - You.jpg",
+     "activity": "Real support or only the feeling of it?",
+     "label": "“You should join the debate club. It meets after school, and you said you want to get better at speaking.”",
+     "bytes": 22331
+    },
+    {
+     "path": "Week 4/Lesson 2 - Formal vs. Informal/Real support or/04 - Card 2 - Everybody.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - Formal vs. Informal/Real support or/04 - Card 2 - Everybody.jpg",
+     "activity": "Real support or only the feeling of it?",
+     "label": "“Everybody sounds so sure about this, so it must be right.”",
+     "bytes": 20491
+    },
+    {
+     "path": "Week 4/Lesson 2 - Formal vs. Informal/Real support or/05 - Card 3 - The.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - Formal vs. Informal/Real support or/05 - Card 3 - The.jpg",
+     "activity": "Real support or only the feeling of it?",
+     "label": "“The inspection found cracked supports under the bridge, so it should be closed until they are repaired.”",
+     "bytes": 21455
+    },
+    {
+     "path": "Week 4/Lesson 2 - Formal vs. Informal/Real support or/06 - Card 4 - The ad.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - Formal vs. Informal/Real support or/06 - Card 4 - The ad.jpg",
+     "activity": "Real support or only the feeling of it?",
+     "label": "“The ad says it three times: this is the best phone ever. So buy it.”",
+     "bytes": 20839
+    },
+    {
+     "path": "Week 4/Lesson 2 - Formal vs. Informal/Real support or/07 - Card 5 - The.pdf",
+     "thumb": "thumbs/Week 4/Lesson 2 - Formal vs. Informal/Real support or/07 - Card 5 - The.jpg",
+     "activity": "Real support or only the feeling of it?",
+     "label": "“The forecast shows rain starting at noon, so we should move the picnic indoors.”",
+     "bytes": 21102
+    }
+   ]
+  },
+  {
+   "page": "w04-2.02a-relevance.html",
+   "heading": "Week 4 · Lesson 3",
+   "title": "Relevance",
+   "folder": "Week 4/Lesson 3 - Relevance",
+   "combined": {
+    "path": "Week 4/Lesson 3 - Relevance/Week 4 Lesson 3 - all cards.pdf",
+    "bytes": 28853
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 3 - Relevance/Relevant or/01 - Sign - Relevant.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Relevance/Relevant or/01 - Sign - Relevant.jpg",
+     "activity": "Relevant or irrelevant?",
+     "label": "Relevant",
+     "bytes": 19517
+    },
+    {
+     "path": "Week 4/Lesson 3 - Relevance/Relevant or/02 - Sign - Irrelevant.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Relevance/Relevant or/02 - Sign - Irrelevant.jpg",
+     "activity": "Relevant or irrelevant?",
+     "label": "Irrelevant",
+     "bytes": 19521
+    },
+    {
+     "path": "Week 4/Lesson 3 - Relevance/Relevant or/03 - Card 1 - Attendance.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Relevance/Relevant or/03 - Card 1 - Attendance.jpg",
+     "activity": "Relevant or irrelevant?",
+     "label": "“Attendance records show first-period absences are the highest of the day.”",
+     "bytes": 21397
+    },
+    {
+     "path": "Week 4/Lesson 3 - Relevance/Relevant or/04 - Card 2 - The.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Relevance/Relevant or/04 - Card 2 - The.jpg",
+     "activity": "Relevant or irrelevant?",
+     "label": "“The principal drives a red car.”",
+     "bytes": 20505
+    },
+    {
+     "path": "Week 4/Lesson 3 - Relevance/Relevant or/05 - Card 3 - Surveys.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Relevance/Relevant or/05 - Card 3 - Surveys.jpg",
+     "activity": "Relevant or irrelevant?",
+     "label": "“Surveys of our students show most get less sleep on school nights than they report needing.”",
+     "bytes": 21200
+    },
+    {
+     "path": "Week 4/Lesson 3 - Relevance/Relevant or/06 - Card 4 - The.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Relevance/Relevant or/06 - Card 4 - The.jpg",
+     "activity": "Relevant or irrelevant?",
+     "label": "“The superintendent will be upset if we do not change it.”",
+     "bytes": 21077
+    },
+    {
+     "path": "Week 4/Lesson 3 - Relevance/Relevant or/07 - Card 5 - Most.pdf",
+     "thumb": "thumbs/Week 4/Lesson 3 - Relevance/Relevant or/07 - Card 5 - Most.jpg",
+     "activity": "Relevant or irrelevant?",
+     "label": "“Most other schools in the county have not changed their start times.”",
+     "bytes": 20381
+    }
+   ]
+  },
+  {
+   "page": "w04-2.02b-the-ad-hominem-fallacy.html",
+   "heading": "Week 4 · Lesson 4",
+   "title": "The Ad Hominem Fallacy",
+   "folder": "Week 4/Lesson 4 - The Ad Hominem Fallacy",
+   "combined": {
+    "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Week 4 Lesson 4 - all cards.pdf",
+    "bytes": 34733
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/01 - Sign - Abusive.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/01 - Sign - Abusive.jpg",
+     "activity": "Name the form",
+     "label": "Abusive",
+     "bytes": 19064
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/02 - Sign - Circumstantial.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/02 - Sign - Circumstantial.jpg",
+     "activity": "Name the form",
+     "label": "Circumstantial",
+     "bytes": 18897
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/03 - Sign - Tu quoque.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/03 - Sign - Tu quoque.jpg",
+     "activity": "Name the form",
+     "label": "Tu quoque",
+     "bytes": 18829
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/04 - Card 1 - Youre.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/04 - Card 1 - Youre.jpg",
+     "activity": "Name the form",
+     "label": "“You’re just saying the minimum wage should rise because you work a minimum-wage job.”",
+     "bytes": 21248
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/05 - Card 2 - You.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/05 - Card 2 - You.jpg",
+     "activity": "Name the form",
+     "label": "“You lecture me about eating healthy, but I’ve seen your fridge.”",
+     "bytes": 21335
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/06 - Card 3 - Only a.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Name the form/06 - Card 3 - Only a.jpg",
+     "activity": "Name the form",
+     "label": "“Only a moron would think that policy makes sense.”",
+     "bytes": 20201
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/01 - Sign - Abusive.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/01 - Sign - Abusive.jpg",
+     "activity": "Sort each line",
+     "label": "Abusive",
+     "bytes": 18947
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/02 - Sign - Circumstantial.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/02 - Sign - Circumstantial.jpg",
+     "activity": "Sort each line",
+     "label": "Circumstantial",
+     "bytes": 18471
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/03 - Sign - Tu quoque.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/03 - Sign - Tu quoque.jpg",
+     "activity": "Sort each line",
+     "label": "Tu quoque",
+     "bytes": 18697
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/04 - Sign - Not an ad.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/04 - Sign - Not an ad.jpg",
+     "activity": "Sort each line",
+     "label": "Not an ad hominem",
+     "bytes": 18315
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/05 - Card 1 - Shes a.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/05 - Card 1 - Shes a.jpg",
+     "activity": "Sort each line",
+     "label": "“She’s a lawyer, so of course she thinks we need more laws.”",
+     "bytes": 20112
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/06 - Card 2 - Her.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/06 - Card 2 - Her.jpg",
+     "activity": "Sort each line",
+     "label": "“Her proposal asks for new laws but gives no cost estimate, so we cannot tell if it is affordable.”",
+     "bytes": 20735
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/07 - Card 3 - Only a.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/07 - Card 3 - Only a.jpg",
+     "activity": "Sort each line",
+     "label": "“Only a fool trusts a poll like that.”",
+     "bytes": 19945
+    },
+    {
+     "path": "Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/08 - Card 4 - You tell.pdf",
+     "thumb": "thumbs/Week 4/Lesson 4 - The Ad Hominem Fallacy/Sort each line/08 - Card 4 - You tell.jpg",
+     "activity": "Sort each line",
+     "label": "“You tell me to save money, yet you bought a new phone last week.”",
+     "bytes": 20911
+    }
+   ]
+  },
+  {
+   "page": "w04-2.02c-fallacies-of-force-popularity-and-pity.html",
+   "heading": "Week 4 · Lesson 5",
+   "title": "Fallacies of Force, Popularity, and Pity",
+   "folder": "Week 4/Lesson 5 - Fallacies of Force",
+   "combined": {
+    "path": "Week 4/Lesson 5 - Fallacies of Force/Week 4 Lesson 5 - all cards.pdf",
+    "bytes": 31138
+   },
+   "files": [
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/01 - Sign - Appeal to force.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/01 - Sign - Appeal to force.jpg",
+     "activity": "Name the appeal",
+     "label": "Appeal to force",
+     "bytes": 19049
+    },
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/02 - Sign - Appeal to.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/02 - Sign - Appeal to.jpg",
+     "activity": "Name the appeal",
+     "label": "Appeal to popularity",
+     "bytes": 19193
+    },
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/03 - Sign - Appeal to pity.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/03 - Sign - Appeal to pity.jpg",
+     "activity": "Name the appeal",
+     "label": "Appeal to pity",
+     "bytes": 19186
+    },
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/04 - Card 1 - Nine out.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/04 - Card 1 - Nine out.jpg",
+     "activity": "Name the appeal",
+     "label": "“Nine out of ten of my classmates are going to the concert, so it’s going to be great.”",
+     "bytes": 21053
+    },
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/05 - Card 2 - Pass this.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/05 - Card 2 - Pass this.jpg",
+     "activity": "Name the appeal",
+     "label": "“Pass this motion, or we’ll make sure your department’s budget never comes up again.”",
+     "bytes": 21908
+    },
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/06 - Card 3 - Please.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/06 - Card 3 - Please.jpg",
+     "activity": "Name the appeal",
+     "label": "“Please raise my grade. I stayed up all night caring for a sick puppy.”",
+     "bytes": 21217
+    },
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/07 - Card 4 - Millions.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/07 - Card 4 - Millions.jpg",
+     "activity": "Name the appeal",
+     "label": "“Millions of viewers can’t be wrong, so this show is the best on television.”",
+     "bytes": 21282
+    },
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/08 - Card 5 - Id think.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/08 - Card 5 - Id think.jpg",
+     "activity": "Name the appeal",
+     "label": "“I’d think carefully before disagreeing with the committee chair. She remembers who her critics were.”",
+     "bytes": 21131
+    },
+    {
+     "path": "Week 4/Lesson 5 - Fallacies of Force/Name the appeal/09 - Card 6 - You have.pdf",
+     "thumb": "thumbs/Week 4/Lesson 5 - Fallacies of Force/Name the appeal/09 - Card 6 - You have.jpg",
+     "activity": "Name the appeal",
+     "label": "“You have to hire me. I’ve been unemployed for a year and my family is struggling.”",
+     "bytes": 21628
+    }
+   ]
+  },
+  {
+   "page": "w05-2.02d-the-argument-from-ignorance-fallacy.html",
+   "heading": "Week 5 · Lesson 1",
+   "title": "The Argument from Ignorance Fallacy",
+   "folder": "Week 5/Lesson 1 - The Argument from",
+   "combined": {
+    "path": "Week 5/Lesson 1 - The Argument from/Week 5 Lesson 1 - all cards.pdf",
+    "bytes": 31636
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 1 - The Argument from/Argument from/01 - Sign - Argument from.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Argument from/Argument from/01 - Sign - Argument from.jpg",
+     "activity": "Argument from ignorance, or honest uncertainty?",
+     "label": "Argument from ignorance",
+     "bytes": 21330
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Argument from/Argument from/02 - Sign - Honest.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Argument from/Argument from/02 - Sign - Honest.jpg",
+     "activity": "Argument from ignorance, or honest uncertainty?",
+     "label": "Honest uncertainty",
+     "bytes": 21420
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Argument from/Argument from/03 - Card 1 - No one.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Argument from/Argument from/03 - Card 1 - No one.jpg",
+     "activity": "Argument from ignorance, or honest uncertainty?",
+     "label": "“No one has proven this supplement causes harm, so it’s completely safe.”",
+     "bytes": 21163
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Argument from/Argument from/04 - Card 2 - We havent.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Argument from/Argument from/04 - Card 2 - We havent.jpg",
+     "activity": "Argument from ignorance, or honest uncertainty?",
+     "label": "“We haven’t gathered enough evidence yet to say whether this policy will work.”",
+     "bytes": 21182
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Argument from/Argument from/05 - Card 3 - You cant.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Argument from/Argument from/05 - Card 3 - You cant.jpg",
+     "activity": "Argument from ignorance, or honest uncertainty?",
+     "label": "“You can’t prove ghosts don’t exist, so they must be real.”",
+     "bytes": 22155
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Argument from/Argument from/06 - Card 4 - Scientists.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Argument from/Argument from/06 - Card 4 - Scientists.jpg",
+     "activity": "Argument from ignorance, or honest uncertainty?",
+     "label": "“Scientists are still testing this hypothesis, so we don’t yet know if it’s true.”",
+     "bytes": 21305
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Argument from/Argument from/07 - Card 5 - No one.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Argument from/Argument from/07 - Card 5 - No one.jpg",
+     "activity": "Argument from ignorance, or honest uncertainty?",
+     "label": "“No one has proven this exercise plan won’t work, so I’ll assume it will.”",
+     "bytes": 21643
+    },
+    {
+     "path": "Week 5/Lesson 1 - The Argument from/Argument from/08 - Card 6 - Nobody.pdf",
+     "thumb": "thumbs/Week 5/Lesson 1 - The Argument from/Argument from/08 - Card 6 - Nobody.jpg",
+     "activity": "Argument from ignorance, or honest uncertainty?",
+     "label": "“Nobody has proven this app is unsafe, and nobody has proven it is safe, so I’ll wait for a review.”",
+     "bytes": 22187
+    }
+   ]
+  },
+  {
+   "page": "w05-2.02e-straw-man-and-red-herring-fallacies.html",
+   "heading": "Week 5 · Lesson 2",
+   "title": "The Straw Man and Red Herring Fallacies",
+   "folder": "Week 5/Lesson 2 - The Straw Man and Red",
+   "combined": {
+    "path": "Week 5/Lesson 2 - The Straw Man and Red/Week 5 Lesson 2 - all cards.pdf",
+    "bytes": 31083
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/01 - Sign - Straw man.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/01 - Sign - Straw man.jpg",
+     "activity": "Straw man or red herring?",
+     "label": "Straw man",
+     "bytes": 20357
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/02 - Sign - Red herring.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/02 - Sign - Red herring.jpg",
+     "activity": "Straw man or red herring?",
+     "label": "Red herring",
+     "bytes": 19837
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/03 - Card 1 - I think.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/03 - Card 1 - I think.jpg",
+     "activity": "Straw man or red herring?",
+     "label": "“I think we should add a bike lane on Main Street.” Reply: “So you want to make it impossible for anyone to drive downtown ever again?”",
+     "bytes": 22748
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/04 - Card 2 - This.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/04 - Card 2 - This.jpg",
+     "activity": "Straw man or red herring?",
+     "label": "“This laptop has terrible battery life.” Reply: “Well, at least this company didn’t lay off half its staff last year like its competitor did.”",
+     "bytes": 21411
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/05 - Card 3 - Seniors.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/05 - Card 3 - Seniors.jpg",
+     "activity": "Straw man or red herring?",
+     "label": "“Seniors should be allowed to leave campus for lunch.” Reply: “So you think school rules mean nothing and everyone should do whatever they want?”",
+     "bytes": 22351
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/06 - Card 4 - The.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/06 - Card 4 - The.jpg",
+     "activity": "Straw man or red herring?",
+     "label": "“The cafeteria should label allergens.” Reply: “Speaking of food, did you see how long the pizza line was today?”",
+     "bytes": 22591
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/07 - Card 5 - Lets.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/07 - Card 5 - Lets.jpg",
+     "activity": "Straw man or red herring?",
+     "label": "“Let’s shorten the school day by fifteen minutes.” Reply: “Oh, so you want students to learn nothing at all?”",
+     "bytes": 21899
+    },
+    {
+     "path": "Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/08 - Card 6 - Our teams.pdf",
+     "thumb": "thumbs/Week 5/Lesson 2 - The Straw Man and Red/Straw man or red/08 - Card 6 - Our teams.jpg",
+     "activity": "Straw man or red herring?",
+     "label": "“Our team’s defense needs work.” Reply: “Our rivals’ coach was fined for yelling at referees last season.”",
+     "bytes": 21411
+    }
+   ]
+  },
+  {
+   "page": "w05-2.03a-univocity.html",
+   "heading": "Week 5 · Lesson 3",
+   "title": "Univocity",
+   "folder": "Week 5/Lesson 3 - Univocity",
+   "combined": {
+    "path": "Week 5/Lesson 3 - Univocity/Week 5 Lesson 3 - all cards.pdf",
+    "bytes": 29641
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 3 - Univocity/Univocal, or does/01 - Sign - Univocal.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Univocity/Univocal, or does/01 - Sign - Univocal.jpg",
+     "activity": "Univocal, or does the meaning shift?",
+     "label": "Univocal",
+     "bytes": 21866
+    },
+    {
+     "path": "Week 5/Lesson 3 - Univocity/Univocal, or does/02 - Sign - Shifts meaning.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Univocity/Univocal, or does/02 - Sign - Shifts meaning.jpg",
+     "activity": "Univocal, or does the meaning shift?",
+     "label": "Shifts meaning",
+     "bytes": 21697
+    },
+    {
+     "path": "Week 5/Lesson 3 - Univocity/Univocal, or does/03 - Card 1 - Trees.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Univocity/Univocal, or does/03 - Card 1 - Trees.jpg",
+     "activity": "Univocal, or does the meaning shift?",
+     "label": "Trees have bark. My dog has a loud bark. Therefore, my dog has something in common with trees.",
+     "bytes": 21434
+    },
+    {
+     "path": "Week 5/Lesson 3 - Univocity/Univocal, or does/04 - Card 2 - All.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Univocity/Univocal, or does/04 - Card 2 - All.jpg",
+     "activity": "Univocal, or does the meaning shift?",
+     "label": "All whales are mammals. All mammals are warm-blooded. Therefore, all whales are warm-blooded.",
+     "bytes": 20502
+    },
+    {
+     "path": "Week 5/Lesson 3 - Univocity/Univocal, or does/05 - Card 3 - The.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Univocity/Univocal, or does/05 - Card 3 - The.jpg",
+     "activity": "Univocal, or does the meaning shift?",
+     "label": "The suitcase is light. Light travels faster than sound. Therefore, the suitcase travels faster than sound.",
+     "bytes": 19621
+    },
+    {
+     "path": "Week 5/Lesson 3 - Univocity/Univocal, or does/06 - Card 4 - All.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Univocity/Univocal, or does/06 - Card 4 - All.jpg",
+     "activity": "Univocal, or does the meaning shift?",
+     "label": "All triangles have three sides. This shape is a triangle. Therefore, this shape has three sides.",
+     "bytes": 20241
+    },
+    {
+     "path": "Week 5/Lesson 3 - Univocity/Univocal, or does/07 - Card 5 - A good.pdf",
+     "thumb": "thumbs/Week 5/Lesson 3 - Univocity/Univocal, or does/07 - Card 5 - A good.jpg",
+     "activity": "Univocal, or does the meaning shift?",
+     "label": "A good pitcher throws strikes. The jug on the table is a pitcher. Therefore, the jug throws strikes.",
+     "bytes": 20798
+    }
+   ]
+  },
+  {
+   "page": "w05-2.03b-equivocation-and-amphiboly.html",
+   "heading": "Week 5 · Lesson 4",
+   "title": "The Fallacies of Equivocation and Amphiboly",
+   "folder": "Week 5/Lesson 4 - The Fallacies of",
+   "combined": {
+    "path": "Week 5/Lesson 4 - The Fallacies of/Week 5 Lesson 4 - all cards.pdf",
+    "bytes": 31433
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 4 - The Fallacies of/Equivocation or/01 - Sign - Equivocation.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - The Fallacies of/Equivocation or/01 - Sign - Equivocation.jpg",
+     "activity": "Equivocation or amphiboly?",
+     "label": "Equivocation",
+     "bytes": 22074
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Fallacies of/Equivocation or/02 - Sign - Amphiboly.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - The Fallacies of/Equivocation or/02 - Sign - Amphiboly.jpg",
+     "activity": "Equivocation or amphiboly?",
+     "label": "Amphiboly",
+     "bytes": 22635
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Fallacies of/Equivocation or/03 - Card 1 - Ice cream.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - The Fallacies of/Equivocation or/03 - Card 1 - Ice cream.jpg",
+     "activity": "Equivocation or amphiboly?",
+     "label": "Ice cream is cool. Cool people are popular. So ice cream is popular.",
+     "bytes": 19538
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Fallacies of/Equivocation or/04 - Card 2 - Wanted a.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - The Fallacies of/Equivocation or/04 - Card 2 - Wanted a.jpg",
+     "activity": "Equivocation or amphiboly?",
+     "label": "Wanted: a desk for a student with three drawers.",
+     "bytes": 19722
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Fallacies of/Equivocation or/05 - Card 3 - A cell is.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - The Fallacies of/Equivocation or/05 - Card 3 - A cell is.jpg",
+     "activity": "Equivocation or amphiboly?",
+     "label": "A cell is the basic unit of life. Prisoners live in a cell. So prisoners live in the basic unit of life.",
+     "bytes": 20746
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Fallacies of/Equivocation or/06 - Card 4 - The mayor.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - The Fallacies of/Equivocation or/06 - Card 4 - The mayor.jpg",
+     "activity": "Equivocation or amphiboly?",
+     "label": "The mayor told the reporter that he was wrong.",
+     "bytes": 20301
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Fallacies of/Equivocation or/07 - Card 5 - Every.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - The Fallacies of/Equivocation or/07 - Card 5 - Every.jpg",
+     "activity": "Equivocation or amphiboly?",
+     "label": "Every mouse is a rodent. The device on my desk is a mouse. So the device is a rodent.",
+     "bytes": 19877
+    },
+    {
+     "path": "Week 5/Lesson 4 - The Fallacies of/Equivocation or/08 - Card 6 - Flying.pdf",
+     "thumb": "thumbs/Week 5/Lesson 4 - The Fallacies of/Equivocation or/08 - Card 6 - Flying.jpg",
+     "activity": "Equivocation or amphiboly?",
+     "label": "Flying planes can be dangerous.",
+     "bytes": 19828
+    }
+   ]
+  },
+  {
+   "page": "w05-2.03c-composition-and-division.html",
+   "heading": "Week 5 · Lesson 5",
+   "title": "The Fallacies of Composition and Division",
+   "folder": "Week 5/Lesson 5 - The Fallacies of",
+   "combined": {
+    "path": "Week 5/Lesson 5 - The Fallacies of/Week 5 Lesson 5 - all cards.pdf",
+    "bytes": 31852
+   },
+   "files": [
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/01 - Sign - Fallacy of.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/01 - Sign - Fallacy of.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "Fallacy of composition",
+     "bytes": 21458
+    },
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/02 - Sign - Fallacy of.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/02 - Sign - Fallacy of.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "Fallacy of division",
+     "bytes": 21329
+    },
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/03 - Sign - Not a fallacy.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/03 - Sign - Not a fallacy.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "Not a fallacy",
+     "bytes": 20788
+    },
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/04 - Card 1 - Every.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/04 - Card 1 - Every.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "Every brick in this wall weighs 4 lbs. Therefore, the wall weighs 4 lbs.",
+     "bytes": 21516
+    },
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/05 - Card 2 - This.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/05 - Card 2 - This.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "This choir sounds amazing together. Therefore, each individual singer must have an amazing solo voice.",
+     "bytes": 20102
+    },
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/06 - Card 3 - This car.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/06 - Card 3 - This car.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "This car weighs 3,000 lbs. Its parts, weighed individually and added together, total 3,000 lbs.",
+     "bytes": 21742
+    },
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/07 - Card 4 - This.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/07 - Card 4 - This.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "This orchestra is over a hundred years old. So every musician in it must be over a hundred years old.",
+     "bytes": 20047
+    },
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/08 - Card 5 - Each.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/08 - Card 5 - Each.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "Each ingredient in this soup is delicious by itself. So the soup must be delicious.",
+     "bytes": 20260
+    },
+    {
+     "path": "Week 5/Lesson 5 - The Fallacies of/Composition/09 - Card 6 - Each of.pdf",
+     "thumb": "thumbs/Week 5/Lesson 5 - The Fallacies of/Composition/09 - Card 6 - Each of.jpg",
+     "activity": "Composition, division, or neither?",
+     "label": "Each of the five boxes weighs 10 lbs. So together the five boxes weigh 50 lbs.",
+     "bytes": 21140
+    }
+   ]
+  },
+  {
+   "page": "w06-2.04a-warrant.html",
+   "heading": "Week 6 · Lesson 1",
+   "title": "Warrant",
+   "folder": "Week 6/Lesson 1 - Warrant",
+   "combined": {
+    "path": "Week 6/Lesson 1 - Warrant/Week 6 Lesson 1 - all cards.pdf",
+    "bytes": 38812
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Find the repeated/01 - Card 1 - Of course.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Find the repeated/01 - Card 1 - Of course.jpg",
+     "activity": "Find the repeated claim",
+     "label": "Of course democracy is the best system",
+     "bytes": 19383
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Find the repeated/02 - Card 2 - democratic.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Find the repeated/02 - Card 2 - democratic.jpg",
+     "activity": "Find the repeated claim",
+     "label": "democratic government is clearly superior",
+     "bytes": 19607
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Match the failure/01 - Sign - Begging the.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Match the failure/01 - Sign - Begging the.jpg",
+     "activity": "Match the failure to the fallacy",
+     "label": "Begging the Question",
+     "bytes": 20443
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Match the failure/02 - Sign - Complex Question.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Match the failure/02 - Sign - Complex Question.jpg",
+     "activity": "Match the failure to the fallacy",
+     "label": "Complex Question",
+     "bytes": 21088
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Match the failure/03 - Sign - False Cause.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Match the failure/03 - Sign - False Cause.jpg",
+     "activity": "Match the failure to the fallacy",
+     "label": "False Cause / False Dilemma",
+     "bytes": 20415
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Match the failure/04 - Sign - Unreliable.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Match the failure/04 - Sign - Unreliable.jpg",
+     "activity": "Match the failure to the fallacy",
+     "label": "Unreliable Authority",
+     "bytes": 20711
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Match the failure/05 - Card 1 - The.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Match the failure/05 - Card 1 - The.jpg",
+     "activity": "Match the failure to the fallacy",
+     "label": "The premise is the conclusion in disguise.",
+     "bytes": 19180
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Match the failure/06 - Card 2 - A hidden.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Match the failure/06 - Card 2 - A hidden.jpg",
+     "activity": "Match the failure to the fallacy",
+     "label": "A hidden assumption is smuggled in as part of the setup.",
+     "bytes": 19484
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Match the failure/07 - Card 3 - The.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Match the failure/07 - Card 3 - The.jpg",
+     "activity": "Match the failure to the fallacy",
+     "label": "The premises oversimplify or force a false choice.",
+     "bytes": 20634
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Match the failure/08 - Card 4 - The.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Match the failure/08 - Card 4 - The.jpg",
+     "activity": "Match the failure to the fallacy",
+     "label": "The source of the premise cannot support the conclusion.",
+     "bytes": 19480
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Warranted or/01 - Sign - Warranted.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Warranted or/01 - Sign - Warranted.jpg",
+     "activity": "Warranted or unwarranted premise?",
+     "label": "Warranted premise",
+     "bytes": 20368
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Warranted or/02 - Sign - Unwarranted.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Warranted or/02 - Sign - Unwarranted.jpg",
+     "activity": "Warranted or unwarranted premise?",
+     "label": "Unwarranted premise",
+     "bytes": 20881
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Warranted or/03 - Card 1 - The pool.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Warranted or/03 - Card 1 - The pool.jpg",
+     "activity": "Warranted or unwarranted premise?",
+     "label": "“The pool should stay open late, because staying open late is what the community needs.”",
+     "bytes": 21109
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Warranted or/04 - Card 2 - The.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Warranted or/04 - Card 2 - The.jpg",
+     "activity": "Warranted or unwarranted premise?",
+     "label": "“The library should buy more audiobooks, because audiobook checkouts doubled this year.”",
+     "bytes": 20473
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Warranted or/05 - Card 3 - Zoos are.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Warranted or/05 - Card 3 - Zoos are.jpg",
+     "activity": "Warranted or unwarranted premise?",
+     "label": "“Zoos are cruel, because keeping animals in zoos is a form of mistreatment.”",
+     "bytes": 21232
+    },
+    {
+     "path": "Week 6/Lesson 1 - Warrant/Warranted or/06 - Card 4 - The.pdf",
+     "thumb": "thumbs/Week 6/Lesson 1 - Warrant/Warranted or/06 - Card 4 - The.jpg",
+     "activity": "Warranted or unwarranted premise?",
+     "label": "“The bridge needs repair, because inspectors found cracks in two support beams.”",
+     "bytes": 20808
+    }
+   ]
+  },
+  {
+   "page": "w06-2.04b-begging-the-question-and-complex-question.html",
+   "heading": "Week 6 · Lesson 2",
+   "title": "Begging the Question and Complex Question",
+   "folder": "Week 6/Lesson 2 - Begging the Question",
+   "combined": {
+    "path": "Week 6/Lesson 2 - Begging the Question/Week 6 Lesson 2 - all cards.pdf",
+    "bytes": 31711
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 2 - Begging the Question/Find the repeated/01 - Card 1 - Honda.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Begging the Question/Find the repeated/01 - Card 1 - Honda.jpg",
+     "activity": "Find the repeated claim",
+     "label": "Honda makes the best cars",
+     "bytes": 18659
+    },
+    {
+     "path": "Week 6/Lesson 2 - Begging the Question/Find the repeated/02 - Card 2 - no other.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Begging the Question/Find the repeated/02 - Card 2 - no other.jpg",
+     "activity": "Find the repeated claim",
+     "label": "no other company builds cars as good as Honda does",
+     "bytes": 19460
+    },
+    {
+     "path": "Week 6/Lesson 2 - Begging the Question/Begging the/01 - Sign - Begging the.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Begging the Question/Begging the/01 - Sign - Begging the.jpg",
+     "activity": "Begging the question, or complex question?",
+     "label": "Begging the Question",
+     "bytes": 21436
+    },
+    {
+     "path": "Week 6/Lesson 2 - Begging the Question/Begging the/02 - Sign - Complex Question.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Begging the Question/Begging the/02 - Sign - Complex Question.jpg",
+     "activity": "Begging the question, or complex question?",
+     "label": "Complex Question",
+     "bytes": 22423
+    },
+    {
+     "path": "Week 6/Lesson 2 - Begging the Question/Begging the/03 - Card 1 - Why do.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Begging the Question/Begging the/03 - Card 1 - Why do.jpg",
+     "activity": "Begging the question, or complex question?",
+     "label": "“Why do you always show up late?”",
+     "bytes": 20855
+    },
+    {
+     "path": "Week 6/Lesson 2 - Begging the Question/Begging the/04 - Card 2 - Freedom.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Begging the Question/Begging the/04 - Card 2 - Freedom.jpg",
+     "activity": "Begging the question, or complex question?",
+     "label": "“Freedom of speech is good, because people should be free to speak.”",
+     "bytes": 20192
+    },
+    {
+     "path": "Week 6/Lesson 2 - Begging the Question/Begging the/05 - Card 3 - Are you.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Begging the Question/Begging the/05 - Card 3 - Are you.jpg",
+     "activity": "Begging the question, or complex question?",
+     "label": "“Are you finally going to admit you were wrong?”",
+     "bytes": 20952
+    },
+    {
+     "path": "Week 6/Lesson 2 - Begging the Question/Begging the/06 - Card 4 - We should.pdf",
+     "thumb": "thumbs/Week 6/Lesson 2 - Begging the Question/Begging the/06 - Card 4 - We should.jpg",
+     "activity": "Begging the question, or complex question?",
+     "label": "“We should trust this diet plan, because it’s the healthiest way to eat.”",
+     "bytes": 20964
+    }
+   ]
+  },
+  {
+   "page": "w06-2.04c-false-cause-and-false-dilemma.html",
+   "heading": "Week 6 · Lesson 3",
+   "title": "False Cause and False Dilemma",
+   "folder": "Week 6/Lesson 3 - False Cause and False",
+   "combined": {
+    "path": "Week 6/Lesson 3 - False Cause and False/Week 6 Lesson 3 - all cards.pdf",
+    "bytes": 28546
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 3 - False Cause and False/Test a cause, then/01 - Sign - False Cause.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - False Cause and False/Test a cause, then/01 - Sign - False Cause.jpg",
+     "activity": "Test a cause, then name the fallacy",
+     "label": "False Cause",
+     "bytes": 19776
+    },
+    {
+     "path": "Week 6/Lesson 3 - False Cause and False/Test a cause, then/02 - Sign - False Dilemma.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - False Cause and False/Test a cause, then/02 - Sign - False Dilemma.jpg",
+     "activity": "Test a cause, then name the fallacy",
+     "label": "False Dilemma",
+     "bytes": 20075
+    },
+    {
+     "path": "Week 6/Lesson 3 - False Cause and False/Test a cause, then/03 - Card 1 - Ever.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - False Cause and False/Test a cause, then/03 - Card 1 - Ever.jpg",
+     "activity": "Test a cause, then name the fallacy",
+     "label": "“Ever since the new coach arrived, the team has been losing. He must be the reason.”",
+     "bytes": 21077
+    },
+    {
+     "path": "Week 6/Lesson 3 - False Cause and False/Test a cause, then/04 - Card 2 - Either.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - False Cause and False/Test a cause, then/04 - Card 2 - Either.jpg",
+     "activity": "Test a cause, then name the fallacy",
+     "label": "“Either you go to college, or you’ll never succeed in life.”",
+     "bytes": 21056
+    },
+    {
+     "path": "Week 6/Lesson 3 - False Cause and False/Test a cause, then/05 - Card 3 - Ever.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - False Cause and False/Test a cause, then/05 - Card 3 - Ever.jpg",
+     "activity": "Test a cause, then name the fallacy",
+     "label": "“Ever since Marcus switched to a new brand of shoes, his running times have gotten worse. The shoes must be slowing him down.”",
+     "bytes": 21853
+    },
+    {
+     "path": "Week 6/Lesson 3 - False Cause and False/Test a cause, then/06 - Card 4 - You can.pdf",
+     "thumb": "thumbs/Week 6/Lesson 3 - False Cause and False/Test a cause, then/06 - Card 4 - You can.jpg",
+     "activity": "Test a cause, then name the fallacy",
+     "label": "“You can either memorize every date in the chapter or fail the test.”",
+     "bytes": 21305
+    }
+   ]
+  },
+  {
+   "page": "w06-2.04d-appealing-to-an-unreliable-authority.html",
+   "heading": "Week 6 · Lesson 4",
+   "title": "Appealing to an Unreliable Authority",
+   "folder": "Week 6/Lesson 4 - Appealing to an",
+   "combined": {
+    "path": "Week 6/Lesson 4 - Appealing to an/Week 6 Lesson 4 - all cards.pdf",
+    "bytes": 31558
+   },
+   "files": [
+    {
+     "path": "Week 6/Lesson 4 - Appealing to an/Reliable authority/01 - Sign - Legitimate.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Appealing to an/Reliable authority/01 - Sign - Legitimate.jpg",
+     "activity": "Reliable authority, or fallacy?",
+     "label": "Legitimate appeal to authority",
+     "bytes": 21306
+    },
+    {
+     "path": "Week 6/Lesson 4 - Appealing to an/Reliable authority/02 - Sign - Fallacy of.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Appealing to an/Reliable authority/02 - Sign - Fallacy of.jpg",
+     "activity": "Reliable authority, or fallacy?",
+     "label": "Fallacy of unreliable authority",
+     "bytes": 21524
+    },
+    {
+     "path": "Week 6/Lesson 4 - Appealing to an/Reliable authority/03 - Card 1 - This.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Appealing to an/Reliable authority/03 - Card 1 - This.jpg",
+     "activity": "Reliable authority, or fallacy?",
+     "label": "“This paint is toxic. A licensed toxicologist tested it and confirmed the chemical levels.”",
+     "bytes": 20790
+    },
+    {
+     "path": "Week 6/Lesson 4 - Appealing to an/Reliable authority/04 - Card 2 - You.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Appealing to an/Reliable authority/04 - Card 2 - You.jpg",
+     "activity": "Reliable authority, or fallacy?",
+     "label": "“You should invest in this stock. My favorite actor recommended it on his podcast.”",
+     "bytes": 21262
+    },
+    {
+     "path": "Week 6/Lesson 4 - Appealing to an/Reliable authority/05 - Card 3 - This.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Appealing to an/Reliable authority/05 - Card 3 - This.jpg",
+     "activity": "Reliable authority, or fallacy?",
+     "label": "“This bridge is structurally sound. The engineer who designed it says so, and independent inspectors agree.”",
+     "bytes": 21347
+    },
+    {
+     "path": "Week 6/Lesson 4 - Appealing to an/Reliable authority/06 - Card 4 - This.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Appealing to an/Reliable authority/06 - Card 4 - This.jpg",
+     "activity": "Reliable authority, or fallacy?",
+     "label": "“This supplement cures anxiety. A popular fitness influencer swears by it.”",
+     "bytes": 21477
+    },
+    {
+     "path": "Week 6/Lesson 4 - Appealing to an/Reliable authority/07 - Card 5 - The citys.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Appealing to an/Reliable authority/07 - Card 5 - The citys.jpg",
+     "activity": "Reliable authority, or fallacy?",
+     "label": "“The city’s water is safe to drink. A certified lab tested samples from every district and published the results.”",
+     "bytes": 21826
+    },
+    {
+     "path": "Week 6/Lesson 4 - Appealing to an/Reliable authority/08 - Card 6 - This.pdf",
+     "thumb": "thumbs/Week 6/Lesson 4 - Appealing to an/Reliable authority/08 - Card 6 - This.jpg",
+     "activity": "Reliable authority, or fallacy?",
+     "label": "“This laptop is the fastest available. A well-known singer says she uses it on tour.”",
+     "bytes": 21406
+    }
+   ]
+  },
+  {
+   "page": "w07-2.05a-fallacies-in-advertising-and-political-speech.html",
+   "heading": "Week 7 · Lesson 1",
+   "title": "Fallacies in Advertising and Political Speech",
+   "folder": "Week 7/Lesson 1 - Fallacies in",
+   "combined": {
+    "path": "Week 7/Lesson 1 - Fallacies in/Week 7 Lesson 1 - all cards.pdf",
+    "bytes": 44434
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the/01 - Sign - False dilemma.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the/01 - Sign - False dilemma.jpg",
+     "activity": "Name the advertising fallacy",
+     "label": "False dilemma",
+     "bytes": 20482
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the/02 - Sign - Appeal to.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the/02 - Sign - Appeal to.jpg",
+     "activity": "Name the advertising fallacy",
+     "label": "Appeal to popularity",
+     "bytes": 21281
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the/03 - Card 1 - Either.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the/03 - Card 1 - Either.jpg",
+     "activity": "Name the advertising fallacy",
+     "label": "“Either you get the Maple Bank card, or you’ll be stuck paying fees forever.”",
+     "bytes": 22020
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the/04 - Card 2 - Over ten.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the/04 - Card 2 - Over ten.jpg",
+     "activity": "Name the advertising fallacy",
+     "label": "“Over ten million downloads. Join the crowd.”",
+     "bytes": 20260
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the/05 - Card 3 - Bring.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the/05 - Card 3 - Bring.jpg",
+     "activity": "Name the advertising fallacy",
+     "label": "“Bring home Orchard Juice, or watch your kids drink sugary water.”",
+     "bytes": 20960
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the/06 - Card 4 - Everyone.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the/06 - Card 4 - Everyone.jpg",
+     "activity": "Name the advertising fallacy",
+     "label": "“Everyone at school is wearing Stridewell. Why aren’t you?”",
+     "bytes": 20871
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the political/01 - Sign - Ad hominem.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the political/01 - Sign - Ad hominem.jpg",
+     "activity": "Name the political fallacy",
+     "label": "Ad hominem",
+     "bytes": 19490
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the political/02 - Sign - Straw man.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the political/02 - Sign - Straw man.jpg",
+     "activity": "Name the political fallacy",
+     "label": "Straw man",
+     "bytes": 20010
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the political/03 - Card 1 - Why take.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the political/03 - Card 1 - Why take.jpg",
+     "activity": "Name the political fallacy",
+     "label": "“Why take Mayor Pruitt’s zoning plan seriously? He once lost a lawsuit over a fence.”",
+     "bytes": 22139
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the political/04 - Card 2 - She wants.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the political/04 - Card 2 - She wants.jpg",
+     "activity": "Name the political fallacy",
+     "label": "“She wants to add a crosswalk near the school? So she thinks every driver is reckless.”",
+     "bytes": 20732
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the political/05 - Card 3 - You want.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the political/05 - Card 3 - You want.jpg",
+     "activity": "Name the political fallacy",
+     "label": "“You want longer library hours? So you think nothing else in this town needs money.”",
+     "bytes": 21331
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the political/06 - Card 4 - Candidate.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the political/06 - Card 4 - Candidate.jpg",
+     "activity": "Name the political fallacy",
+     "label": "“Candidate Vale can’t speak for farmers. He can’t even keep his own garden alive.”",
+     "bytes": 20860
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/01 - Sign - False dilemma.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/01 - Sign - False dilemma.jpg",
+     "activity": "Name the fallacy",
+     "label": "False dilemma",
+     "bytes": 18905
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/02 - Sign - Appeal to.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/02 - Sign - Appeal to.jpg",
+     "activity": "Name the fallacy",
+     "label": "Appeal to popularity",
+     "bytes": 19717
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/03 - Sign - Ad hominem.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/03 - Sign - Ad hominem.jpg",
+     "activity": "Name the fallacy",
+     "label": "Ad hominem",
+     "bytes": 18738
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/04 - Sign - Straw man.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/04 - Sign - Straw man.jpg",
+     "activity": "Name the fallacy",
+     "label": "Straw man",
+     "bytes": 19233
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/05 - Card 1 - Studies.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/05 - Card 1 - Studies.jpg",
+     "activity": "Name the fallacy",
+     "label": "“Studies of this laundry soap are mixed, but five million households can’t be wrong.”",
+     "bytes": 21925
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/06 - Card 2 - Either.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/06 - Card 2 - Either.jpg",
+     "activity": "Name the fallacy",
+     "label": "“Either you elect Ms. Okafor to the school board, or our schools will fall apart.”",
+     "bytes": 22090
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/07 - Card 3 - Why.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/07 - Card 3 - Why.jpg",
+     "activity": "Name the fallacy",
+     "label": "“Why believe Treasurer Boyd’s budget numbers? He can’t even keep his tie straight.”",
+     "bytes": 21948
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/08 - Card 4 - Senator.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/08 - Card 4 - Senator.jpg",
+     "activity": "Name the fallacy",
+     "label": "“Senator Marsh says we should audit road spending. He obviously wants to stop all road repairs.”",
+     "bytes": 21602
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/09 - Card 5 - Our.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/09 - Card 5 - Our.jpg",
+     "activity": "Name the fallacy",
+     "label": "“Our customers voted us number one, so ours is the best vacuum on the market.”",
+     "bytes": 20032
+    },
+    {
+     "path": "Week 7/Lesson 1 - Fallacies in/Name the fallacy/10 - Card 6 - Switch to.pdf",
+     "thumb": "thumbs/Week 7/Lesson 1 - Fallacies in/Name the fallacy/10 - Card 6 - Switch to.jpg",
+     "activity": "Name the fallacy",
+     "label": "“Switch to SolarNest panels now, or keep paying a fortune to the power company forever.”",
+     "bytes": 21383
+    }
+   ]
+  },
+  {
+   "page": "w07-2.05b-fallacies-in-online-and-social-media-contexts.html",
+   "heading": "Week 7 · Lesson 2",
+   "title": "Fallacies in Online and Social Media Contexts",
+   "folder": "Week 7/Lesson 2 - Fallacies in Online and",
+   "combined": {
+    "path": "Week 7/Lesson 2 - Fallacies in Online and/Week 7 Lesson 2 - all cards.pdf",
+    "bytes": 38389
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/01 - Sign - Argument from.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/01 - Sign - Argument from.jpg",
+     "activity": "Name the fallacy",
+     "label": "Argument from ignorance",
+     "bytes": 19095
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/02 - Sign - Straw man.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/02 - Sign - Straw man.jpg",
+     "activity": "Name the fallacy",
+     "label": "Straw man",
+     "bytes": 19295
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/03 - Sign - Unreliable.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/03 - Sign - Unreliable.jpg",
+     "activity": "Name the fallacy",
+     "label": "Unreliable authority",
+     "bytes": 20051
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/04 - Card 1 - Nobody.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/04 - Card 1 - Nobody.jpg",
+     "activity": "Name the fallacy",
+     "label": "“Nobody has shown this cereal isn’t full of chemicals, so it must be.”",
+     "bytes": 21482
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/05 - Card 2 - A gamer.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/05 - Card 2 - A gamer.jpg",
+     "activity": "Name the fallacy",
+     "label": "“A gamer with a million followers says tap water is poison, so I bought a filter.”",
+     "bytes": 21463
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/06 - Card 3 - You like.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/06 - Card 3 - You like.jpg",
+     "activity": "Name the fallacy",
+     "label": "“You like quiet study halls? So you think students should never talk to each other.”",
+     "bytes": 21401
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/07 - Card 4 - No one.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/07 - Card 4 - No one.jpg",
+     "activity": "Name the fallacy",
+     "label": "“No one has proven the new park wasn’t built on a toxic site, so it was.”",
+     "bytes": 21946
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/08 - Card 5 - A.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the fallacy/08 - Card 5 - A.jpg",
+     "activity": "Name the fallacy",
+     "label": "“A comedian I follow says this diet fixes everything, so I’m switching.”",
+     "bytes": 21571
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the online/01 - Sign - Hasty.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the online/01 - Sign - Hasty.jpg",
+     "activity": "Name the online fallacy",
+     "label": "Hasty generalization",
+     "bytes": 20181
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the online/02 - Sign - Argument from.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the online/02 - Sign - Argument from.jpg",
+     "activity": "Name the online fallacy",
+     "label": "Argument from ignorance",
+     "bytes": 19599
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the online/03 - Sign - Straw man.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the online/03 - Sign - Straw man.jpg",
+     "activity": "Name the online fallacy",
+     "label": "Straw man",
+     "bytes": 19810
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the online/04 - Sign - Appeal to.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the online/04 - Sign - Appeal to.jpg",
+     "activity": "Name the online fallacy",
+     "label": "Appeal to unreliable authority",
+     "bytes": 20658
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the online/05 - Card 1 - You think.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the online/05 - Card 1 - You think.jpg",
+     "activity": "Name the online fallacy",
+     "label": "“You think we should recycle more? So you want to ban all plastic overnight?”",
+     "bytes": 21783
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the online/06 - Card 2 - I got cut.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the online/06 - Card 2 - I got cut.jpg",
+     "activity": "Name the online fallacy",
+     "label": "“I got cut off by two drivers with out-of-state plates today. Drivers from out of state are terrible.”",
+     "bytes": 21548
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the online/07 - Card 3 - This.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the online/07 - Card 3 - This.jpg",
+     "activity": "Name the online fallacy",
+     "label": "“This wellness blogger says cold showers cure the flu, so I’m trying it.”",
+     "bytes": 21678
+    },
+    {
+     "path": "Week 7/Lesson 2 - Fallacies in Online and/Name the online/08 - Card 4 - No one.pdf",
+     "thumb": "thumbs/Week 7/Lesson 2 - Fallacies in Online and/Name the online/08 - Card 4 - No one.jpg",
+     "activity": "Name the online fallacy",
+     "label": "“No one has proven this app isn’t spying on us, so it definitely is.”",
+     "bytes": 20948
+    }
+   ]
+  },
+  {
+   "page": "w07-2.05c-intellectual-virtues-and-habits-of-strong-thinkers.html",
+   "heading": "Week 7 · Lesson 3",
+   "title": "Intellectual Virtues and Habits of Strong Thinkers",
+   "folder": "Week 7/Lesson 3 - Intellectual Virtues",
+   "combined": {
+    "path": "Week 7/Lesson 3 - Intellectual Virtues/Week 7 Lesson 3 - all cards.pdf",
+    "bytes": 33746
+   },
+   "files": [
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/01 - Sign - Love of truth.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/01 - Sign - Love of truth.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Love of truth",
+     "bytes": 19381
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/02 - Sign - Humility.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/02 - Sign - Humility.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Humility",
+     "bytes": 19373
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/03 - Sign - Courage.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/03 - Sign - Courage.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Courage",
+     "bytes": 18798
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/04 - Sign - Fair-mindedness.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/04 - Sign - Fair-mindedness.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Fair-mindedness",
+     "bytes": 19195
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/05 - Sign - Patience.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/05 - Sign - Patience.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Patience",
+     "bytes": 19042
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/06 - Card 1 - Jo.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/06 - Card 1 - Jo.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Jo rereads the whole chart twice before answering, even though the timer is running down and others are already done.",
+     "bytes": 21265
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/07 - Card 2 - Ana says.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/07 - Card 2 - Ana says.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Ana says, “I’m not sure I’m right about this. Can you show me where I went wrong?”",
+     "bytes": 21397
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/08 - Card 3 - Lena asks.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/08 - Card 3 - Lena asks.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Lena asks the class, “What if our group’s favorite theory is wrong?” even though the question makes people uncomfortable.",
+     "bytes": 22395
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/09 - Card 4 - Rui says.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/09 - Card 4 - Rui says.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Rui says, “Let me put your argument in my own words, and you tell me if I’ve got it right.”",
+     "bytes": 21839
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/10 - Card 5 - Evidence.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/10 - Card 5 - Evidence.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Evidence points away from the result Tessa hoped for, so she changes her view. She wants to believe what is true, not what is pleasant.",
+     "bytes": 22181
+    },
+    {
+     "path": "Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/11 - Card 6 - Sam sees.pdf",
+     "thumb": "thumbs/Week 7/Lesson 3 - Intellectual Virtues/Which virtue is it/11 - Card 6 - Sam sees.jpg",
+     "activity": "Which virtue is it?",
+     "label": "Sam sees a thrilling claim online and checks it a day later, instead of sharing it right away.",
+     "bytes": 20137
+    }
+   ]
+  },
+  {
+   "page": "w08-3.01a-modus-ponens-and-modus-tollens.html",
+   "heading": "Week 8 · Lesson 1",
+   "title": "Modus Ponens and Modus Tollens",
+   "folder": "Week 8/Lesson 1 - Modus Ponens and Modus",
+   "combined": {
+    "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Week 8 Lesson 1 - all cards.pdf",
+    "bytes": 36841
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/01 - Sign - Modus ponens.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/01 - Sign - Modus ponens.jpg",
+     "activity": "Valid or look-alike?",
+     "label": "Modus ponens",
+     "bytes": 20009
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/02 - Sign - Modus tollens.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/02 - Sign - Modus tollens.jpg",
+     "activity": "Valid or look-alike?",
+     "label": "Modus tollens",
+     "bytes": 19769
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/03 - Sign - Affirming the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/03 - Sign - Affirming the.jpg",
+     "activity": "Valid or look-alike?",
+     "label": "Affirming the result",
+     "bytes": 19656
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/04 - Sign - Denying the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/04 - Sign - Denying the.jpg",
+     "activity": "Valid or look-alike?",
+     "label": "Denying the if-part",
+     "bytes": 20322
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/05 - Card 1 - The pool.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/05 - Card 1 - The pool.jpg",
+     "activity": "Valid or look-alike?",
+     "label": "The pool is open. Therefore, we can swim.",
+     "bytes": 20220
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/06 - Card 2 - We can.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/06 - Card 2 - We can.jpg",
+     "activity": "Valid or look-alike?",
+     "label": "We can swim. Therefore, the pool is open.",
+     "bytes": 20505
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/07 - Card 3 - We cannot.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/07 - Card 3 - We cannot.jpg",
+     "activity": "Valid or look-alike?",
+     "label": "We cannot swim. Therefore, the pool is not open.",
+     "bytes": 20667
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/08 - Card 4 - The pool.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or look-alike/08 - Card 4 - The pool.jpg",
+     "activity": "Valid or look-alike?",
+     "label": "The pool is not open. Therefore, we cannot swim.",
+     "bytes": 20225
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/01 - Sign - Valid Modus.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/01 - Sign - Valid Modus.jpg",
+     "activity": "Valid or not valid?",
+     "label": "Valid: Modus Ponens",
+     "bytes": 19870
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/02 - Sign - Valid Modus.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/02 - Sign - Valid Modus.jpg",
+     "activity": "Valid or not valid?",
+     "label": "Valid: Modus Tollens",
+     "bytes": 19625
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/03 - Sign - Invalid.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/03 - Sign - Invalid.jpg",
+     "activity": "Valid or not valid?",
+     "label": "Invalid: Affirming the Consequent",
+     "bytes": 20582
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/04 - Sign - Invalid Denying.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/04 - Sign - Invalid Denying.jpg",
+     "activity": "Valid or not valid?",
+     "label": "Invalid: Denying the Antecedent",
+     "bytes": 19952
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/05 - Card 1 - If the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/05 - Card 1 - If the.jpg",
+     "activity": "Valid or not valid?",
+     "label": "If the alarm goes off, then there’s a fire. There’s a fire. Therefore, the alarm went off.",
+     "bytes": 20279
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/06 - Card 2 - If the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/06 - Card 2 - If the.jpg",
+     "activity": "Valid or not valid?",
+     "label": "If the light is red, cars must stop. The light is red. Therefore, cars must stop.",
+     "bytes": 20244
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/07 - Card 3 - If its a.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/07 - Card 3 - If its a.jpg",
+     "activity": "Valid or not valid?",
+     "label": "If it’s a holiday, the office is closed. It’s not a holiday. Therefore, the office is not closed.",
+     "bytes": 20639
+    },
+    {
+     "path": "Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/08 - Card 4 - If she.pdf",
+     "thumb": "thumbs/Week 8/Lesson 1 - Modus Ponens and Modus/Valid or not valid/08 - Card 4 - If she.jpg",
+     "activity": "Valid or not valid?",
+     "label": "If she grew up in Madrid, she is fluent in Spanish. She is not fluent in Spanish. Therefore, she did not grow up in Madrid.",
+     "bytes": 20920
+    }
+   ]
+  },
+  {
+   "page": "w08-3.01b-hypothetical-syllogism.html",
+   "heading": "Week 8 · Lesson 2",
+   "title": "Hypothetical Syllogism",
+   "folder": "Week 8/Lesson 2 - Hypothetical Syllogism",
+   "combined": {
+    "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Week 8 Lesson 2 - all cards.pdf",
+    "bytes": 29871
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/01 - Sign - Valid.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/01 - Sign - Valid.jpg",
+     "activity": "Valid chain or look-alike?",
+     "label": "Valid hypothetical syllogism",
+     "bytes": 20985
+    },
+    {
+     "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/02 - Sign - Not valid same.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/02 - Sign - Not valid same.jpg",
+     "activity": "Valid chain or look-alike?",
+     "label": "Not valid: same result",
+     "bytes": 20628
+    },
+    {
+     "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/03 - Sign - Not valid links.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/03 - Sign - Not valid links.jpg",
+     "activity": "Valid chain or look-alike?",
+     "label": "Not valid: links do not match",
+     "bytes": 20632
+    },
+    {
+     "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/04 - Card 1 - If the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/04 - Card 1 - If the.jpg",
+     "activity": "Valid chain or look-alike?",
+     "label": "If the sun sets, it gets dark. If it gets dark, the streetlights turn on. So if the sun sets, the streetlights turn on.",
+     "bytes": 19770
+    },
+    {
+     "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/05 - Card 2 - If I miss.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/05 - Card 2 - If I miss.jpg",
+     "activity": "Valid chain or look-alike?",
+     "label": "If I miss the bus, I am late. If I oversleep, I am late. So if I miss the bus, I oversleep.",
+     "bytes": 20592
+    },
+    {
+     "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/06 - Card 3 - If I.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/06 - Card 3 - If I.jpg",
+     "activity": "Valid chain or look-alike?",
+     "label": "If I water the plant, it grows. If the sun shines, the plant blooms. So if I water the plant, it blooms.",
+     "bytes": 21193
+    },
+    {
+     "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/07 - Card 4 - If the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/07 - Card 4 - If the.jpg",
+     "activity": "Valid chain or look-alike?",
+     "label": "If the road floods, the bridge closes. If the bridge closes, buses are rerouted. So if the road floods, buses are rerouted.",
+     "bytes": 20130
+    },
+    {
+     "path": "Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/08 - Card 5 - If you.pdf",
+     "thumb": "thumbs/Week 8/Lesson 2 - Hypothetical Syllogism/Valid chain or/08 - Card 5 - If you.jpg",
+     "activity": "Valid chain or look-alike?",
+     "label": "If you read the notice, you know the rule. If you ask the teacher, you know the rule. So if you read the notice, you ask the teacher.",
+     "bytes": 20493
+    }
+   ]
+  },
+  {
+   "page": "w08-3.01c-disjunctive-syllogism-and-constructive-dilemma.html",
+   "heading": "Week 8 · Lesson 3",
+   "title": "Disjunctive Syllogism and Constructive Dilemma",
+   "folder": "Week 8/Lesson 3 - Disjunctive Syllogism",
+   "combined": {
+    "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Week 8 Lesson 3 - all cards.pdf",
+    "bytes": 32490
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/01 - Sign - Valid.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/01 - Sign - Valid.jpg",
+     "activity": "Classify the arguments",
+     "label": "Valid: Disjunctive Syllogism",
+     "bytes": 22348
+    },
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/02 - Sign - Invalid Affirms.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/02 - Sign - Invalid Affirms.jpg",
+     "activity": "Classify the arguments",
+     "label": "Invalid: Affirms a Disjunct",
+     "bytes": 21949
+    },
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/03 - Sign - Valid.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/03 - Sign - Valid.jpg",
+     "activity": "Classify the arguments",
+     "label": "Valid: Constructive Dilemma",
+     "bytes": 21697
+    },
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/04 - Card 1 - Either.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/04 - Card 1 - Either.jpg",
+     "activity": "Classify the arguments",
+     "label": "Either she’ll take the bus or ride her bike. She’s taking the bus. Therefore, she won’t ride her bike.",
+     "bytes": 21261
+    },
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/05 - Card 2 - Either.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/05 - Card 2 - Either.jpg",
+     "activity": "Classify the arguments",
+     "label": "Either the package was lost or it was stolen. It wasn’t lost. Therefore, it was stolen.",
+     "bytes": 21607
+    },
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/06 - Card 3 - If we cut.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/06 - Card 3 - If we cut.jpg",
+     "activity": "Classify the arguments",
+     "label": "If we cut the budget, morale drops. If we increase the workload, morale drops. Either we cut the budget or increase the workload. Therefore, morale drops.",
+     "bytes": 21474
+    },
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/07 - Card 4 - Either.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/07 - Card 4 - Either.jpg",
+     "activity": "Classify the arguments",
+     "label": "Either the key is in my bag or it is on the table. It is not in my bag. Therefore, it is on the table.",
+     "bytes": 21234
+    },
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/08 - Card 5 - Either.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/08 - Card 5 - Either.jpg",
+     "activity": "Classify the arguments",
+     "label": "Either the bakery sells muffins or it sells scones. It sells muffins. Therefore, it does not sell scones.",
+     "bytes": 21405
+    },
+    {
+     "path": "Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/09 - Card 6 - If we.pdf",
+     "thumb": "thumbs/Week 8/Lesson 3 - Disjunctive Syllogism/Classify the/09 - Card 6 - If we.jpg",
+     "activity": "Classify the arguments",
+     "label": "If we take the highway, we will hit traffic. If we take the back roads, we will arrive late. Either we take the highway or the back roads. Therefore, either we will hit traffic or we will arrive late.",
+     "bytes": 21785
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02a-why-arguments-need-support.html",
+   "heading": "Week 8 · Lesson 4",
+   "title": "Why Arguments Need Support",
+   "folder": "Week 8/Lesson 4 - Why Arguments Need",
+   "combined": {
+    "path": "Week 8/Lesson 4 - Why Arguments Need/Week 8 Lesson 4 - all cards.pdf",
+    "bytes": 30781
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 4 - Why Arguments Need/Defend the premise/01 - Sign - Gives new.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4 - Why Arguments Need/Defend the premise/01 - Sign - Gives new.jpg",
+     "activity": "Defend the premise",
+     "label": "Gives new support",
+     "bytes": 20633
+    },
+    {
+     "path": "Week 8/Lesson 4 - Why Arguments Need/Defend the premise/02 - Sign - Only repeats.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4 - Why Arguments Need/Defend the premise/02 - Sign - Only repeats.jpg",
+     "activity": "Defend the premise",
+     "label": "Only repeats the claim",
+     "bytes": 20342
+    },
+    {
+     "path": "Week 8/Lesson 4 - Why Arguments Need/Defend the premise/03 - Sign - Does not answer.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4 - Why Arguments Need/Defend the premise/03 - Sign - Does not answer.jpg",
+     "activity": "Defend the premise",
+     "label": "Does not answer the challenge",
+     "bytes": 19756
+    },
+    {
+     "path": "Week 8/Lesson 4 - Why Arguments Need/Defend the premise/04 - Card 1 - The lake.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4 - Why Arguments Need/Defend the premise/04 - Card 1 - The lake.jpg",
+     "activity": "Defend the premise",
+     "label": "“The lake is safe to swim in.” Reply: “The county lab tested it, and the results are posted online.”",
+     "bytes": 22049
+    },
+    {
+     "path": "Week 8/Lesson 4 - Why Arguments Need/Defend the premise/05 - Card 2 - The bus.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4 - Why Arguments Need/Defend the premise/05 - Card 2 - The bus.jpg",
+     "activity": "Defend the premise",
+     "label": "“The bus is late.” Reply: “It is late. It is very, very late.”",
+     "bytes": 21763
+    },
+    {
+     "path": "Week 8/Lesson 4 - Why Arguments Need/Defend the premise/06 - Card 3 - The store.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4 - Why Arguments Need/Defend the premise/06 - Card 3 - The store.jpg",
+     "activity": "Defend the premise",
+     "label": "“The store is open.” Reply: “Parking has gotten so expensive lately.”",
+     "bytes": 21978
+    },
+    {
+     "path": "Week 8/Lesson 4 - Why Arguments Need/Defend the premise/07 - Card 4 - The vote.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4 - Why Arguments Need/Defend the premise/07 - Card 4 - The vote.jpg",
+     "activity": "Defend the premise",
+     "label": "“The vote was close.” Reply: “The official tally shows it was decided by twelve votes.”",
+     "bytes": 21927
+    },
+    {
+     "path": "Week 8/Lesson 4 - Why Arguments Need/Defend the premise/08 - Card 5 - The test.pdf",
+     "thumb": "thumbs/Week 8/Lesson 4 - Why Arguments Need/Defend the premise/08 - Card 5 - The test.jpg",
+     "activity": "Defend the premise",
+     "label": "“The test was hard.” Reply: “It was hard. Trust me, it was really hard.”",
+     "bytes": 21418
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02b-intermediate-conclusions.html",
+   "heading": "Week 8 · Lesson 5",
+   "title": "Intermediate Conclusions",
+   "folder": "Week 8/Lesson 5 - Intermediate Conclusions",
+   "combined": {
+    "path": "Week 8/Lesson 5 - Intermediate Conclusions/Week 8 Lesson 5 - all cards.pdf",
+    "bytes": 38436
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/01 - Sign - Premise only.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/01 - Sign - Premise only.jpg",
+     "activity": "Find the middle statement",
+     "label": "Premise only",
+     "bytes": 19871
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/02 - Sign - Intermediate.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/02 - Sign - Intermediate.jpg",
+     "activity": "Find the middle statement",
+     "label": "Intermediate conclusion",
+     "bytes": 19195
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/03 - Sign - Final conclusion.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/03 - Sign - Final conclusion.jpg",
+     "activity": "Find the middle statement",
+     "label": "Final conclusion",
+     "bytes": 19180
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/04 - Card 1 - (A) The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/04 - Card 1 - (A) The.jpg",
+     "activity": "Find the middle statement",
+     "label": "(A) The river is high.",
+     "bytes": 19844
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/05 - Card 2 - (B) The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/05 - Card 2 - (B) The.jpg",
+     "activity": "Find the middle statement",
+     "label": "(B) The dashboard is dark.",
+     "bytes": 20358
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/06 - Card 3 - (A) The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/06 - Card 3 - (A) The.jpg",
+     "activity": "Find the middle statement",
+     "label": "(A) The bridge may flood.",
+     "bytes": 20972
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/07 - Card 4 - (B) The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/07 - Card 4 - (B) The.jpg",
+     "activity": "Find the middle statement",
+     "label": "(B) The battery is dead.",
+     "bytes": 20750
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/08 - Card 5 - (A) Rain.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/08 - Card 5 - (A) Rain.jpg",
+     "activity": "Find the middle statement",
+     "label": "(A) Rain fell all night.",
+     "bytes": 19496
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/09 - Card 6 - (B) We.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Find the middle/09 - Card 6 - (B) We.jpg",
+     "activity": "Find the middle statement",
+     "label": "(B) We need a jump start.",
+     "bytes": 20107
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/01 - Sign - Premise only.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/01 - Sign - Premise only.jpg",
+     "activity": "Roles in a passage",
+     "label": "Premise only",
+     "bytes": 19547
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/02 - Sign - Intermediate.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/02 - Sign - Intermediate.jpg",
+     "activity": "Roles in a passage",
+     "label": "Intermediate conclusion",
+     "bytes": 19135
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/03 - Sign - Final conclusion.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/03 - Sign - Final conclusion.jpg",
+     "activity": "Roles in a passage",
+     "label": "Final conclusion",
+     "bytes": 19411
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/04 - Card 1 - (A) The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/04 - Card 1 - (A) The.jpg",
+     "activity": "Roles in a passage",
+     "label": "(A) The grades will be posted late.",
+     "bytes": 20630
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/05 - Card 2 - (B) The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/05 - Card 2 - (B) The.jpg",
+     "activity": "Roles in a passage",
+     "label": "(B) The price of flour rose.",
+     "bytes": 20559
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/06 - Card 3 - (B) The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/06 - Card 3 - (B) The.jpg",
+     "activity": "Roles in a passage",
+     "label": "(B) The bakery raised its prices.",
+     "bytes": 21010
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/07 - Card 4 - (A).pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/07 - Card 4 - (A).jpg",
+     "activity": "Roles in a passage",
+     "label": "(A) Students should check the portal next week.",
+     "bytes": 20558
+    },
+    {
+     "path": "Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/08 - Card 5 - (B) The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 5 - Intermediate Conclusions/Roles in a passage/08 - Card 5 - (B) The.jpg",
+     "activity": "Roles in a passage",
+     "label": "(B) The bakery’s costs went up.",
+     "bytes": 21270
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02c-chaining-argument-forms-together.html",
+   "heading": "Week 8 · Lesson 6",
+   "title": "Chaining Argument Forms Together",
+   "folder": "Week 8/Lesson 6 - Chaining Argument Forms",
+   "combined": {
+    "path": "Week 8/Lesson 6 - Chaining Argument Forms/Week 8 Lesson 6 - all cards.pdf",
+    "bytes": 31121
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/01 - Sign - Modus Ponens.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/01 - Sign - Modus Ponens.jpg",
+     "activity": "Name the form of each step",
+     "label": "Modus Ponens",
+     "bytes": 19529
+    },
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/02 - Sign - Modus Tollens.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/02 - Sign - Modus Tollens.jpg",
+     "activity": "Name the form of each step",
+     "label": "Modus Tollens",
+     "bytes": 19686
+    },
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/03 - Sign - Hypothetical.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/03 - Sign - Hypothetical.jpg",
+     "activity": "Name the form of each step",
+     "label": "Hypothetical Syllogism",
+     "bytes": 20557
+    },
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/04 - Sign - Disjunctive.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/04 - Sign - Disjunctive.jpg",
+     "activity": "Name the form of each step",
+     "label": "Disjunctive Syllogism",
+     "bytes": 21013
+    },
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/05 - Card 1 - Step 1.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/05 - Card 1 - Step 1.jpg",
+     "activity": "Name the form of each step",
+     "label": "Step 1: Either the meeting was postponed or it happened as scheduled. It did not happen as scheduled. Therefore, it was postponed.",
+     "bytes": 21492
+    },
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/06 - Card 2 - Step 2 If.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/06 - Card 2 - Step 2 If.jpg",
+     "activity": "Name the form of each step",
+     "label": "Step 2: If it was postponed, the invitations must be resent. It was postponed. Therefore, the invitations must be resent.",
+     "bytes": 21676
+    },
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/07 - Card 3 - If the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/07 - Card 3 - If the.jpg",
+     "activity": "Name the form of each step",
+     "label": "If the flight is delayed, the connection is missed. If the connection is missed, the trip is rescheduled. Therefore, if the flight is delayed, the trip is rescheduled.",
+     "bytes": 21169
+    },
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/08 - Card 4 - If the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/08 - Card 4 - If the.jpg",
+     "activity": "Name the form of each step",
+     "label": "If the pipe burst, the floor is wet. The floor is not wet. Therefore, the pipe did not burst.",
+     "bytes": 21312
+    },
+    {
+     "path": "Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/09 - Card 5 - If the.pdf",
+     "thumb": "thumbs/Week 8/Lesson 6 - Chaining Argument Forms/Name the form of/09 - Card 5 - If the.jpg",
+     "activity": "Name the form of each step",
+     "label": "If the gate is locked, the dog stays in. The gate is locked. Therefore, the dog stays in.",
+     "bytes": 20262
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02d-argument-trees-and-maps.html",
+   "heading": "Week 8 · Lesson 7",
+   "title": "Argument Trees and Maps",
+   "folder": "Week 8/Lesson 7 - Argument Trees and Maps",
+   "combined": {
+    "path": "Week 8/Lesson 7 - Argument Trees and Maps/Week 8 Lesson 7 - all cards.pdf",
+    "bytes": 29858
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/01 - Sign - Premise only.pdf",
+     "thumb": "thumbs/Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/01 - Sign - Premise only.jpg",
+     "activity": "Build the tree, then test it",
+     "label": "Premise only",
+     "bytes": 19923
+    },
+    {
+     "path": "Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/02 - Sign - Intermediate.pdf",
+     "thumb": "thumbs/Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/02 - Sign - Intermediate.jpg",
+     "activity": "Build the tree, then test it",
+     "label": "Intermediate conclusion",
+     "bytes": 19282
+    },
+    {
+     "path": "Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/03 - Sign - Final conclusion.pdf",
+     "thumb": "thumbs/Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/03 - Sign - Final conclusion.jpg",
+     "activity": "Build the tree, then test it",
+     "label": "Final conclusion",
+     "bytes": 19542
+    },
+    {
+     "path": "Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/04 - Card 1 - The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/04 - Card 1 - The.jpg",
+     "activity": "Build the tree, then test it",
+     "label": "The witness is likely reliable.",
+     "bytes": 20573
+    },
+    {
+     "path": "Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/05 - Card 2 - Security.pdf",
+     "thumb": "thumbs/Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/05 - Card 2 - Security.jpg",
+     "activity": "Build the tree, then test it",
+     "label": "Security cameras recorded her arrival.",
+     "bytes": 19780
+    },
+    {
+     "path": "Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/06 - Card 3 - We should.pdf",
+     "thumb": "thumbs/Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/06 - Card 3 - We should.jpg",
+     "activity": "Build the tree, then test it",
+     "label": "We should trust her testimony.",
+     "bytes": 19648
+    },
+    {
+     "path": "Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/07 - Card 4 - The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/07 - Card 4 - The.jpg",
+     "activity": "Build the tree, then test it",
+     "label": "The witness was present at the scene.",
+     "bytes": 20033
+    },
+    {
+     "path": "Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/08 - Card 5 - The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 7 - Argument Trees and Maps/Build the tree/08 - Card 5 - The.jpg",
+     "activity": "Build the tree, then test it",
+     "label": "The witness had a clear view of the event.",
+     "bytes": 20170
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02e-analyzing-a-complex-argument.html",
+   "heading": "Week 8 · Lesson 8",
+   "title": "Analyzing a Complex Argument",
+   "folder": "Week 8/Lesson 8 - Analyzing a Complex",
+   "combined": {
+    "path": "Week 8/Lesson 8 - Analyzing a Complex/Week 8 Lesson 8 - all cards.pdf",
+    "bytes": 27507
+   },
+   "files": [
+    {
+     "path": "Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/01 - Sign - Premise only.pdf",
+     "thumb": "thumbs/Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/01 - Sign - Premise only.jpg",
+     "activity": "Sort the conclusions",
+     "label": "Premise only",
+     "bytes": 19365
+    },
+    {
+     "path": "Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/02 - Sign - Intermediate.pdf",
+     "thumb": "thumbs/Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/02 - Sign - Intermediate.jpg",
+     "activity": "Sort the conclusions",
+     "label": "Intermediate conclusion",
+     "bytes": 18712
+    },
+    {
+     "path": "Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/03 - Sign - Final conclusion.pdf",
+     "thumb": "thumbs/Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/03 - Sign - Final conclusion.jpg",
+     "activity": "Sort the conclusions",
+     "label": "Final conclusion",
+     "bytes": 18973
+    },
+    {
+     "path": "Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/04 - Card 1 - A storm.pdf",
+     "thumb": "thumbs/Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/04 - Card 1 - A storm.jpg",
+     "activity": "Sort the conclusions",
+     "label": "A storm will arrive tonight.",
+     "bytes": 19396
+    },
+    {
+     "path": "Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/05 - Card 2 - Ticket.pdf",
+     "thumb": "thumbs/Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/05 - Card 2 - Ticket.jpg",
+     "activity": "Sort the conclusions",
+     "label": "Ticket holders will receive refunds.",
+     "bytes": 20025
+    },
+    {
+     "path": "Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/06 - Card 3 - The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/06 - Card 3 - The.jpg",
+     "activity": "Sort the conclusions",
+     "label": "The weather forecast is accurate.",
+     "bytes": 19704
+    },
+    {
+     "path": "Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/07 - Card 4 - The.pdf",
+     "thumb": "thumbs/Week 8/Lesson 8 - Analyzing a Complex/Sort the conclusions/07 - Card 4 - The.jpg",
+     "activity": "Sort the conclusions",
+     "label": "The outdoor concert will be canceled.",
+     "bytes": 19496
+    }
+   ]
+  },
+  {
+   "page": "w09-3.03b-how-to-construct-a-counterexample.html",
+   "heading": "Week 9 · Lesson 2",
+   "title": "How to Construct a Counterexample",
+   "folder": "Week 9/Lesson 2 - How to Construct a",
+   "combined": {
+    "path": "Week 9/Lesson 2 - How to Construct a/Week 9 Lesson 2 - all cards.pdf",
+    "bytes": 27844
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 2 - How to Construct a/Which check fails/01 - Sign - Not the same.pdf",
+     "thumb": "thumbs/Week 9/Lesson 2 - How to Construct a/Which check fails/01 - Sign - Not the same.jpg",
+     "activity": "Which check fails?",
+     "label": "Not the same form",
+     "bytes": 19062
+    },
+    {
+     "path": "Week 9/Lesson 2 - How to Construct a/Which check fails/02 - Sign - A premise is.pdf",
+     "thumb": "thumbs/Week 9/Lesson 2 - How to Construct a/Which check fails/02 - Sign - A premise is.jpg",
+     "activity": "Which check fails?",
+     "label": "A premise is false",
+     "bytes": 19279
+    },
+    {
+     "path": "Week 9/Lesson 2 - How to Construct a/Which check fails/03 - Sign - The conclusion.pdf",
+     "thumb": "thumbs/Week 9/Lesson 2 - How to Construct a/Which check fails/03 - Sign - The conclusion.jpg",
+     "activity": "Which check fails?",
+     "label": "The conclusion is true",
+     "bytes": 18923
+    },
+    {
+     "path": "Week 9/Lesson 2 - How to Construct a/Which check fails/04 - Card 1 - If a.pdf",
+     "thumb": "thumbs/Week 9/Lesson 2 - How to Construct a/Which check fails/04 - Card 1 - If a.jpg",
+     "activity": "Which check fails?",
+     "label": "“If a person is a surgeon, then that person attended college. Sarah is not a surgeon. Therefore, Sarah did not attend college.”",
+     "bytes": 20833
+    },
+    {
+     "path": "Week 9/Lesson 2 - How to Construct a/Which check fails/05 - Card 2 - If a.pdf",
+     "thumb": "thumbs/Week 9/Lesson 2 - How to Construct a/Which check fails/05 - Card 2 - If a.jpg",
+     "activity": "Which check fails?",
+     "label": "“If a number is greater than 10, then it is greater than 5. 3 is greater than 5. Therefore, 3 is greater than 10.”",
+     "bytes": 21236
+    },
+    {
+     "path": "Week 9/Lesson 2 - How to Construct a/Which check fails/06 - Card 3 - If a.pdf",
+     "thumb": "thumbs/Week 9/Lesson 2 - How to Construct a/Which check fails/06 - Card 3 - If a.jpg",
+     "activity": "Which check fails?",
+     "label": "“If a month has 31 days, then it is not February. March is not February. Therefore, March has 31 days.”",
+     "bytes": 21420
+    }
+   ]
+  },
+  {
+   "page": "w09-3.03c-testing-famous-invalid-forms.html",
+   "heading": "Week 9 · Lesson 3",
+   "title": "Testing Famous Invalid Forms",
+   "folder": "Week 9/Lesson 3 - Testing Famous Invalid",
+   "combined": {
+    "path": "Week 9/Lesson 3 - Testing Famous Invalid/Week 9 Lesson 3 - all cards.pdf",
+    "bytes": 30850
+   },
+   "files": [
+    {
+     "path": "Week 9/Lesson 3 - Testing Famous Invalid/Build a/01 - Sign - Affirming the.pdf",
+     "thumb": "thumbs/Week 9/Lesson 3 - Testing Famous Invalid/Build a/01 - Sign - Affirming the.jpg",
+     "activity": "Build a counterexample",
+     "label": "Affirming the Consequent",
+     "bytes": 21766
+    },
+    {
+     "path": "Week 9/Lesson 3 - Testing Famous Invalid/Build a/02 - Sign - Denying the.pdf",
+     "thumb": "thumbs/Week 9/Lesson 3 - Testing Famous Invalid/Build a/02 - Sign - Denying the.jpg",
+     "activity": "Build a counterexample",
+     "label": "Denying the Antecedent",
+     "bytes": 21534
+    },
+    {
+     "path": "Week 9/Lesson 3 - Testing Famous Invalid/Build a/03 - Sign - Affirming One.pdf",
+     "thumb": "thumbs/Week 9/Lesson 3 - Testing Famous Invalid/Build a/03 - Sign - Affirming One.jpg",
+     "activity": "Build a counterexample",
+     "label": "Affirming One Disjunct",
+     "bytes": 21655
+    },
+    {
+     "path": "Week 9/Lesson 3 - Testing Famous Invalid/Build a/04 - Sign - Shared.pdf",
+     "thumb": "thumbs/Week 9/Lesson 3 - Testing Famous Invalid/Build a/04 - Sign - Shared.jpg",
+     "activity": "Build a counterexample",
+     "label": "Shared Consequence Fallacy",
+     "bytes": 22350
+    },
+    {
+     "path": "Week 9/Lesson 3 - Testing Famous Invalid/Build a/05 - Card 1 - 1. If its.pdf",
+     "thumb": "thumbs/Week 9/Lesson 3 - Testing Famous Invalid/Build a/05 - Card 1 - 1. If its.jpg",
+     "activity": "Build a counterexample",
+     "label": "1. If it’s a felony, it’s a serious crime. This isn’t a felony. Therefore, it’s not a serious crime.",
+     "bytes": 20557
+    },
+    {
+     "path": "Week 9/Lesson 3 - Testing Famous Invalid/Build a/06 - Card 2 - 2. If.pdf",
+     "thumb": "thumbs/Week 9/Lesson 3 - Testing Famous Invalid/Build a/06 - Card 2 - 2. If.jpg",
+     "activity": "Build a counterexample",
+     "label": "2. If she’s fluent in French, she can order food in Paris. She can order food in Paris. Therefore, she’s fluent in French.",
+     "bytes": 20469
+    },
+    {
+     "path": "Week 9/Lesson 3 - Testing Famous Invalid/Build a/07 - Card 3 - 3. Either.pdf",
+     "thumb": "thumbs/Week 9/Lesson 3 - Testing Famous Invalid/Build a/07 - Card 3 - 3. Either.jpg",
+     "activity": "Build a counterexample",
+     "label": "3. Either the store accepts cash or accepts cards. The store accepts cash. Therefore, the store doesn’t accept cards.",
+     "bytes": 20254
+    },
+    {
+     "path": "Week 9/Lesson 3 - Testing Famous Invalid/Build a/08 - Card 4 - 4. If it.pdf",
+     "thumb": "thumbs/Week 9/Lesson 3 - Testing Famous Invalid/Build a/08 - Card 4 - 4. If it.jpg",
+     "activity": "Build a counterexample",
+     "label": "4. If it snows, school closes. If the boiler breaks, school closes. Therefore, if it snows, the boiler breaks.",
+     "bytes": 20555
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,67 @@
+/* Activity type "parts": build-and-weigh bench */
+[data-q] [hidden]{display:none !important}
+.im-parts-dir{margin:0 0 10px; max-width:72ch}
+.im-parts-nav{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin:0 0 10px}
+.im-parts-navl{font-size:13px; letter-spacing:.08em; text-transform:uppercase; color:var(--mute)}
+.im-parts-nav ol{display:flex; flex-wrap:wrap; gap:6px; list-style:none; margin:0; padding:0}
+.im-parts-nav button{min-width:36px; height:36px; padding:0 8px; border:1.5px solid var(--rule2); border-radius:18px; background:var(--sheet); font-weight:700; font-size:14px}
+.im-parts-nav button.im-parts-done{border-color:var(--pur); background:var(--pur-w); color:var(--pur)}
+.im-parts-nav button.im-parts-cur{border-color:var(--ink); border-width:3px}
+.im-parts-nav button:disabled{color:var(--mute); cursor:default; border-style:dashed}
+.sb .im-parts-arg{font-family:var(--serif); font-style:italic; font-size:21px; line-height:1.4; background:var(--sheet); border:1.5px solid var(--ink); border-left:5px solid var(--org-d); padding:10px 14px; margin:0 0 10px}
+.im-parts-none{margin:0 0 10px; color:var(--ink2)}
+.im-parts-bench{display:grid; grid-template-columns:minmax(0,1.25fr) minmax(0,1fr); gap:14px; align-items:start; margin:0 0 12px}
+.im-parts-svg{display:block; width:100%; height:auto; aspect-ratio:320/292; background:var(--paper); border:1.5px solid var(--ink)}
+.im-parts-ctl{display:flex; flex-wrap:wrap; gap:10px}
+.im-parts-ctl .btn{font-size:15px; padding:8px 12px}
+.sb .im-parts-now{margin:12px 0 2px; font-size:15px; color:var(--ink2)}
+.sb .im-parts-need{margin:0; font-weight:700; color:var(--pur)}
+.im-parts-read{margin:12px 0 0; border:1.5px solid var(--ink); background:var(--sheet)}
+.im-parts-read div{display:flex; justify-content:space-between; flex-wrap:wrap; gap:4px 10px; padding:7px 10px}
+.im-parts-read div + div{border-top:1.5px solid var(--ink)}
+.im-parts-read dt{margin:0}
+.im-parts-read dd{margin:0 0 0 auto; font-weight:700; white-space:nowrap}
+.sb .im-parts-which{margin:0 0 8px; font-weight:600}
+.im-parts-cats .opt:disabled:not(.ok){opacity:.5; background:var(--sheet)}
+.im-parts-cats .opt:disabled:hover:not(.ok){border-color:var(--rule2)}
+.im-parts-after{display:flex; gap:12px; align-items:center; flex-wrap:wrap; margin-top:10px}
+
+/* scene */
+.im-parts-svg path, .im-parts-svg rect, .im-parts-svg circle{stroke:var(--ink); stroke-width:1.4; stroke-linejoin:round}
+.im-parts-lbl{font:600 15px var(--sans); fill:var(--ink)}
+.im-parts-mid{text-anchor:middle}
+.im-parts-svg .im-parts-screen{fill:var(--ink)}
+.im-parts-digits{font:700 28px var(--sans); fill:var(--sheet); text-anchor:middle; letter-spacing:.04em}
+.im-parts-board .im-parts-front{fill:var(--rule2)}
+.im-parts-board .im-parts-top{fill:var(--rule)}
+.im-parts-board .im-parts-sidef{fill:var(--mute)}
+.im-parts-base .im-parts-front{fill:var(--pur-s)}
+.im-parts-base .im-parts-top{fill:var(--pur-w)}
+.im-parts-base .im-parts-sidef{fill:var(--pur)}
+.im-parts-plate .im-parts-front{fill:var(--rule2)}
+.im-parts-plate .im-parts-top{fill:var(--sheet)}
+.im-parts-plate .im-parts-sidef{fill:var(--mute)}
+.im-parts-brick .im-parts-front{fill:var(--org-d)}
+.im-parts-brick .im-parts-top{fill:var(--org-s)}
+.im-parts-brick .im-parts-sidef{fill:var(--org)}
+.im-parts-crate .im-parts-front{fill:var(--org-s)}
+.im-parts-crate .im-parts-top{fill:var(--org-w)}
+.im-parts-crate .im-parts-sidef{fill:var(--org)}
+.im-parts-svg .im-parts-tape{fill:none; stroke:var(--org-d); stroke-width:5}
+.im-parts-engine .im-parts-front{fill:var(--mute)}
+.im-parts-engine .im-parts-top{fill:var(--rule2)}
+.im-parts-engine .im-parts-sidef{fill:var(--ink2)}
+.im-parts-svg .im-parts-cyl rect{fill:var(--rule)}
+.im-parts-svg .im-parts-shell{fill:var(--pur)}
+.im-parts-svg .im-parts-glass{fill:var(--sheet)}
+.im-parts-svg .im-parts-seat path{fill:var(--org)}
+.im-parts-svg .im-parts-tyre{fill:var(--ink)}
+.im-parts-svg .im-parts-hub{fill:var(--rule2)}
+.im-parts-drop{animation:im-parts-drop .3s ease-out}
+@keyframes im-parts-drop{from{transform:translateY(-22px); opacity:0} to{transform:none; opacity:1}}
+
+@media (max-width:760px){
+  .im-parts-bench{grid-template-columns:minmax(0,1fr)}
+  .sb .im-parts-arg{font-size:19px}
+}
+@media (prefers-reduced-motion:reduce){ .im-parts-drop{animation:none} }

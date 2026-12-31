@@ -1,0 +1,19 @@
+/* Professor Elwin, the AI tutor: an opening mini-lesson that builds beat by beat */
+.pe{margin:24px 0 6px; border:1.5px solid var(--ink); border-top:4px solid var(--gold); background:#fff; padding:16px 18px}
+.pe-head{display:flex; align-items:center; gap:14px; margin-bottom:14px}
+.pe-face{width:72px; height:72px; border-radius:50%; object-fit:cover; border:2px solid var(--rule2); flex-shrink:0}
+.pe-name{font-family:var(--serif); font-size:22px; font-weight:600; color:var(--ink); line-height:1.2}
+.pe-badge{display:inline-block; margin-left:10px; padding:2px 9px; border-radius:999px; background:var(--ink); color:#fff; font:600 12px/1.5 var(--sans); letter-spacing:.04em; vertical-align:3px}
+.pe-label{font-size:15px; color:var(--mute); margin-top:2px}
+.pe-beats{list-style:none; margin:0 0 14px; padding:0; display:grid; gap:8px}
+.pe-beat{display:grid; grid-template-columns:minmax(120px,190px) 1fr; gap:14px; align-items:center; padding:10px 12px; border:1px solid var(--rule2); background:var(--sheet); transition:opacity .35s, border-color .35s, background .35s}
+.pe-show{font-size:15px; font-weight:700; color:var(--ink); line-height:1.3}
+.pe-say{font-size:17px; line-height:1.55; color:var(--ink2); margin:0}
+.pe.pe-js .pe-beat{opacity:.4}
+.pe.pe-js .pe-beat.pe-on{opacity:1}
+.pe.pe-js .pe-beat.pe-now{border-color:var(--cyan); background:#F1FAFD}
+.pe-ctl{display:flex; flex-wrap:wrap; gap:12px; align-items:center}
+.pe-count{font-size:14px; color:var(--mute)}
+.pe-note{font-size:13px; color:var(--mute); margin:12px 0 0}
+@media (max-width:600px){ .pe-beat{grid-template-columns:1fr; gap:4px} .pe{padding:14px 12px} }
+@media (prefers-reduced-motion:reduce){ .pe-beat{transition:none} }

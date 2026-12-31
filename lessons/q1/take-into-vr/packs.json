@@ -1,0 +1,2930 @@
+{
+ "module": "Humanities through Semantics and Logic",
+ "unit": "Card",
+ "look": {
+  "accent": "#67308F",
+  "paper": "#FBF8EF",
+  "ink": "#0E1C42",
+  "muted": "#5A5F73",
+  "font": "'EB Garamond', Georgia, 'Times New Roman', serif"
+ },
+ "lessons": [
+  {
+   "page": "w01-1.01a-what-is-an-argument.html",
+   "week": 1,
+   "lesson": 1,
+   "title": "What Is an Argument?",
+   "folder": "Week 1/Lesson 1 - What Is an Argument",
+   "heading": "Week 1 · Lesson 1",
+   "activities": [
+    {
+     "name": "Find the parts",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The library closes in twenty minutes",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "the walk there takes fifteen",
+       "short": "the walk"
+      },
+      {
+       "type": "moment",
+       "text": "we should leave now",
+       "short": "we should"
+      }
+     ],
+     "folder": "Find the parts"
+    },
+    {
+     "name": "Argument, assertion, opinion, or explanation?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Argument",
+       "short": "Argument"
+      },
+      {
+       "type": "sign",
+       "label": "Assertion",
+       "short": "Assertion"
+      },
+      {
+       "type": "sign",
+       "label": "Opinion",
+       "short": "Opinion"
+      },
+      {
+       "type": "sign",
+       "label": "Explanation",
+       "short": "Explanation"
+      },
+      {
+       "type": "moment",
+       "text": "“The window is broken because a rock hit it.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“This is the best movie of the year, because it never once loses the audience’s attention.”",
+       "short": "This is"
+      },
+      {
+       "type": "moment",
+       "text": "“Chocolate is the best ice cream flavor.”",
+       "short": "Chocolate"
+      },
+      {
+       "type": "moment",
+       "text": "“That clock is five minutes slow.”",
+       "short": "That"
+      },
+      {
+       "type": "moment",
+       "text": "“The store’s lights are off and the door is locked, so it must be closed.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“The game was canceled because the field flooded.”",
+       "short": "The game"
+      }
+     ],
+     "folder": "Argument"
+    },
+    {
+     "name": "Mark the premises and the conclusion",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Since the recipe calls for two eggs",
+       "short": "Since the"
+      },
+      {
+       "type": "moment",
+       "text": "we have only one",
+       "short": "we have"
+      },
+      {
+       "type": "moment",
+       "text": "we will have to go to the store",
+       "short": "we will"
+      }
+     ],
+     "folder": "Mark the premises"
+    }
+   ]
+  },
+  {
+   "page": "w01-1.01b-the-purpose-of-arguments.html",
+   "week": 1,
+   "lesson": 2,
+   "title": "The Purpose of Arguments",
+   "folder": "Week 1/Lesson 2 - The Purpose of Arguments",
+   "heading": "Week 1 · Lesson 2",
+   "activities": [
+    {
+     "name": "Held for a reason?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Held for a reason",
+       "short": "Held for a"
+      },
+      {
+       "type": "sign",
+       "label": "Held without a reason",
+       "short": "Held without a"
+      },
+      {
+       "type": "moment",
+       "text": "Leo trusts the bridge is safe because it passed its inspection last month.",
+       "short": "Leo"
+      },
+      {
+       "type": "moment",
+       "text": "Mia is sure the new phone is the best one, though she has never used it and cannot say why.",
+       "short": "Mia is"
+      },
+      {
+       "type": "moment",
+       "text": "Sam thinks the essay is due soon because the syllabus lists the date.",
+       "short": "Sam"
+      },
+      {
+       "type": "moment",
+       "text": "Ava thinks her team will win because she is wearing her lucky socks.",
+       "short": "Ava"
+      },
+      {
+       "type": "moment",
+       "text": "Noor believes the store is closed because the sign on the door says “Closed.”",
+       "short": "Noor"
+      }
+     ],
+     "folder": "Held for a reason"
+    },
+    {
+     "name": "Mark the premises and the conclusion",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "I’ll take the later bus",
+       "short": "Ill take"
+      },
+      {
+       "type": "moment",
+       "text": "the early one is always packed",
+       "short": "the early"
+      },
+      {
+       "type": "moment",
+       "text": "the later one still gets me there before first period",
+       "short": "the later"
+      }
+     ],
+     "folder": "Mark the premises"
+    }
+   ]
+  },
+  {
+   "page": "w01-1.01c-arguments-vs-persuasion.html",
+   "week": 1,
+   "lesson": 3,
+   "title": "Arguments vs. Persuasion",
+   "folder": "Week 1/Lesson 3 - Arguments vs. Persuasion",
+   "heading": "Week 1 · Lesson 3",
+   "activities": [
+    {
+     "name": "Name the pressure",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Emotional appeal",
+       "short": "Emotional appeal"
+      },
+      {
+       "type": "sign",
+       "label": "Popularity",
+       "short": "Popularity"
+      },
+      {
+       "type": "sign",
+       "label": "Authority",
+       "short": "Authority"
+      },
+      {
+       "type": "sign",
+       "label": "Repetition",
+       "short": "Repetition"
+      },
+      {
+       "type": "sign",
+       "label": "Fear",
+       "short": "Fear"
+      },
+      {
+       "type": "moment",
+       "text": "“A star quarterback uses this protein bar, so it must be the healthiest one.”",
+       "short": "A star"
+      },
+      {
+       "type": "moment",
+       "text": "“Buy our home alarm today. Without it, your family could be next.”",
+       "short": "Buy our"
+      },
+      {
+       "type": "moment",
+       "text": "“Four million people downloaded this app last month. You should too.”",
+       "short": "Four"
+      },
+      {
+       "type": "moment",
+       "text": "“How could you even think about skipping your grandmother’s birthday dinner?”",
+       "short": "How could"
+      },
+      {
+       "type": "moment",
+       "text": "“Our burgers are the best in town. The best in town. The best in town.”",
+       "short": "Our"
+      }
+     ],
+     "folder": "Name the pressure"
+    },
+    {
+     "name": "Rational persuasion or mere persuasion?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Rational persuasion",
+       "short": "Rational"
+      },
+      {
+       "type": "sign",
+       "label": "Mere persuasion",
+       "short": "Mere persuasion"
+      },
+      {
+       "type": "moment",
+       "text": "“A famous doctor said so, so it must be true.”",
+       "short": "A famous"
+      },
+      {
+       "type": "moment",
+       "text": "“The sidewalks are wet, and there are fresh puddles everywhere. So it probably rained last night.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“Everyone’s doing it. Don’t be left out.”",
+       "short": "Everyones"
+      },
+      {
+       "type": "moment",
+       "text": "“You should vote for him because he has a strong record of improving schools and lowering crime in his district.”",
+       "short": "You"
+      },
+      {
+       "type": "moment",
+       "text": "“Don’t you care about your children’s future?”",
+       "short": "Dont you"
+      }
+     ],
+     "folder": "Rational persuasion"
+    },
+    {
+     "name": "Mark the premises and the conclusion",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The museum is free on the first of the month",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "tomorrow is the first",
+       "short": "tomorrow"
+      },
+      {
+       "type": "moment",
+       "text": "we should go tomorrow",
+       "short": "we should"
+      }
+     ],
+     "folder": "Mark the premises"
+    }
+   ]
+  },
+  {
+   "page": "w02-1.02a-the-parts-of-arguments.html",
+   "week": 2,
+   "lesson": 1,
+   "title": "The Parts of Arguments",
+   "folder": "Week 2/Lesson 1 - The Parts of Arguments",
+   "heading": "Week 2 · Lesson 1",
+   "activities": [
+    {
+     "name": "Statement or not?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Statement",
+       "short": "Statement"
+      },
+      {
+       "type": "sign",
+       "label": "Not a statement",
+       "short": "Not a statement"
+      },
+      {
+       "type": "moment",
+       "text": "“Whales are mammals.”",
+       "short": "Whales"
+      },
+      {
+       "type": "moment",
+       "text": "“Is the library open?”",
+       "short": "Is the"
+      },
+      {
+       "type": "moment",
+       "text": "“Turn in your homework.”",
+       "short": "Turn in"
+      },
+      {
+       "type": "moment",
+       "text": "“What a beautiful sunset!”",
+       "short": "What a"
+      },
+      {
+       "type": "moment",
+       "text": "“Two plus two is five.”",
+       "short": "Two plus"
+      },
+      {
+       "type": "moment",
+       "text": "“Some birds cannot fly.”",
+       "short": "Some"
+      }
+     ],
+     "folder": "Statement or not"
+    },
+    {
+     "name": "Find the parts",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Every planet orbits a star",
+       "short": "Every"
+      },
+      {
+       "type": "moment",
+       "text": "Earth is a planet",
+       "short": "Earth is"
+      },
+      {
+       "type": "moment",
+       "text": "Earth orbits a star",
+       "short": "Earth"
+      }
+     ],
+     "folder": "Find the parts"
+    },
+    {
+     "name": "Premise or conclusion?",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "All men are mortal",
+       "short": "All men"
+      },
+      {
+       "type": "moment",
+       "text": "Socrates is a man",
+       "short": "Socrates"
+      },
+      {
+       "type": "moment",
+       "text": "Socrates is mortal",
+       "short": "Socrates"
+      }
+     ],
+     "folder": "Premise or"
+    },
+    {
+     "name": "Premise or conclusion?",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "No cats are reptiles",
+       "short": "No cats"
+      },
+      {
+       "type": "moment",
+       "text": "All tigers are cats",
+       "short": "All"
+      },
+      {
+       "type": "moment",
+       "text": "no tigers are reptiles",
+       "short": "no tigers"
+      }
+     ],
+     "folder": "Premise or 2"
+    },
+    {
+     "name": "Premise or conclusion?",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Some students are musicians",
+       "short": "Some"
+      },
+      {
+       "type": "moment",
+       "text": "All musicians are creative",
+       "short": "All"
+      },
+      {
+       "type": "moment",
+       "text": "some students are creative",
+       "short": "some"
+      }
+     ],
+     "folder": "Premise or 3"
+    }
+   ]
+  },
+  {
+   "page": "w02-1.02b-identifying-arguments.html",
+   "week": 2,
+   "lesson": 2,
+   "title": "Identifying Arguments",
+   "folder": "Week 2/Lesson 2 - Identifying Arguments",
+   "heading": "Week 2 · Lesson 2",
+   "activities": [
+    {
+     "name": "Apply the two questions",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "The lake is frozen solid",
+       "short": "The lake"
+      },
+      {
+       "type": "moment",
+       "text": "we can skate on it today",
+       "short": "we can"
+      }
+     ],
+     "folder": "Apply the two"
+    },
+    {
+     "name": "Which kind of clue word?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Conclusion indicator",
+       "short": "Conclusion"
+      },
+      {
+       "type": "sign",
+       "label": "Premise indicator",
+       "short": "Premise"
+      },
+      {
+       "type": "moment",
+       "text": "“it follows that”",
+       "short": "it"
+      },
+      {
+       "type": "moment",
+       "text": "“given that”",
+       "short": "given that"
+      },
+      {
+       "type": "moment",
+       "text": "“consequently”",
+       "short": "consequent"
+      },
+      {
+       "type": "moment",
+       "text": "“in view of the fact that”",
+       "short": "in view"
+      },
+      {
+       "type": "moment",
+       "text": "“hence”",
+       "short": "hence"
+      },
+      {
+       "type": "moment",
+       "text": "“seeing that”",
+       "short": "seeing"
+      }
+     ],
+     "folder": "Which kind of clue"
+    },
+    {
+     "name": "Which kind of clue word?",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "We should stay home",
+       "short": "We should"
+      },
+      {
+       "type": "moment",
+       "text": "the roads are icy",
+       "short": "the roads"
+      }
+     ],
+     "folder": "Which kind of clue 2"
+    },
+    {
+     "name": "What is it, if not an argument?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Explanation",
+       "short": "Explanation"
+      },
+      {
+       "type": "sign",
+       "label": "Assertion",
+       "short": "Assertion"
+      },
+      {
+       "type": "sign",
+       "label": "Description",
+       "short": "Description"
+      },
+      {
+       "type": "moment",
+       "text": "“The bridge closed because a truck hit its support.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“Dragons once lived in Wales.”",
+       "short": "Dragons"
+      },
+      {
+       "type": "moment",
+       "text": "“Gray clouds hung low over the empty harbor.”",
+       "short": "Gray"
+      }
+     ],
+     "folder": "What is it, if not"
+    },
+    {
+     "name": "Clue word, or no argument at all?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Conclusion indicator",
+       "short": "Conclusion"
+      },
+      {
+       "type": "sign",
+       "label": "Premise indicator",
+       "short": "Premise"
+      },
+      {
+       "type": "sign",
+       "label": "Not an argument",
+       "short": "Not an argument"
+      },
+      {
+       "type": "moment",
+       "text": "“Ghosts are real.”",
+       "short": "Ghosts"
+      },
+      {
+       "type": "moment",
+       "text": "“He broke the rule, therefore he should be punished.”",
+       "short": "He broke"
+      },
+      {
+       "type": "moment",
+       "text": "“The fire alarm went off because someone burned toast.”",
+       "short": "The fire"
+      },
+      {
+       "type": "moment",
+       "text": "“Since it’s raining, we should reschedule the picnic.”",
+       "short": "Since its"
+      }
+     ],
+     "folder": "Clue word, or no"
+    },
+    {
+     "name": "Mark the premise and the conclusion",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Every hero in the poem faces a trial",
+       "short": "Every"
+      },
+      {
+       "type": "moment",
+       "text": "Odysseus is a hero in the poem",
+       "short": "Odysseus"
+      },
+      {
+       "type": "moment",
+       "text": "Odysseus faces a trial",
+       "short": "Odysseus"
+      }
+     ],
+     "folder": "Mark the premise"
+    }
+   ]
+  },
+  {
+   "page": "w02-1.02c-deductive-inductive-and-abductive-arguments.html",
+   "week": 2,
+   "lesson": 3,
+   "title": "Deductive, Inductive, and Abductive Arguments",
+   "folder": "Week 2/Lesson 3 - Deductive, Inductive",
+   "heading": "Week 2 · Lesson 3",
+   "activities": [
+    {
+     "name": "Certain or likely?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Deductive",
+       "short": "Deductive"
+      },
+      {
+       "type": "sign",
+       "label": "Inductive",
+       "short": "Inductive"
+      },
+      {
+       "type": "moment",
+       "text": "“Every card in this box is a spade. This card is from this box. So this card is a spade.”",
+       "short": "Every"
+      },
+      {
+       "type": "moment",
+       "text": "“The last twenty trains on this line left on time, so the next one probably will too.”",
+       "short": "The last"
+      },
+      {
+       "type": "moment",
+       "text": "“All planets orbit stars. Mars is a planet. Therefore, Mars orbits a star.”",
+       "short": "All"
+      }
+     ],
+     "folder": "Certain or likely"
+    },
+    {
+     "name": "Deductive, inductive, or abductive?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Deductive",
+       "short": "Deductive"
+      },
+      {
+       "type": "sign",
+       "label": "Inductive",
+       "short": "Inductive"
+      },
+      {
+       "type": "sign",
+       "label": "Abductive",
+       "short": "Abductive"
+      },
+      {
+       "type": "moment",
+       "text": "“All squares have four sides. This shape is a square. So this shape has four sides.”",
+       "short": "All"
+      },
+      {
+       "type": "moment",
+       "text": "“The grass is soaked and the sprinklers are off, so the best explanation is a rainstorm overnight.”",
+       "short": "The grass"
+      },
+      {
+       "type": "moment",
+       "text": "“Each time I added salt, the soup tasted better. So adding salt will probably improve it again.”",
+       "short": "Each time"
+      },
+      {
+       "type": "moment",
+       "text": "“No reptiles are mammals. All snakes are reptiles. So no snakes are mammals.”",
+       "short": "No"
+      },
+      {
+       "type": "moment",
+       "text": "“The window is open and papers are scattered, so a gust of wind most likely blew them.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“Every apple from this tree has been sweet, so the next one will probably be sweet.”",
+       "short": "Every"
+      }
+     ],
+     "folder": "Deductive"
+    }
+   ]
+  },
+  {
+   "page": "w02-1.03a-the-two-tests-of-a-sound-argument.html",
+   "week": 2,
+   "lesson": 4,
+   "title": "The Two Tests of a Sound Argument",
+   "folder": "Week 2/Lesson 4 - The Two Tests of a",
+   "heading": "Week 2 · Lesson 4",
+   "activities": [
+    {
+     "name": "Whose job is the truth?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Chemistry",
+       "short": "Chemistry"
+      },
+      {
+       "type": "sign",
+       "label": "History",
+       "short": "History"
+      },
+      {
+       "type": "sign",
+       "label": "Ethics or philosophy",
+       "short": "Ethics or"
+      },
+      {
+       "type": "moment",
+       "text": "“Table salt dissolves in water.”",
+       "short": "Table"
+      },
+      {
+       "type": "moment",
+       "text": "“The French Revolution began before Napoleon took power.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“It is wrong to break a promise just because it is inconvenient.”",
+       "short": "It is"
+      }
+     ],
+     "folder": "Whose job is the"
+    },
+    {
+     "name": "Sound, valid but not sound, or invalid?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sound",
+       "short": "Sound"
+      },
+      {
+       "type": "sign",
+       "label": "Valid but not sound",
+       "short": "Valid but not"
+      },
+      {
+       "type": "sign",
+       "label": "Invalid",
+       "short": "Invalid"
+      },
+      {
+       "type": "moment",
+       "text": "“All birds are reptiles. Owls are birds. Therefore, owls are reptiles.”",
+       "short": "All birds"
+      },
+      {
+       "type": "moment",
+       "text": "“All dogs are animals. My cat is an animal. Therefore, my cat is a dog.”",
+       "short": "All dogs"
+      },
+      {
+       "type": "moment",
+       "text": "“All cupcakes are machines. All robots are machines. Therefore, all robots are cupcakes.”",
+       "short": "All"
+      },
+      {
+       "type": "moment",
+       "text": "“All cats are mammals. Jane is a cat. Therefore, Jane is a mammal.”",
+       "short": "All cats"
+      }
+     ],
+     "folder": "Sound, valid but"
+    },
+    {
+     "name": "Test four more",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Sound",
+       "short": "Sound"
+      },
+      {
+       "type": "sign",
+       "label": "Valid but not sound",
+       "short": "Valid but not"
+      },
+      {
+       "type": "sign",
+       "label": "Invalid",
+       "short": "Invalid"
+      },
+      {
+       "type": "moment",
+       "text": "“All oaks are trees. All trees are plants. Therefore, all oaks are plants.”",
+       "short": "All oaks"
+      },
+      {
+       "type": "moment",
+       "text": "“All squares are circles. All circles are shapes. Therefore, all squares are shapes.”",
+       "short": "All"
+      },
+      {
+       "type": "moment",
+       "text": "“All lions are cats. All tigers are cats. Therefore, all lions are tigers.”",
+       "short": "All lions"
+      },
+      {
+       "type": "moment",
+       "text": "“All roses are flowers. Some flowers are red. Therefore, some roses are red.”",
+       "short": "All roses"
+      }
+     ],
+     "folder": "Test four more"
+    }
+   ]
+  },
+  {
+   "page": "w03-1.03b-venn-diagrams.html",
+   "week": 3,
+   "lesson": 1,
+   "title": "Venn Diagrams",
+   "folder": "Week 3/Lesson 1 - Venn Diagrams",
+   "heading": "Week 3 · Lesson 1",
+   "activities": [
+    {
+     "name": "Circles and Categories",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "venn-1.png",
+       "label": "A single circle labeled A.",
+       "short": "venn-1"
+      },
+      {
+       "type": "picture",
+       "img": "venn-2.png",
+       "label": "A single circle labeled B.",
+       "short": "venn-2"
+      },
+      {
+       "type": "picture",
+       "img": "venn-3.png",
+       "label": "Two overlapping circles labeled A and B, with nothing shaded.",
+       "short": "venn-3"
+      }
+     ],
+     "folder": "Circles and"
+    },
+    {
+     "name": "Shading Means Empty",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "venn-4.png",
+       "label": "Two overlapping circles labeled A and B. The part of A that does not overlap B is shaded black.",
+       "short": "venn-4"
+      }
+     ],
+     "folder": "Shading Means Empty"
+    },
+    {
+     "name": "Three Categories",
+     "cards": [
+      {
+       "type": "picture",
+       "img": "venn-5.png",
+       "label": "Three overlapping circles labeled A, B, and C, with nothing shaded.",
+       "short": "venn-5"
+      }
+     ],
+     "folder": "Three Categories"
+    },
+    {
+     "name": "Which region is shaded?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "The part of A outside B",
+       "short": "The part of A"
+      },
+      {
+       "type": "sign",
+       "label": "The part of B outside A",
+       "short": "The part of B"
+      },
+      {
+       "type": "sign",
+       "label": "The overlap of A and B",
+       "short": "The overlap of"
+      },
+      {
+       "type": "moment",
+       "text": "A = squares, B = rectangles. “All squares are rectangles.”",
+       "short": "A ="
+      },
+      {
+       "type": "moment",
+       "text": "A = rectangles, B = squares. “All squares are rectangles.”",
+       "short": "A ="
+      },
+      {
+       "type": "moment",
+       "text": "A = fish, B = mammals. “No fish are mammals.”",
+       "short": "A = fish"
+      },
+      {
+       "type": "moment",
+       "text": "A = plants, B = tulips. “All tulips are plants.”",
+       "short": "A ="
+      },
+      {
+       "type": "moment",
+       "text": "A = odd numbers, B = even numbers. “No odd number is even.”",
+       "short": "A = odd"
+      },
+      {
+       "type": "moment",
+       "text": "A = tulips, B = plants. “All tulips are plants.”",
+       "short": "A ="
+      }
+     ],
+     "folder": "Which region is"
+    }
+   ]
+  },
+  {
+   "page": "w03-1.03c-a-few-arguments-in-history.html",
+   "week": 3,
+   "lesson": 2,
+   "title": "A Few Arguments in History",
+   "folder": "Week 3/Lesson 2 - A Few Arguments in",
+   "heading": "Week 3 · Lesson 2",
+   "activities": [
+    {
+     "name": "Parts of the argument",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "If the universe has existed forever, that would mean an infinite number of days have already happened.",
+       "short": "If the"
+      },
+      {
+       "type": "moment",
+       "text": "But if an infinite number of days has already happened, then you could count down to 1 from infinity, by assigning today the number 1 and starting from infinity.",
+       "short": "But if an"
+      },
+      {
+       "type": "moment",
+       "text": "But you can’t count down to 1 starting from infinity.",
+       "short": "But you"
+      },
+      {
+       "type": "moment",
+       "text": "So the universe has not existed forever.",
+       "short": "So the"
+      }
+     ],
+     "folder": "Parts of the"
+    },
+    {
+     "name": "Premise or conclusion?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Premise",
+       "short": "Premise"
+      },
+      {
+       "type": "sign",
+       "label": "Conclusion",
+       "short": "Conclusion"
+      },
+      {
+       "type": "moment",
+       "text": "“You can’t count down to 1 starting from infinity.”",
+       "short": "You cant"
+      },
+      {
+       "type": "moment",
+       "text": "“Earth is not the center of all celestial motion.”",
+       "short": "Earth is"
+      },
+      {
+       "type": "moment",
+       "text": "“Enslaved people are men.”",
+       "short": "Enslaved"
+      },
+      {
+       "type": "moment",
+       "text": "“So the universe has not existed forever.”",
+       "short": "So the"
+      },
+      {
+       "type": "moment",
+       "text": "“Jupiter has moons that orbit it, not Earth.”",
+       "short": "Jupiter"
+      },
+      {
+       "type": "moment",
+       "text": "“Enslaved people are equal and deserve liberty.”",
+       "short": "Enslaved"
+      }
+     ],
+     "folder": "Premise or"
+    },
+    {
+     "name": "Whose argument is it?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Philoponus",
+       "short": "Philoponus"
+      },
+      {
+       "type": "sign",
+       "label": "Lincoln",
+       "short": "Lincoln"
+      },
+      {
+       "type": "sign",
+       "label": "Galileo",
+       "short": "Galileo"
+      },
+      {
+       "type": "moment",
+       "text": "Starts from what a founding document claims",
+       "short": "Starts"
+      },
+      {
+       "type": "moment",
+       "text": "Reasons from observations of the moons of a planet",
+       "short": "Reasons"
+      },
+      {
+       "type": "moment",
+       "text": "Shows that counting down from infinity would be required",
+       "short": "Shows"
+      },
+      {
+       "type": "moment",
+       "text": "Challenged the view held by Aristotle and his followers",
+       "short": "Challenged"
+      },
+      {
+       "type": "moment",
+       "text": "Was followed by house arrest for its author",
+       "short": "Was"
+      },
+      {
+       "type": "moment",
+       "text": "Argues that slavery contradicts a nation’s founding idea",
+       "short": "Argues"
+      }
+     ],
+     "folder": "Whose argument is it"
+    }
+   ]
+  },
+  {
+   "page": "w04-2.01a-introducing-fallacies.html",
+   "week": 4,
+   "lesson": 1,
+   "title": "Introducing Fallacies",
+   "folder": "Week 4/Lesson 1 - Introducing Fallacies",
+   "heading": "Week 4 · Lesson 1",
+   "activities": [
+    {
+     "name": "Formal fallacy, informal fallacy, or not a fallacy?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Formal fallacy",
+       "short": "Formal fallacy"
+      },
+      {
+       "type": "sign",
+       "label": "Informal fallacy",
+       "short": "Informal fallacy"
+      },
+      {
+       "type": "sign",
+       "label": "Not a fallacy",
+       "short": "Not a fallacy"
+      },
+      {
+       "type": "moment",
+       "text": "“If it’s sunny, the park is crowded. The park is crowded. Therefore, it’s sunny.”",
+       "short": "If its"
+      },
+      {
+       "type": "moment",
+       "text": "“Don’t trust her restaurant review. She’s not even a professional chef.”",
+       "short": "Dont"
+      },
+      {
+       "type": "moment",
+       "text": "“If it rains, the ground gets wet. It rained. Therefore, the ground is wet.”",
+       "short": "If it"
+      },
+      {
+       "type": "moment",
+       "text": "“Everyone knows vaccines are safe, so why are you even asking?”",
+       "short": "Everyone"
+      }
+     ],
+     "folder": "Formal fallacy"
+    }
+   ]
+  },
+  {
+   "page": "w04-2.01b-formal-vs-informal-fallacies.html",
+   "week": 4,
+   "lesson": 2,
+   "title": "Formal vs. Informal Fallacies",
+   "folder": "Week 4/Lesson 2 - Formal vs. Informal",
+   "heading": "Week 4 · Lesson 2",
+   "activities": [
+    {
+     "name": "Real support or only the feeling of it?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Real support",
+       "short": "Real support"
+      },
+      {
+       "type": "sign",
+       "label": "Only feels like support",
+       "short": "Only feels like"
+      },
+      {
+       "type": "moment",
+       "text": "“You should join the debate club. It meets after school, and you said you want to get better at speaking.”",
+       "short": "You"
+      },
+      {
+       "type": "moment",
+       "text": "“Everybody sounds so sure about this, so it must be right.”",
+       "short": "Everybody"
+      },
+      {
+       "type": "moment",
+       "text": "“The inspection found cracked supports under the bridge, so it should be closed until they are repaired.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“The ad says it three times: this is the best phone ever. So buy it.”",
+       "short": "The ad"
+      },
+      {
+       "type": "moment",
+       "text": "“The forecast shows rain starting at noon, so we should move the picnic indoors.”",
+       "short": "The"
+      }
+     ],
+     "folder": "Real support or"
+    }
+   ]
+  },
+  {
+   "page": "w04-2.02a-relevance.html",
+   "week": 4,
+   "lesson": 3,
+   "title": "Relevance",
+   "folder": "Week 4/Lesson 3 - Relevance",
+   "heading": "Week 4 · Lesson 3",
+   "activities": [
+    {
+     "name": "Relevant or irrelevant?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Relevant",
+       "short": "Relevant"
+      },
+      {
+       "type": "sign",
+       "label": "Irrelevant",
+       "short": "Irrelevant"
+      },
+      {
+       "type": "moment",
+       "text": "“Attendance records show first-period absences are the highest of the day.”",
+       "short": "Attendance"
+      },
+      {
+       "type": "moment",
+       "text": "“The principal drives a red car.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“Surveys of our students show most get less sleep on school nights than they report needing.”",
+       "short": "Surveys"
+      },
+      {
+       "type": "moment",
+       "text": "“The superintendent will be upset if we do not change it.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“Most other schools in the county have not changed their start times.”",
+       "short": "Most"
+      }
+     ],
+     "folder": "Relevant or"
+    }
+   ]
+  },
+  {
+   "page": "w04-2.02b-the-ad-hominem-fallacy.html",
+   "week": 4,
+   "lesson": 4,
+   "title": "The Ad Hominem Fallacy",
+   "folder": "Week 4/Lesson 4 - The Ad Hominem Fallacy",
+   "heading": "Week 4 · Lesson 4",
+   "activities": [
+    {
+     "name": "Name the form",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Abusive",
+       "short": "Abusive"
+      },
+      {
+       "type": "sign",
+       "label": "Circumstantial",
+       "short": "Circumstantial"
+      },
+      {
+       "type": "sign",
+       "label": "Tu quoque",
+       "short": "Tu quoque"
+      },
+      {
+       "type": "moment",
+       "text": "“You’re just saying the minimum wage should rise because you work a minimum-wage job.”",
+       "short": "Youre"
+      },
+      {
+       "type": "moment",
+       "text": "“You lecture me about eating healthy, but I’ve seen your fridge.”",
+       "short": "You"
+      },
+      {
+       "type": "moment",
+       "text": "“Only a moron would think that policy makes sense.”",
+       "short": "Only a"
+      }
+     ],
+     "folder": "Name the form"
+    },
+    {
+     "name": "Sort each line",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Abusive",
+       "short": "Abusive"
+      },
+      {
+       "type": "sign",
+       "label": "Circumstantial",
+       "short": "Circumstantial"
+      },
+      {
+       "type": "sign",
+       "label": "Tu quoque",
+       "short": "Tu quoque"
+      },
+      {
+       "type": "sign",
+       "label": "Not an ad hominem",
+       "short": "Not an ad"
+      },
+      {
+       "type": "moment",
+       "text": "“She’s a lawyer, so of course she thinks we need more laws.”",
+       "short": "Shes a"
+      },
+      {
+       "type": "moment",
+       "text": "“Her proposal asks for new laws but gives no cost estimate, so we cannot tell if it is affordable.”",
+       "short": "Her"
+      },
+      {
+       "type": "moment",
+       "text": "“Only a fool trusts a poll like that.”",
+       "short": "Only a"
+      },
+      {
+       "type": "moment",
+       "text": "“You tell me to save money, yet you bought a new phone last week.”",
+       "short": "You tell"
+      }
+     ],
+     "folder": "Sort each line"
+    }
+   ]
+  },
+  {
+   "page": "w04-2.02c-fallacies-of-force-popularity-and-pity.html",
+   "week": 4,
+   "lesson": 5,
+   "title": "Fallacies of Force, Popularity, and Pity",
+   "folder": "Week 4/Lesson 5 - Fallacies of Force",
+   "heading": "Week 4 · Lesson 5",
+   "activities": [
+    {
+     "name": "Name the appeal",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Appeal to force",
+       "short": "Appeal to force"
+      },
+      {
+       "type": "sign",
+       "label": "Appeal to popularity",
+       "short": "Appeal to"
+      },
+      {
+       "type": "sign",
+       "label": "Appeal to pity",
+       "short": "Appeal to pity"
+      },
+      {
+       "type": "moment",
+       "text": "“Nine out of ten of my classmates are going to the concert, so it’s going to be great.”",
+       "short": "Nine out"
+      },
+      {
+       "type": "moment",
+       "text": "“Pass this motion, or we’ll make sure your department’s budget never comes up again.”",
+       "short": "Pass this"
+      },
+      {
+       "type": "moment",
+       "text": "“Please raise my grade. I stayed up all night caring for a sick puppy.”",
+       "short": "Please"
+      },
+      {
+       "type": "moment",
+       "text": "“Millions of viewers can’t be wrong, so this show is the best on television.”",
+       "short": "Millions"
+      },
+      {
+       "type": "moment",
+       "text": "“I’d think carefully before disagreeing with the committee chair. She remembers who her critics were.”",
+       "short": "Id think"
+      },
+      {
+       "type": "moment",
+       "text": "“You have to hire me. I’ve been unemployed for a year and my family is struggling.”",
+       "short": "You have"
+      }
+     ],
+     "folder": "Name the appeal"
+    }
+   ]
+  },
+  {
+   "page": "w05-2.02d-the-argument-from-ignorance-fallacy.html",
+   "week": 5,
+   "lesson": 1,
+   "title": "The Argument from Ignorance Fallacy",
+   "folder": "Week 5/Lesson 1 - The Argument from",
+   "heading": "Week 5 · Lesson 1",
+   "activities": [
+    {
+     "name": "Argument from ignorance, or honest uncertainty?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Argument from ignorance",
+       "short": "Argument from"
+      },
+      {
+       "type": "sign",
+       "label": "Honest uncertainty",
+       "short": "Honest"
+      },
+      {
+       "type": "moment",
+       "text": "“No one has proven this supplement causes harm, so it’s completely safe.”",
+       "short": "No one"
+      },
+      {
+       "type": "moment",
+       "text": "“We haven’t gathered enough evidence yet to say whether this policy will work.”",
+       "short": "We havent"
+      },
+      {
+       "type": "moment",
+       "text": "“You can’t prove ghosts don’t exist, so they must be real.”",
+       "short": "You cant"
+      },
+      {
+       "type": "moment",
+       "text": "“Scientists are still testing this hypothesis, so we don’t yet know if it’s true.”",
+       "short": "Scientists"
+      },
+      {
+       "type": "moment",
+       "text": "“No one has proven this exercise plan won’t work, so I’ll assume it will.”",
+       "short": "No one"
+      },
+      {
+       "type": "moment",
+       "text": "“Nobody has proven this app is unsafe, and nobody has proven it is safe, so I’ll wait for a review.”",
+       "short": "Nobody"
+      }
+     ],
+     "folder": "Argument from"
+    }
+   ]
+  },
+  {
+   "page": "w05-2.02e-straw-man-and-red-herring-fallacies.html",
+   "week": 5,
+   "lesson": 2,
+   "title": "The Straw Man and Red Herring Fallacies",
+   "folder": "Week 5/Lesson 2 - The Straw Man and Red",
+   "heading": "Week 5 · Lesson 2",
+   "activities": [
+    {
+     "name": "Straw man or red herring?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Straw man",
+       "short": "Straw man"
+      },
+      {
+       "type": "sign",
+       "label": "Red herring",
+       "short": "Red herring"
+      },
+      {
+       "type": "moment",
+       "text": "“I think we should add a bike lane on Main Street.” Reply: “So you want to make it impossible for anyone to drive downtown ever again?”",
+       "short": "I think"
+      },
+      {
+       "type": "moment",
+       "text": "“This laptop has terrible battery life.” Reply: “Well, at least this company didn’t lay off half its staff last year like its competitor did.”",
+       "short": "This"
+      },
+      {
+       "type": "moment",
+       "text": "“Seniors should be allowed to leave campus for lunch.” Reply: “So you think school rules mean nothing and everyone should do whatever they want?”",
+       "short": "Seniors"
+      },
+      {
+       "type": "moment",
+       "text": "“The cafeteria should label allergens.” Reply: “Speaking of food, did you see how long the pizza line was today?”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“Let’s shorten the school day by fifteen minutes.” Reply: “Oh, so you want students to learn nothing at all?”",
+       "short": "Lets"
+      },
+      {
+       "type": "moment",
+       "text": "“Our team’s defense needs work.” Reply: “Our rivals’ coach was fined for yelling at referees last season.”",
+       "short": "Our teams"
+      }
+     ],
+     "folder": "Straw man or red"
+    }
+   ]
+  },
+  {
+   "page": "w05-2.03a-univocity.html",
+   "week": 5,
+   "lesson": 3,
+   "title": "Univocity",
+   "folder": "Week 5/Lesson 3 - Univocity",
+   "heading": "Week 5 · Lesson 3",
+   "activities": [
+    {
+     "name": "Univocal, or does the meaning shift?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Univocal",
+       "short": "Univocal"
+      },
+      {
+       "type": "sign",
+       "label": "Shifts meaning",
+       "short": "Shifts meaning"
+      },
+      {
+       "type": "moment",
+       "text": "Trees have bark. My dog has a loud bark. Therefore, my dog has something in common with trees.",
+       "short": "Trees"
+      },
+      {
+       "type": "moment",
+       "text": "All whales are mammals. All mammals are warm-blooded. Therefore, all whales are warm-blooded.",
+       "short": "All"
+      },
+      {
+       "type": "moment",
+       "text": "The suitcase is light. Light travels faster than sound. Therefore, the suitcase travels faster than sound.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "All triangles have three sides. This shape is a triangle. Therefore, this shape has three sides.",
+       "short": "All"
+      },
+      {
+       "type": "moment",
+       "text": "A good pitcher throws strikes. The jug on the table is a pitcher. Therefore, the jug throws strikes.",
+       "short": "A good"
+      }
+     ],
+     "folder": "Univocal, or does"
+    }
+   ]
+  },
+  {
+   "page": "w05-2.03b-equivocation-and-amphiboly.html",
+   "week": 5,
+   "lesson": 4,
+   "title": "The Fallacies of Equivocation and Amphiboly",
+   "folder": "Week 5/Lesson 4 - The Fallacies of",
+   "heading": "Week 5 · Lesson 4",
+   "activities": [
+    {
+     "name": "Equivocation or amphiboly?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Equivocation",
+       "short": "Equivocation"
+      },
+      {
+       "type": "sign",
+       "label": "Amphiboly",
+       "short": "Amphiboly"
+      },
+      {
+       "type": "moment",
+       "text": "Ice cream is cool. Cool people are popular. So ice cream is popular.",
+       "short": "Ice cream"
+      },
+      {
+       "type": "moment",
+       "text": "Wanted: a desk for a student with three drawers.",
+       "short": "Wanted a"
+      },
+      {
+       "type": "moment",
+       "text": "A cell is the basic unit of life. Prisoners live in a cell. So prisoners live in the basic unit of life.",
+       "short": "A cell is"
+      },
+      {
+       "type": "moment",
+       "text": "The mayor told the reporter that he was wrong.",
+       "short": "The mayor"
+      },
+      {
+       "type": "moment",
+       "text": "Every mouse is a rodent. The device on my desk is a mouse. So the device is a rodent.",
+       "short": "Every"
+      },
+      {
+       "type": "moment",
+       "text": "Flying planes can be dangerous.",
+       "short": "Flying"
+      }
+     ],
+     "folder": "Equivocation or"
+    }
+   ]
+  },
+  {
+   "page": "w05-2.03c-composition-and-division.html",
+   "week": 5,
+   "lesson": 5,
+   "title": "The Fallacies of Composition and Division",
+   "folder": "Week 5/Lesson 5 - The Fallacies of",
+   "heading": "Week 5 · Lesson 5",
+   "activities": [
+    {
+     "name": "Composition, division, or neither?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Fallacy of composition",
+       "short": "Fallacy of"
+      },
+      {
+       "type": "sign",
+       "label": "Fallacy of division",
+       "short": "Fallacy of"
+      },
+      {
+       "type": "sign",
+       "label": "Not a fallacy",
+       "short": "Not a fallacy"
+      },
+      {
+       "type": "moment",
+       "text": "Every brick in this wall weighs 4 lbs. Therefore, the wall weighs 4 lbs.",
+       "short": "Every"
+      },
+      {
+       "type": "moment",
+       "text": "This choir sounds amazing together. Therefore, each individual singer must have an amazing solo voice.",
+       "short": "This"
+      },
+      {
+       "type": "moment",
+       "text": "This car weighs 3,000 lbs. Its parts, weighed individually and added together, total 3,000 lbs.",
+       "short": "This car"
+      },
+      {
+       "type": "moment",
+       "text": "This orchestra is over a hundred years old. So every musician in it must be over a hundred years old.",
+       "short": "This"
+      },
+      {
+       "type": "moment",
+       "text": "Each ingredient in this soup is delicious by itself. So the soup must be delicious.",
+       "short": "Each"
+      },
+      {
+       "type": "moment",
+       "text": "Each of the five boxes weighs 10 lbs. So together the five boxes weigh 50 lbs.",
+       "short": "Each of"
+      }
+     ],
+     "folder": "Composition"
+    }
+   ]
+  },
+  {
+   "page": "w06-2.04a-warrant.html",
+   "week": 6,
+   "lesson": 1,
+   "title": "Warrant",
+   "folder": "Week 6/Lesson 1 - Warrant",
+   "heading": "Week 6 · Lesson 1",
+   "activities": [
+    {
+     "name": "Find the repeated claim",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Of course democracy is the best system",
+       "short": "Of course"
+      },
+      {
+       "type": "moment",
+       "text": "democratic government is clearly superior",
+       "short": "democratic"
+      }
+     ],
+     "folder": "Find the repeated"
+    },
+    {
+     "name": "Match the failure to the fallacy",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Begging the Question",
+       "short": "Begging the"
+      },
+      {
+       "type": "sign",
+       "label": "Complex Question",
+       "short": "Complex Question"
+      },
+      {
+       "type": "sign",
+       "label": "False Cause / False Dilemma",
+       "short": "False Cause"
+      },
+      {
+       "type": "sign",
+       "label": "Unreliable Authority",
+       "short": "Unreliable"
+      },
+      {
+       "type": "moment",
+       "text": "The premise is the conclusion in disguise.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "A hidden assumption is smuggled in as part of the setup.",
+       "short": "A hidden"
+      },
+      {
+       "type": "moment",
+       "text": "The premises oversimplify or force a false choice.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The source of the premise cannot support the conclusion.",
+       "short": "The"
+      }
+     ],
+     "folder": "Match the failure"
+    },
+    {
+     "name": "Warranted or unwarranted premise?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Warranted premise",
+       "short": "Warranted"
+      },
+      {
+       "type": "sign",
+       "label": "Unwarranted premise",
+       "short": "Unwarranted"
+      },
+      {
+       "type": "moment",
+       "text": "“The pool should stay open late, because staying open late is what the community needs.”",
+       "short": "The pool"
+      },
+      {
+       "type": "moment",
+       "text": "“The library should buy more audiobooks, because audiobook checkouts doubled this year.”",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "“Zoos are cruel, because keeping animals in zoos is a form of mistreatment.”",
+       "short": "Zoos are"
+      },
+      {
+       "type": "moment",
+       "text": "“The bridge needs repair, because inspectors found cracks in two support beams.”",
+       "short": "The"
+      }
+     ],
+     "folder": "Warranted or"
+    }
+   ]
+  },
+  {
+   "page": "w06-2.04b-begging-the-question-and-complex-question.html",
+   "week": 6,
+   "lesson": 2,
+   "title": "Begging the Question and Complex Question",
+   "folder": "Week 6/Lesson 2 - Begging the Question",
+   "heading": "Week 6 · Lesson 2",
+   "activities": [
+    {
+     "name": "Find the repeated claim",
+     "cards": [
+      {
+       "type": "moment",
+       "text": "Honda makes the best cars",
+       "short": "Honda"
+      },
+      {
+       "type": "moment",
+       "text": "no other company builds cars as good as Honda does",
+       "short": "no other"
+      }
+     ],
+     "folder": "Find the repeated"
+    },
+    {
+     "name": "Begging the question, or complex question?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Begging the Question",
+       "short": "Begging the"
+      },
+      {
+       "type": "sign",
+       "label": "Complex Question",
+       "short": "Complex Question"
+      },
+      {
+       "type": "moment",
+       "text": "“Why do you always show up late?”",
+       "short": "Why do"
+      },
+      {
+       "type": "moment",
+       "text": "“Freedom of speech is good, because people should be free to speak.”",
+       "short": "Freedom"
+      },
+      {
+       "type": "moment",
+       "text": "“Are you finally going to admit you were wrong?”",
+       "short": "Are you"
+      },
+      {
+       "type": "moment",
+       "text": "“We should trust this diet plan, because it’s the healthiest way to eat.”",
+       "short": "We should"
+      }
+     ],
+     "folder": "Begging the"
+    }
+   ]
+  },
+  {
+   "page": "w06-2.04c-false-cause-and-false-dilemma.html",
+   "week": 6,
+   "lesson": 3,
+   "title": "False Cause and False Dilemma",
+   "folder": "Week 6/Lesson 3 - False Cause and False",
+   "heading": "Week 6 · Lesson 3",
+   "activities": [
+    {
+     "name": "Test a cause, then name the fallacy",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "False Cause",
+       "short": "False Cause"
+      },
+      {
+       "type": "sign",
+       "label": "False Dilemma",
+       "short": "False Dilemma"
+      },
+      {
+       "type": "moment",
+       "text": "“Ever since the new coach arrived, the team has been losing. He must be the reason.”",
+       "short": "Ever"
+      },
+      {
+       "type": "moment",
+       "text": "“Either you go to college, or you’ll never succeed in life.”",
+       "short": "Either"
+      },
+      {
+       "type": "moment",
+       "text": "“Ever since Marcus switched to a new brand of shoes, his running times have gotten worse. The shoes must be slowing him down.”",
+       "short": "Ever"
+      },
+      {
+       "type": "moment",
+       "text": "“You can either memorize every date in the chapter or fail the test.”",
+       "short": "You can"
+      }
+     ],
+     "folder": "Test a cause, then"
+    }
+   ]
+  },
+  {
+   "page": "w06-2.04d-appealing-to-an-unreliable-authority.html",
+   "week": 6,
+   "lesson": 4,
+   "title": "Appealing to an Unreliable Authority",
+   "folder": "Week 6/Lesson 4 - Appealing to an",
+   "heading": "Week 6 · Lesson 4",
+   "activities": [
+    {
+     "name": "Reliable authority, or fallacy?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Legitimate appeal to authority",
+       "short": "Legitimate"
+      },
+      {
+       "type": "sign",
+       "label": "Fallacy of unreliable authority",
+       "short": "Fallacy of"
+      },
+      {
+       "type": "moment",
+       "text": "“This paint is toxic. A licensed toxicologist tested it and confirmed the chemical levels.”",
+       "short": "This"
+      },
+      {
+       "type": "moment",
+       "text": "“You should invest in this stock. My favorite actor recommended it on his podcast.”",
+       "short": "You"
+      },
+      {
+       "type": "moment",
+       "text": "“This bridge is structurally sound. The engineer who designed it says so, and independent inspectors agree.”",
+       "short": "This"
+      },
+      {
+       "type": "moment",
+       "text": "“This supplement cures anxiety. A popular fitness influencer swears by it.”",
+       "short": "This"
+      },
+      {
+       "type": "moment",
+       "text": "“The city’s water is safe to drink. A certified lab tested samples from every district and published the results.”",
+       "short": "The citys"
+      },
+      {
+       "type": "moment",
+       "text": "“This laptop is the fastest available. A well-known singer says she uses it on tour.”",
+       "short": "This"
+      }
+     ],
+     "folder": "Reliable authority"
+    }
+   ]
+  },
+  {
+   "page": "w07-2.05a-fallacies-in-advertising-and-political-speech.html",
+   "week": 7,
+   "lesson": 1,
+   "title": "Fallacies in Advertising and Political Speech",
+   "folder": "Week 7/Lesson 1 - Fallacies in",
+   "heading": "Week 7 · Lesson 1",
+   "activities": [
+    {
+     "name": "Name the advertising fallacy",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "False dilemma",
+       "short": "False dilemma"
+      },
+      {
+       "type": "sign",
+       "label": "Appeal to popularity",
+       "short": "Appeal to"
+      },
+      {
+       "type": "moment",
+       "text": "“Either you get the Maple Bank card, or you’ll be stuck paying fees forever.”",
+       "short": "Either"
+      },
+      {
+       "type": "moment",
+       "text": "“Over ten million downloads. Join the crowd.”",
+       "short": "Over ten"
+      },
+      {
+       "type": "moment",
+       "text": "“Bring home Orchard Juice, or watch your kids drink sugary water.”",
+       "short": "Bring"
+      },
+      {
+       "type": "moment",
+       "text": "“Everyone at school is wearing Stridewell. Why aren’t you?”",
+       "short": "Everyone"
+      }
+     ],
+     "folder": "Name the"
+    },
+    {
+     "name": "Name the political fallacy",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Ad hominem",
+       "short": "Ad hominem"
+      },
+      {
+       "type": "sign",
+       "label": "Straw man",
+       "short": "Straw man"
+      },
+      {
+       "type": "moment",
+       "text": "“Why take Mayor Pruitt’s zoning plan seriously? He once lost a lawsuit over a fence.”",
+       "short": "Why take"
+      },
+      {
+       "type": "moment",
+       "text": "“She wants to add a crosswalk near the school? So she thinks every driver is reckless.”",
+       "short": "She wants"
+      },
+      {
+       "type": "moment",
+       "text": "“You want longer library hours? So you think nothing else in this town needs money.”",
+       "short": "You want"
+      },
+      {
+       "type": "moment",
+       "text": "“Candidate Vale can’t speak for farmers. He can’t even keep his own garden alive.”",
+       "short": "Candidate"
+      }
+     ],
+     "folder": "Name the political"
+    },
+    {
+     "name": "Name the fallacy",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "False dilemma",
+       "short": "False dilemma"
+      },
+      {
+       "type": "sign",
+       "label": "Appeal to popularity",
+       "short": "Appeal to"
+      },
+      {
+       "type": "sign",
+       "label": "Ad hominem",
+       "short": "Ad hominem"
+      },
+      {
+       "type": "sign",
+       "label": "Straw man",
+       "short": "Straw man"
+      },
+      {
+       "type": "moment",
+       "text": "“Studies of this laundry soap are mixed, but five million households can’t be wrong.”",
+       "short": "Studies"
+      },
+      {
+       "type": "moment",
+       "text": "“Either you elect Ms. Okafor to the school board, or our schools will fall apart.”",
+       "short": "Either"
+      },
+      {
+       "type": "moment",
+       "text": "“Why believe Treasurer Boyd’s budget numbers? He can’t even keep his tie straight.”",
+       "short": "Why"
+      },
+      {
+       "type": "moment",
+       "text": "“Senator Marsh says we should audit road spending. He obviously wants to stop all road repairs.”",
+       "short": "Senator"
+      },
+      {
+       "type": "moment",
+       "text": "“Our customers voted us number one, so ours is the best vacuum on the market.”",
+       "short": "Our"
+      },
+      {
+       "type": "moment",
+       "text": "“Switch to SolarNest panels now, or keep paying a fortune to the power company forever.”",
+       "short": "Switch to"
+      }
+     ],
+     "folder": "Name the fallacy"
+    }
+   ]
+  },
+  {
+   "page": "w07-2.05b-fallacies-in-online-and-social-media-contexts.html",
+   "week": 7,
+   "lesson": 2,
+   "title": "Fallacies in Online and Social Media Contexts",
+   "folder": "Week 7/Lesson 2 - Fallacies in Online and",
+   "heading": "Week 7 · Lesson 2",
+   "activities": [
+    {
+     "name": "Name the fallacy",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Argument from ignorance",
+       "short": "Argument from"
+      },
+      {
+       "type": "sign",
+       "label": "Straw man",
+       "short": "Straw man"
+      },
+      {
+       "type": "sign",
+       "label": "Unreliable authority",
+       "short": "Unreliable"
+      },
+      {
+       "type": "moment",
+       "text": "“Nobody has shown this cereal isn’t full of chemicals, so it must be.”",
+       "short": "Nobody"
+      },
+      {
+       "type": "moment",
+       "text": "“A gamer with a million followers says tap water is poison, so I bought a filter.”",
+       "short": "A gamer"
+      },
+      {
+       "type": "moment",
+       "text": "“You like quiet study halls? So you think students should never talk to each other.”",
+       "short": "You like"
+      },
+      {
+       "type": "moment",
+       "text": "“No one has proven the new park wasn’t built on a toxic site, so it was.”",
+       "short": "No one"
+      },
+      {
+       "type": "moment",
+       "text": "“A comedian I follow says this diet fixes everything, so I’m switching.”",
+       "short": "A"
+      }
+     ],
+     "folder": "Name the fallacy"
+    },
+    {
+     "name": "Name the online fallacy",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Hasty generalization",
+       "short": "Hasty"
+      },
+      {
+       "type": "sign",
+       "label": "Argument from ignorance",
+       "short": "Argument from"
+      },
+      {
+       "type": "sign",
+       "label": "Straw man",
+       "short": "Straw man"
+      },
+      {
+       "type": "sign",
+       "label": "Appeal to unreliable authority",
+       "short": "Appeal to"
+      },
+      {
+       "type": "moment",
+       "text": "“You think we should recycle more? So you want to ban all plastic overnight?”",
+       "short": "You think"
+      },
+      {
+       "type": "moment",
+       "text": "“I got cut off by two drivers with out-of-state plates today. Drivers from out of state are terrible.”",
+       "short": "I got cut"
+      },
+      {
+       "type": "moment",
+       "text": "“This wellness blogger says cold showers cure the flu, so I’m trying it.”",
+       "short": "This"
+      },
+      {
+       "type": "moment",
+       "text": "“No one has proven this app isn’t spying on us, so it definitely is.”",
+       "short": "No one"
+      }
+     ],
+     "folder": "Name the online"
+    }
+   ]
+  },
+  {
+   "page": "w07-2.05c-intellectual-virtues-and-habits-of-strong-thinkers.html",
+   "week": 7,
+   "lesson": 3,
+   "title": "Intellectual Virtues and Habits of Strong Thinkers",
+   "folder": "Week 7/Lesson 3 - Intellectual Virtues",
+   "heading": "Week 7 · Lesson 3",
+   "activities": [
+    {
+     "name": "Which virtue is it?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Love of truth",
+       "short": "Love of truth"
+      },
+      {
+       "type": "sign",
+       "label": "Humility",
+       "short": "Humility"
+      },
+      {
+       "type": "sign",
+       "label": "Courage",
+       "short": "Courage"
+      },
+      {
+       "type": "sign",
+       "label": "Fair-mindedness",
+       "short": "Fair-mindedness"
+      },
+      {
+       "type": "sign",
+       "label": "Patience",
+       "short": "Patience"
+      },
+      {
+       "type": "moment",
+       "text": "Jo rereads the whole chart twice before answering, even though the timer is running down and others are already done.",
+       "short": "Jo"
+      },
+      {
+       "type": "moment",
+       "text": "Ana says, “I’m not sure I’m right about this. Can you show me where I went wrong?”",
+       "short": "Ana says"
+      },
+      {
+       "type": "moment",
+       "text": "Lena asks the class, “What if our group’s favorite theory is wrong?” even though the question makes people uncomfortable.",
+       "short": "Lena asks"
+      },
+      {
+       "type": "moment",
+       "text": "Rui says, “Let me put your argument in my own words, and you tell me if I’ve got it right.”",
+       "short": "Rui says"
+      },
+      {
+       "type": "moment",
+       "text": "Evidence points away from the result Tessa hoped for, so she changes her view. She wants to believe what is true, not what is pleasant.",
+       "short": "Evidence"
+      },
+      {
+       "type": "moment",
+       "text": "Sam sees a thrilling claim online and checks it a day later, instead of sharing it right away.",
+       "short": "Sam sees"
+      }
+     ],
+     "folder": "Which virtue is it"
+    }
+   ]
+  },
+  {
+   "page": "w08-3.01a-modus-ponens-and-modus-tollens.html",
+   "week": 8,
+   "lesson": 1,
+   "title": "Modus Ponens and Modus Tollens",
+   "folder": "Week 8/Lesson 1 - Modus Ponens and Modus",
+   "heading": "Week 8 · Lesson 1",
+   "activities": [
+    {
+     "name": "Valid or look-alike?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Modus ponens",
+       "short": "Modus ponens"
+      },
+      {
+       "type": "sign",
+       "label": "Modus tollens",
+       "short": "Modus tollens"
+      },
+      {
+       "type": "sign",
+       "label": "Affirming the result",
+       "short": "Affirming the"
+      },
+      {
+       "type": "sign",
+       "label": "Denying the if-part",
+       "short": "Denying the"
+      },
+      {
+       "type": "moment",
+       "text": "The pool is open. Therefore, we can swim.",
+       "short": "The pool"
+      },
+      {
+       "type": "moment",
+       "text": "We can swim. Therefore, the pool is open.",
+       "short": "We can"
+      },
+      {
+       "type": "moment",
+       "text": "We cannot swim. Therefore, the pool is not open.",
+       "short": "We cannot"
+      },
+      {
+       "type": "moment",
+       "text": "The pool is not open. Therefore, we cannot swim.",
+       "short": "The pool"
+      }
+     ],
+     "folder": "Valid or look-alike"
+    },
+    {
+     "name": "Valid or not valid?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Valid: Modus Ponens",
+       "short": "Valid Modus"
+      },
+      {
+       "type": "sign",
+       "label": "Valid: Modus Tollens",
+       "short": "Valid Modus"
+      },
+      {
+       "type": "sign",
+       "label": "Invalid: Affirming the Consequent",
+       "short": "Invalid"
+      },
+      {
+       "type": "sign",
+       "label": "Invalid: Denying the Antecedent",
+       "short": "Invalid Denying"
+      },
+      {
+       "type": "moment",
+       "text": "If the alarm goes off, then there’s a fire. There’s a fire. Therefore, the alarm went off.",
+       "short": "If the"
+      },
+      {
+       "type": "moment",
+       "text": "If the light is red, cars must stop. The light is red. Therefore, cars must stop.",
+       "short": "If the"
+      },
+      {
+       "type": "moment",
+       "text": "If it’s a holiday, the office is closed. It’s not a holiday. Therefore, the office is not closed.",
+       "short": "If its a"
+      },
+      {
+       "type": "moment",
+       "text": "If she grew up in Madrid, she is fluent in Spanish. She is not fluent in Spanish. Therefore, she did not grow up in Madrid.",
+       "short": "If she"
+      }
+     ],
+     "folder": "Valid or not valid"
+    }
+   ]
+  },
+  {
+   "page": "w08-3.01b-hypothetical-syllogism.html",
+   "week": 8,
+   "lesson": 2,
+   "title": "Hypothetical Syllogism",
+   "folder": "Week 8/Lesson 2 - Hypothetical Syllogism",
+   "heading": "Week 8 · Lesson 2",
+   "activities": [
+    {
+     "name": "Valid chain or look-alike?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Valid hypothetical syllogism",
+       "short": "Valid"
+      },
+      {
+       "type": "sign",
+       "label": "Not valid: same result",
+       "short": "Not valid same"
+      },
+      {
+       "type": "sign",
+       "label": "Not valid: links do not match",
+       "short": "Not valid links"
+      },
+      {
+       "type": "moment",
+       "text": "If the sun sets, it gets dark. If it gets dark, the streetlights turn on. So if the sun sets, the streetlights turn on.",
+       "short": "If the"
+      },
+      {
+       "type": "moment",
+       "text": "If I miss the bus, I am late. If I oversleep, I am late. So if I miss the bus, I oversleep.",
+       "short": "If I miss"
+      },
+      {
+       "type": "moment",
+       "text": "If I water the plant, it grows. If the sun shines, the plant blooms. So if I water the plant, it blooms.",
+       "short": "If I"
+      },
+      {
+       "type": "moment",
+       "text": "If the road floods, the bridge closes. If the bridge closes, buses are rerouted. So if the road floods, buses are rerouted.",
+       "short": "If the"
+      },
+      {
+       "type": "moment",
+       "text": "If you read the notice, you know the rule. If you ask the teacher, you know the rule. So if you read the notice, you ask the teacher.",
+       "short": "If you"
+      }
+     ],
+     "folder": "Valid chain or"
+    }
+   ]
+  },
+  {
+   "page": "w08-3.01c-disjunctive-syllogism-and-constructive-dilemma.html",
+   "week": 8,
+   "lesson": 3,
+   "title": "Disjunctive Syllogism and Constructive Dilemma",
+   "folder": "Week 8/Lesson 3 - Disjunctive Syllogism",
+   "heading": "Week 8 · Lesson 3",
+   "activities": [
+    {
+     "name": "Classify the arguments",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Valid: Disjunctive Syllogism",
+       "short": "Valid"
+      },
+      {
+       "type": "sign",
+       "label": "Invalid: Affirms a Disjunct",
+       "short": "Invalid Affirms"
+      },
+      {
+       "type": "sign",
+       "label": "Valid: Constructive Dilemma",
+       "short": "Valid"
+      },
+      {
+       "type": "moment",
+       "text": "Either she’ll take the bus or ride her bike. She’s taking the bus. Therefore, she won’t ride her bike.",
+       "short": "Either"
+      },
+      {
+       "type": "moment",
+       "text": "Either the package was lost or it was stolen. It wasn’t lost. Therefore, it was stolen.",
+       "short": "Either"
+      },
+      {
+       "type": "moment",
+       "text": "If we cut the budget, morale drops. If we increase the workload, morale drops. Either we cut the budget or increase the workload. Therefore, morale drops.",
+       "short": "If we cut"
+      },
+      {
+       "type": "moment",
+       "text": "Either the key is in my bag or it is on the table. It is not in my bag. Therefore, it is on the table.",
+       "short": "Either"
+      },
+      {
+       "type": "moment",
+       "text": "Either the bakery sells muffins or it sells scones. It sells muffins. Therefore, it does not sell scones.",
+       "short": "Either"
+      },
+      {
+       "type": "moment",
+       "text": "If we take the highway, we will hit traffic. If we take the back roads, we will arrive late. Either we take the highway or the back roads. Therefore, either we will hit traffic or we will arrive late.",
+       "short": "If we"
+      }
+     ],
+     "folder": "Classify the"
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02a-why-arguments-need-support.html",
+   "week": 8,
+   "lesson": 4,
+   "title": "Why Arguments Need Support",
+   "folder": "Week 8/Lesson 4 - Why Arguments Need",
+   "heading": "Week 8 · Lesson 4",
+   "activities": [
+    {
+     "name": "Defend the premise",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Gives new support",
+       "short": "Gives new"
+      },
+      {
+       "type": "sign",
+       "label": "Only repeats the claim",
+       "short": "Only repeats"
+      },
+      {
+       "type": "sign",
+       "label": "Does not answer the challenge",
+       "short": "Does not answer"
+      },
+      {
+       "type": "moment",
+       "text": "“The lake is safe to swim in.” Reply: “The county lab tested it, and the results are posted online.”",
+       "short": "The lake"
+      },
+      {
+       "type": "moment",
+       "text": "“The bus is late.” Reply: “It is late. It is very, very late.”",
+       "short": "The bus"
+      },
+      {
+       "type": "moment",
+       "text": "“The store is open.” Reply: “Parking has gotten so expensive lately.”",
+       "short": "The store"
+      },
+      {
+       "type": "moment",
+       "text": "“The vote was close.” Reply: “The official tally shows it was decided by twelve votes.”",
+       "short": "The vote"
+      },
+      {
+       "type": "moment",
+       "text": "“The test was hard.” Reply: “It was hard. Trust me, it was really hard.”",
+       "short": "The test"
+      }
+     ],
+     "folder": "Defend the premise"
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02b-intermediate-conclusions.html",
+   "week": 8,
+   "lesson": 5,
+   "title": "Intermediate Conclusions",
+   "folder": "Week 8/Lesson 5 - Intermediate Conclusions",
+   "heading": "Week 8 · Lesson 5",
+   "activities": [
+    {
+     "name": "Find the middle statement",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Premise only",
+       "short": "Premise only"
+      },
+      {
+       "type": "sign",
+       "label": "Intermediate conclusion",
+       "short": "Intermediate"
+      },
+      {
+       "type": "sign",
+       "label": "Final conclusion",
+       "short": "Final conclusion"
+      },
+      {
+       "type": "moment",
+       "text": "(A) The river is high.",
+       "short": "(A) The"
+      },
+      {
+       "type": "moment",
+       "text": "(B) The dashboard is dark.",
+       "short": "(B) The"
+      },
+      {
+       "type": "moment",
+       "text": "(A) The bridge may flood.",
+       "short": "(A) The"
+      },
+      {
+       "type": "moment",
+       "text": "(B) The battery is dead.",
+       "short": "(B) The"
+      },
+      {
+       "type": "moment",
+       "text": "(A) Rain fell all night.",
+       "short": "(A) Rain"
+      },
+      {
+       "type": "moment",
+       "text": "(B) We need a jump start.",
+       "short": "(B) We"
+      }
+     ],
+     "folder": "Find the middle"
+    },
+    {
+     "name": "Roles in a passage",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Premise only",
+       "short": "Premise only"
+      },
+      {
+       "type": "sign",
+       "label": "Intermediate conclusion",
+       "short": "Intermediate"
+      },
+      {
+       "type": "sign",
+       "label": "Final conclusion",
+       "short": "Final conclusion"
+      },
+      {
+       "type": "moment",
+       "text": "(A) The grades will be posted late.",
+       "short": "(A) The"
+      },
+      {
+       "type": "moment",
+       "text": "(B) The price of flour rose.",
+       "short": "(B) The"
+      },
+      {
+       "type": "moment",
+       "text": "(B) The bakery raised its prices.",
+       "short": "(B) The"
+      },
+      {
+       "type": "moment",
+       "text": "(A) Students should check the portal next week.",
+       "short": "(A)"
+      },
+      {
+       "type": "moment",
+       "text": "(B) The bakery’s costs went up.",
+       "short": "(B) The"
+      }
+     ],
+     "folder": "Roles in a passage"
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02c-chaining-argument-forms-together.html",
+   "week": 8,
+   "lesson": 6,
+   "title": "Chaining Argument Forms Together",
+   "folder": "Week 8/Lesson 6 - Chaining Argument Forms",
+   "heading": "Week 8 · Lesson 6",
+   "activities": [
+    {
+     "name": "Name the form of each step",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Modus Ponens",
+       "short": "Modus Ponens"
+      },
+      {
+       "type": "sign",
+       "label": "Modus Tollens",
+       "short": "Modus Tollens"
+      },
+      {
+       "type": "sign",
+       "label": "Hypothetical Syllogism",
+       "short": "Hypothetical"
+      },
+      {
+       "type": "sign",
+       "label": "Disjunctive Syllogism",
+       "short": "Disjunctive"
+      },
+      {
+       "type": "moment",
+       "text": "Step 1: Either the meeting was postponed or it happened as scheduled. It did not happen as scheduled. Therefore, it was postponed.",
+       "short": "Step 1"
+      },
+      {
+       "type": "moment",
+       "text": "Step 2: If it was postponed, the invitations must be resent. It was postponed. Therefore, the invitations must be resent.",
+       "short": "Step 2 If"
+      },
+      {
+       "type": "moment",
+       "text": "If the flight is delayed, the connection is missed. If the connection is missed, the trip is rescheduled. Therefore, if the flight is delayed, the trip is rescheduled.",
+       "short": "If the"
+      },
+      {
+       "type": "moment",
+       "text": "If the pipe burst, the floor is wet. The floor is not wet. Therefore, the pipe did not burst.",
+       "short": "If the"
+      },
+      {
+       "type": "moment",
+       "text": "If the gate is locked, the dog stays in. The gate is locked. Therefore, the dog stays in.",
+       "short": "If the"
+      }
+     ],
+     "folder": "Name the form of"
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02d-argument-trees-and-maps.html",
+   "week": 8,
+   "lesson": 7,
+   "title": "Argument Trees and Maps",
+   "folder": "Week 8/Lesson 7 - Argument Trees and Maps",
+   "heading": "Week 8 · Lesson 7",
+   "activities": [
+    {
+     "name": "Build the tree, then test it",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Premise only",
+       "short": "Premise only"
+      },
+      {
+       "type": "sign",
+       "label": "Intermediate conclusion",
+       "short": "Intermediate"
+      },
+      {
+       "type": "sign",
+       "label": "Final conclusion",
+       "short": "Final conclusion"
+      },
+      {
+       "type": "moment",
+       "text": "The witness is likely reliable.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "Security cameras recorded her arrival.",
+       "short": "Security"
+      },
+      {
+       "type": "moment",
+       "text": "We should trust her testimony.",
+       "short": "We should"
+      },
+      {
+       "type": "moment",
+       "text": "The witness was present at the scene.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The witness had a clear view of the event.",
+       "short": "The"
+      }
+     ],
+     "folder": "Build the tree"
+    }
+   ]
+  },
+  {
+   "page": "w08-3.02e-analyzing-a-complex-argument.html",
+   "week": 8,
+   "lesson": 8,
+   "title": "Analyzing a Complex Argument",
+   "folder": "Week 8/Lesson 8 - Analyzing a Complex",
+   "heading": "Week 8 · Lesson 8",
+   "activities": [
+    {
+     "name": "Sort the conclusions",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Premise only",
+       "short": "Premise only"
+      },
+      {
+       "type": "sign",
+       "label": "Intermediate conclusion",
+       "short": "Intermediate"
+      },
+      {
+       "type": "sign",
+       "label": "Final conclusion",
+       "short": "Final conclusion"
+      },
+      {
+       "type": "moment",
+       "text": "A storm will arrive tonight.",
+       "short": "A storm"
+      },
+      {
+       "type": "moment",
+       "text": "Ticket holders will receive refunds.",
+       "short": "Ticket"
+      },
+      {
+       "type": "moment",
+       "text": "The weather forecast is accurate.",
+       "short": "The"
+      },
+      {
+       "type": "moment",
+       "text": "The outdoor concert will be canceled.",
+       "short": "The"
+      }
+     ],
+     "folder": "Sort the conclusions"
+    }
+   ]
+  },
+  {
+   "page": "w09-3.03b-how-to-construct-a-counterexample.html",
+   "week": 9,
+   "lesson": 2,
+   "title": "How to Construct a Counterexample",
+   "folder": "Week 9/Lesson 2 - How to Construct a",
+   "heading": "Week 9 · Lesson 2",
+   "activities": [
+    {
+     "name": "Which check fails?",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Not the same form",
+       "short": "Not the same"
+      },
+      {
+       "type": "sign",
+       "label": "A premise is false",
+       "short": "A premise is"
+      },
+      {
+       "type": "sign",
+       "label": "The conclusion is true",
+       "short": "The conclusion"
+      },
+      {
+       "type": "moment",
+       "text": "“If a person is a surgeon, then that person attended college. Sarah is not a surgeon. Therefore, Sarah did not attend college.”",
+       "short": "If a"
+      },
+      {
+       "type": "moment",
+       "text": "“If a number is greater than 10, then it is greater than 5. 3 is greater than 5. Therefore, 3 is greater than 10.”",
+       "short": "If a"
+      },
+      {
+       "type": "moment",
+       "text": "“If a month has 31 days, then it is not February. March is not February. Therefore, March has 31 days.”",
+       "short": "If a"
+      }
+     ],
+     "folder": "Which check fails"
+    }
+   ]
+  },
+  {
+   "page": "w09-3.03c-testing-famous-invalid-forms.html",
+   "week": 9,
+   "lesson": 3,
+   "title": "Testing Famous Invalid Forms",
+   "folder": "Week 9/Lesson 3 - Testing Famous Invalid",
+   "heading": "Week 9 · Lesson 3",
+   "activities": [
+    {
+     "name": "Build a counterexample",
+     "cards": [
+      {
+       "type": "sign",
+       "label": "Affirming the Consequent",
+       "short": "Affirming the"
+      },
+      {
+       "type": "sign",
+       "label": "Denying the Antecedent",
+       "short": "Denying the"
+      },
+      {
+       "type": "sign",
+       "label": "Affirming One Disjunct",
+       "short": "Affirming One"
+      },
+      {
+       "type": "sign",
+       "label": "Shared Consequence Fallacy",
+       "short": "Shared"
+      },
+      {
+       "type": "moment",
+       "text": "1. If it’s a felony, it’s a serious crime. This isn’t a felony. Therefore, it’s not a serious crime.",
+       "short": "1. If its"
+      },
+      {
+       "type": "moment",
+       "text": "2. If she’s fluent in French, she can order food in Paris. She can order food in Paris. Therefore, she’s fluent in French.",
+       "short": "2. If"
+      },
+      {
+       "type": "moment",
+       "text": "3. Either the store accepts cash or accepts cards. The store accepts cash. Therefore, the store doesn’t accept cards.",
+       "short": "3. Either"
+      },
+      {
+       "type": "moment",
+       "text": "4. If it snows, school closes. If the boiler breaks, school closes. Therefore, if it snows, the boiler breaks.",
+       "short": "4. If it"
+      }
+     ],
+     "folder": "Build a"
+    }
+   ]
+  }
+ ]
+}
